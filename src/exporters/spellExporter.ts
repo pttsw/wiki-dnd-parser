@@ -13,6 +13,14 @@ interface SpellData {
         source: string;
         page: number;
     };
+    level?: number;
+    classes?: Array<{
+        name: string;
+        source: string;
+    }>;
+    basicRules2024?: boolean;
+    ishomebrew?: boolean;
+    ispartnered?: boolean;
 }
 
 interface SpellExporterResult {
@@ -28,6 +36,9 @@ const generateSpellNameList = async (
         src: item.mainSource?.source || '',
         name_en: item.displayName?.en || '',
         name_zh: item.displayName?.zh || item.displayName?.en || '',
+        level: item.level ?? 0,
+        classes: item.classes ?? [],
+        basicRules2024: !!item.basicRules2024,
         ...(item.ishomebrew ? { ishomebrew: true } : {}),
         ...(item.ispartnered ? { ispartnered: true } : {})
     }));
