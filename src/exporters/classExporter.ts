@@ -111,19 +111,39 @@ const loadIndexedClassFluffData = async () => {
 };
 
 // 递归解析结构中的所有字符串：为其中任意层级的 {@tag}（含嵌套 entries 内的表格单元格）补全来源后缀
-const parseTagsRecursively = (value: any, isZh: boolean): any => {
+// 说明：homebrew 数据里偶尔会出现过深或自引用的结构，这里加深度上限 + 祖先环检测，
+// 否则在部分平台（栈帧大小不同）会直接 RangeError: Maximum call stack size exceeded。
+const MAX_PARSE_DEPTH = 500;
+
+const parseTagsRecursively = (
+    value: any,
+    isZh: boolean,
+    ancestors: WeakSet<object> = new WeakSet(),
+    depth: number = 0
+): any => {
     if (typeof value === 'string') {
         return tagParser.parse(value, isZh);
     }
+    if (depth >= MAX_PARSE_DEPTH) {
+        return value;
+    }
     if (Array.isArray(value)) {
-        return value.map((item: any) => parseTagsRecursively(item, isZh));
+        return value.map((item: any) => parseTagsRecursively(item, isZh, ancestors, depth + 1));
     }
     if (value && typeof value === 'object') {
-        const result: Record<string, any> = {};
-        for (const key of Object.keys(value)) {
-            result[key] = parseTagsRecursively(value[key], isZh);
+        if (ancestors.has(value)) {
+            return value;
         }
-        return result;
+        ancestors.add(value);
+        try {
+            const result: Record<string, any> = {};
+            for (const key of Object.keys(value)) {
+                result[key] = parseTagsRecursively(value[key], isZh, ancestors, depth + 1);
+            }
+            return result;
+        } finally {
+            ancestors.delete(value);
+        }
     }
     return value;
 };
@@ -481,8 +501,15 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         return result;
     };
     
-    const expandRefClassFeatureInEntries = (item: any): void => {
+    // refClassFeature 展开：homebrew 里可能存在 A→B→A 的循环引用，用 chain 记录当前引用链避免无限展开
+    const MAX_REF_EXPAND_DEPTH = 64;
+    const expandRefClassFeatureInEntries = (
+        item: any,
+        chain: Set<string> = new Set(),
+        depth: number = 0
+    ): void => {
         if (!item || typeof item !== 'object') return;
+        if (depth >= MAX_REF_EXPAND_DEPTH) return;
         
         // 如果是 options 类型，处理其 entries
         if (item.type === 'options' && Array.isArray(item.entries)) {
@@ -491,12 +518,15 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
                     if (entry.type === 'refClassFeature' && entry.classFeature) {
                         const feature = classFeatureMap.get(entry.classFeature);
                         if (feature) {
+                            if (chain.has(entry.classFeature)) return entry;
+                            chain.add(entry.classFeature);
                             const expanded = { ...feature, type: 'refClassFeature' };
-                            expandRefClassFeatureInEntries(expanded);
+                            expandRefClassFeatureInEntries(expanded, chain, depth + 1);
+                            chain.delete(entry.classFeature);
                             return expanded;
                         }
                     }
-                    expandRefClassFeatureInEntries(entry);
+                    expandRefClassFeatureInEntries(entry, chain, depth + 1);
                 }
                 return entry;
             });
@@ -509,12 +539,15 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
                     if (entry.type === 'refClassFeature' && entry.classFeature) {
                         const feature = classFeatureMap.get(entry.classFeature);
                         if (feature) {
+                            if (chain.has(entry.classFeature)) return entry;
+                            chain.add(entry.classFeature);
                             const expanded = { ...feature, type: 'refClassFeature' };
-                            expandRefClassFeatureInEntries(expanded);
+                            expandRefClassFeatureInEntries(expanded, chain, depth + 1);
+                            chain.delete(entry.classFeature);
                             return expanded;
                         }
                     }
-                    expandRefClassFeatureInEntries(entry);
+                    expandRefClassFeatureInEntries(entry, chain, depth + 1);
                 }
                 return entry;
             });
@@ -523,13 +556,13 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         // 递归处理其他可能包含 entries 的字段
         for (const key of Object.keys(item)) {
             if (key !== 'entries' && item[key] && typeof item[key] === 'object') {
-                expandRefClassFeatureInEntries(item[key]);
+                expandRefClassFeatureInEntries(item[key], chain, depth + 1);
             }
         }
     };
     
-    const processTagsInFeature = (feature: any, isZh: boolean) => {
-        if (!feature || typeof feature !== 'object') return;
+    const processTagsInFeature = (feature: any, isZh: boolean, depth: number = 0) => {
+        if (!feature || typeof feature !== 'object' || depth >= MAX_REF_EXPAND_DEPTH) return;
         
         if (Array.isArray(feature.entries)) {
             feature.entries = feature.entries.map((entry: any) => parseTagsRecursively(entry, isZh));
@@ -538,7 +571,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         if (feature.subclassFeatures && Array.isArray(feature.subclassFeatures)) {
             feature.subclassFeatures = feature.subclassFeatures.map((sf: any) => {
                 if (sf && typeof sf === 'object') {
-                    processTagsInFeature(sf, isZh);
+                    processTagsInFeature(sf, isZh, depth + 1);
                 }
                 return sf;
             });
@@ -547,7 +580,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         if (feature.classFeatures && Array.isArray(feature.classFeatures)) {
             feature.classFeatures = feature.classFeatures.map((cf: any) => {
                 if (cf && typeof cf === 'object') {
-                    processTagsInFeature(cf, isZh);
+                    processTagsInFeature(cf, isZh, depth + 1);
                 }
                 return cf;
             });
@@ -597,18 +630,22 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         return result;
     };
     
-    const extractRefFeaturesFromEntries = (feature: any, isZh: boolean = false): any[] => {
+    const extractRefFeaturesFromEntries = (feature: any, isZh: boolean = false, chain: Set<string> = new Set()): any[] => {
         const extracted: any[] = [];
         const subclassFeatureMap = isZh ? subclassFeatureZhMap : subclassFeatureEnMap;
         
         if (feature && feature.entries && Array.isArray(feature.entries)) {
             feature.entries = feature.entries.filter((entry: any) => {
                 if (entry && typeof entry === 'object' && entry.type === 'refSubclassFeature' && entry.subclassFeature) {
-                    const refFeature = subclassFeatureMap.get(entry.subclassFeature);
-                    if (refFeature) {
+                    const refId = entry.subclassFeature as string;
+                    const refFeature = subclassFeatureMap.get(refId);
+                    // chain 记录当前展开链，避免 homebrew 数据里 A→B→A 的循环引用导致无限递归
+                    if (refFeature && !chain.has(refId)) {
+                        chain.add(refId);
                         const expanded = { ...refFeature };
                         processTagsInFeature(expanded, isZh);
-                        const nestedExtracted = extractRefFeaturesFromEntries(expanded, isZh);
+                        const nestedExtracted = extractRefFeaturesFromEntries(expanded, isZh, chain);
+                        chain.delete(refId);
                         extracted.push(expanded);
                         extracted.push(...nestedExtracted);
                     }
@@ -690,11 +727,15 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         );
         
         // 替换 classFeatures 中的 ID 为完整对象
-        if (classEntityBase.zh && classEntityBase.zh.classFeatures) {
-            classEntityBase.zh.classFeatures = expandClassFeatures(classEntityBase.zh.classFeatures);
-        }
-        if (classEntityBase.en && classEntityBase.en.classFeatures) {
-            classEntityBase.en.classFeatures = expandClassFeatures(classEntityBase.en.classFeatures);
+        try {
+            if (classEntityBase.zh && classEntityBase.zh.classFeatures) {
+                classEntityBase.zh.classFeatures = expandClassFeatures(classEntityBase.zh.classFeatures);
+            }
+            if (classEntityBase.en && classEntityBase.en.classFeatures) {
+                classEntityBase.en.classFeatures = expandClassFeatures(classEntityBase.en.classFeatures);
+            }
+        } catch (error) {
+            console.warn(`[classExporter] 展开职业 ${id} 的特性失败，已跳过其特性展开:`, error);
         }
 
         // 为 additionalSpells 中缺少来源的法术名补上默认来源
@@ -733,11 +774,16 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         );
         
         // 替换 subclassFeatures 中的 ID 为完整对象
-        if (entityBase.zh && entityBase.zh.subclassFeatures) {
-            entityBase.zh.subclassFeatures = expandRefSubclassFeatures(entityBase.zh.subclassFeatures, true);
-        }
-        if (entityBase.en && entityBase.en.subclassFeatures) {
-            entityBase.en.subclassFeatures = expandRefSubclassFeatures(entityBase.en.subclassFeatures, false);
+        try {
+            if (entityBase.zh && entityBase.zh.subclassFeatures) {
+                entityBase.zh.subclassFeatures = expandRefSubclassFeatures(entityBase.zh.subclassFeatures, true);
+            }
+            if (entityBase.en && entityBase.en.subclassFeatures) {
+                entityBase.en.subclassFeatures = expandRefSubclassFeatures(entityBase.en.subclassFeatures, false);
+            }
+        } catch (error) {
+            // 单个子职业的数据异常（如循环引用/超深嵌套）不应中断整个流程
+            console.warn(`[classExporter] 展开子职业 ${id} 的特性失败，已跳过其特性展开:`, error);
         }
 
         // 为 additionalSpells 中缺少来源的法术名补上默认来源
