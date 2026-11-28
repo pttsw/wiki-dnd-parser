@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "getCnRepo": "tsx src/getGitRepo.ts",
+    "getCnRepo:offline": "tsx src/getGitRepo.ts --offline",
     "getCnRepo:homebrew": "tsx src/getGitRepo.ts --homebrew",
     "getCnRepo-lightweight": "tsx src/getGitRepo.ts --lightweight",
     "getCnRepo:homebrew-lightweight": "tsx src/getGitRepo.ts --homebrew --lightweight",
@@ -36,10 +37,8 @@
     "huijiwiki-api": "^0.7.1",
     "prettier": "^3.6.2",
     "ts-node": "^10.9.1",
+    "tsx": "^4.23.13",
     "typescript": "^5.2.2",
     "xlsx": "^0.18.5"
-  },
-  "devDependencies": {
-    "tsx": "^4.23.13"
   }
 }

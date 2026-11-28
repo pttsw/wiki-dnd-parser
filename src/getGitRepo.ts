@@ -1,4 +1,4 @@
-﻿import './bootstrap.js';
+import './bootstrap.js';
 import fs from 'fs/promises';
 import { execSync } from 'child_process';
 import path from 'path';
@@ -638,6 +638,7 @@ const getRepoData = async (
         if (isIncremental) {
             const gitDir = path.join(tempDir, '.git');
             const isRepo = await fs.access(gitDir).then(() => true).catch(() => false);
+            let networkUnavailable = false;
 
             if (!isRepo) {
                 // 首次运行：克隆仓库到持久化缓存目录（depth 50 保留历史，便于后续增量 diff）
@@ -674,8 +675,10 @@ const getRepoData = async (
                     if (!remoteBranch) remoteBranch = 'HEAD';
                     // 不带 refspec 的 fetch 会更新 refs/remotes/origin/*，供后续 reset 使用；
                     // 保留一段历史（depth 50）以便与上次记录的 commit 做 diff，而非只比对最近一次提交
+                    // 这里把 stderr 捕获下来，用于判断失败原因是「网络不可达」还是「历史错乱」
                     execSync(`git fetch --depth 50 --force origin`, {
                         ...execOptions,
+                        stdio: ['ignore', 'pipe', 'pipe'],
                         cwd: tempDir
                     });
                     execSync(`git reset --hard origin/${remoteBranch}`, {
@@ -683,31 +686,50 @@ const getRepoData = async (
                         cwd: tempDir
                     });
                 } catch (pullErr) {
-                    // 增量拉取失败（如上游强推导致浅克隆历史错乱）时，回退为全量克隆；
-                    // 先克隆到临时目录，成功后再替换缓存，避免克隆失败时丢失已有缓存
-                    console.warn(`[${getTimestamp()}] 增量拉取失败，回退为全量克隆:`, pullErr);
-                    const tmpCloneDir = `${tempDir}.tmp`;
-                    await safeRmdir(tmpCloneDir);
-                    const cloneArgs = [
-                        'clone',
-                        '--depth',
-                        '50',
-                        ...(branch ? ['--branch', branch] : []),
-                        repoUrl,
-                        tmpCloneDir,
-                    ];
-                    try {
-                        execSync(`git ${cloneArgs.join(' ')}`, execOptions);
-                    } catch (cloneErr) {
+                    const stderrText = String((pullErr as { stderr?: unknown })?.stderr ?? '');
+                    const messageText = String((pullErr as Error)?.message ?? '');
+                    const combined = `${messageText}\n${stderrText}`;
+                    const isNetworkError = /could not connect|failed to connect|unable to access|connection (timed out|refused)|could not resolve host|network is unreachable|operation timed out/i.test(combined);
+
+                    if (isNetworkError) {
+                        // 网络不通时回退全量克隆也必然失败（还要再等一次连接超时），
+                        // 直接跳过拉取，继续使用本地已有缓存。
+                        const fatalLine = (stderrText.match(/fatal:[^\r\n]*/) || [])[0] || messageText.trim();
+                        networkUnavailable = true;
+                        console.warn(`[${getTimestamp()}] 无法连接远端仓库，本次跳过拉取，继续使用本地缓存数据`);
+                        if (fatalLine) console.warn(`[${getTimestamp()}]   ${fatalLine}`);
+                        console.warn(`[${getTimestamp()}]   网络恢复前可用 "npm run getCnRepo:offline" 直接跳过网络请求`);
+                    } else {
+                        // 增量拉取失败（如上游强推导致浅克隆历史错乱）时，回退为全量克隆；
+                        // 先克隆到临时目录，成功后再替换缓存，避免克隆失败时丢失已有缓存
+                        console.warn(`[${getTimestamp()}] 增量拉取失败，回退为全量克隆:`, pullErr);
+                        const tmpCloneDir = `${tempDir}.tmp`;
                         await safeRmdir(tmpCloneDir);
-                        throw cloneErr;
+                        const cloneArgs = [
+                            'clone',
+                            '--depth',
+                            '50',
+                            ...(branch ? ['--branch', branch] : []),
+                            repoUrl,
+                            tmpCloneDir,
+                        ];
+                        try {
+                            execSync(`git ${cloneArgs.join(' ')}`, execOptions);
+                        } catch (cloneErr) {
+                            await safeRmdir(tmpCloneDir);
+                            throw cloneErr;
+                        }
+                        // 克隆成功，用新缓存替换旧缓存
+                        await safeRmdir(tempDir);
+                        await fs.rename(tmpCloneDir, tempDir);
                     }
-                    // 克隆成功，用新缓存替换旧缓存
-                    await safeRmdir(tempDir);
-                    await fs.rename(tmpCloneDir, tempDir);
                 }
             }
-            console.log(`[${getTimestamp()}] 缓存仓库已更新`);
+            if (networkUnavailable) {
+                console.log(`[${getTimestamp()}] 已跳过拉取，使用本地缓存仓库`);
+            } else {
+                console.log(`[${getTimestamp()}] 缓存仓库已更新`);
+            }
         } else {
             console.log(`[${getTimestamp()}] 清理临时目录...`);
             // 移除临时目录
@@ -1464,6 +1486,10 @@ const getHomebrewRepoData = async (
         const zhHomebrewDir = path.join(zhRoot, 'homebrew');
 
         const isLightweight = process.argv.includes('--lightweight');
+        if (process.argv.includes('--offline')) {
+            console.log(`[${getTimestamp()}] 离线模式：homebrew 仓库跳过网络拉取（--offline 目前仅用于官方数据）`);
+            return;
+        }
         console.log(
             `[${getTimestamp()}] === Homebrew 模式 (${
                 isLightweight ? '轻量全量克隆' : '增量拉取'
@@ -1498,15 +1524,20 @@ const getHomebrewRepoData = async (
         }
     }
 
-    console.log(
-        `[${getTimestamp()}] 开始${isLightweight ? '克隆' : '增量拉取'}中英数据...`
-    );
-    await getRepoData(
-        'https://github.com/tjliqy/5etools-mirror-2.github.io.git',
-        { zh: zhRoot, en: enRoot },
-        undefined,
-        isLightweight ? 'clone' : 'pull'
-    );
+    const isOffline = process.argv.includes('--offline');
+    if (isOffline) {
+        console.log(`[${getTimestamp()}] 离线模式：跳过网络拉取，直接使用 input 下已有数据（replace-logs.json 不会更新）`);
+    } else {
+        console.log(
+            `[${getTimestamp()}] 开始${isLightweight ? '克隆' : '增量拉取'}中英数据...`
+        );
+        await getRepoData(
+            'https://github.com/tjliqy/5etools-mirror-2.github.io.git',
+            { zh: zhRoot, en: enRoot },
+            undefined,
+            isLightweight ? 'clone' : 'pull'
+        );
+    }
     
     const zhDataPath = path.join(zhRoot, 'data');
     const enDataPath = path.join(enRoot, 'data');
