@@ -2,6 +2,7 @@ import './bootstrap.js';
 import * as fs from 'fs/promises';
 import * as path from 'path';
 import { TagParser } from './contentGen.js';
+import { runWithConcurrency } from './parallelUtils.js';
 
 const numberToChinese = (num: number): string => {
     const digits = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
@@ -102,6 +103,26 @@ interface BookContentConfig {
 
 const bookConfigs: Map<string, BookContentConfig> = new Map();
 const writtenFiles: Map<string, string> = new Map();
+// 页面写入缓冲：先收进内存（冲突判断仍在写入前同步完成），最后统一并发落盘
+const pendingWrites: Array<{ filePath: string; content: string }> = [];
+const pendingDirs: Set<string> = new Set();
+
+const flushPendingWrites = async (): Promise<void> => {
+    await runWithConcurrency(
+        [...pendingDirs].map((dir) => async () => {
+            await fs.mkdir(dir, { recursive: true });
+        }),
+        32
+    );
+    await runWithConcurrency(
+        pendingWrites.map(({ filePath, content }) => async () => {
+            await fs.writeFile(filePath, content, 'utf-8');
+        }),
+        32
+    );
+    pendingDirs.clear();
+    pendingWrites.length = 0;
+};
 const pageJsonMap: Array<{
     wikiPath: string;
     jsonPath: string;
@@ -392,7 +413,6 @@ const writePage = async (
     const bookName = isZh ? bookNameZh : bookNameEn;
     
     const targetDir = path.join(dir, categoryFolder, sanitizeFileSegment(bookName));
-    await fs.mkdir(targetDir, { recursive: true });
 
     const filePath = path.join(targetDir, `${sanitizeFileSegment(title)}.wiki`);
     const normalizedContent = `${content}\n`;
@@ -403,7 +423,8 @@ const writePage = async (
             console.error(`页面标题冲突，保留首个文件：${filePath}`);
         }
     } else {
-        await fs.writeFile(filePath, normalizedContent, 'utf-8');
+        pendingDirs.add(targetDir);
+        pendingWrites.push({ filePath, content: normalizedContent });
         writtenFiles.set(filePath, normalizedContent);
         
         if (jsonPath && !content.startsWith('#重定向')) {
@@ -437,14 +458,14 @@ const writePage = async (
 
     if (redirectTarget) {
         const idDir = path.join(dir, categoryFolder, sanitizeFileSegment(bookId));
-        await fs.mkdir(idDir, { recursive: true });
         
         const idFilePath = path.join(idDir, `${sanitizeFileSegment(pageId)}.wiki`);
         const idContent = `#重定向[[${redirectTarget}]]\n`;
         const existingIdFile = writtenFiles.get(idFilePath);
         
         if (existingIdFile === undefined) {
-            await fs.writeFile(idFilePath, idContent, 'utf-8');
+            pendingDirs.add(idDir);
+            pendingWrites.push({ filePath: idFilePath, content: idContent });
             writtenFiles.set(idFilePath, idContent);
         }
     }
@@ -654,6 +675,8 @@ const generateAll = async (): Promise<{
     }
 
     await generatePublicationHomepages();
+
+    await flushPendingWrites();
 
     return {
         totalZh,

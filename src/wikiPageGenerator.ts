@@ -1,3 +1,4 @@
+import './bootstrap.js';
 import { promises as fs } from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -6,6 +7,7 @@ import { WikiItemData } from './types/items.js';
 import { WikiSpellData } from './types/spells.js';
 import { WikiBestiaryData } from './types/bestiary.js';
 import { escapeFileName } from './exporters/shared.js';
+import { runWithConcurrency } from './parallelUtils.js';
 
 type PageJsonMapEntry = {
     wikiPath: string;
@@ -186,6 +188,10 @@ export class WikiPageGenerator {
     private readonly vehicleIndex: Map<string, any> = new Map();
     private readonly sourceNames: Map<string, SourceNameEntry> = new Map();
     private readonly writtenFiles: Map<string, string> = new Map();
+    // 页面写入缓冲：先把内容按顺序收进内存（去重/冲突判断仍在同步逻辑里完成），
+    // 最后统一并发落盘，避免数万次串行 writeFile 等待。
+    private readonly pendingWrites: Array<{ filePath: string; content: string }> = [];
+    private readonly pendingDirs: Set<string> = new Set();
     private readonly logger: (message: string) => void;
     private skippedSelfRedirects = 0;
     private pageConflicts = 0;
@@ -386,6 +392,8 @@ export class WikiPageGenerator {
         const rewardFiles = await this.generateRewardPages();
         const variantruleFiles = await this.generateVariantrulePages();
         const vehicleFiles = await this.generateVehiclePages();
+
+        await this.flushPendingWrites();
 
         return {
             spellFiles,
@@ -639,7 +647,6 @@ export class WikiPageGenerator {
         if (sourceDir) {
             const escapedSourceDir = escapeFileName(sourceDir);
             targetDir = path.join(dir, escapedSourceDir);
-            await fs.mkdir(targetDir, { recursive: true });
         }
         const filePath = path.join(targetDir, `${title}.wiki`);
         const normalizedContent = `${content}\n`;
@@ -653,12 +660,34 @@ export class WikiPageGenerator {
             return false;
         }
 
-        await fs.writeFile(filePath, normalizedContent, 'utf-8');
+        this.pendingDirs.add(targetDir);
+        this.pendingWrites.push({ filePath, content: normalizedContent });
         this.writtenFiles.set(filePath, normalizedContent);
         if (mapInfo && !content.startsWith('#重定向')) {
             this.recordPageMap(filePath, mapInfo.jsonPath, mapInfo.sourceId, mapInfo.pageId, mapInfo.locale);
         }
         return true;
+    }
+
+    /** 把所有缓冲的页面并发写入磁盘 */
+    private async flushPendingWrites(): Promise<void> {
+        const dirs = [...this.pendingDirs];
+        await runWithConcurrency(
+            dirs.map((dir) => async () => {
+                await fs.mkdir(dir, { recursive: true });
+            }),
+            32
+        );
+
+        await runWithConcurrency(
+            this.pendingWrites.map(({ filePath, content }) => async () => {
+                await fs.writeFile(filePath, content, 'utf-8');
+            }),
+            32
+        );
+
+        this.pendingDirs.clear();
+        this.pendingWrites.length = 0;
     }
 
     private async writeRedirectPage(
