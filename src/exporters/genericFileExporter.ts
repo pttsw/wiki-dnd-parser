@@ -19,6 +19,7 @@ import {
 } from './shared.js';
 import { isHomebrewMode, HOMEBREW_FILE_MAP, mergeHomebrewBilingual, isHomebrewSource, isPartneredSource } from '../homebrewLoader.js';
 import { namelistRegistry } from '../namelistRegistry.js';
+import { runWithConcurrency } from '../parallelUtils.js';
 
 type LoggerLike = {
     log: (source: string, message: string) => void;
@@ -137,6 +138,8 @@ const writeFileOutput = async (
     const outputDir = path.join('./output', profile.dataType);
     await fs.mkdir(outputDir, { recursive: true });
     const writtenFileNames = new Map<string, Set<string>>();
+    const createdDirs = new Set<string>();
+    const writeTasks: Array<() => Promise<void>> = [];
 
     for (const item of data) {
         const sourceId = escapeFileName(item.mainSource?.source || '');
@@ -145,7 +148,6 @@ const writeFileOutput = async (
             continue;
         }
         const sourceDir = path.join(outputDir, sourceId);
-        await fs.mkdir(sourceDir, { recursive: true });
 
         const baseName = escapeFileName(mwUtil.getMwTitle(item.displayName.en || item.displayName.zh || item.id));
         const preferredFileName = `${baseName}.json`;
@@ -168,8 +170,16 @@ const writeFileOutput = async (
             );
         }
         const filePath = path.join(sourceDir, fileName);
-        await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+        writeTasks.push(async () => {
+            if (!createdDirs.has(sourceDir)) {
+                createdDirs.add(sourceDir);
+                await fs.mkdir(sourceDir, { recursive: true });
+            }
+            await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+        });
     }
+
+    await runWithConcurrency(writeTasks, 32);
 };
 
 const registerNameListEntries = (profile: ExportProfile, data: Record<string, any>[]) => {

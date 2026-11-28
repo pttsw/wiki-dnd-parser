@@ -1,5 +1,7 @@
+import './bootstrap.js';
 import fs from 'fs/promises';
 import path from 'path';
+import { fileURLToPath } from 'url';
 import config from './config.js';
 import { escapeFileName, sectionTextIdMap } from './exporters/shared.js';
 import { tagParser } from './contentGen.js';
@@ -184,6 +186,31 @@ import { isHomebrewMode, loadAllHomebrewFiles } from './homebrewLoader.js';
 // homebrew 书籍/冒险内容缓存：bookId → { en: data[], zh: data[] }
 const homebrewContentMap = new Map<string, { en: any[] | null; zh: any[] | null }>();
 
+/**
+ * 从官方 book-/adventure- 内容文件中取出章节数组。
+ * 旧格式：{ "data": [ ... ] }
+ * 新格式（5etools 上游变更）：{ "bookData": [{ id, source, data: [...] }] } / { "adventureData": [...] }
+ * 否则会解析出空数组，导致 nameToIdMap 为空、所有章节都找不到 id。
+ */
+const extractContentSections = (parsed: any): any[] | null => {
+    if (!parsed || typeof parsed !== 'object') return null;
+    if (Array.isArray(parsed.data)) return parsed.data;
+    for (const key of ['adventureData', 'bookData']) {
+        const wrapper = parsed[key];
+        if (!Array.isArray(wrapper)) continue;
+        const sections: any[] = [];
+        for (const item of wrapper) {
+            if (Array.isArray(item?.data)) {
+                sections.push(...item.data);
+            } else if (item && typeof item === 'object' && item.entries) {
+                sections.push(item);
+            }
+        }
+        return sections;
+    }
+    return null;
+};
+
 const loadBookContentFile = async (bookId: string, type: 'book' | 'adventure'): Promise<{
     zh: any[] | null;
     en: any[] | null;
@@ -200,16 +227,14 @@ const loadBookContentFile = async (bookId: string, type: 'book' | 'adventure'): 
 
     try {
         const enContent = await fs.readFile(enPath, 'utf-8');
-        const parsed = JSON.parse(enContent).data;
-        enData = Array.isArray(parsed) ? parsed : (parsed ? [parsed] : []);
+        enData = extractContentSections(JSON.parse(enContent)) ?? [];
     } catch (e) {
         // 官方文件不存在
     }
 
     try {
         const zhContent = await fs.readFile(zhPath, 'utf-8');
-        const parsed = JSON.parse(zhContent).data;
-        zhData = Array.isArray(parsed) ? parsed : (parsed ? [parsed] : []);
+        zhData = extractContentSections(JSON.parse(zhContent)) ?? [];
     } catch (e) {
         // 官方文件不存在
     }
@@ -335,23 +360,33 @@ const buildPagePrefix = (type: string | undefined, identifier: number | string |
     return { zhPrefix, enPrefix };
 };
 
-const findSectionById = (data: any[], targetId: string): any | null => {
-    const findById = (entries: any[]): any | null => {
+// 每个出版物的章节树只遍历一次，建立 id 索引；否则每个章节都要全树查找（O(n²)）
+const sectionIndexCache = new WeakMap<any[], Map<string, any>>();
+
+const getSectionIndex = (data: any[]): Map<string, any> => {
+    let index = sectionIndexCache.get(data);
+    if (index) return index;
+
+    index = new Map<string, any>();
+    const walk = (entries: any[]): void => {
         for (const entry of entries) {
-            if (entry && typeof entry === 'object') {
-                if (entry.id === targetId) {
-                    return entry;
-                }
-                if (Array.isArray(entry.entries)) {
-                    const found = findById(entry.entries);
-                    if (found) return found;
-                }
+            if (!entry || typeof entry !== 'object') continue;
+            if (typeof entry.id === 'string' && entry.id && !index!.has(entry.id)) {
+                index!.set(entry.id, entry);
+            }
+            if (Array.isArray(entry.entries)) {
+                walk(entry.entries);
             }
         }
-        return null;
     };
+    walk(data);
+    sectionIndexCache.set(data, index);
+    return index;
+};
 
-    return findById(data);
+const findSectionById = (data: any[], targetId: string): any | null => {
+    if (!Array.isArray(data) || !targetId) return null;
+    return getSectionIndex(data).get(targetId) ?? null;
 };
 
 const collectSectionTitles = (entry: any, bookId: string, zhPageTitle: string, enPageTitle: string): void => {
@@ -452,7 +487,9 @@ const processContentEntry = async (
         const page = sectionEn?.page || sectionZh?.page || 0;
         const type = sectionEn?.type || sectionZh?.type || 'section';
 
-        let enContent = sectionEn ? { ...sectionEn, entries: [...sectionEn.entries] } : { entries: [] };
+        // entries 可能缺失或不是数组（新格式下部分章节只有 title/name），需做防御
+        const sectionEntries = (section: any): any[] => (Array.isArray(section?.entries) ? section.entries : []);
+        let enContent = sectionEn ? { ...sectionEn, entries: [...sectionEntries(sectionEn)] } : { entries: [] };
         const ordinal = entry.ordinal || {};
         const { zhPrefix, enPrefix } = buildPagePrefix(ordinal.type, ordinal.identifier, zhName, enName);
         let fullZhTitle = zhPrefix + zhName;
@@ -465,7 +502,7 @@ const processContentEntry = async (
             fullEnTitle = `${parentEnTitle}/${fullEnTitle}`;
         }
         
-        let zhContent = sectionZh ? { ...sectionZh, entries: [...sectionZh.entries] } : { entries: [] };
+        let zhContent = sectionZh ? { ...sectionZh, entries: [...sectionEntries(sectionZh)] } : { entries: [] };
 
         const headerSubpageMap = new Map<string, string>();
 
@@ -560,11 +597,11 @@ const processContentEntry = async (
         let zhEntries: any[] = [];
         let enEntries: any[] = [];
 
-        if (sectionZh?.entries) {
-            zhEntries = [...sectionZh.entries];
+        if (Array.isArray(sectionZh?.entries)) {
+            zhEntries = [...sectionZh!.entries];
         }
-        if (sectionEn?.entries) {
-            enEntries = [...sectionEn.entries];
+        if (Array.isArray(sectionEn?.entries)) {
+            enEntries = [...sectionEn!.entries];
         }
 
         const headerSubpageMap = new Map<string, string>();
@@ -776,19 +813,23 @@ const processSingleBook = async (
     bookType: 'book' | 'adventure',
     outputDir: string,
     contentPath: string,
-    bookContentsMap: Map<string, any>
+    bookContentsMap: Map<string, any>,
+    parsedContentData?: any
 ) => {
     const bookId = bookData.id;
 
     const bookContent = await loadBookContentFile(bookId, bookType);
     const nameToIdMap = buildNameToIdMap(bookContent.en || bookContent.zh || []);
 
-    let contentData: any = null;
-    try {
-        const contentRaw = await fs.readFile(contentPath, 'utf-8');
-        contentData = JSON.parse(removeBOM(contentRaw));
-    } catch (e) {
-        return;
+    // parsedContentData 由调用方传入时复用其解析结果，避免同一文件被重复读取和 JSON.parse
+    let contentData: any = parsedContentData ?? null;
+    if (!contentData) {
+        try {
+            const contentRaw = await fs.readFile(contentPath, 'utf-8');
+            contentData = JSON.parse(removeBOM(contentRaw));
+        } catch (e) {
+            return;
+        }
     }
 
     if (!contentData.contents) {
@@ -796,8 +837,18 @@ const processSingleBook = async (
     }
 
     const originalData = bookContentsMap.get(bookId);
-    if (originalData && originalData.contents) {
-        contentData.contents = originalData.contents;
+    // contentData.contents 来自 generate-contents 生成的 output/contents（或手写 config/contents），
+    // 其中包含 alonepage / displayName / ordinal 等排版信息。
+    // 官方 books.json / adventures.json 的 contents 已不再包含 alonepage，
+    // 若无条件用其覆盖，会导致所有章节都被判定为非独立页面，进而跳过全部章节输出。
+    // 因此仅在生成结果缺失或明显不含 alonepage 时才回退到原始数据。
+    const generatedContents = contentData.contents;
+    const hasAlonepage = (list: any): boolean =>
+        Array.isArray(list) && list.some((entry) => entry && entry.alonepage);
+    if (!Array.isArray(generatedContents) || generatedContents.length === 0) {
+        contentData.contents = originalData?.contents || [];
+    } else if (!hasAlonepage(generatedContents) && hasAlonepage(originalData?.contents)) {
+        contentData.contents = originalData!.contents;
     }
 
     const bookTranslator = originalData?.translator;
@@ -1107,69 +1158,46 @@ const loadAdventuresJson = async (): Promise<{ en: any[]; zh: any[] }> => {
     return { en: enData, zh: zhData };
 };
 
-const generateAdventureNameList = async (outputDir: string) => {
+const generateAdventureNameList = async (
+    outputDir: string,
+    enAdventures: any[],
+    zhAdventures: any[]
+) => {
     try {
-        const adventureDir = path.join(outputDir, 'adventure');
         const namelistDir = path.join(outputDir, 'namelist');
         await fs.mkdir(namelistDir, { recursive: true });
 
-        const adventureDataList: Array<{
-            id: string;
-            src: string;
-            name_en: string;
-            name_zh: string;
-        }> = [];
+        // 直接从已加载的 adventures.json 元数据生成。
+        // 旧实现逐章节扫描 output/adventure 下上万个 JSON 文件，但章节文件没有 mainSource 字段，
+        // 结果恒为空列表，却要额外解析 1 万多个文件（约 10s）。
+        const byId = new Map<string, { id: string; src: string; name_en: string; name_zh: string }>();
 
-        let sourceDirs;
-        try {
-            sourceDirs = await fs.readdir(adventureDir);
-        } catch {
-            return;
-        }
-
-        for (const sourceId of sourceDirs) {
-            const sourcePath = path.join(adventureDir, sourceId);
-            let stats;
-            try {
-                stats = await fs.stat(sourcePath);
-            } catch {
-                continue;
+        const upsert = (raw: any, isZh: boolean): void => {
+            const id = raw?.id;
+            if (!id) return;
+            const nameEn = isZh ? (raw.ENG_name || raw.name || '') : (raw.name || raw.ENG_name || '');
+            const nameZh = isZh ? (raw.name || raw.ENG_name || '') : (raw.ENG_name || '');
+            const existing = byId.get(id);
+            if (!existing) {
+                byId.set(id, {
+                    id,
+                    src: raw.source || id,
+                    name_en: isZh ? '' : nameEn,
+                    name_zh: isZh ? nameZh : '',
+                });
+                return;
             }
-            if (!stats.isDirectory()) continue;
+            if (!existing.name_en && !isZh) existing.name_en = nameEn;
+            if (!existing.name_zh && isZh) existing.name_zh = nameZh;
+            if (!existing.src && raw.source) existing.src = raw.source;
+        };
 
-            let files;
-            try {
-                files = await fs.readdir(sourcePath);
-            } catch {
-                continue;
-            }
+        for (const adventure of enAdventures || []) upsert(adventure, false);
+        for (const adventure of zhAdventures || []) upsert(adventure, true);
 
-            for (const file of files) {
-                if (!file.endsWith('.json')) continue;
-                
-                const filePath = path.join(sourcePath, file);
-                let content;
-                try {
-                    content = await fs.readFile(filePath, 'utf-8');
-                } catch {
-                    continue;
-                }
-
-                try {
-                    const data = JSON.parse(content);
-                    if (data.id && data.mainSource?.source) {
-                        adventureDataList.push({
-                            id: data.id,
-                            src: data.mainSource.source,
-                            name_en: data.displayName?.en || '',
-                            name_zh: data.displayName?.zh || data.displayName?.en || ''
-                        });
-                    }
-                } catch {
-                    continue;
-                }
-            }
-        }
+        const adventureDataList = [...byId.values()]
+            .map((entry) => ({ ...entry, name_zh: entry.name_zh || entry.name_en }))
+            .sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 
         if (adventureDataList.length > 0) {
             const output = {
@@ -1190,6 +1218,78 @@ const generateAdventureNameList = async (outputDir: string) => {
     }
 };
 
+/**
+ * 合并同一出版物内同一 id 的重复条目。
+ * 章节会被中英文内容各收集一次（zh 侧只有中文名、en 侧只有英文名），
+ * 若不去重，textnamelist 会出现约 2~4 倍的重复行。
+ * 仅当同 id 下标题一致（或为空）时才合并，避免误删真正的同名不同章节。
+ */
+const CJK_RE = /[\u3400-\u9fff\uf900-\ufaff]/;
+
+const isCjkText = (value: string): boolean => CJK_RE.test(value);
+
+/**
+ * 从同一 id 的多条记录中挑出英文名与中文名。
+ * 中文侧收集时用 title || name，未翻译的条目会把英文名塞进 name_zh，
+ * 因此不能简单按集合大小判断冲突，而要按“是否含中日韩字符”归类。
+ */
+const pickNames = (list: TextEntry[]): { name_en: string; name_zh: string } | null => {
+    const ens = [...new Set(list.map((entry) => entry.name_en).filter(Boolean))];
+    const zhs = [...new Set(list.map((entry) => entry.name_zh).filter(Boolean))];
+
+    // 含中日韩字符的视为中文名，其余视为英文名
+    const zhCandidates = [...new Set([...zhs.filter(isCjkText), ...ens.filter(isCjkText)])];
+    const enCandidates = [...new Set([...ens.filter((v) => !isCjkText(v)), ...zhs.filter((v) => !isCjkText(v))])];
+
+    if (zhCandidates.length > 1 || enCandidates.length > 1) {
+        return null;
+    }
+
+    return {
+        name_en: enCandidates[0] || '',
+        name_zh: zhCandidates[0] || enCandidates[0] || '',
+    };
+};
+
+const mergeTextEntries = (entries: TextEntry[]): TextEntry[] => {
+    const groups = new Map<string, TextEntry[]>();
+    for (const entry of entries) {
+        if (!entry.id) continue;
+        const list = groups.get(entry.id);
+        if (list) {
+            list.push(entry);
+        } else {
+            groups.set(entry.id, [entry]);
+        }
+    }
+
+    const resolved = new Map<string, TextEntry[]>();
+    for (const [id, list] of groups) {
+        const names = pickNames(list);
+        if (names) {
+            resolved.set(id, [{ id, ...names, link: list[0].link }]);
+        } else {
+            // 同 id 但中英文名互相矛盾：保留全部，避免丢信息
+            resolved.set(id, list);
+        }
+    }
+
+    const result: TextEntry[] = [];
+    const emitted = new Set<string>();
+    for (const entry of entries) {
+        if (!entry.id) {
+            result.push(entry);
+            continue;
+        }
+        if (emitted.has(entry.id)) continue;
+        emitted.add(entry.id);
+        result.push(...resolved.get(entry.id)!);
+    }
+    // 并发处理出版物后条目收集顺序不稳定，按 id 排序保证输出可复现
+    result.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+    return result;
+};
+
 const generateTextNameList = async (outputDir: string) => {
     try {
         console.log('[splitBooks] 开始生成 textnamelist.json');
@@ -1197,9 +1297,15 @@ const generateTextNameList = async (outputDir: string) => {
         const namelistDir = path.join(outputDir, 'namelist');
         await fs.mkdir(namelistDir, { recursive: true });
 
+        const data: Record<string, TextEntry[]> = {};
+        // 按 id 排序出版物，避免并发完成顺序影响文件内容
+        for (const bookId of Object.keys(textEntriesByBook).sort()) {
+            data[bookId] = mergeTextEntries(textEntriesByBook[bookId]);
+        }
+
         const output = {
             type: 'text',
-            data: textEntriesByBook
+            data
         };
 
         const outputPath = path.join(namelistDir, 'textnamelist.json');
@@ -1207,10 +1313,10 @@ const generateTextNameList = async (outputDir: string) => {
         console.log(`[splitBooks] 已生成 textnamelist.json 文件：${outputPath}`);
 
         let totalEntries = 0;
-        for (const bookId of Object.keys(textEntriesByBook)) {
-            totalEntries += textEntriesByBook[bookId].length;
+        for (const bookId of Object.keys(data)) {
+            totalEntries += data[bookId].length;
         }
-        console.log(`[splitBooks] textnamelist 完成 (${Object.keys(textEntriesByBook).length} 个出版物，${totalEntries} 个条目)`);
+        console.log(`[splitBooks] textnamelist 完成 (${Object.keys(data).length} 个出版物，${totalEntries} 个条目)`);
     } catch (e) {
         console.error('[splitBooks] 生成 textnamelist.json 失败:', e);
         if (e instanceof Error) {
@@ -1222,6 +1328,11 @@ const generateTextNameList = async (outputDir: string) => {
 export const splitBooks = async () => {
     try {
         console.log('[splitBooks] 开始分割书籍和冒险');
+
+        // 同一进程内多次调用时先清空，避免 namelist 条目累积
+        for (const key of Object.keys(textEntriesByBook)) {
+            delete textEntriesByBook[key];
+        }
 
         const outputDir = './output';
 
@@ -1276,44 +1387,65 @@ export const splitBooks = async () => {
             }
         }
 
-        const tasks: Array<{ id: string; filePath: string; type: 'book' | 'adventure' }> = [];
+        // 同一出版物可能同时出现在 config/contents 与 output/contents，
+        // 按 id 去重，且优先使用 output/contents（generateContents 会把自定义目录合并进去）。
+        const tasksById = new Map<string, { id: string; filePath: string; type: 'book' | 'adventure' }>();
 
-        for (const contentDir of ['config/contents', 'output/contents/book', 'output/contents/adventure']) {
+        for (const contentDir of ['output/contents/book', 'output/contents/adventure', 'config/contents']) {
             try {
                 const files = await fs.readdir(contentDir);
                 for (const file of files) {
                     if (!file.endsWith('.json')) continue;
                     const id = file.replace('.json', '');
+                    if (tasksById.has(id)) continue;
                     const filePath = path.join(contentDir, file);
                     const type = adventureIds.has(id) ? 'adventure' : 'book';
-                    tasks.push({ id, filePath, type });
+                    tasksById.set(id, { id, filePath, type });
                 }
             } catch (e) {
                 continue;
             }
         }
 
+        const tasks = [...tasksById.values()];
+
         console.log(`[splitBooks] 发现 ${tasks.length} 个出版物需要处理，开始处理...`);
 
-        for (const task of tasks) {
-            try {
-                const content = await fs.readFile(task.filePath, 'utf-8');
-                const bookData = JSON.parse(removeBOM(content));
-                const originalData = bookContentsMap.get(task.id);
-                if (originalData && originalData.contents) {
-                    bookData.contents = originalData.contents;
-                }
-                await processSingleBook(bookData, task.type, outputDir, task.filePath, bookContentsMap);
-            } catch (e) {
-                console.error(`[splitBooks] 处理 ${task.id} 失败:`, e);
-            }
-        }
+        const perfEnabled = process.env.SPLIT_BOOKS_PERF === '1';
+        const perfStart = Date.now();
+        let perfLast = perfStart;
+        const perfMark = (label: string) => {
+            if (!perfEnabled) return;
+            const now = Date.now();
+            console.log(`[splitPerf] ${label}: ${((now - perfLast) / 1000).toFixed(2)}s`);
+            perfLast = now;
+        };
 
-        await generateAdventureNameList(outputDir);
+        // 各出版物的输出目录互不重叠，可并发处理（大量小文件写入，串行时受 I/O 延迟拖累）
+        const splitConcurrency = Math.max(1, Number(process.env.SPLIT_BOOKS_CONCURRENCY) || 16);
+        await runParallel(
+            tasks.map((task) => ({
+                id: task.id,
+                fn: async () => {
+                    const content = await fs.readFile(task.filePath, 'utf-8');
+                    const bookData = JSON.parse(removeBOM(content));
+                    // 不在外层覆盖 contents：processSingleBook 内部会判断生成目录是否带 alonepage，
+                    // 再决定是否回退到 books.json / adventures.json 的目录。
+                    await processSingleBook(bookData, task.type, outputDir, task.filePath, bookContentsMap, bookData);
+                },
+            })),
+            splitConcurrency
+        );
+        perfMark('处理出版物');
+
+        await generateAdventureNameList(outputDir, enAdventures, zhAdventures);
+        perfMark('adventure namelist');
 
         await generateTextNameList(outputDir);
-        
+        perfMark('textnamelist');
+
         sectionTextIdMap.printStats();
+        perfMark('printStats');
 
     } catch (e) {
         console.error('[splitBooks] 致命错误:', e);
@@ -1324,6 +1456,20 @@ export const splitBooks = async () => {
     }
 };
 
-if (import.meta.url === `file://${process.argv[1]}` || import.meta.url.endsWith('/split-books.ts')) {
+// 仅当本文件被直接执行时才自动运行。
+// 旧写法 `import.meta.url.endsWith('/split-books.ts')` 在 Windows 下恒为 true，
+// 导致 prepareData.ts 静态 import 本模块时也会触发一次 splitBooks()，
+// 与 prepareData 中显式调用的那一遍并发运行（重复写入、重复收集 namelist）。
+const isDirectExecution = (() => {
+    const entry = process.argv[1];
+    if (!entry) return false;
+    try {
+        return path.resolve(entry) === fileURLToPath(import.meta.url);
+    } catch {
+        return false;
+    }
+})();
+
+if (isDirectExecution) {
     splitBooks();
 }

@@ -431,6 +431,7 @@ export class SectionTextIdMap {
     private chapterIndexToPageTitleMap: Map<string, { zh: string; en: string }> = new Map(); // key: "bookId|chapterIndex", value: { zh: zhPageTitle, en: enPageTitle }
     private chapterIndexToSubpageTitleMap: Map<string, Map<string, { zh: string; en: string }>> = new Map(); // key: "bookId|chapterIndex", value: Map of sectionTitle to { zh: zhPageTitle, en: enPageTitle }
     private sectionTitleToPageTitleMap: Map<string, { zh: string; en: string }> = new Map(); // key: "bookId|sectionTitle", value: { zh: zhPageTitle, en: enPageTitle }
+private sectionTitleLowercaseMap: Map<string, { zh: string; en: string }> = new Map(); // key: "bookId|小写去空格标题"，用于 O(1) 的模糊匹配
     private allMappings: Array<{ bookId: string; textId: string; chapterIndex?: number; sectionTitle?: string }> = [];
 
     private constructor() {}
@@ -450,6 +451,7 @@ export class SectionTextIdMap {
         this.chapterIndexToPageTitleMap.clear();
         this.chapterIndexToSubpageTitleMap.clear();
         this.sectionTitleToPageTitleMap.clear();
+        this.sectionTitleLowercaseMap.clear();
     }
     
     setPageTitle(bookId: string, chapterIndex: number, zhTitle: string, enTitle: string): void {
@@ -632,6 +634,11 @@ export class SectionTextIdMap {
         const normalizedBookId = bookId.toLowerCase();
         const key = `${normalizedBookId}|${sectionTitle}`;
         this.sectionTitleToPageTitleMap.set(key, { zh: zhPageTitle, en: enPageTitle });
+        // 同步维护小写索引，避免查找时遍历整张表
+        this.sectionTitleLowercaseMap.set(
+            `${normalizedBookId}|${sectionTitle.toLowerCase().trim()}`,
+            { zh: zhPageTitle, en: enPageTitle }
+        );
     }
     
     // ???? sectionTitle ????
@@ -647,13 +654,9 @@ export class SectionTextIdMap {
         
         // ??????????????
         const normalizedTitle = sectionTitle.toLowerCase().trim();
-        for (const [mapKey, mapTitle] of this.sectionTitleToPageTitleMap.entries()) {
-            if (mapKey.startsWith(`${normalizedBookId}|`)) {
-                const mapSectionTitle = mapKey.substring(normalizedBookId.length + 1);
-                if (mapSectionTitle.toLowerCase().trim() === normalizedTitle) {
-                    return isZh ? mapTitle.zh : mapTitle.en;
-                }
-            }
+        const fallback = this.sectionTitleLowercaseMap.get(`${normalizedBookId}|${normalizedTitle}`);
+        if (fallback) {
+            return isZh ? fallback.zh : fallback.en;
         }
         
         return null;

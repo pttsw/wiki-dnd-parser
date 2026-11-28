@@ -51,6 +51,73 @@ const getItemUid = (item: any, arrayName: string): string | null => {
     return null;
 };
 
+/**
+ * 细化对比书籍/冒险的 data 章节数组，将变更定位到具体章节。
+ * 章节 UID 格式为 `${章节id}|${顶层id}`（如 "000|AitFR-ISF"）。
+ * 若无 id 的条目发生变化，无法定位到具体章节，回退为该顶层元素标记。
+ */
+const compareBookDataSections = (
+    oldItem: any,
+    newItem: any,
+    topId: string
+): { added: string[]; removed: string[]; modified: string[] } => {
+    const oldData = Array.isArray(oldItem?.data) ? oldItem.data : [];
+    const newData = Array.isArray(newItem?.data) ? newItem.data : [];
+
+    const getSectionUid = (section: any): string | null => {
+        if (section && typeof section === 'object' && section.id !== undefined) {
+            return String(section.id);
+        }
+        return null;
+    };
+
+    const oldMap = new Map<string, any>();
+    const newMap = new Map<string, any>();
+    const oldNoUid: any[] = [];
+    const newNoUid: any[] = [];
+
+    for (const section of oldData) {
+        const sectionUid = getSectionUid(section);
+        if (sectionUid !== null) {
+            oldMap.set(sectionUid, section);
+        } else {
+            oldNoUid.push(section);
+        }
+    }
+    for (const section of newData) {
+        const sectionUid = getSectionUid(section);
+        if (sectionUid !== null) {
+            newMap.set(sectionUid, section);
+        } else {
+            newNoUid.push(section);
+        }
+    }
+
+    const added: string[] = [];
+    const removed: string[] = [];
+    const modified: string[] = [];
+
+    for (const [sectionUid, newSection] of newMap) {
+        if (!oldMap.has(sectionUid)) {
+            added.push(`${sectionUid}|${topId}`);
+        } else if (JSON.stringify(oldMap.get(sectionUid)) !== JSON.stringify(newSection)) {
+            modified.push(`${sectionUid}|${topId}`);
+        }
+    }
+    for (const sectionUid of oldMap.keys()) {
+        if (!newMap.has(sectionUid)) {
+            removed.push(`${sectionUid}|${topId}`);
+        }
+    }
+
+    // 无 id 条目变化时无法定位具体章节，回退为该顶层元素整体标记
+    if (JSON.stringify(oldNoUid) !== JSON.stringify(newNoUid)) {
+        modified.push(topId);
+    }
+
+    return { added, removed, modified };
+};
+
 const analyzeJsonDiff = (oldContent: string, newContent: string): ChangedArray[] => {
     const changedArrays: ChangedArray[] = [];
     try {
@@ -85,13 +152,27 @@ const analyzeJsonDiff = (oldContent: string, newContent: string): ChangedArray[]
             const removedUids: string[] = [];
             const modifiedUids: string[] = [];
             
+            // adventureData / bookData 需要细化到 data 数组下的具体章节
+            const isBookLikeArray = arrayName === 'adventureData' || arrayName === 'bookData';
+            
             for (const [uid, newItem] of newUidMap) {
                 if (!oldUidMap.has(uid)) {
                     addedUids.push(uid);
                 } else {
                     const oldItem = oldUidMap.get(uid);
                     if (JSON.stringify(oldItem) !== JSON.stringify(newItem)) {
-                        modifiedUids.push(uid);
+                        if (isBookLikeArray) {
+                            const sectionResult = compareBookDataSections(oldItem, newItem, uid);
+                            addedUids.push(...sectionResult.added);
+                            removedUids.push(...sectionResult.removed);
+                            modifiedUids.push(...sectionResult.modified);
+                            // 顶层元素非 data 字段（如 source、name）变化而章节未变时，回退为顶层 id
+                            if (sectionResult.added.length === 0 && sectionResult.removed.length === 0 && sectionResult.modified.length === 0) {
+                                modifiedUids.push(uid);
+                            }
+                        } else {
+                            modifiedUids.push(uid);
+                        }
                     }
                 }
             }

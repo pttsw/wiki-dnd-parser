@@ -1,4 +1,5 @@
-﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿import {
+import './bootstrap.js';
+import {
     BookContents,
     BookFile,
     BookFileEntry,
@@ -415,6 +416,94 @@ const collectChangedHomebrewOutputFiles = async (): Promise<void> => {
     }
 };
 
+/**
+ * 官方 adventure/book 的章节输出由 split-books.ts 生成，该模块从不调用 trackOutputFile，
+ * 因此这些文件不会进入 output/replace-logs.json。
+ * input/replace-logs.json 中章节级变更 UID 形如 `章节id|出版物id`（如 `0a6|AUD`），
+ * 与 output/{book,adventure}/<出版物id>/<章节id>.json 内的 id 完全对应，
+ * 这里据此只登记真正发生变更的章节文件（不做整本书的粗粒度标记）。
+ */
+const collectChangedBookChapterOutputFiles = async (): Promise<void> => {
+    if (!inputReplaceLogs) return;
+
+    /** 出版物 id（小写） -> 变更的章节 UID 集合 */
+    const changedSections = new Map<string, Set<string>>();
+    /** 无法定位到章节、只能整体标记的出版物 id（小写） */
+    const wholeBooks = new Set<string>();
+
+    for (const file of inputReplaceLogs.changedFiles || []) {
+        const filePath = String(file.filePath || '').replace(/\\/g, '/');
+        // 只处理 book/book-xxx.json 与 adventure/adventure-xxx.json（章节内容文件）
+        const chapterMatch = /^(?:book|adventure)\/(?:book|adventure)-(.+)\.json$/i.exec(filePath);
+        if (!chapterMatch) continue;
+
+        const bookIdLower = chapterMatch[1].toLowerCase();
+        for (const arr of file.changedArrays || []) {
+            const uids = [...(arr.changedUids || []), ...(arr.addedUids || []), ...(arr.removedUids || [])];
+            if (uids.length === 0) {
+                // 只有数组级/文件级变更（如 content），无法精确到章节，整体标记
+                wholeBooks.add(bookIdLower);
+                continue;
+            }
+            let set = changedSections.get(bookIdLower);
+            if (!set) {
+                set = new Set<string>();
+                changedSections.set(bookIdLower, set);
+            }
+            for (const uid of uids) {
+                if (uid.includes('|')) set.add(uid);
+            }
+        }
+    }
+
+    if (changedSections.size === 0 && wholeBooks.size === 0) return;
+
+    for (const bookType of ['book', 'adventure'] as const) {
+        const rootDir = path.join('./output', bookType);
+        let dirs: string[];
+        try {
+            dirs = await fs.readdir(rootDir);
+        } catch {
+            continue;
+        }
+
+        for (const dir of dirs) {
+            const dirLower = dir.toLowerCase();
+            const isWholeBook = wholeBooks.has(dirLower);
+            const sectionUids = changedSections.get(dirLower);
+            if (!isWholeBook && !sectionUids) continue;
+
+            const absoluteDir = path.join(rootDir, dir);
+            let files: string[];
+            try {
+                files = await fs.readdir(absoluteDir);
+            } catch {
+                continue;
+            }
+
+            // 输出文件名由章节 id 经 escapeFileName 得到，可直接比对文件名，
+            // 避免为 1 万多个章节文件逐个读取 + JSON.parse（约 1~2s）。
+            const expectedFileNames = sectionUids
+                ? new Set([...sectionUids].map((uid) => `${escapeFileName(uid.slice(0, uid.indexOf('|')))}.json`))
+                : null;
+
+            for (const fileName of files) {
+                if (!fileName.endsWith('.json')) continue;
+                const relativePath = `${bookType}/${dir}/${fileName}`;
+
+                if (isWholeBook) {
+                    registerChangedOutputFile(relativePath, bookType, dir);
+                    continue;
+                }
+
+                if (expectedFileNames?.has(fileName)) {
+                    registerChangedOutputFile(relativePath, bookType, dir);
+                }
+            }
+        }
+    }
+};
+
 const generateOutputReplaceLogs = async (): Promise<void> => {
     if (!inputReplaceLogs && !changedHomebrewSources) return;
 
@@ -422,6 +511,9 @@ const generateOutputReplaceLogs = async (): Promise<void> => {
     if (changedHomebrewSources) {
         await collectChangedHomebrewOutputFiles();
     }
+
+    // 官方 adventure/book 章节同样由 split-books 生成、不经过 trackOutputFile，这里按章节 UID 精确回填
+    await collectChangedBookChapterOutputFiles();
 
     const outputReplaceLogs: OutputReplaceLogs = {
         inputCommit: inputReplaceLogs?.commit?.hash ?? '',
@@ -5602,9 +5694,14 @@ let isnavpillIds = new Set<string>();
         console.log(`命令行参数: ${args}, generatePages: ${generatePages}, cleanOutput: ${cleanOutput}`);
         
         const startedAt = Date.now();
+        const mark = (label: string) => {
+            if (process.env.PREPARE_PERF !== '1') return;
+            console.log(chalk.gray(`[timing] ${label}: ${((Date.now() - startedAt) / 1000).toFixed(2)}s`));
+        };
         printProgress('开始准备数据');
         await createOutputFolders(generatePages, cleanOutput);
         printProgress('输出目录已重建');
+        mark('createOutputFolders');
         
         // 加载 input/replace-logs.json（官方数据变更）
         await loadInputReplaceLogs();
@@ -5612,30 +5709,28 @@ let isnavpillIds = new Set<string>();
         if (isHomebrewMode) {
             await loadInputHomebrewReplaceLogs();
         }
+        mark('加载变更日志');
 
         // 生成出版物目录和分割出版物（仅在非page模式下）
         let contentsResult = { bookCount: 0, adventureCount: 0, copiedCount: 0 };
         if (!generatePages) {
-            // 并行执行：生成目录和分割书籍
-            console.log('[prepareData] 开始生成出版物目录和分割扩展/模组...');
-            const [contentsRes, _] = await Promise.all([
-                (async () => {
-                    try {
-                        return await generateContents();
-                    } catch (error) {
-                        console.error('[prepareData] 生成出版物目录失败:', error);
-                        return { bookCount: 0, adventureCount: 0, copiedCount: 0 };
-                    }
-                })(),
-                (async () => {
-                    try {
-                        await splitBooks();
-                    } catch (error) {
-                        console.error('[prepareData] 分割扩展和模组失败:', error);
-                    }
-                })()
-            ]);
-            contentsResult = contentsRes;
+            // 必须先刷新 output/contents，再分割书籍：
+            // splitBooks 读取的就是 output/contents（其中带有 alonepage 等排版信息），
+            // 两者并行时 splitBooks 可能读到缺失/过期的目录，导致 namelist 与章节输出为空。
+            console.log('[prepareData] 开始生成出版物目录...');
+            try {
+                contentsResult = await generateContents();
+            } catch (error) {
+                console.error('[prepareData] 生成出版物目录失败:', error);
+            }
+            mark('generateContents');
+            console.log('[prepareData] 开始分割扩展/模组...');
+            try {
+                await splitBooks();
+            } catch (error) {
+                console.error('[prepareData] 分割扩展和模组失败:', error);
+            }
+            mark('splitBooks');
             sectionTextIdMap.printStats();
             printProgress('目录生成和书籍分割完成');
         }
@@ -5712,6 +5807,7 @@ let isnavpillIds = new Set<string>();
         bestiaryMgr.loadFluff(indexedData.bestiaryFluffFiles.zh, indexedData.bestiaryFluffFiles.en);
         bestiaryMgr.loadData(indexedData.bestiaryFiles.zh, indexedData.bestiaryFiles.en);
         printProgress(`怪物数据加载完成 (${((Date.now() - bestiaryStart) / 1000).toFixed(2)}s)`);
+        mark('管理器装载');
         
         // 统一收集所有需要添加 navpills 和 isnavpill 的 id
         const navpillsUids = new Set(tbuiNavPillsConfig.uids || []);
@@ -5846,6 +5942,7 @@ let isnavpillIds = new Set<string>();
             printProgress(`[prepareData] class 完成 (${classResult.classCount})`);
             printProgress(`[prepareData] subclass 完成 (${classResult.subclassCount})`);
             printProgress(`所有输出任务完成 (${((Date.now() - outputStart) / 1000).toFixed(2)}s)`);
+            mark('主导出器');
 
             classProfileCounts = { class: classResult.classCount, subclass: classResult.subclassCount };
 
@@ -5869,6 +5966,7 @@ let isnavpillIds = new Set<string>();
             // 生成统一 namelist 文件（使用写入时注册的数据）
             const namelistDir = path.join('./output', 'namelist');
             await namelistRegistry.generateFiles(namelistDir);
+            mark('genericProfiles+namelist');
 
             // 生成 Sources.json（合并注册表数据到 have 字段）
             const classData = [...classResult.classes, ...classResult.subclasses];
@@ -5890,13 +5988,18 @@ let isnavpillIds = new Set<string>();
                 namelistRegistry.getSourceCategories()
             );
 
+            mark('Sources');
             await idMgr.generateFiles();
+            mark('idMgr(含xlsx)');
             await tagParser.generateFiles();
             await logger.generateFile();
+            mark('tags+logs');
             await processGeneratedFiles();
+            mark('generated');
             
             // 生成 output/replace-logs.json
             await generateOutputReplaceLogs();
+            mark('replace-logs');
         } else {
             // npm run page: 只生成 wiki 页面到 output_page 目录
             // 从 output 目录读取已有的 JSON 数据
@@ -6058,8 +6161,8 @@ async function processGeneratedFiles() {
     let enTables: any[] = [];
     let zhTables: any[] = [];
 
-    // 处理英文JSON文件
-    for (const file of jsonEnFiles) {
+    // 处理英文JSON文件（各文件互相独立，并行读写成倍缩短耗时）
+    await Promise.all(jsonEnFiles.map(async (file) => {
         const inputPath = path.join(enGeneratedDir, file);
         
         try {
@@ -6078,10 +6181,10 @@ async function processGeneratedFiles() {
         } catch (error) {
             console.error(`处理英文文件失败: ${file}`, error);
         }
-    }
+    }));
 
     // 处理中文JSON文件
-    for (const file of jsonZhFiles) {
+    await Promise.all(jsonZhFiles.map(async (file) => {
         const inputPath = path.join(zhGeneratedDir, file);
         
         try {
@@ -6100,7 +6203,7 @@ async function processGeneratedFiles() {
         } catch (error) {
             console.error(`处理中文文件失败: ${file}`, error);
         }
-    }
+    }));
 
     // 统一处理表格数据
     if (enTables.length > 0 || zhTables.length > 0) {

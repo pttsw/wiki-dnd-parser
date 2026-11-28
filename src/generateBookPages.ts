@@ -1,3 +1,4 @@
+import './bootstrap.js';
 import * as fs from 'fs/promises';
 import * as path from 'path';
 import { TagParser } from './contentGen.js';
@@ -702,23 +703,23 @@ const main = async () => {
             console.log(`未找到 ${replaceLogsPath}，跳过更新 wiki 文件清单生成`);
         }
 
-        if (changedJsonPaths.size > 0) {
-            const updatedWikiFiles = mergedMap.filter((entry) => entry && changedJsonPaths.has(entry.jsonPath)).map((entry) => ({
-                wikiPath: entry.wikiPath,
-                jsonPath: entry.jsonPath,
-                pageId: entry.pageId,
-                bookId: entry.bookId,
-                locale: entry.locale,
-            })).sort((a, b) => a.wikiPath.localeCompare(b.wikiPath));
+        // 即使本次没有变更也写出文件，避免下游读到上一次运行遗留的 updated-wiki-files.json
+        // （prepareData --page 会先删除整个 output_page 目录，缺失文件同样会让上传脚本报错）
+        const updatedWikiFiles = mergedMap.filter((entry) => entry && changedJsonPaths.has(entry.jsonPath)).map((entry) => ({
+            wikiPath: entry.wikiPath,
+            jsonPath: entry.jsonPath,
+            pageId: entry.pageId,
+            bookId: entry.bookId,
+            locale: entry.locale,
+        })).sort((a, b) => a.wikiPath.localeCompare(b.wikiPath));
 
-            const updatedWikiOutputPath = './output_page/updated-wiki-files.json';
-            await fs.writeFile(updatedWikiOutputPath, JSON.stringify({
-                generatedAt: new Date().toISOString(),
-                count: updatedWikiFiles.length,
-                wikiFiles: updatedWikiFiles,
-            }, null, 2), 'utf-8');
-            console.log(`已生成 ${updatedWikiOutputPath}，记录了 ${updatedWikiFiles.length} 个更新或新增的 wiki 文件`);
-        }
+        const updatedWikiOutputPath = './output_page/updated-wiki-files.json';
+        await fs.writeFile(updatedWikiOutputPath, JSON.stringify({
+            generatedAt: new Date().toISOString(),
+            count: updatedWikiFiles.length,
+            wikiFiles: updatedWikiFiles,
+        }, null, 2), 'utf-8');
+        console.log(`已生成 ${updatedWikiOutputPath}，记录了 ${updatedWikiFiles.length} 个更新或新增的 wiki 文件`);
     } catch (error) {
         console.error('生成页面失败:', error);
         process.exit(1);

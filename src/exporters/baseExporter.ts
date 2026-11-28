@@ -18,6 +18,7 @@ import {
 } from './shared.js';
 import { isHomebrewMode, HOMEBREW_FILE_MAP, mergeHomebrewBilingual, isHomebrewSource, isPartneredSource } from '../homebrewLoader.js';
 import { namelistRegistry } from '../namelistRegistry.js';
+import { runWithConcurrency } from '../parallelUtils.js';
 
 export interface ExportItem {
     dataType: string;
@@ -252,11 +253,13 @@ export class BaseExporter {
     async writeOutputFiles(outputData: Record<string, any>[], outputDir: string): Promise<void> {
         await fs.mkdir(outputDir, { recursive: true });
         const writtenFileNames = new Map<string, Set<string>>();
+        const createdDirs = new Set<string>();
+        const writeTasks: Array<() => Promise<void>> = [];
 
+        // 文件名去重依赖顺序，先在同步循环里确定文件名；文件写入本身并发执行
         for (const item of outputData) {
             const sourceId = escapeFileName(item.mainSource.source);
             const sourceDir = path.join(outputDir, sourceId);
-            await fs.mkdir(sourceDir, { recursive: true });
 
             const baseName = escapeFileName(mwUtil.getMwTitle(item.displayName.en || item.displayName.zh || item.id));
             const preferredFileName = `${baseName}.json`;
@@ -268,11 +271,20 @@ export class BaseExporter {
 
             const fileName = resolveCaseInsensitiveOutputFileName(usedNames, preferredFileName, item.id);
             const filePath = path.join(sourceDir, fileName);
-            await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+
+            writeTasks.push(async () => {
+                if (!createdDirs.has(sourceDir)) {
+                    createdDirs.add(sourceDir);
+                    await fs.mkdir(sourceDir, { recursive: true });
+                }
+                await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+            });
 
             // 写入时同步注册到 namelist
             namelistRegistry.register(this.config.dataType, item);
         }
+
+        await runWithConcurrency(writeTasks, 32);
     }
 
     async run(): Promise<{ count: number; data: Record<string, any>[] }> {

@@ -1,4 +1,5 @@
 import { promises as fs } from 'fs';
+import fsSync from 'fs';
 import path from 'path';
 import config from './config.js';
 
@@ -92,6 +93,119 @@ const readJsonCached = async (locale: 'en' | 'zh', filePath: string): Promise<Re
 };
 
 // ==================== Partnered 模式逻辑 ====================
+
+/**
+ * partnered 判定结果缓存（按文件路径 + size + mtime 失效）。
+ *
+ * partnered 模式需要扫描 homebrew 各分类目录，逐个读取并解析 JSON 才能判断是否含合作方内容；
+ * 这些目录合计数 GB、数千个文件，而其中绝大多数与本次运行无关。
+ * 把「是否 partnered」的判定结果持久化到 repo-cache 后，后续运行只需 stat 比对 mtime/size，
+ * 无需重复解析未变化的文件。
+ */
+interface PartneredFileRecord {
+    size: number;
+    mtimeMs: number;
+    partnered: boolean;
+}
+
+const PARTNERED_CACHE_VERSION = 1;
+const partneredFileCache: Record<'en' | 'zh', Map<string, PartneredFileRecord>> = {
+    en: new Map(),
+    zh: new Map(),
+};
+const partneredCacheFingerprint: Record<'en' | 'zh', string> = { en: '', zh: '' };
+let partneredCacheLoaded = false;
+let partneredCacheDirty = false;
+
+const getPartneredCachePath = (): string => path.join('repo-cache', 'homebrew-partnered-cache.json');
+
+const loadPartneredCache = (): void => {
+    if (partneredCacheLoaded) return;
+    partneredCacheLoaded = true;
+    try {
+        const raw = fsSync.readFileSync(getPartneredCachePath(), 'utf-8');
+        const parsed = JSON.parse(raw);
+        if (parsed?.version !== PARTNERED_CACHE_VERSION) return;
+        for (const locale of ['en', 'zh'] as const) {
+            partneredCacheFingerprint[locale] = parsed.fingerprint?.[locale] || '';
+            for (const [filePath, record] of Object.entries(parsed.locales?.[locale] || {})) {
+                partneredFileCache[locale].set(filePath, record as PartneredFileRecord);
+            }
+        }
+    } catch {
+        // 缓存不存在或损坏，忽略
+    }
+};
+
+const savePartneredCache = (): void => {
+    if (!partneredCacheDirty) return;
+    partneredCacheDirty = false;
+    try {
+        fsSync.mkdirSync(path.dirname(getPartneredCachePath()), { recursive: true });
+        const locales: Record<string, Record<string, PartneredFileRecord>> = { en: {}, zh: {} };
+        for (const locale of ['en', 'zh'] as const) {
+            for (const [filePath, record] of partneredFileCache[locale]) {
+                locales[locale][filePath] = record;
+            }
+        }
+        fsSync.writeFileSync(
+            getPartneredCachePath(),
+            JSON.stringify({
+                version: PARTNERED_CACHE_VERSION,
+                fingerprint: partneredCacheFingerprint,
+                locales,
+            })
+        );
+    } catch {
+        // 写缓存失败不影响主流程
+    }
+};
+
+process.once('exit', savePartneredCache);
+
+const fingerprintOfSources = (sources: Set<string>): string => `${sources.size}|${[...sources].sort().join(',')}`;
+
+/**
+ * 判断某 homebrew 文件是否包含合作方内容（带磁盘缓存）。
+ * 缓存按「绝对路径 + size + mtimeMs」失效；合作方 source 集合变化时整体失效。
+ */
+const isPartneredFile = async (
+    locale: 'en' | 'zh',
+    filePath: string,
+    partneredSources: Set<string>
+): Promise<boolean> => {
+    loadPartneredCache();
+
+    const fingerprint = fingerprintOfSources(partneredSources);
+    if (partneredCacheFingerprint[locale] !== fingerprint) {
+        partneredFileCache[locale].clear();
+        partneredCacheFingerprint[locale] = fingerprint;
+        partneredCacheDirty = true;
+    }
+
+    const absolutePath = path.resolve(filePath);
+    let stats;
+    try {
+        stats = await fs.stat(absolutePath);
+    } catch {
+        return false;
+    }
+
+    const cached = partneredFileCache[locale].get(absolutePath);
+    if (cached && cached.size === stats.size && cached.mtimeMs === stats.mtimeMs) {
+        return cached.partnered;
+    }
+
+    const data = await readJsonCached(locale, filePath);
+    const partnered = hasPartneredMeta(data, partneredSources);
+    partneredFileCache[locale].set(absolutePath, {
+        size: stats.size,
+        mtimeMs: stats.mtimeMs,
+        partnered,
+    });
+    partneredCacheDirty = true;
+    return partnered;
+};
 
 /**
  * 合作方 source 标识符缓存（按 locale）。
@@ -291,8 +405,10 @@ export const loadHomebrewByKeys = async (
             }
             await Promise.all(files.map(async (file) => {
                 if (!file.endsWith('.json') || file === '_all.json') return;
-                const data = await readJsonCached(locale, path.join(dirPath, file));
-                if (!data || !hasPartneredMeta(data, partneredSources)) return;
+                const filePath = path.join(dirPath, file);
+                if (!(await isPartneredFile(locale, filePath, partneredSources))) return;
+                const data = await readJsonCached(locale, filePath);
+                if (!data) return;
                 for (const key of keysInDir) {
                     if (Array.isArray(data[key])) {
                         for (const item of data[key]) {
@@ -309,8 +425,10 @@ export const loadHomebrewByKeys = async (
                 const collectionFiles = await fs.readdir(collectionDirPath);
                 await Promise.all(collectionFiles.map(async (file) => {
                     if (!file.endsWith('.json')) return;
-                    const data = await readJsonCached(locale, path.join(collectionDirPath, file));
-                    if (!data || !hasPartneredMeta(data, partneredSources)) return;
+                    const filePath = path.join(collectionDirPath, file);
+                    if (!(await isPartneredFile(locale, filePath, partneredSources))) return;
+                    const data = await readJsonCached(locale, filePath);
+                    if (!data) return;
                     for (const key of keysInDir) {
                         if (Array.isArray(data[key])) {
                             for (const item of data[key]) {
@@ -415,8 +533,10 @@ export const loadAllHomebrewFiles = async (
             }
             for (const file of files) {
                 if (!file.endsWith('.json') || file === '_all.json') continue;
-                const data = await readJsonCached(locale, path.join(dirPath, file));
-                if (data && hasPartneredMeta(data, partneredSources) && keys.some(k => Array.isArray(data[k]) && data[k].length > 0)) {
+                const filePath = path.join(dirPath, file);
+                if (!(await isPartneredFile(locale, filePath, partneredSources))) continue;
+                const data = await readJsonCached(locale, filePath);
+                if (data && keys.some(k => Array.isArray(data[k]) && data[k].length > 0)) {
                     result.push(data);
                 }
             }
@@ -427,8 +547,10 @@ export const loadAllHomebrewFiles = async (
                 const collectionFiles = await fs.readdir(collectionDirPath);
                 for (const file of collectionFiles) {
                     if (!file.endsWith('.json')) continue;
-                    const data = await readJsonCached(locale, path.join(collectionDirPath, file));
-                    if (data && hasPartneredMeta(data, partneredSources) && keys.some(k => Array.isArray(data[k]) && data[k].length > 0)) {
+                    const filePath = path.join(collectionDirPath, file);
+                    if (!(await isPartneredFile(locale, filePath, partneredSources))) continue;
+                    const data = await readJsonCached(locale, filePath);
+                    if (data && keys.some(k => Array.isArray(data[k]) && data[k].length > 0)) {
                         result.push(data);
                     }
                 }
