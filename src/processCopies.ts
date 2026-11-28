@@ -1,7 +1,9 @@
+import './bootstrap.js';
 import fs from 'fs/promises';
 import path from 'path';
 import config from './config.js';
 import { resolveCopiesInDirectory } from './copyResolver.js';
+import { PROJECT_ROOT } from './paths.js';
 
 const getTimestamp = () => {
     const now = new Date();
@@ -10,8 +12,8 @@ const getTimestamp = () => {
 
 console.log(`[${getTimestamp()}] 开始处理 input 目录的 _copy...`);
 
-// 获取绝对路径
-const rootDir = process.cwd();
+// 以项目根为基准（与启动目录无关）
+const rootDir = PROJECT_ROOT;
 const dataEnDir = path.join(rootDir, config.DATA_EN_DIR);
 const dataZhDir = path.join(rootDir, config.DATA_ZH_DIR);
 

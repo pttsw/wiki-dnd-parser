@@ -1,7 +1,9 @@
+import './bootstrap.js';
 import XLSX from 'xlsx';
 import path from 'path';
 import { promises as fs } from 'fs';
 import { isHomebrewMode, loadHomebrewByKeys } from './homebrewLoader.js';
+import { fromRoot } from './paths.js';
 
 interface SubraceFromInput {
     raceName: string;
@@ -26,7 +28,7 @@ interface SubraceFromXlsx {
 const XLSX_HEADER = ['母种族', '母种族原名', '母种族来源', '子种族缀名', '缀名原名', '子种族来源', '子种族全名', '原名全文'];
 
 const loadRaceData = async (): Promise<{ race: any[]; subrace: any[] }> => {
-    const filePath = path.join(process.cwd(), 'input/5e-cn/data/races.json');
+    const filePath = fromRoot('input', '5e-cn', 'data', 'races.json');
     const content = await fs.readFile(filePath, 'utf-8');
     const data = JSON.parse(content);
 
@@ -44,7 +46,7 @@ const loadRaceData = async (): Promise<{ race: any[]; subrace: any[] }> => {
 };
 
 const loadXlsxData = (): { workbook: XLSX.WorkBook; sheetName: string; rows: SubraceFromXlsx[] } => {
-    const dictionaryPath = path.join(process.cwd(), 'config/子种族名字替换词典.xlsx');
+    const dictionaryPath = fromRoot('config', '子种族名字替换词典.xlsx');
     const workbook = XLSX.readFile(dictionaryPath);
     const sheetName = workbook.SheetNames[0];
     const worksheet = workbook.Sheets[sheetName];
@@ -220,7 +222,7 @@ const main = async () => {
     const newWorksheet = XLSX.utils.json_to_sheet(rows, { header: XLSX_HEADER });
     workbook.Sheets[sheetName] = newWorksheet;
 
-    const outputPath = path.join(process.cwd(), 'config/子种族名字替换词典.xlsx');
+    const outputPath = fromRoot('config', '子种族名字替换词典.xlsx');
     XLSX.writeFile(workbook, outputPath);
 
     console.log(`✓ 已补充 ${missing.length} 个子种族到 ${outputPath}`);

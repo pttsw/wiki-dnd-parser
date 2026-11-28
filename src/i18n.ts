@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { isDeepStrictEqual } from 'node:util';
+import { fromRoot } from './paths.js';
 
 export type I18nKeyRules = {
     forceLocalizedKeys: string[];
@@ -16,7 +17,7 @@ export type I18nKeySets = {
 };
 
 const loadKeyRules = (): I18nKeyRules => {
-    const rulesPath = path.resolve('./config/i18n-key-rules.json');
+    const rulesPath = fromRoot('config', 'i18n-key-rules.json');
     const content = fs.readFileSync(rulesPath, 'utf-8');
     const raw = JSON.parse(content) as I18nKeyRules;
     return {
@@ -34,7 +35,7 @@ type EnglishOnlyKeysConfig = Record<string, string[] | undefined> & {
 };
 
 const loadEnglishOnlyConfig = (): EnglishOnlyKeysConfig => {
-    const configPath = path.resolve('./config/english-only-keys.json');
+    const configPath = fromRoot('config', 'english-only-keys.json');
     try {
         const content = fs.readFileSync(configPath, 'utf-8');
         return JSON.parse(content) as EnglishOnlyKeysConfig;

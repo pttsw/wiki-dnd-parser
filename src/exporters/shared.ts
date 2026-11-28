@@ -2,6 +2,7 @@ import { createHash } from 'crypto';
 import path from 'path';
 import XLSX from 'xlsx';
 import { i18nKeyRules, getEnglishOnlyKeys, stripNestedEnglishOnly } from '../i18n.js';
+import { fromRoot } from '../paths.js';
 
 // 重新导出，供各导出器统一从 shared.js 引用
 export { getEnglishOnlyKeys, stripNestedEnglishOnly };
@@ -18,7 +19,7 @@ export interface SubraceReplacement {
 const _subraceReplacementCache: { map: Map<string, SubraceReplacement>; nameMap: Map<string, SubraceReplacement> } | null = null;
 
 export const loadSubraceReplacementDictionary = (): Map<string, SubraceReplacement> => {
-    const dictionaryPath = path.join(process.cwd(), 'config/子种族名字替换词典.xlsx');
+    const dictionaryPath = fromRoot('config', '子种族名字替换词典.xlsx');
     const workbook = XLSX.readFile(dictionaryPath);
     const sheetName = workbook.SheetNames[0];
     const worksheet = workbook.Sheets[sheetName];
@@ -49,7 +50,7 @@ export const loadSubraceReplacementDictionary = (): Map<string, SubraceReplaceme
 };
 
 export const loadSubraceReplacementByNameMap = (): Map<string, SubraceReplacement> => {
-    const dictionaryPath = path.join(process.cwd(), 'config/子种族名字替换词典.xlsx');
+    const dictionaryPath = fromRoot('config', '子种族名字替换词典.xlsx');
     const workbook = XLSX.readFile(dictionaryPath);
     const sheetName = workbook.SheetNames[0];
     const worksheet = workbook.Sheets[sheetName];

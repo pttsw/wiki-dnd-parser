@@ -1,3 +1,4 @@
+﻿import './bootstrap.js';
 import fs from 'fs/promises';
 import { execSync } from 'child_process';
 import path from 'path';

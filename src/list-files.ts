@@ -1,9 +1,8 @@
+﻿import './bootstrap.js';
 import * as fs from 'fs';
 import * as path from 'path';
-import { fileURLToPath } from 'url';
+import { PROJECT_ROOT } from './paths.js';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
 
 const ESCAPE_MAP: Record<string, string> = {
   '_0_': '\\',
@@ -93,7 +92,7 @@ function derivePageTitleWithParent(
 const processFiles = async () => {
     const { default: XLSX } = await import('xlsx');
     
-    const projectRoot = path.resolve(__dirname, '..');
+    const projectRoot = PROJECT_ROOT;
     const outputDir = path.join(projectRoot, 'output');
     const outputPageDir = path.join(projectRoot, 'output_page');
     const wikiResults: { filePath: string; pageTitle: string; category: string }[] = [];

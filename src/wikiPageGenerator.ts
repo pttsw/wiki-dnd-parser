@@ -1,13 +1,13 @@
-import './bootstrap.js';
+﻿import './bootstrap.js';
 import { promises as fs } from 'fs';
 import path from 'path';
-import { fileURLToPath } from 'url';
 import { BookFile } from './types/books.js';
 import { WikiItemData } from './types/items.js';
 import { WikiSpellData } from './types/spells.js';
 import { WikiBestiaryData } from './types/bestiary.js';
 import { escapeFileName } from './exporters/shared.js';
 import { runWithConcurrency } from './parallelUtils.js';
+import { fromRoot } from './paths.js';
 
 type PageJsonMapEntry = {
     wikiPath: string;
@@ -30,9 +30,8 @@ const getMwTitle = (title: string): string => {
         .replace(/\?/g, '_8_');
 };
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const CONFIG_CONTENTS_DIR = path.join(__dirname, '..', 'config', 'contents');
+// 统一以项目根为基准（等价于相对脚本结构的路径）
+const CONFIG_CONTENTS_DIR = fromRoot('config', 'contents');
 
 interface WikiClassData {
     id: string;
