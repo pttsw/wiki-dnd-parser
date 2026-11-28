@@ -138,7 +138,17 @@ const writeFileOutput = async (
     const outputDir = path.join('./output', profile.dataType);
     await fs.mkdir(outputDir, { recursive: true });
     const writtenFileNames = new Map<string, Set<string>>();
-    const createdDirs = new Set<string>();
+    // 缓存「目录创建中的 Promise」而不是布尔值：并发写同一个目录时，
+    // 若只记录 Set 里的布尔标记，后续任务会在 mkdir 尚未完成时就去 writeFile，从而 ENOENT。
+    const dirReady = new Map<string, Promise<void>>();
+    const ensureDir = (dir: string): Promise<void> => {
+        let ready = dirReady.get(dir);
+        if (!ready) {
+            ready = fs.mkdir(dir, { recursive: true }).then(() => undefined);
+            dirReady.set(dir, ready);
+        }
+        return ready;
+    };
     const writeTasks: Array<() => Promise<void>> = [];
 
     for (const item of data) {
@@ -171,10 +181,7 @@ const writeFileOutput = async (
         }
         const filePath = path.join(sourceDir, fileName);
         writeTasks.push(async () => {
-            if (!createdDirs.has(sourceDir)) {
-                createdDirs.add(sourceDir);
-                await fs.mkdir(sourceDir, { recursive: true });
-            }
+            await ensureDir(sourceDir);
             await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
         });
     }

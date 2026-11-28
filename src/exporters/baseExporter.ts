@@ -253,7 +253,16 @@ export class BaseExporter {
     async writeOutputFiles(outputData: Record<string, any>[], outputDir: string): Promise<void> {
         await fs.mkdir(outputDir, { recursive: true });
         const writtenFileNames = new Map<string, Set<string>>();
-        const createdDirs = new Set<string>();
+        // 缓存「目录创建中的 Promise」，避免并发写同一目录时在 mkdir 完成前就 writeFile（ENOENT）
+        const dirReady = new Map<string, Promise<void>>();
+        const ensureDir = (dir: string): Promise<void> => {
+            let ready = dirReady.get(dir);
+            if (!ready) {
+                ready = fs.mkdir(dir, { recursive: true }).then(() => undefined);
+                dirReady.set(dir, ready);
+            }
+            return ready;
+        };
         const writeTasks: Array<() => Promise<void>> = [];
 
         // 文件名去重依赖顺序，先在同步循环里确定文件名；文件写入本身并发执行
@@ -273,10 +282,7 @@ export class BaseExporter {
             const filePath = path.join(sourceDir, fileName);
 
             writeTasks.push(async () => {
-                if (!createdDirs.has(sourceDir)) {
-                    createdDirs.add(sourceDir);
-                    await fs.mkdir(sourceDir, { recursive: true });
-                }
+                await ensureDir(sourceDir);
                 await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
             });
 
