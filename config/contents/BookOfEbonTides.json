@@ -28,7 +28,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "race",
 				"identifier": "二"
 			},
 			"source": "",
@@ -39,7 +39,7 @@
 						"en": "Bearfolk"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -53,7 +53,7 @@
 						"en": "Darakhul"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -81,7 +81,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -109,7 +109,7 @@
 						"en": "Shadow Goblins"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -123,7 +123,7 @@
 						"en": "Umbral Humans"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -137,7 +137,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -151,7 +151,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -165,7 +165,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -179,7 +179,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -193,7 +193,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -207,7 +207,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -221,7 +221,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -239,7 +239,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "class",
 				"identifier": "三"
 			},
 			"source": "",
@@ -250,7 +250,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -264,7 +264,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -278,7 +278,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -292,7 +292,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -306,7 +306,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -320,7 +320,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -334,7 +334,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -348,7 +348,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -362,7 +362,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -376,7 +376,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -394,7 +394,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "spell",
 				"identifier": "四"
 			},
 			"source": "",
@@ -405,7 +405,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "spell",
 						"identifier": 0
 					},
 					"source": "",
@@ -419,7 +419,7 @@
 						"en": "Spells Lists"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "spell",
 						"identifier": 0
 					},
 					"source": "",
@@ -433,7 +433,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "spell",
 						"identifier": 0
 					},
 					"source": "",
@@ -447,7 +447,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "spell",
 						"identifier": 0
 					},
 					"source": "",
@@ -465,7 +465,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": "五"
 			},
 			"source": "",
@@ -476,7 +476,7 @@
 						"en": "Hazards of the Shadow Realm"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "hazard",
 						"identifier": 0
 					},
 					"source": "",
@@ -508,7 +508,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": "九"
 			},
 			"source": "",
@@ -580,7 +580,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "item",
 				"identifier": "十"
 			},
 			"source": "",

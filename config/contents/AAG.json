@@ -224,7 +224,7 @@
 						"en": "The Astral Plane "
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 2
 					},
 					"source": "",
@@ -614,7 +614,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -647,7 +647,7 @@
 						"en": "High City "
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 1
 					},
 					"source": "",
@@ -661,7 +661,7 @@
 						"en": "Middle City "
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 2
 					},
 					"source": "",
@@ -675,7 +675,7 @@
 						"en": "Low City "
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 3
 					},
 					"source": "",
@@ -689,7 +689,7 @@
 						"en": "Underside "
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 4
 					},
 					"source": "",

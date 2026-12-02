@@ -39,7 +39,7 @@
 						"en": "Races of the Wood"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -224,7 +224,7 @@
 						"en": "Characters in the Wood"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -238,7 +238,7 @@
 						"en": "New Class Options"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",
@@ -249,7 +249,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "class",
 								"identifier": 0
 							},
 							"source": "",
@@ -263,7 +263,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "class",
 								"identifier": 0
 							},
 							"source": "",
@@ -277,7 +277,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "class",
 								"identifier": 0
 							},
 							"source": "",
@@ -291,7 +291,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "class",
 								"identifier": 0
 							},
 							"source": "",
@@ -309,7 +309,7 @@
 						"en": "New Feats"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -323,7 +323,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -337,7 +337,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -351,7 +351,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "item",
 						"identifier": 0
 					},
 					"source": "",
@@ -369,7 +369,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": 0
 			},
 			"source": "",
@@ -380,7 +380,7 @@
 						"en": "New Class Options"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "class",
 						"identifier": 0
 					},
 					"source": "",

@@ -95,7 +95,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 5
 					},
 					"source": "",
@@ -1723,7 +1723,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "item",
 								"identifier": 1
 							},
 							"source": "",
@@ -1836,7 +1836,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "item",
 								"identifier": 2
 							},
 							"source": "",
@@ -1991,7 +1991,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "item",
 								"identifier": 3
 							},
 							"source": "",
@@ -2090,7 +2090,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "item",
 								"identifier": 4
 							},
 							"source": "",
@@ -2147,7 +2147,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "item",
 								"identifier": 5
 							},
 							"source": "",

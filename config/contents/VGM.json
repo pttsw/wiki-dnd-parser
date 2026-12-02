@@ -2246,7 +2246,7 @@
 						"en": "Firbolg"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -2274,7 +2274,7 @@
 						"en": "Goliath"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -2302,7 +2302,7 @@
 						"en": "Kenku"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -2330,7 +2330,7 @@
 						"en": "Lizardfolk"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -2358,7 +2358,7 @@
 						"en": "Tabaxi"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -2372,7 +2372,7 @@
 						"en": "Triton"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -2695,7 +2695,7 @@
 						"en": "Giants"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3637,7 +3637,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -3680,7 +3680,7 @@
 						"en": "Firbolg"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -3694,7 +3694,7 @@
 						"en": "Goliath"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -3708,7 +3708,7 @@
 						"en": "Kenku"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -3722,7 +3722,7 @@
 						"en": "Lizardfolk"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -3736,7 +3736,7 @@
 						"en": "Tabaxi"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -3750,7 +3750,7 @@
 						"en": "Triton"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -3764,7 +3764,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -4660,7 +4660,7 @@
 						"en": "Giants"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -4671,7 +4671,7 @@
 								"en": "Giants"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4980,7 +4980,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -4994,7 +4994,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5008,7 +5008,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5022,7 +5022,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5036,7 +5036,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5054,7 +5054,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5445,7 +5445,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": 0
 			},
 			"source": "",

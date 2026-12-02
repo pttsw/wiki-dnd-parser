@@ -110,7 +110,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -121,7 +121,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -135,7 +135,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -149,7 +149,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -167,7 +167,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -178,7 +178,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -192,7 +192,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -206,7 +206,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -224,7 +224,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -235,7 +235,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -249,7 +249,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -267,7 +267,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -278,7 +278,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -292,7 +292,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -306,7 +306,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -324,7 +324,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -335,7 +335,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -349,7 +349,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -363,7 +363,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -381,7 +381,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -392,7 +392,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -406,7 +406,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -420,7 +420,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -438,7 +438,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -449,7 +449,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -463,7 +463,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -481,7 +481,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -492,7 +492,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -506,7 +506,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -520,7 +520,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -538,7 +538,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -549,7 +549,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -563,7 +563,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -577,7 +577,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -591,7 +591,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -609,7 +609,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -620,7 +620,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -634,7 +634,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -648,7 +648,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -666,7 +666,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -677,7 +677,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -691,7 +691,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -705,7 +705,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "charoption",
 								"identifier": 0
 							},
 							"source": "",
@@ -723,7 +723,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -964,7 +964,7 @@
 						"en": "Spells"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "leastname",
 						"identifier": 0
 					},
 					"source": "",
@@ -989,7 +989,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1003,7 +1003,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1017,7 +1017,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1031,7 +1031,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1045,7 +1045,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1059,7 +1059,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1073,7 +1073,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1087,7 +1087,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1101,7 +1101,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1115,7 +1115,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1343,7 +1343,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1357,7 +1357,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1371,7 +1371,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1385,7 +1385,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1399,7 +1399,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1413,7 +1413,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1427,7 +1427,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1441,7 +1441,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1455,7 +1455,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1469,7 +1469,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1483,7 +1483,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1497,7 +1497,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1511,7 +1511,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1525,7 +1525,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1539,7 +1539,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1553,7 +1553,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1567,7 +1567,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1581,7 +1581,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1595,7 +1595,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1609,7 +1609,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1623,7 +1623,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1637,7 +1637,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1651,7 +1651,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1665,7 +1665,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1679,7 +1679,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1693,7 +1693,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "vehicle",
 								"identifier": 0
 							},
 							"source": "",
@@ -2619,7 +2619,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -2633,7 +2633,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -2658,7 +2658,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2672,7 +2672,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2686,7 +2686,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2700,7 +2700,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2714,7 +2714,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2728,7 +2728,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2742,7 +2742,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2756,7 +2756,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2770,7 +2770,7 @@
 										"en": "Spells"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "leastname",
 										"identifier": 0
 									},
 									"source": "",
@@ -2798,7 +2798,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2812,7 +2812,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -2856,7 +2856,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 0
 									},
 									"source": "",
@@ -2870,7 +2870,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 0
 									},
 									"source": "",
@@ -2884,7 +2884,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 0
 									},
 									"source": "",
@@ -2898,7 +2898,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 0
 									},
 									"source": "",
@@ -2912,7 +2912,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 0
 									},
 									"source": "",
@@ -2926,7 +2926,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 0
 									},
 									"source": "",
@@ -2940,7 +2940,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 0
 									},
 									"source": "",
@@ -2954,7 +2954,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 0
 									},
 									"source": "",
@@ -2968,7 +2968,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 0
 									},
 									"source": "",

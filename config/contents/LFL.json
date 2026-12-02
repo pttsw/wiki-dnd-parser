@@ -581,7 +581,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": "三"
 			},
 			"source": "",

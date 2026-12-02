@@ -1229,8 +1229,8 @@ export const escapeId = (id: string): string => {
     let output = id;
     // replace "|" with "@"
     output = output.replace(/\|/g, '@');
-    // replace "/" with "__"
-    output = output.replace(/\//g, '__');
+    // replace "/" with " " (single space)
+    output = output.replace(/\//g, ' ');
     return output;
 };
 
@@ -6023,27 +6023,29 @@ let isnavpillIds = new Set<string>();
             const loadOutputDataMap = async (dataType: string): Promise<Map<string, any>> => {
                 const dataMap = new Map<string, any>();
                 const dataDir = path.join('./output', dataType);
-                if (await fs.access(dataDir).then(() => true).catch(() => false)) {
-                    const sources = await fs.readdir(dataDir);
-                    for (const source of sources) {
-                        const sourcePath = path.join(dataDir, source);
-                        if ((await fs.stat(sourcePath)).isDirectory()) {
-                            const files = await fs.readdir(sourcePath);
-                            for (const file of files) {
-                                if (file.endsWith('.json')) {
-                                    const filePath = path.join(sourcePath, file);
-                                    const content = await fs.readFile(filePath, 'utf-8');
-                                    try {
-                                        const data = JSON.parse(content);
-                                        dataMap.set(data.id, data);
-                                    } catch (err) {
-                                        console.warn(`[prepareData] 读取 ${dataType} 文件失败: ${filePath}`, err);
-                                    }
+                if (!(await fs.access(dataDir).then(() => true).catch(() => false))) {
+                    return dataMap;
+                }
+                const walkDir = async (dir: string): Promise<void> => {
+                    const entries = await fs.readdir(dir, { withFileTypes: true });
+                    for (const entry of entries) {
+                        const filePath = path.join(dir, entry.name);
+                        if (entry.isDirectory()) {
+                            // class/race 的输出是 <名称>/<来源>/<条目>.json 两层结构
+                            await walkDir(filePath);
+                        } else if (entry.name.endsWith('.json')) {
+                            try {
+                                const data = JSON.parse(await fs.readFile(filePath, 'utf-8'));
+                                if (data && typeof data.id === 'string') {
+                                    dataMap.set(data.id, data);
                                 }
+                            } catch (err) {
+                                console.warn(`[prepareData] 读取 ${dataType} 文件失败: ${filePath}`, err);
                             }
                         }
                     }
-                }
+                };
+                await walkDir(dataDir);
                 return dataMap;
             };
 

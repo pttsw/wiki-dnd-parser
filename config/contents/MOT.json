@@ -741,7 +741,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -755,7 +755,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -769,7 +769,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1053,7 +1053,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -1093,7 +1093,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1107,7 +1107,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1121,7 +1121,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -1523,7 +1523,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "charoption",
 				"identifier": 0
 			},
 			"source": "",
@@ -1534,7 +1534,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -1548,7 +1548,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "charoption",
 						"identifier": 0
 					},
 					"source": "",
@@ -1587,7 +1587,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -1601,7 +1601,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -1629,7 +1629,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -2347,7 +2347,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2375,7 +2375,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2669,7 +2669,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",

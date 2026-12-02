@@ -28,7 +28,7 @@
 				"en": "Welcome to the Cthulhu Mythos"
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": 0
 			},
 			"source": "",
@@ -42,7 +42,7 @@
 				"en": "Chapter 1: Passions and Dreadful Insights"
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": 0
 			},
 			"source": "",
@@ -53,7 +53,7 @@
 						"en": "Gaining Passions"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -67,7 +67,7 @@
 						"en": "Using Passions"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -81,7 +81,7 @@
 						"en": "Example Passions"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -95,7 +95,7 @@
 						"en": "Dreadful Insights"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -124,7 +124,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -138,7 +138,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -152,7 +152,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -166,7 +166,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -180,7 +180,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -194,7 +194,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -208,7 +208,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -222,7 +222,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -236,7 +236,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -250,7 +250,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -264,7 +264,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -278,7 +278,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -296,7 +296,7 @@
 				"en": "Chapter 4: Mythos Spells"
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": 0
 			},
 			"source": "",
@@ -307,7 +307,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -325,7 +325,7 @@
 				"en": "Chapter 5: Running the Mythos"
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": 0
 			},
 			"source": "",
@@ -336,7 +336,7 @@
 						"en": "Creating a Mythos Adventure"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -350,7 +350,7 @@
 						"en": "Skill Challenges"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "skill",
 						"identifier": 0
 					},
 					"source": "",
@@ -364,7 +364,7 @@
 						"en": "Example Skill Challenges"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "skill",
 						"identifier": 0
 					},
 					"source": "",
@@ -382,7 +382,7 @@
 				"en": "Chapter 6: Mythos Tomes"
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": 0
 			},
 			"source": "",
@@ -393,7 +393,7 @@
 						"en": "Game Rules"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -407,7 +407,7 @@
 						"en": "Example Tomes"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -421,7 +421,7 @@
 						"en": "Using Tomes in Your Games"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -450,7 +450,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -464,7 +464,7 @@
 						"en": "New Tools"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -478,7 +478,7 @@
 						"en": "Origin Feats"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -496,7 +496,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": "七"
 			},
 			"source": "",

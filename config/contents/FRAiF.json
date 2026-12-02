@@ -2306,7 +2306,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": "一"
 			},
 			"source": "",
@@ -2363,7 +2363,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": "九"
 			},
 			"source": "",
@@ -2385,7 +2385,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",

@@ -2984,7 +2984,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "item",
 				"identifier": 0
 			},
 			"source": "",

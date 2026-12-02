@@ -418,7 +418,7 @@
 								"en": "The Rogue's Lair"
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 5
 							},
 							"source": "",
@@ -676,7 +676,7 @@
 								"en": " Supernatural Gifts"
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 2
 							},
 							"source": "",
@@ -734,7 +734,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 2
 							},
 							"source": "",
@@ -748,7 +748,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 3
 							},
 							"source": "",
@@ -762,7 +762,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 4
 							},
 							"source": "",
@@ -1032,7 +1032,7 @@
 								"en": "Kathra Bitterwind "
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 3
 							},
 							"source": "",
@@ -1220,7 +1220,7 @@
 						"en": "Omens of Apocalypse "
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 5
 					},
 					"source": "",
@@ -1417,7 +1417,7 @@
 								"en": "Rare Bird"
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 3
 							},
 							"source": "",
@@ -1659,7 +1659,7 @@
 								"en": "Wizard's Tower "
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 2
 							},
 							"source": "",
@@ -1687,7 +1687,7 @@
 								"en": "Watchtower "
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 4
 							},
 							"source": "",
@@ -2512,7 +2512,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -2526,7 +2526,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 2
 							},
 							"source": "",
@@ -2540,7 +2540,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 3
 							},
 							"source": "",
@@ -2554,7 +2554,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -2568,7 +2568,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -2696,7 +2696,7 @@
 								"en": "The Rogue's Lair"
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 5
 							},
 							"source": "",
@@ -2925,7 +2925,7 @@
 								"en": " Supernatural Gifts"
 							},
 							"ordinal": {
-								"type": "cultsboon",
+								"type": "text",
 								"identifier": 2
 							},
 							"source": "",
@@ -3281,7 +3281,7 @@
 								"en": "Kathra Bitterwind "
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 3
 							},
 							"source": "",
@@ -3469,7 +3469,7 @@
 						"en": "Omens of Apocalypse "
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 5
 					},
 					"source": "",
@@ -3840,7 +3840,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -4195,7 +4195,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -4209,7 +4209,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 0
 					},
 					"source": "",
@@ -4855,7 +4855,7 @@
 				"en": ""
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": 0
 			},
 			"source": "",
@@ -4880,7 +4880,7 @@
 						"en": "Heroes of Destiny"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "text",
 						"identifier": 2
 					},
 					"source": "",
@@ -4919,7 +4919,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -5133,7 +5133,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -5147,7 +5147,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 2
 							},
 							"source": "",
@@ -5161,7 +5161,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 3
 							},
 							"source": "",
@@ -5175,7 +5175,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -5189,7 +5189,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -5289,7 +5289,7 @@
 								"en": " Supernatural Gifts"
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 2
 							},
 							"source": "",
@@ -5318,7 +5318,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -5332,7 +5332,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 2
 							},
 							"source": "",
@@ -5346,7 +5346,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 3
 							},
 							"source": "",
@@ -5360,7 +5360,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -5374,7 +5374,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -5530,7 +5530,7 @@
 								"en": "The Rogue's Lair"
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 5
 							},
 							"source": "",
@@ -5644,7 +5644,7 @@
 								"en": "Kathra Bitterwind "
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 3
 							},
 							"source": "",
@@ -5787,7 +5787,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "text",
 								"identifier": 0
 							},
 							"source": "",
@@ -5998,7 +5998,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -6112,7 +6112,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "text",
 										"identifier": 0
 									},
 									"source": "",
@@ -6154,7 +6154,7 @@
 										"en": "Cursed Magic Items "
 									},
 									"ordinal": {
-										"type": "leastname",
+										"type": "item",
 										"identifier": 4
 									},
 									"source": "",

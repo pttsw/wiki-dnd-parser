@@ -1182,6 +1182,26 @@ export class WikiPageGenerator {
 
                 const mainRulesVersion = mainClassInfo.rulesVersion;
 
+                // 在 职业/2024 或 职业/2014 下生成子职业名页面，重定向到主职业页面的锚点
+                const subclassContentDir = path.join(this.classesDir, mainRulesVersion);
+                await fs.mkdir(subclassContentDir, { recursive: true });
+
+                if (zhName && mainClassInfo.zhName) {
+                    const subclassTarget = `职业/${mainRulesVersion}/${mainClassInfo.zhName}#${zhName}`;
+                    const subclassFilePath = path.join(subclassContentDir, `${zhName}.wiki`);
+                    if (await this.writeClassPage(subclassFilePath, `#重定向 [[${subclassTarget}]]`, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
+                        written++;
+                    }
+                }
+
+                if (enName && enName !== zhName && mainClassInfo.enName) {
+                    const subclassEnTarget = `职业/${mainRulesVersion}/${mainClassInfo.enName}#${enName}`;
+                    const subclassEnFilePath = path.join(subclassContentDir, `${enName}.wiki`);
+                    if (await this.writeClassPage(subclassEnFilePath, `#重定向 [[${subclassEnTarget}]]`, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
+                        written++;
+                    }
+                }
+
                 // 生成重定向页面
                 const redirectDir = path.join(this.classesDir, this.sanitizeFileSegment(source));
                 await fs.mkdir(redirectDir, { recursive: true });

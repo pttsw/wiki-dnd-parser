@@ -3672,7 +3672,7 @@
 				"en": "Creatures"
 			},
 			"ordinal": {
-				"type": "leastname",
+				"type": "text",
 				"identifier": "C"
 			},
 			"source": "",
