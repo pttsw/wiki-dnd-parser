@@ -1,592 +1,592 @@
 {
-    "_hjschema": "出版物",
-    "id": "BookOfEbonTides",
-    "dataType": "book",
-    "booktype": "",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "BookOfEbonTides",
-    "cover": {
-        "path": "",
-        "type": "external"
-    },
-    "published": "2022-09-20",
-    "author": "狗头人出版社",
-    "merge": "",
-    "displayName": {
-        "zh": "黯潮之书",
-        "en": "Book of Ebon Tides"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "第二章：阴影住民",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "二"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "熊民",
-                        "en": "Bearfolk"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "达拉库食尸鬼",
-                        "en": "Darakhul"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "影妖精",
-                        "en": "Shadow Fey"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "月精灵（精灵亚种）",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "暗精灵（精灵亚种）",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "幽影地精",
-                        "en": "Shadow Goblins"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "影蚀人类",
-                        "en": "Umbral Humans"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "疾步族",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "树鼠族",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "猬族",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "幽影",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "鸦族",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "萨塔雷",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "玄命侏儒（侏儒亚种）",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "第三章：暗影英雄",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "三"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "德鲁伊-暗影结社",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "吟游诗人-暗影学院",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "牧师-监管领域",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "术士-织光者",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "魔契师-悲伤之母",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "法师-暗影",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "牧师-暗影领域",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "野蛮人-噬影徒",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "游荡者-缚影使",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "武僧-先知宗",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "第四章：影域魔法",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "四"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "光与影的魔法",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "法术列表",
-                        "en": "Spells Lists"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "法术详述",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "额外法术（非合作）",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "第五章：阴影自然（有缺）",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "五"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "影域危害",
-                        "en": "Hazards of the Shadow Realm"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "暗影腐化",
-                        "en": "Shadow Corruption"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "第九章：怪物和NPC（暂缺）",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "九"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "引用怪物（非合作）",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "风魔",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "鼠疴魔",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "阿尔奈蛇魔",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "第十章：魔法物品和诡计（暂缺）",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "十"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "BookOfEbonTides",
+	"dataType": "book",
+	"booktype": "",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "BookOfEbonTides",
+	"cover": {
+		"path": "",
+		"type": "external"
+	},
+	"published": "2022-09-20",
+	"author": "狗头人出版社",
+	"merge": "",
+	"displayName": {
+		"zh": "黯潮之书",
+		"en": "Book of Ebon Tides"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "第二章：阴影住民",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "二"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "熊民",
+						"en": "Bearfolk"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "达拉库食尸鬼",
+						"en": "Darakhul"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "影妖精",
+						"en": "Shadow Fey"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "月精灵（精灵亚种）",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "暗精灵（精灵亚种）",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "幽影地精",
+						"en": "Shadow Goblins"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "影蚀人类",
+						"en": "Umbral Humans"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "疾步族",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "树鼠族",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "猬族",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "幽影",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "鸦族",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "萨塔雷",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "玄命侏儒（侏儒亚种）",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "第三章：暗影英雄",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "三"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "德鲁伊-暗影结社",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "吟游诗人-暗影学院",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "牧师-监管领域",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "术士-织光者",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "魔契师-悲伤之母",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "法师-暗影",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "牧师-暗影领域",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "野蛮人-噬影徒",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "游荡者-缚影使",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "武僧-先知宗",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "第四章：影域魔法",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "四"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "光与影的魔法",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "法术列表",
+						"en": "Spells Lists"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "法术详述",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "额外法术（非合作）",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "第五章：阴影自然（有缺）",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "五"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "影域危害",
+						"en": "Hazards of the Shadow Realm"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "暗影腐化",
+						"en": "Shadow Corruption"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "第九章：怪物和NPC（暂缺）",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "九"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "引用怪物（非合作）",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "风魔",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "鼠疴魔",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "阿尔奈蛇魔",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "第十章：魔法物品和诡计（暂缺）",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "十"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

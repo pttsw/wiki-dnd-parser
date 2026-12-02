@@ -1,109 +1,109 @@
 {
-    "_hjschema": "出版物",
-    "displayName": {
-        "zh": "惊奇一发：10 个森林单次冒险",
-        "en": "One Shot Wonders - 10 Forest One Shot Adventures"
-    },
-    "id": "OneShotWonders10Forest",
-    "dataType": "book",
-    "booktype": "合作第三方",
-    "tag": [],
-    "newest": true,
-    "id_zh": "",
-    "order": 10,
-    "source": "OneShotWonders10Forest",
-    "cover": {
-        "type": "external",
-        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/OneShotWonders10Forest/cover.webp"
-    },
-    "published": "2025-05-20",
-    "author": "Roll & Play 出版社",
-    "merge": "",
-    "contents": [
-        {
-            "displayName": {
-                "zh": "附录B：节日种族",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "B"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "雪人裔",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "常春人",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "驯鹿人",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "雪狐人",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "附录C：魔法物品",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": "C"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"displayName": {
+		"zh": "惊奇一发：10 个森林单次冒险",
+		"en": "One Shot Wonders - 10 Forest One Shot Adventures"
+	},
+	"id": "OneShotWonders10Forest",
+	"dataType": "book",
+	"booktype": "合作第三方",
+	"tag": [],
+	"newest": true,
+	"id_zh": "",
+	"order": 10,
+	"source": "OneShotWonders10Forest",
+	"cover": {
+		"type": "external",
+		"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/OneShotWonders10Forest/cover.webp"
+	},
+	"published": "2025-05-20",
+	"author": "Roll & Play 出版社",
+	"merge": "",
+	"contents": [
+		{
+			"displayName": {
+				"zh": "附录B：节日种族",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "B"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "雪人裔",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "常春人",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "驯鹿人",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "雪狐人",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "附录C：魔法物品",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": "C"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

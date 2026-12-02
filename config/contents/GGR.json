@@ -1,2685 +1,2685 @@
 {
-    "_hjschema": "出版物",
-    "id": "GGR",
-    "dataType": "book",
-    "booktype": "扩展&资源",
-    "tag": [
-        "战役设定"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 7,
-    "source": "GGR",
-    "cover": {
-        "path": "covers-GGR.webp",
-        "type": "internal"
-    },
-    "published": "2018-11-20",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "拉尼卡公会长指南",
-        "en": "Guildmasters' Guide to Ravnica"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "欢迎来到拉尼卡",
-                "en": "Welcome to Ravnica"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "公会之城",
-                        "en": "City of Guilds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "拉尼卡历史",
-                        "en": "History of Ravnica"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "003"
-                },
-                {
-                    "displayName": {
-                        "zh": "都市生活",
-                        "en": "Life in the Big City"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "007"
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "创建角色",
-                "en": "Character Creation"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "选择公会",
-                        "en": "Choosing a Guild"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "13f"
-                },
-                {
-                    "displayName": {
-                        "zh": "种族",
-                        "en": "Races"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "012"
-                },
-                {
-                    "displayName": {
-                        "zh": "公会职业",
-                        "en": "Classes by Guild"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "022"
-                },
-                {
-                    "displayName": {
-                        "zh": "子职选项",
-                        "en": "Subclass Options"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02f"
-                }
-            ],
-            "alonepage": true,
-            "id": "00c"
-        },
-        {
-            "displayName": {
-                "zh": "拉尼卡公会",
-                "en": "Guilds of Ravnica"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "俄佐立参议院",
-                        "en": "Azorius Senate"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14e"
-                },
-                {
-                    "displayName": {
-                        "zh": "波洛斯教团",
-                        "en": "Boros Legion"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "156"
-                },
-                {
-                    "displayName": {
-                        "zh": "底密尔会堂",
-                        "en": "House Dimir"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15e"
-                },
-                {
-                    "displayName": {
-                        "zh": "葛加理群落",
-                        "en": "Golgari Swarm"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "167"
-                },
-                {
-                    "displayName": {
-                        "zh": "古鲁部族",
-                        "en": "Gruul Clans"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "16f"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊捷联盟",
-                        "en": "Izzet League"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "177"
-                },
-                {
-                    "displayName": {
-                        "zh": "欧佐夫集团",
-                        "en": "Orzhov Syndicate"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "17f"
-                },
-                {
-                    "displayName": {
-                        "zh": "拉铎司教派",
-                        "en": "Cult of Rakdos"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "187"
-                },
-                {
-                    "displayName": {
-                        "zh": "瑟雷尼亚盟会",
-                        "en": "Selesnya Conclave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18f"
-                },
-                {
-                    "displayName": {
-                        "zh": "析米克联合",
-                        "en": "Simic Combine"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "197"
-                }
-            ],
-            "alonepage": true,
-            "id": "030"
-        },
-        {
-            "displayName": {
-                "zh": "第十区",
-                "en": "The Tenth District"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 3
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "六个城区",
-                        "en": "The Six Precincts"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e3"
-                },
-                {
-                    "displayName": {
-                        "zh": "主要贸易街道",
-                        "en": "Major Trade Ways"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e5"
-                },
-                {
-                    "displayName": {
-                        "zh": "街道之下",
-                        "en": "Beneath the Streets"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e6"
-                },
-                {
-                    "displayName": {
-                        "zh": "第一城区",
-                        "en": "Precinct One"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "0f3"
-                },
-                {
-                    "displayName": {
-                        "zh": "第二城区",
-                        "en": "Precinct Two"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "100"
-                },
-                {
-                    "displayName": {
-                        "zh": "第三城区",
-                        "en": "Precinct Three"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "10b"
-                },
-                {
-                    "displayName": {
-                        "zh": "第四城区",
-                        "en": "Precinct Four"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "116"
-                },
-                {
-                    "displayName": {
-                        "zh": "第五城区",
-                        "en": "Precinct Five"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "121"
-                },
-                {
-                    "displayName": {
-                        "zh": "第六城区",
-                        "en": "Precinct Six"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "12c"
-                }
-            ],
-            "alonepage": true,
-            "id": "0e2"
-        },
-        {
-            "displayName": {
-                "zh": "创建冒险",
-                "en": "Creating Adventures"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 4
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "公会基础冒险",
-                        "en": "Guild-Based Adventures"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "139"
-                },
-                {
-                    "displayName": {
-                        "zh": "选择公会",
-                        "en": "Choosing a Guild"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "13f"
-                },
-                {
-                    "displayName": {
-                        "zh": "融入角色",
-                        "en": "Involving the Characters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "149"
-                },
-                {
-                    "displayName": {
-                        "zh": "困境",
-                        "en": "Complications"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14a"
-                },
-                {
-                    "displayName": {
-                        "zh": "俄佐立参议院",
-                        "en": "Azorius Senate"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14e"
-                },
-                {
-                    "displayName": {
-                        "zh": "波洛斯教团",
-                        "en": "Boros Legion"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "156"
-                },
-                {
-                    "displayName": {
-                        "zh": "底密尔会堂",
-                        "en": "House Dimir"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15e"
-                },
-                {
-                    "displayName": {
-                        "zh": "葛加理群落",
-                        "en": "Golgari Swarm"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "167"
-                },
-                {
-                    "displayName": {
-                        "zh": "古鲁部族",
-                        "en": "Gruul Clans"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "16f"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊捷联盟",
-                        "en": "Izzet League"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "177"
-                },
-                {
-                    "displayName": {
-                        "zh": "欧佐夫集团",
-                        "en": "Orzhov Syndicate"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "17f"
-                },
-                {
-                    "displayName": {
-                        "zh": "拉铎司教派",
-                        "en": "Cult of Rakdos"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "187"
-                },
-                {
-                    "displayName": {
-                        "zh": "瑟雷尼亚盟会",
-                        "en": "Selesnya Conclave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18f"
-                },
-                {
-                    "displayName": {
-                        "zh": "析米克联合",
-                        "en": "Simic Combine"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "197"
-                },
-                {
-                    "displayName": {
-                        "zh": "追捕克仑可",
-                        "en": "Krenko's Way"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "21f"
-                }
-            ],
-            "alonepage": true,
-            "id": "138"
-        },
-        {
-            "displayName": {
-                "zh": "宝藏",
-                "en": "Treasures"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 5
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "宝藏中的硬币",
-                        "en": "Coins in Treasure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a0"
-                },
-                {
-                    "displayName": {
-                        "zh": "公会护咒",
-                        "en": "Guild Charms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a1"
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法物品",
-                        "en": "Magic Items"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a2"
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法物品",
-                        "en": "Magic Items"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a2"
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法物品",
-                        "en": "Magic Items"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a2"
-                }
-            ],
-            "alonepage": true,
-            "id": "19f"
-        },
-        {
-            "displayName": {
-                "zh": "盟友与敌人",
-                "en": "Friends and Foes"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 6
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "公会生物",
-                        "en": "Creatures by Guild"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b0"
-                }
-            ],
-            "alonepage": true,
-            "id": "1af"
-        },
-        {
-            "displayName": {
-                "zh": "公会 NPC",
-                "en": "NPCs by Guild"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "俄佐立 NPCs",
-                        "en": "Azorius NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1d7"
-                },
-                {
-                    "displayName": {
-                        "zh": "波洛斯 NPCs",
-                        "en": "Boros NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1df"
-                },
-                {
-                    "displayName": {
-                        "zh": "底密尔 NPCs",
-                        "en": "Dimir NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1e6"
-                },
-                {
-                    "displayName": {
-                        "zh": "葛加理 NPCs",
-                        "en": "Golgari NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ec"
-                },
-                {
-                    "displayName": {
-                        "zh": "古鲁 NPCs",
-                        "en": "Gruul NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1f5"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊捷 NPC",
-                        "en": "Izzet NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1fd"
-                },
-                {
-                    "displayName": {
-                        "zh": "欧佐夫 NPCs",
-                        "en": "Orzhov NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "204"
-                },
-                {
-                    "displayName": {
-                        "zh": "拉铎司 NPCs",
-                        "en": "Rakdos NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "209"
-                },
-                {
-                    "displayName": {
-                        "zh": "瑟雷尼亚 NPCs",
-                        "en": "Selesnya NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "214"
-                },
-                {
-                    "displayName": {
-                        "zh": "析米克 NPCs",
-                        "en": "Simic NPCs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "21a"
-                }
-            ],
-            "alonepage": true,
-            "id": "1d5"
-        },
-        {
-            "displayName": {
-                "zh": "拉尼卡 等你加入",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "公会之城",
-                        "en": "City of Guilds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "拉尼卡历史",
-                        "en": "History of Ravnica"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "003"
-                },
-                {
-                    "displayName": {
-                        "zh": "都市生活",
-                        "en": "Life in the Big City"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "007"
-                },
-                {
-                    "displayName": {
-                        "zh": "流通货币:齐布与齐诺",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "城中逸趣",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "语言",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "角色创作项",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "选择公会",
-                        "en": "Choosing a Guild"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "13f"
-                },
-                {
-                    "displayName": {
-                        "zh": "种族",
-                        "en": "Races"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "人类",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "精灵",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "人马（旧版）",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "地精（旧版）",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "牛头人（旧版）",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "象族",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "析米克混生体",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "维多肯",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "012"
-                },
-                {
-                    "displayName": {
-                        "zh": "公会职业",
-                        "en": "Classes by Guild"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "022"
-                },
-                {
-                    "displayName": {
-                        "zh": "子职选项",
-                        "en": "Subclass Options"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "牧师·秩序领域（旧版）",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "德鲁伊·孢子结社（旧版）",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "02f"
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "拉尼卡公会",
-                "en": "Guilds of Ravnica"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "俄佐立参议院",
-                        "en": "Azorius Senate"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14e"
-                },
-                {
-                    "displayName": {
-                        "zh": "波洛斯教团",
-                        "en": "Boros Legion"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "156"
-                },
-                {
-                    "displayName": {
-                        "zh": "底密尔会堂",
-                        "en": "House Dimir"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15e"
-                },
-                {
-                    "displayName": {
-                        "zh": "葛加理群落",
-                        "en": "Golgari Swarm"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "167"
-                },
-                {
-                    "displayName": {
-                        "zh": "古鲁部族",
-                        "en": "Gruul Clans"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "16f"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊捷联盟",
-                        "en": "Izzet League"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "177"
-                },
-                {
-                    "displayName": {
-                        "zh": "欧佐夫集团",
-                        "en": "Orzhov Syndicate"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "17f"
-                },
-                {
-                    "displayName": {
-                        "zh": "拉铎司教派",
-                        "en": "Cult of Rakdos"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "187"
-                },
-                {
-                    "displayName": {
-                        "zh": "瑟雷尼亚盟会",
-                        "en": "Selesnya Conclave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18f"
-                },
-                {
-                    "displayName": {
-                        "zh": "析米克联合",
-                        "en": "Simic Combine"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "197"
-                }
-            ],
-            "alonepage": true,
-            "id": "030"
-        },
-        {
-            "displayName": {
-                "zh": "创作冒险",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "俄佐立参议院",
-                        "en": "Azorius Senate"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14e"
-                },
-                {
-                    "displayName": {
-                        "zh": "波洛斯的冒险",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "底密尔会堂",
-                        "en": "House Dimir"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15e"
-                },
-                {
-                    "displayName": {
-                        "zh": "葛加理群落",
-                        "en": "Golgari Swarm"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "167"
-                },
-                {
-                    "displayName": {
-                        "zh": "古鲁的冒险",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "伊捷的冒险",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "欧佐夫财团的冒险",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "拉铎司的冒险",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "瑟雷尼亚盟会",
-                        "en": "Selesnya Conclave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18f"
-                },
-                {
-                    "displayName": {
-                        "zh": "析米克联合",
-                        "en": "Simic Combine"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "197"
-                },
-                {
-                    "displayName": {
-                        "zh": "冒险：追捕克伦可",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "盟友与敌人",
-                "en": "Friends and Foes"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "公会生物",
-                        "en": "Creatures by Guild"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b0"
-                },
-                {
-                    "displayName": {
-                        "zh": "生物图集",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "异怪",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "惊惧兽",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "天族",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "三盟统领",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "天使",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "战力天使",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "亡约天使",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "炎鬃天使",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "晶角兽",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "构装",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "索尔兽",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "龙类",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "尼米捷",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "元素",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "弧光凤凰",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "焦盘怪奇",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "激电怪奇",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "变异充能怪",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "妖精",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "盟会树灵",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "卓塔妮",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "邪魔",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "咯笑魔",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "暴行大师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "疯狂君父",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "拉铎司",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "巨人",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "血斗巨人",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "古鲁力莫",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "卫护巨人",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "欧佐夫巨人",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "分裂萨满",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "尼米斯独眼巨人",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "类人",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "反逆者",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "生机术士",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "血祭司",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "觅爆师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "古式德鲁伊",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "炎拳",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "前线医士",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "葛加理祭司",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "唤角师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "析米克混生体",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "刻洛",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "律法师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "心灵法师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "预知法师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "拉铎司讽刺派作家",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "拉铎司表演者",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "裁定师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "瓦砾区伏击客",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "士兵",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "思想间谍",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "洁加娜",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "焦灼使者警卫",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "怪兽",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "融合体",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "大审决者伊佩利",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "无面者拉札夫",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "空耶克洛克鸟",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "空游霸",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "地底城美杜莎",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "亚龙",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "亡灵",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "吸血鬼",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "戴卡林巫妖",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "夜篷幽灵",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "黄昏之翼",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "契约精怪",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "贾雷·沃德·萨沃",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "欧节达鬼影",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "葛加理群落",
-                        "en": "Golgari Swarm"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "167"
-                },
-                {
-                    "displayName": {
-                        "zh": "拉铎司狂欢节",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "1af"
-        },
-        {
-            "displayName": {
-                "zh": "新法术：思想编码",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "GGR",
+	"dataType": "book",
+	"booktype": "扩展&资源",
+	"tag": [
+		"战役设定"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 7,
+	"source": "GGR",
+	"cover": {
+		"path": "covers-GGR.webp",
+		"type": "internal"
+	},
+	"published": "2018-11-20",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "拉尼卡公会长指南",
+		"en": "Guildmasters' Guide to Ravnica"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "欢迎来到拉尼卡",
+				"en": "Welcome to Ravnica"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "公会之城",
+						"en": "City of Guilds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "拉尼卡历史",
+						"en": "History of Ravnica"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "003"
+				},
+				{
+					"displayName": {
+						"zh": "都市生活",
+						"en": "Life in the Big City"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "007"
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "创建角色",
+				"en": "Character Creation"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "选择公会",
+						"en": "Choosing a Guild"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "13f"
+				},
+				{
+					"displayName": {
+						"zh": "种族",
+						"en": "Races"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "012"
+				},
+				{
+					"displayName": {
+						"zh": "公会职业",
+						"en": "Classes by Guild"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "022"
+				},
+				{
+					"displayName": {
+						"zh": "子职选项",
+						"en": "Subclass Options"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02f"
+				}
+			],
+			"alonepage": true,
+			"id": "00c"
+		},
+		{
+			"displayName": {
+				"zh": "拉尼卡公会",
+				"en": "Guilds of Ravnica"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "俄佐立参议院",
+						"en": "Azorius Senate"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14e"
+				},
+				{
+					"displayName": {
+						"zh": "波洛斯教团",
+						"en": "Boros Legion"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "156"
+				},
+				{
+					"displayName": {
+						"zh": "底密尔会堂",
+						"en": "House Dimir"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15e"
+				},
+				{
+					"displayName": {
+						"zh": "葛加理群落",
+						"en": "Golgari Swarm"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "167"
+				},
+				{
+					"displayName": {
+						"zh": "古鲁部族",
+						"en": "Gruul Clans"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "16f"
+				},
+				{
+					"displayName": {
+						"zh": "伊捷联盟",
+						"en": "Izzet League"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "177"
+				},
+				{
+					"displayName": {
+						"zh": "欧佐夫集团",
+						"en": "Orzhov Syndicate"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "17f"
+				},
+				{
+					"displayName": {
+						"zh": "拉铎司教派",
+						"en": "Cult of Rakdos"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "187"
+				},
+				{
+					"displayName": {
+						"zh": "瑟雷尼亚盟会",
+						"en": "Selesnya Conclave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18f"
+				},
+				{
+					"displayName": {
+						"zh": "析米克联合",
+						"en": "Simic Combine"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "197"
+				}
+			],
+			"alonepage": true,
+			"id": "030"
+		},
+		{
+			"displayName": {
+				"zh": "第十区",
+				"en": "The Tenth District"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 3
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "六个城区",
+						"en": "The Six Precincts"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e3"
+				},
+				{
+					"displayName": {
+						"zh": "主要贸易街道",
+						"en": "Major Trade Ways"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e5"
+				},
+				{
+					"displayName": {
+						"zh": "街道之下",
+						"en": "Beneath the Streets"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e6"
+				},
+				{
+					"displayName": {
+						"zh": "第一城区",
+						"en": "Precinct One"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "0f3"
+				},
+				{
+					"displayName": {
+						"zh": "第二城区",
+						"en": "Precinct Two"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "100"
+				},
+				{
+					"displayName": {
+						"zh": "第三城区",
+						"en": "Precinct Three"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "10b"
+				},
+				{
+					"displayName": {
+						"zh": "第四城区",
+						"en": "Precinct Four"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "116"
+				},
+				{
+					"displayName": {
+						"zh": "第五城区",
+						"en": "Precinct Five"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "121"
+				},
+				{
+					"displayName": {
+						"zh": "第六城区",
+						"en": "Precinct Six"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "12c"
+				}
+			],
+			"alonepage": true,
+			"id": "0e2"
+		},
+		{
+			"displayName": {
+				"zh": "创建冒险",
+				"en": "Creating Adventures"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 4
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "公会基础冒险",
+						"en": "Guild-Based Adventures"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "139"
+				},
+				{
+					"displayName": {
+						"zh": "选择公会",
+						"en": "Choosing a Guild"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "13f"
+				},
+				{
+					"displayName": {
+						"zh": "融入角色",
+						"en": "Involving the Characters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "149"
+				},
+				{
+					"displayName": {
+						"zh": "困境",
+						"en": "Complications"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14a"
+				},
+				{
+					"displayName": {
+						"zh": "俄佐立参议院",
+						"en": "Azorius Senate"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14e"
+				},
+				{
+					"displayName": {
+						"zh": "波洛斯教团",
+						"en": "Boros Legion"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "156"
+				},
+				{
+					"displayName": {
+						"zh": "底密尔会堂",
+						"en": "House Dimir"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15e"
+				},
+				{
+					"displayName": {
+						"zh": "葛加理群落",
+						"en": "Golgari Swarm"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "167"
+				},
+				{
+					"displayName": {
+						"zh": "古鲁部族",
+						"en": "Gruul Clans"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "16f"
+				},
+				{
+					"displayName": {
+						"zh": "伊捷联盟",
+						"en": "Izzet League"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "177"
+				},
+				{
+					"displayName": {
+						"zh": "欧佐夫集团",
+						"en": "Orzhov Syndicate"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "17f"
+				},
+				{
+					"displayName": {
+						"zh": "拉铎司教派",
+						"en": "Cult of Rakdos"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "187"
+				},
+				{
+					"displayName": {
+						"zh": "瑟雷尼亚盟会",
+						"en": "Selesnya Conclave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18f"
+				},
+				{
+					"displayName": {
+						"zh": "析米克联合",
+						"en": "Simic Combine"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "197"
+				},
+				{
+					"displayName": {
+						"zh": "追捕克仑可",
+						"en": "Krenko's Way"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "21f"
+				}
+			],
+			"alonepage": true,
+			"id": "138"
+		},
+		{
+			"displayName": {
+				"zh": "宝藏",
+				"en": "Treasures"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 5
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "宝藏中的硬币",
+						"en": "Coins in Treasure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a0"
+				},
+				{
+					"displayName": {
+						"zh": "公会护咒",
+						"en": "Guild Charms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a1"
+				},
+				{
+					"displayName": {
+						"zh": "魔法物品",
+						"en": "Magic Items"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a2"
+				},
+				{
+					"displayName": {
+						"zh": "魔法物品",
+						"en": "Magic Items"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a2"
+				},
+				{
+					"displayName": {
+						"zh": "魔法物品",
+						"en": "Magic Items"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a2"
+				}
+			],
+			"alonepage": true,
+			"id": "19f"
+		},
+		{
+			"displayName": {
+				"zh": "盟友与敌人",
+				"en": "Friends and Foes"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 6
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "公会生物",
+						"en": "Creatures by Guild"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b0"
+				}
+			],
+			"alonepage": true,
+			"id": "1af"
+		},
+		{
+			"displayName": {
+				"zh": "公会NPC",
+				"en": "NPCs by Guild"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "俄佐立NPCs",
+						"en": "Azorius NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1d7"
+				},
+				{
+					"displayName": {
+						"zh": "波洛斯NPCs",
+						"en": "Boros NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1df"
+				},
+				{
+					"displayName": {
+						"zh": "底密尔NPCs",
+						"en": "Dimir NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1e6"
+				},
+				{
+					"displayName": {
+						"zh": "葛加理NPCs",
+						"en": "Golgari NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ec"
+				},
+				{
+					"displayName": {
+						"zh": "古鲁NPCs",
+						"en": "Gruul NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1f5"
+				},
+				{
+					"displayName": {
+						"zh": "伊捷NPC",
+						"en": "Izzet NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1fd"
+				},
+				{
+					"displayName": {
+						"zh": "欧佐夫NPCs",
+						"en": "Orzhov NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "204"
+				},
+				{
+					"displayName": {
+						"zh": "拉铎司NPCs",
+						"en": "Rakdos NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "209"
+				},
+				{
+					"displayName": {
+						"zh": "瑟雷尼亚NPCs",
+						"en": "Selesnya NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "214"
+				},
+				{
+					"displayName": {
+						"zh": "析米克NPCs",
+						"en": "Simic NPCs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "21a"
+				}
+			],
+			"alonepage": true,
+			"id": "1d5"
+		},
+		{
+			"displayName": {
+				"zh": "拉尼卡 等你加入",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "公会之城",
+						"en": "City of Guilds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "拉尼卡历史",
+						"en": "History of Ravnica"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "003"
+				},
+				{
+					"displayName": {
+						"zh": "都市生活",
+						"en": "Life in the Big City"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "007"
+				},
+				{
+					"displayName": {
+						"zh": "流通货币:齐布与齐诺",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "城中逸趣",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "语言",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "角色创作项",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "选择公会",
+						"en": "Choosing a Guild"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "13f"
+				},
+				{
+					"displayName": {
+						"zh": "种族",
+						"en": "Races"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "人类",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "精灵",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "人马（旧版）",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "地精（旧版）",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "牛头人（旧版）",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "象族",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "析米克混生体",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "维多肯",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "012"
+				},
+				{
+					"displayName": {
+						"zh": "公会职业",
+						"en": "Classes by Guild"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "022"
+				},
+				{
+					"displayName": {
+						"zh": "子职选项",
+						"en": "Subclass Options"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "牧师·秩序领域（旧版）",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "德鲁伊·孢子结社（旧版）",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "02f"
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "拉尼卡公会",
+				"en": "Guilds of Ravnica"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "俄佐立参议院",
+						"en": "Azorius Senate"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14e"
+				},
+				{
+					"displayName": {
+						"zh": "波洛斯教团",
+						"en": "Boros Legion"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "156"
+				},
+				{
+					"displayName": {
+						"zh": "底密尔会堂",
+						"en": "House Dimir"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15e"
+				},
+				{
+					"displayName": {
+						"zh": "葛加理群落",
+						"en": "Golgari Swarm"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "167"
+				},
+				{
+					"displayName": {
+						"zh": "古鲁部族",
+						"en": "Gruul Clans"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "16f"
+				},
+				{
+					"displayName": {
+						"zh": "伊捷联盟",
+						"en": "Izzet League"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "177"
+				},
+				{
+					"displayName": {
+						"zh": "欧佐夫集团",
+						"en": "Orzhov Syndicate"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "17f"
+				},
+				{
+					"displayName": {
+						"zh": "拉铎司教派",
+						"en": "Cult of Rakdos"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "187"
+				},
+				{
+					"displayName": {
+						"zh": "瑟雷尼亚盟会",
+						"en": "Selesnya Conclave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18f"
+				},
+				{
+					"displayName": {
+						"zh": "析米克联合",
+						"en": "Simic Combine"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "197"
+				}
+			],
+			"alonepage": true,
+			"id": "030"
+		},
+		{
+			"displayName": {
+				"zh": "创作冒险",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "俄佐立参议院",
+						"en": "Azorius Senate"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14e"
+				},
+				{
+					"displayName": {
+						"zh": "波洛斯的冒险",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "底密尔会堂",
+						"en": "House Dimir"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15e"
+				},
+				{
+					"displayName": {
+						"zh": "葛加理群落",
+						"en": "Golgari Swarm"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "167"
+				},
+				{
+					"displayName": {
+						"zh": "古鲁的冒险",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "伊捷的冒险",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "欧佐夫财团的冒险",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "拉铎司的冒险",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "瑟雷尼亚盟会",
+						"en": "Selesnya Conclave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18f"
+				},
+				{
+					"displayName": {
+						"zh": "析米克联合",
+						"en": "Simic Combine"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "197"
+				},
+				{
+					"displayName": {
+						"zh": "冒险：追捕克伦可",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "盟友与敌人",
+				"en": "Friends and Foes"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "公会生物",
+						"en": "Creatures by Guild"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b0"
+				},
+				{
+					"displayName": {
+						"zh": "生物图集",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "异怪",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "惊惧兽",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "天族",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "三盟统领",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "天使",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "战力天使",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "亡约天使",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "炎鬃天使",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "晶角兽",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "构装",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "索尔兽",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "龙类",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "尼米捷",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "元素",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "弧光凤凰",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "焦盘怪奇",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "激电怪奇",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "变异充能怪",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "妖精",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "盟会树灵",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "卓塔妮",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "邪魔",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "咯笑魔",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "暴行大师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "疯狂君父",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "拉铎司",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "巨人",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "血斗巨人",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "古鲁力莫",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "卫护巨人",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "欧佐夫巨人",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "分裂萨满",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "尼米斯独眼巨人",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "类人",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "反逆者",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "生机术士",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "血祭司",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "觅爆师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "古式德鲁伊",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "炎拳",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "前线医士",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "葛加理祭司",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "唤角师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "析米克混生体",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "刻洛",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "律法师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "心灵法师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "预知法师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "拉铎司讽刺派作家",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "拉铎司表演者",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "裁定师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "瓦砾区伏击客",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "士兵",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "思想间谍",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "洁加娜",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "焦灼使者警卫",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "怪兽",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "融合体",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "大审决者伊佩利",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "无面者拉札夫",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "空耶克洛克鸟",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "空游霸",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "地底城美杜莎",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "亚龙",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "亡灵",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "吸血鬼",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "戴卡林巫妖",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "夜篷幽灵",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "黄昏之翼",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "契约精怪",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "贾雷·沃德·萨沃",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "欧节达鬼影",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "葛加理群落",
+						"en": "Golgari Swarm"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "167"
+				},
+				{
+					"displayName": {
+						"zh": "拉铎司狂欢节",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "1af"
+		},
+		{
+			"displayName": {
+				"zh": "新法术：思想编码",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

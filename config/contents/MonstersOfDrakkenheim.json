@@ -1,1076 +1,1076 @@
 {
-    "_hjschema": "出版物",
-    "id": "MonstersOfDrakkenheim",
-    "dataType": "book",
-    "booktype": "",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "MonstersOfDrakkenheim",
-    "cover": {
-        "path": "",
-        "type": "external"
-    },
-    "published": "2025-06-03",
-    "author": "幽灵火焰游戏",
-    "merge": "",
-    "displayName": {
-        "zh": "德拉肯海姆的怪物",
-        "en": "Monsters of Drakkenheim"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "德拉肯海姆之墟*（无模组）",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "生物",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "鼠怪",
-                                "en": "Ratlings"
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 3
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "妄质生骸",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "污霭巨怪",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "蠕变憎恶",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "鼠神魔契师",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "污染元素",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "活化妄质污泥",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "活体浓厚污霭",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "熵能烈焰",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "自走妄质晶簇",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "催眠魔花",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "传奇生物",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "融而为一之物",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "猩红女伯爵",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "处刑魔机",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "leastname",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "“守墓人”",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "饕餮之主",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "苍白之人",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "鼠王子",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "非玩家角色",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "城市游侠",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "leastname",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "圣骑士",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "leastname",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "随军牧师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "leastname",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "乡野法师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "leastname",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "诈术师",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "leastname",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "艾利亚斯·德雷克希尔总司令",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "盗贼女王",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "埃德瑞克·符文织者",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "骑士统领希奥多·马歇尔",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "卢克雷蒂亚·马西亚斯",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "bestiary",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": true,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "污染",
-                        "en": "Contamination"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "妄质",
-                        "en": "Delerium"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "法术",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "法术详述",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "奥术异常",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "宝藏",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "魔法物品",
-                                "en": "Magic Items"
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": "E"
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "德拉肯海姆信物",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "圣维特鲁维奥遗物",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "德拉肯海姆的世界",
-                        "en": "The World of Drakkenheim"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "大地上的人们",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "大地上的国度",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "魔法与施法者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "信仰与宗教",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "炉明法令",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "宇宙",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "历史年表",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "背景",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "大陆贵族",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "魔法血脉",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "虔诚传教士",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "幸存者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "寻宝者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "探寻走私者之秘*（无模组）",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "点灯人",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "德拉肯海姆的怪物*",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "附录C：污染、妄质和新状态（有缺）",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": "C"
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "新状态",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "附录D：制作与采集",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": "D"
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "制作概要",
-                                "en": "Crafting Overview"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "学习配方",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "采集素材",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "寻找工坊",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "制作物品",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法物品",
-                        "en": "Magic Items"
-                    },
-                    "ordinal": {
-                        "type": "appendix",
-                        "identifier": "E"
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "新魔法物品",
-                                "en": "New Magic Items"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "非普通",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "珍稀",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "极珍稀",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "传说",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "多种稀有度",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "核心物品配方",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "MonstersOfDrakkenheim",
+	"dataType": "book",
+	"booktype": "",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "MonstersOfDrakkenheim",
+	"cover": {
+		"path": "",
+		"type": "external"
+	},
+	"published": "2025-06-03",
+	"author": "幽灵火焰游戏",
+	"merge": "",
+	"displayName": {
+		"zh": "德拉肯海姆的怪物",
+		"en": "Monsters of Drakkenheim"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "德拉肯海姆之墟*（无模组）",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "生物",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "鼠怪",
+								"en": "Ratlings"
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 3
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "妄质生骸",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "污霭巨怪",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "蠕变憎恶",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "鼠神魔契师",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "污染元素",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "活化妄质污泥",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "活体浓厚污霭",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "熵能烈焰",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "自走妄质晶簇",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "催眠魔花",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "传奇生物",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "融而为一之物",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "猩红女伯爵",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "处刑魔机",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "leastname",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "“守墓人”",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "饕餮之主",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "苍白之人",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "鼠王子",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								}
+							],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "非玩家角色",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "城市游侠",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "leastname",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "圣骑士",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "leastname",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "随军牧师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "leastname",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "乡野法师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "leastname",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "诈术师",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "leastname",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "艾利亚斯·德雷克希尔总司令",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "盗贼女王",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "埃德瑞克·符文织者",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "骑士统领希奥多·马歇尔",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "卢克雷蒂亚·马西亚斯",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "bestiary",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": true,
+									"id": ""
+								}
+							],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "污染",
+						"en": "Contamination"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "妄质",
+						"en": "Delerium"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "法术",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "法术详述",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "奥术异常",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "宝藏",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "魔法物品",
+								"en": "Magic Items"
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": "E"
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "德拉肯海姆信物",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "圣维特鲁维奥遗物",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "德拉肯海姆的世界",
+						"en": "The World of Drakkenheim"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "大地上的人们",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "大地上的国度",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "魔法与施法者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "信仰与宗教",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "炉明法令",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "宇宙",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "历史年表",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "背景",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "大陆贵族",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "魔法血脉",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "虔诚传教士",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "幸存者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "寻宝者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "探寻走私者之秘*（无模组）",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "点灯人",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "德拉肯海姆的怪物*",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "附录C：污染、妄质和新状态（有缺）",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": "C"
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "新状态",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "附录D：制作与采集",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": "D"
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "制作概要",
+								"en": "Crafting Overview"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "学习配方",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "采集素材",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "寻找工坊",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "制作物品",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "魔法物品",
+						"en": "Magic Items"
+					},
+					"ordinal": {
+						"type": "appendix",
+						"identifier": "E"
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "新魔法物品",
+								"en": "New Magic Items"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "非普通",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "珍稀",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "极珍稀",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "传说",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "多种稀有度",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "核心物品配方",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

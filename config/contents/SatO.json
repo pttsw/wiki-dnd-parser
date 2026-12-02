@@ -1,933 +1,933 @@
 {
-    "_hjschema": "出版物",
-    "id": "SatO",
-    "dataType": "book",
-    "booktype": "扩展&资源",
-    "tag": [
-        "战役设定"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 7,
-    "source": "SatO",
-    "cover": {
-        "path": "covers-SatO.webp",
-        "type": "internal"
-    },
-    "published": "2023-10-07",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "印记城与外域",
-        "en": "Sigil and the Outlands"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "前言：通往冒险的无尽之门",
-                "en": "Introduction: Infinite Doors to Adventure"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "什么是异度风景？",
-                        "en": "What Is Planescape?"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "使用本书",
-                        "en": "Using This Book"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "003"
-                },
-                {
-                    "displayName": {
-                        "zh": "三条真理",
-                        "en": "Three Truths"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "004"
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "角色选项",
-                "en": "Character Options"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "背景",
-                        "en": "Backgrounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "009"
-                },
-                {
-                    "displayName": {
-                        "zh": "专长",
-                        "en": "Feats"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "016"
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法",
-                        "en": "Magic"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "01e"
-                }
-            ],
-            "alonepage": true,
-            "id": "008"
-        },
-        {
-            "displayName": {
-                "zh": "印记城——众门之城",
-                "en": "Sigil, the City of Doors"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "印记城位于何处？",
-                        "en": "Where Is Sigil?"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02c"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城初印象",
-                        "en": "Sigil at a Glance"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02d"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城的生活",
-                        "en": "Life in Sigil"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "032"
-                },
-                {
-                    "displayName": {
-                        "zh": "传送门",
-                        "en": "Portals"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03d"
-                },
-                {
-                    "displayName": {
-                        "zh": "痛苦女士",
-                        "en": "The Lady of Pain"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "042"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城的派系",
-                        "en": "Factions of Sigil"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "047"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城地理志",
-                        "en": "Sigil Gazetteer"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "071"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城中的冒险",
-                        "en": "Adventures in Sigil"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d5"
-                }
-            ],
-            "alonepage": true,
-            "id": "02b"
-        },
-        {
-            "displayName": {
-                "zh": "外域",
-                "en": "The Outlands"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 3
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "外域的生活",
-                        "en": "Life in the Outlands"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "0db"
-                },
-                {
-                    "displayName": {
-                        "zh": "门镇",
-                        "en": "Gate-Towns"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "自动镇",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "疯人院",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "诅咒狱",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "喜乐界",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "精益城",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "百兽乡",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "坚定园",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "荣光湾",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "绝望坑",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "瘟疫沼",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "肋骨笼",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "悍斗堡",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "林野苑",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "烽炬山",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "商贸门",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "混沌涡",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "0e2"
-                },
-                {
-                    "displayName": {
-                        "zh": "其他界域",
-                        "en": "Other Realms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "16d"
-                }
-            ],
-            "alonepage": true,
-            "id": "0da"
-        },
-        {
-            "displayName": {
-                "zh": "海报地图",
-                "en": "Poster Map"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "00a"
-        },
-        {
-            "displayName": {
-                "zh": "第一章：玩家选项",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "一"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "背景",
-                        "en": "Backgrounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "门镇守卫",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "位面哲学家",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "009"
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法",
-                        "en": "Magic"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "新法术",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "新法术详述",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "新魔法物品",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "01e"
-                },
-                {
-                    "displayName": {
-                        "zh": "专长",
-                        "en": "Feats"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "016"
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "印记城——众门之城",
-                "en": "Sigil, the City of Doors"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": "二"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "印记城位于何处？",
-                        "en": "Where Is Sigil?"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02c"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城初印象",
-                        "en": "Sigil at a Glance"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02d"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城的生活",
-                        "en": "Life in Sigil"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "032"
-                },
-                {
-                    "displayName": {
-                        "zh": "传送门",
-                        "en": "Portals"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03d"
-                },
-                {
-                    "displayName": {
-                        "zh": "痛苦女士",
-                        "en": "The Lady of Pain"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "042"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城的派系",
-                        "en": "Factions of Sigil"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "掌权派系",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "次要派系",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "047"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城地理志",
-                        "en": "Sigil Gazetteer"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "职员区",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "巢穴区",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "女士区",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "下层区",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "市场区",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "底层印记城",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "071"
-                },
-                {
-                    "displayName": {
-                        "zh": "印记城中的冒险",
-                        "en": "Adventures in Sigil"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d5"
-                }
-            ],
-            "alonepage": true,
-            "id": "02b"
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "SatO",
+	"dataType": "book",
+	"booktype": "扩展&资源",
+	"tag": [
+		"战役设定"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 7,
+	"source": "SatO",
+	"cover": {
+		"path": "covers-SatO.webp",
+		"type": "internal"
+	},
+	"published": "2023-10-07",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "印记城与外域",
+		"en": "Sigil and the Outlands"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "前言：通往冒险的无尽之门",
+				"en": "Introduction: Infinite Doors to Adventure"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "什么是异度风景？",
+						"en": "What Is Planescape?"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "使用本书",
+						"en": "Using This Book"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "003"
+				},
+				{
+					"displayName": {
+						"zh": "三条真理",
+						"en": "Three Truths"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "004"
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "角色选项",
+				"en": "Character Options"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "背景",
+						"en": "Backgrounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "009"
+				},
+				{
+					"displayName": {
+						"zh": "专长",
+						"en": "Feats"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "016"
+				},
+				{
+					"displayName": {
+						"zh": "魔法",
+						"en": "Magic"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "01e"
+				}
+			],
+			"alonepage": true,
+			"id": "008"
+		},
+		{
+			"displayName": {
+				"zh": "印记城——众门之城",
+				"en": "Sigil, the City of Doors"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "印记城位于何处？",
+						"en": "Where Is Sigil?"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02c"
+				},
+				{
+					"displayName": {
+						"zh": "印记城初印象",
+						"en": "Sigil at a Glance"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02d"
+				},
+				{
+					"displayName": {
+						"zh": "印记城的生活",
+						"en": "Life in Sigil"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "032"
+				},
+				{
+					"displayName": {
+						"zh": "传送门",
+						"en": "Portals"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03d"
+				},
+				{
+					"displayName": {
+						"zh": "痛苦女士",
+						"en": "The Lady of Pain"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "042"
+				},
+				{
+					"displayName": {
+						"zh": "印记城的派系",
+						"en": "Factions of Sigil"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "047"
+				},
+				{
+					"displayName": {
+						"zh": "印记城地理志",
+						"en": "Sigil Gazetteer"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "071"
+				},
+				{
+					"displayName": {
+						"zh": "印记城中的冒险",
+						"en": "Adventures in Sigil"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d5"
+				}
+			],
+			"alonepage": true,
+			"id": "02b"
+		},
+		{
+			"displayName": {
+				"zh": "外域",
+				"en": "The Outlands"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 3
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "外域的生活",
+						"en": "Life in the Outlands"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "0db"
+				},
+				{
+					"displayName": {
+						"zh": "门镇",
+						"en": "Gate-Towns"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "自动镇",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "疯人院",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "诅咒狱",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "喜乐界",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "精益城",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "百兽乡",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "坚定园",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "荣光湾",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "绝望坑",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "瘟疫沼",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "肋骨笼",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "悍斗堡",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "林野苑",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "烽炬山",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "商贸门",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "混沌涡",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "0e2"
+				},
+				{
+					"displayName": {
+						"zh": "其他界域",
+						"en": "Other Realms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "16d"
+				}
+			],
+			"alonepage": true,
+			"id": "0da"
+		},
+		{
+			"displayName": {
+				"zh": "海报地图",
+				"en": "Poster Map"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "00a"
+		},
+		{
+			"displayName": {
+				"zh": "第一章：玩家选项",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "一"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "背景",
+						"en": "Backgrounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "门镇守卫",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "位面哲学家",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "009"
+				},
+				{
+					"displayName": {
+						"zh": "魔法",
+						"en": "Magic"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "新法术",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "新法术详述",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "新魔法物品",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "01e"
+				},
+				{
+					"displayName": {
+						"zh": "专长",
+						"en": "Feats"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "016"
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "印记城——众门之城",
+				"en": "Sigil, the City of Doors"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": "二"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "印记城位于何处？",
+						"en": "Where Is Sigil?"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02c"
+				},
+				{
+					"displayName": {
+						"zh": "印记城初印象",
+						"en": "Sigil at a Glance"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02d"
+				},
+				{
+					"displayName": {
+						"zh": "印记城的生活",
+						"en": "Life in Sigil"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "032"
+				},
+				{
+					"displayName": {
+						"zh": "传送门",
+						"en": "Portals"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03d"
+				},
+				{
+					"displayName": {
+						"zh": "痛苦女士",
+						"en": "The Lady of Pain"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "042"
+				},
+				{
+					"displayName": {
+						"zh": "印记城的派系",
+						"en": "Factions of Sigil"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "掌权派系",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "次要派系",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "047"
+				},
+				{
+					"displayName": {
+						"zh": "印记城地理志",
+						"en": "Sigil Gazetteer"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "职员区",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "巢穴区",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "女士区",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "下层区",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "市场区",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "底层印记城",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "071"
+				},
+				{
+					"displayName": {
+						"zh": "印记城中的冒险",
+						"en": "Adventures in Sigil"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d5"
+				}
+			],
+			"alonepage": true,
+			"id": "02b"
+		}
+	]
 }

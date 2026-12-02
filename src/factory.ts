@@ -1,5 +1,5 @@
-import {
 import { isRules2024Source } from './rules2024.js';
+import {
     BookContents,
     BookFile,
     BookFileEntry,

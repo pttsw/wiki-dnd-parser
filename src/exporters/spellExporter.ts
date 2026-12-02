@@ -14,6 +14,7 @@ interface SpellData {
         source: string;
         page: number;
     };
+    source?: string;
     level?: number;
     classes?: Array<{
         name: string;

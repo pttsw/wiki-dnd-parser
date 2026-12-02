@@ -1,40 +1,40 @@
 {
-    "_hjschema": "出版物",
-    "id": "2026-06-04",
-    "dataType": "book",
-    "booktype": "",
-    "tag": [
-        "其他"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "DnDBeyondDrops",
-    "cover": {
-        "path": "",
-        "type": "external"
-    },
-    "published": "2026-06-04",
-    "author": "",
-    "merge": "DnDBeyondDrops",
-    "displayName": {
-        "zh": "D&D Beyond Drops：第2批地图包",
-        "en": "D&D Beyond Drops—Horror Maps"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "",
-                "en": "Horror Maps"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "2026-06-04",
+	"dataType": "book",
+	"booktype": "",
+	"tag": [
+		"其他"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "DnDBeyondDrops",
+	"cover": {
+		"path": "",
+		"type": "external"
+	},
+	"published": "2026-06-04",
+	"author": "",
+	"merge": "DnDBeyondDrops",
+	"displayName": {
+		"zh": "D&D Beyond Drops：第2批地图包",
+		"en": "D&D Beyond Drops—Horror Maps"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "",
+				"en": "Horror Maps"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

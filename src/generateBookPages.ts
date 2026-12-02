@@ -46,7 +46,7 @@ interface PageData {
     source: string;
     page: number;
     type: string;
-    identifier?: number;
+    identifier?: number | string;
     displayName?: {
         zh?: string | null;
         en?: string | null;
@@ -250,6 +250,16 @@ const getPageNameEn = (pageData: PageData): string => {
     return nameZh || pageData.id.split('|')[0];
 };
 
+const toNumericIdentifier = (identifier: number | string): number | null => {
+    if (typeof identifier === 'number') {
+        return Number.isFinite(identifier) ? identifier : null;
+    }
+    const text = String(identifier).trim();
+    if (text === '') return null;
+    const value = Number(text);
+    return Number.isFinite(value) ? value : null;
+};
+
 const buildParentPrefix = (ordinal?: { type?: string; identifier?: number | string }, isChinese: boolean = true, parentName?: string): string => {
     if (!ordinal?.type || ordinal.identifier === undefined) {
         return '';
@@ -277,10 +287,11 @@ const buildParentPrefix = (ordinal?: { type?: string; identifier?: number | stri
     }
 
     if (type === 'chapter') {
-        if (typeof identifier === 'number') {
-            if (identifier === 0) return '';
-            const chineseNum = numberToChinese(identifier);
-            return isChinese ? `第${chineseNum}章：` : `Chapter ${identifier}: `;
+        const numericIdentifier = toNumericIdentifier(identifier);
+        if (numericIdentifier !== null) {
+            if (numericIdentifier === 0) return '';
+            const chineseNum = numberToChinese(numericIdentifier);
+            return isChinese ? `第${chineseNum}章：` : `Chapter ${numericIdentifier}: `;
         } else if (identifier !== null && identifier !== '') {
             return isChinese ? `附录${identifier}：` : `Appendix ${identifier}: `;
         }
@@ -323,20 +334,21 @@ const buildPagePrefix = (pageData: PageData): { zhPrefix: string; enPrefix: stri
     const nameEn = getPageNameEn(pageData);
 
     if (type === 'chapter' && identifier !== undefined) {
-        if (typeof identifier === 'number') {
-            if (identifier === 0) {
+        const numericIdentifier = toNumericIdentifier(identifier);
+        if (numericIdentifier !== null) {
+            if (numericIdentifier === 0) {
                 return { zhPrefix: '', enPrefix: '' };
             }
             if (hasChapterPrefixZh(nameZh)) {
                 zhPrefix = '';
             } else {
-                const chineseNum = numberToChinese(identifier);
+                const chineseNum = numberToChinese(numericIdentifier);
                 zhPrefix = `第${chineseNum}章：`;
             }
             if (hasChapterPrefixEn(nameEn)) {
                 enPrefix = '';
             } else {
-                enPrefix = `Chapter ${identifier}: `;
+                enPrefix = `Chapter ${numericIdentifier}: `;
             }
         } else if (identifier !== null && identifier !== '') {
             if (hasAppendixPrefixZh(nameZh)) {
@@ -723,6 +735,97 @@ const generateAll = async (): Promise<{
     };
 };
 
+
+const generateContentsListPage = async (): Promise<void> => {
+    const contentsDir = path.join('./output', 'contents');
+
+    // 来源类型（partnered / homebrew / book / adventure）来自 Sources.json
+    let sourceTypes: Record<string, string> = {};
+    try {
+        const raw = await fs.readFile('./output/namelist/Sources.json', 'utf-8');
+        const parsed = JSON.parse(raw.replace(/^\uFEFF/, ''));
+        sourceTypes = parsed.data || {};
+    } catch {
+        sourceTypes = {};
+    }
+    const typeOf = (id: string): string => {
+        const entry = (sourceTypes as any)[id];
+        return entry && typeof entry.type === 'string' ? entry.type : '';
+    };
+
+    const readGroup = async (sub: 'book' | 'adventure') => {
+        const dir = path.join(contentsDir, sub);
+        let files: string[] = [];
+        try {
+            files = (await fs.readdir(dir)).filter(file => file.endsWith('.json'));
+        } catch {
+            return [];
+        }
+        const rows: { id: string; zh: string; en: string; order: number; dataType: string; stype: string }[] = [];
+        for (const file of files) {
+            const id = path.basename(file, '.json');
+            try {
+                const raw = await fs.readFile(path.join(dir, file), 'utf-8');
+                const data = JSON.parse(raw.replace(/^\uFEFF/, ''));
+                const displayName = data.displayName || {};
+                rows.push({
+                    id,
+                    zh: displayName.zh || displayName.en || id,
+                    en: displayName.en || '',
+                    order: typeof data.order === 'number' ? data.order : 9999,
+                    dataType: data.dataType || sub,
+                    stype: typeOf(id),
+                });
+            } catch {
+                rows.push({ id, zh: id, en: '', order: 9999, dataType: sub, stype: typeOf(id) });
+            }
+        }
+        return rows.sort((a, b) => (a.order - b.order) || a.zh.localeCompare(b.zh, 'zh-Hans-CN'));
+    };
+
+    const books = await readGroup('book');
+    const adventures = await readGroup('adventure');
+    const isPartnered = (row: { stype: string }) => row.stype === 'partnered';
+    const isHomebrew = (row: { stype: string }) => row.stype === 'homebrew';
+
+    const linkOf = (row: { id: string; dataType: string }) =>
+        `[[Data:contents/${row.dataType === 'adventure' ? 'adventure' : 'book'}/${row.id}.json]]`;
+
+    const lines: string[] = [];
+	lines.push('__TOC__');
+    for (const row of books.filter(row => !isPartnered(row) && !isHomebrew(row))) {
+        lines.push(`* ${row.zh}：${linkOf(row)}`);
+    }
+    const normalAdventures = adventures.filter(row => !isPartnered(row) && !isHomebrew(row));
+    if (normalAdventures.length > 0) {
+        lines.push('== 模组目录 ==');
+        for (const row of normalAdventures) {
+            lines.push(`* ${row.zh}：${linkOf(row)}`);
+        }
+    }
+    const partnered = [...books, ...adventures].filter(isPartnered);
+    if (partnered.length > 0) {
+        lines.push('== 合作方资源 ==');
+        for (const row of partnered) {
+            lines.push(`* ${row.zh}：${linkOf(row)}`);
+        }
+    }
+    const homebrew = [...books, ...adventures].filter(isHomebrew);
+    if (homebrew.length > 0) {
+        lines.push('== 自制资源 ==');
+        for (const row of homebrew) {
+            lines.push(`* ${row.zh}：${linkOf(row)}`);
+        }
+    }
+
+    const outputPath = path.join('./output_page', '目录列表.wiki');
+    await fs.writeFile(outputPath, lines.join('\n') + '\n', 'utf-8');
+    console.log(
+        `已生成 ${outputPath}，记录了 ${books.length} 本书、${adventures.length} 本模组` +
+        `（合作方 ${partnered.length}、自制 ${homebrew.length}）`
+    );
+};
+
 const main = async () => {
     console.log('开始生成书籍和冒险页面...');
     try {
@@ -780,6 +883,8 @@ const main = async () => {
             wikiFiles: updatedWikiFiles,
         }, null, 2), 'utf-8');
         console.log(`已生成 ${updatedWikiOutputPath}，记录了 ${updatedWikiFiles.length} 个更新或新增的 wiki 文件`);
+
+        await generateContentsListPage();
     } catch (error) {
         console.error('生成页面失败:', error);
         process.exit(1);

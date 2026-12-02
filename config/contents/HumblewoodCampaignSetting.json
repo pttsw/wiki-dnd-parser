@@ -1,481 +1,481 @@
 {
-    "_hjschema": "出版物",
-    "id": "HumblewoodCampaignSetting",
-    "dataType": "book",
-    "booktype": "",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "HumblewoodCampaignSetting",
-    "cover": {
-        "path": "",
-        "type": "external"
-    },
-    "published": "2019-06-17",
-    "author": "万用牌组",
-    "merge": "",
-    "displayName": {
-        "zh": "谦卑林战役设定集",
-        "en": "Humblewood Campaign Setting"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "谦卑林战役设定集",
-                "en": "Humblewood Campaign Setting"
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "林地种族",
-                        "en": "Races of the Wood"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "禽鸟族裔（鸟族）",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "鸦族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "雉族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "鸽族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "隼族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "鸮族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "谦卑族裔（地族）",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "鹿族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "猬族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "跳鼠族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "浣熊族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "狡狐族",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "林中的角色",
-                        "en": "Characters in the Wood"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "新职业选项",
-                        "en": "New Class Options"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "战士-法外狂徒",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "吟游诗人-旅路学院",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "牧师-团队领域",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "牧师-黑夜领域",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "新专长",
-                        "en": "New Feats"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "新法术列表",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "新法术详述",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法物品",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "谦卑林故事集*（无模组）",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "新职业选项",
-                        "en": "New Class Options"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "德鲁伊-守望结社",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "魔契师-猎食者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "魔契师-新祈唤",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "法师-地脉魔法",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "新专长",
-                        "en": "New Feats"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "新法术",
-                        "en": "New Spells"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "HumblewoodCampaignSetting",
+	"dataType": "book",
+	"booktype": "",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "HumblewoodCampaignSetting",
+	"cover": {
+		"path": "",
+		"type": "external"
+	},
+	"published": "2019-06-17",
+	"author": "万用牌组",
+	"merge": "",
+	"displayName": {
+		"zh": "谦卑林战役设定集",
+		"en": "Humblewood Campaign Setting"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "谦卑林战役设定集",
+				"en": "Humblewood Campaign Setting"
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "林地种族",
+						"en": "Races of the Wood"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "禽鸟族裔（鸟族）",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "鸦族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "雉族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "鸽族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "隼族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "鸮族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "谦卑族裔（地族）",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "鹿族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "猬族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "跳鼠族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "浣熊族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "狡狐族",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "林中的角色",
+						"en": "Characters in the Wood"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "新职业选项",
+						"en": "New Class Options"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "战士-法外狂徒",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "吟游诗人-旅路学院",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "牧师-团队领域",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "牧师-黑夜领域",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "新专长",
+						"en": "New Feats"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "新法术列表",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "新法术详述",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "魔法物品",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "谦卑林故事集*（无模组）",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "新职业选项",
+						"en": "New Class Options"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "德鲁伊-守望结社",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "魔契师-猎食者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "魔契师-新祈唤",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "法师-地脉魔法",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "新专长",
+						"en": "New Feats"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "新法术",
+						"en": "New Spells"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

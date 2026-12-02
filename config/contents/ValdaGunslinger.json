@@ -1,464 +1,464 @@
 {
-    "_hjschema": "出版物",
-    "displayName": {
-        "zh": "铳士职业：瓦尔达的秘密尖塔",
-        "en": "The Gunslinger Class: Valda's Spire of Secrets"
-    },
-    "id": "ValdaGunslinger",
-    "dataType": "book",
-    "booktype": "合作第三方",
-    "tag": [],
-    "newest": true,
-    "id_zh": "",
-    "order": 10,
-    "source": "ValdaGunslinger",
-    "cover": {
-        "type": "external",
-        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/cover.webp"
-    },
-    "published": "2025-06-10",
-    "author": "法师之手出版社",
-    "merge": "",
-    "contents": [
-        {
-            "displayName": {
-                "zh": "玩家包",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "子职",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "野蛮人-肌肉法师道途",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "战士-地城探索家",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "武僧-街霸武者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "圣武士-狂欢之誓",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "游荡者-蛛网追猎者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "魔契师-未来的你宗主",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "种族",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "匠偶",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "曼德拉",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "专长",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "法术",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法物品",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "铳士",
-                "en": "Gunslinger"
-            },
-            "ordinal": {
-                "type": "text",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "铳士",
-                        "en": "Gunslinger"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "战技选项",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "死瞳客",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "豪赌客",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "密间客",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "魔弹客",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "花枪客",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "白帽客",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "枪械",
-                        "en": "Firearms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "枪械时代",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "武器词条",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "精通词条",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "武器描述",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "枪械弹药",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "专长",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "法术",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"displayName": {
+		"zh": "铳士职业：瓦尔达的秘密尖塔",
+		"en": "The Gunslinger Class: Valda's Spire of Secrets"
+	},
+	"id": "ValdaGunslinger",
+	"dataType": "book",
+	"booktype": "合作第三方",
+	"tag": [],
+	"newest": true,
+	"id_zh": "",
+	"order": 10,
+	"source": "ValdaGunslinger",
+	"cover": {
+		"type": "external",
+		"url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ValdaGunslinger/cover.webp"
+	},
+	"published": "2025-06-10",
+	"author": "法师之手出版社",
+	"merge": "",
+	"contents": [
+		{
+			"displayName": {
+				"zh": "玩家包",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "子职",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "野蛮人-肌肉法师道途",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "战士-地城探索家",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "武僧-街霸武者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "圣武士-狂欢之誓",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "游荡者-蛛网追猎者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "魔契师-未来的你宗主",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "种族",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "匠偶",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "曼德拉",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "专长",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "法术",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "魔法物品",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "铳士",
+				"en": "Gunslinger"
+			},
+			"ordinal": {
+				"type": "text",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "铳士",
+						"en": "Gunslinger"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "战技选项",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "死瞳客",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "豪赌客",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "密间客",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "魔弹客",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "花枪客",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "白帽客",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "枪械",
+						"en": "Firearms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "枪械时代",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "武器词条",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "精通词条",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "武器描述",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "枪械弹药",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "专长",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "法术",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

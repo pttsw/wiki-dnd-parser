@@ -13,6 +13,8 @@ interface ItemData {
         source: string;
         page: number;
     };
+    ishomebrew?: boolean;
+    ispartnered?: boolean;
 }
 
 interface ItemExporterResult {

@@ -1,2759 +1,2759 @@
 {
-    "_hjschema": "出版物",
-    "id": "CRCotN",
-    "dataType": "adventure",
-    "booktype": "模组",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "CRCotN",
-    "cover": {
-        "path": "covers-CRCotN.webp",
-        "type": "internal"
-    },
-    "published": "2022-03-15",
-    "author": "达林顿出版社",
-    "merge": "",
-    "displayName": {
-        "zh": "Critical Role: 溟渊的呼唤",
-        "en": "Critical Role: Call of the Netherdeep"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "引言：响应召唤",
-                "en": "Introduction: Answering the Call"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "艾桑椎亚世界",
-                        "en": "World of Exandria"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "故事梗概",
-                        "en": "Story Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "00b"
-                },
-                {
-                    "displayName": {
-                        "zh": "运作冒险",
-                        "en": "Running the Adventure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "00f"
-                },
-                {
-                    "displayName": {
-                        "zh": "月蚀",
-                        "en": "Ruidium"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2db"
-                },
-                {
-                    "displayName": {
-                        "zh": "竞争对手",
-                        "en": "Rivals"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "118"
-                },
-                {
-                    "displayName": {
-                        "zh": "创建角色",
-                        "en": "Character Creation"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "033"
-                },
-                {
-                    "displayName": {
-                        "zh": "发音指南",
-                        "en": "Pronunciation Guide"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03b"
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "一次命运的竞赛",
-                "en": "A Fateful Competition"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "吉高",
-                        "en": "Jigow"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03f"
-                },
-                {
-                    "displayName": {
-                        "zh": "冒险开始",
-                        "en": "Adventure Start"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "040"
-                },
-                {
-                    "displayName": {
-                        "zh": "J1：杂乱区最好的肉馅饼",
-                        "en": "J1: Best Pies in the Jumble"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "045"
-                },
-                {
-                    "displayName": {
-                        "zh": "J2：一次通关",
-                        "en": "J2: One-Shot Solution"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "04c"
-                },
-                {
-                    "displayName": {
-                        "zh": "J3：伊弗隆跃水",
-                        "en": "J3: The Ifolon Plunge"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "054"
-                },
-                {
-                    "displayName": {
-                        "zh": "J4：力量召集令",
-                        "en": "J4: Call to Arms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05c"
-                },
-                {
-                    "displayName": {
-                        "zh": "J5：湿行区稻田收割赛",
-                        "en": "J5: Wetwalks Paddywhack"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "061"
-                },
-                {
-                    "displayName": {
-                        "zh": "J6：放牧天际巨龟",
-                        "en": "J6: Herding the Horizonbacks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "067"
-                },
-                {
-                    "displayName": {
-                        "zh": "J7：谜题与歌谣",
-                        "en": "J7: Riddles and Rhymes"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06b"
-                },
-                {
-                    "displayName": {
-                        "zh": "J8：拉克桑神庙",
-                        "en": "J8: Temple of the Luxon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "076"
-                },
-                {
-                    "displayName": {
-                        "zh": "J9：翻天覆地",
-                        "en": "J9: Helter-Skelter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "078"
-                },
-                {
-                    "displayName": {
-                        "zh": "J10：黑色群岛",
-                        "en": "J10: Black Islands"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "079"
-                },
-                {
-                    "displayName": {
-                        "zh": "翡翠石窟",
-                        "en": "The Emerald Grotto"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "07d"
-                },
-                {
-                    "displayName": {
-                        "zh": "E1：石窟入口",
-                        "en": "E1: Grotto Entrance"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "083"
-                },
-                {
-                    "displayName": {
-                        "zh": "E2：巨藻缠绕",
-                        "en": "E2: Kelp Tangle"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "086"
-                },
-                {
-                    "displayName": {
-                        "zh": "E3：洞穴岔口",
-                        "en": "E3: Cavern Fork"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "089"
-                },
-                {
-                    "displayName": {
-                        "zh": "E4：鬼草丛",
-                        "en": "E4: Ghostgrass Patch"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08c"
-                },
-                {
-                    "displayName": {
-                        "zh": "E5：山崩",
-                        "en": "E5: Landslide"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "090"
-                },
-                {
-                    "displayName": {
-                        "zh": "E6：食人鱼巢穴",
-                        "en": "E6: Quipper Den"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "094"
-                },
-                {
-                    "displayName": {
-                        "zh": "E7：章鱼的花园",
-                        "en": "E7: Octopus's Garden"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "097"
-                },
-                {
-                    "displayName": {
-                        "zh": "E8：急流隧道",
-                        "en": "E8: Riptide Tunnel"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09b"
-                },
-                {
-                    "displayName": {
-                        "zh": "E9：死路？",
-                        "en": "E9: Dead End?"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09f"
-                },
-                {
-                    "displayName": {
-                        "zh": "E10：月鲨巢穴",
-                        "en": "E10: Moonshark Lair"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a3"
-                },
-                {
-                    "displayName": {
-                        "zh": "E11：织月者之门",
-                        "en": "E11: Moon Weaver's Gateway"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a8"
-                },
-                {
-                    "displayName": {
-                        "zh": "E12：莎罕妮的祈祷之地",
-                        "en": "E12: Prayer Site of Sehanine"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0aa"
-                },
-                {
-                    "displayName": {
-                        "zh": "下一步",
-                        "en": "Next Steps"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "171"
-                }
-            ],
-            "alonepage": true,
-            "id": "03c"
-        },
-        {
-            "displayName": {
-                "zh": "离别",
-                "en": "The Leave-Taking"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "节庆之后",
-                        "en": "After the Festival"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b4"
-                },
-                {
-                    "displayName": {
-                        "zh": "通往巴佐赞之路",
-                        "en": "Road to Bazzoxan"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0c1"
-                },
-                {
-                    "displayName": {
-                        "zh": "与对手队伍重聚",
-                        "en": "Reunion with the Rivals"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0cf"
-                },
-                {
-                    "displayName": {
-                        "zh": "翡翠环路商队驿站",
-                        "en": "Emerald Loop Caravan Stop"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d2"
-                },
-                {
-                    "displayName": {
-                        "zh": "L1：空地入口",
-                        "en": "L1: Entrance to the Clearing"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d5"
-                },
-                {
-                    "displayName": {
-                        "zh": "L2：大尤约",
-                        "en": "L2: Big Yuyo"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d7"
-                },
-                {
-                    "displayName": {
-                        "zh": "L3：牛栏",
-                        "en": "L3: Ox Corral"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0da"
-                },
-                {
-                    "displayName": {
-                        "zh": "L4：冒险者营地",
-                        "en": "L4: Adventurers' Camp"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0db"
-                },
-                {
-                    "displayName": {
-                        "zh": "L5：篝火",
-                        "en": "L5: Bonfire"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0dc"
-                },
-                {
-                    "displayName": {
-                        "zh": "抵达巴佐赞",
-                        "en": "Arrival at Bazzoxan"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0de"
-                }
-            ],
-            "alonepage": true,
-            "id": "0b2"
-        },
-        {
-            "displayName": {
-                "zh": "巴佐赞",
-                "en": "Bazzoxan"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 3
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "无暇寒暄",
-                        "en": "No Time for Pleasantries"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e3"
-                },
-                {
-                    "displayName": {
-                        "zh": "巴佐赞概览",
-                        "en": "Bazzoxan Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ed"
-                },
-                {
-                    "displayName": {
-                        "zh": "B1：巴佐赞之门",
-                        "en": "B1: Gate of Bazzoxan"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0f3"
-                },
-                {
-                    "displayName": {
-                        "zh": "B2：火葬场",
-                        "en": "B2: Crematorium"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0f4"
-                },
-                {
-                    "displayName": {
-                        "zh": "B3：医务室",
-                        "en": "B3: Infirmary"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0fe"
-                },
-                {
-                    "displayName": {
-                        "zh": "B4：盖特霍德兵营",
-                        "en": "B4: Gatehold Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "104"
-                },
-                {
-                    "displayName": {
-                        "zh": "B5：荒废神庙",
-                        "en": "B5: Dilapidated Temple"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "10b"
-                },
-                {
-                    "displayName": {
-                        "zh": "B6：未忘者之墙",
-                        "en": "B6: Wall of the Unforgotten"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "114"
-                },
-                {
-                    "displayName": {
-                        "zh": "B7：准备室",
-                        "en": "B7: The Ready Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "116"
-                },
-                {
-                    "displayName": {
-                        "zh": "背叛者之丘",
-                        "en": "Betrayers' Rise"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "121"
-                },
-                {
-                    "displayName": {
-                        "zh": "R1：入口",
-                        "en": "R1: Entrance"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "129"
-                },
-                {
-                    "displayName": {
-                        "zh": "R2：孔洞大厅",
-                        "en": "R2: Hall of Holes"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "12f"
-                },
-                {
-                    "displayName": {
-                        "zh": "R3：前厅",
-                        "en": "R3: Vestibule"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "132"
-                },
-                {
-                    "displayName": {
-                        "zh": "R4：空虚之路",
-                        "en": "R4: Path of Emptiness"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "137"
-                },
-                {
-                    "displayName": {
-                        "zh": "R5：鞭笞者之路",
-                        "en": "R5: Flagellant's Path"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "139"
-                },
-                {
-                    "displayName": {
-                        "zh": "R6：忏悔回廊",
-                        "en": "R6: Cloister of Penitence"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "13f"
-                },
-                {
-                    "displayName": {
-                        "zh": "R7：下行阶梯",
-                        "en": "R7: Stairs Down"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "142"
-                },
-                {
-                    "displayName": {
-                        "zh": "R8：蜘蛛圣坛",
-                        "en": "R8: Spiders' Chancel"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "143"
-                },
-                {
-                    "displayName": {
-                        "zh": "R9：狂欢圣殿",
-                        "en": "R9: Basilica of Revelry"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "149"
-                },
-                {
-                    "displayName": {
-                        "zh": "R10：祈求者之坑",
-                        "en": "R10: Supplicant's Pit"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14d"
-                },
-                {
-                    "displayName": {
-                        "zh": "R11：上行阶梯",
-                        "en": "R11: Stairs Up"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "151"
-                },
-                {
-                    "displayName": {
-                        "zh": "R12：受刑者之阈",
-                        "en": "R12: Threshold of the Excoriated"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "152"
-                },
-                {
-                    "displayName": {
-                        "zh": "R13：无光迷宫",
-                        "en": "R13: Lightless Labyrinth"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "158"
-                },
-                {
-                    "displayName": {
-                        "zh": "R14：毁灭者之血泉",
-                        "en": "R14: Blood Font of the Ruiner"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15c"
-                },
-                {
-                    "displayName": {
-                        "zh": "R15：迷雾裂谷",
-                        "en": "R15: Misty Chasm"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "160"
-                },
-                {
-                    "displayName": {
-                        "zh": "R16：艾梵德拉祈祷之地",
-                        "en": "R16: Prayer Site of Avandra"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "166"
-                },
-                {
-                    "displayName": {
-                        "zh": "下一步",
-                        "en": "Next Steps"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "171"
-                }
-            ],
-            "alonepage": true,
-            "id": "0e0"
-        },
-        {
-            "displayName": {
-                "zh": "希望之珠",
-                "en": "The Jewel of Hope"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 4
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "安卡瑞尔的对手队伍",
-                        "en": "Rivals in Ank'Harel"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "17b"
-                },
-                {
-                    "displayName": {
-                        "zh": "抵达安卡瑞尔",
-                        "en": "Arrival in Ank'Harel"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "183"
-                },
-                {
-                    "displayName": {
-                        "zh": "安卡瑞尔风物志",
-                        "en": "Ank'Harel Gazetteer"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18f"
-                },
-                {
-                    "displayName": {
-                        "zh": "派系故事线",
-                        "en": "Faction Story Tracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ca"
-                },
-                {
-                    "displayName": {
-                        "zh": "水面之下",
-                        "en": "What Lies Beneath"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1cb"
-                },
-                {
-                    "displayName": {
-                        "zh": "赤红诡计",
-                        "en": "Vermilion Gambits"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "201"
-                },
-                {
-                    "displayName": {
-                        "zh": "知识就是力量",
-                        "en": "Knowledge Is Power"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "239"
-                }
-            ],
-            "alonepage": true,
-            "id": "172"
-        },
-        {
-            "displayName": {
-                "zh": "沉没之城",
-                "en": "The Drowned City"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 5
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "凯尔·莫罗概览",
-                        "en": "Cael Morrow Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "27a"
-                },
-                {
-                    "displayName": {
-                        "zh": "M1：石柱",
-                        "en": "M1: Stone Column"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "285"
-                },
-                {
-                    "displayName": {
-                        "zh": "M2：受魔法防护的入口大厅",
-                        "en": "M2: Warded Entrance Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "288"
-                },
-                {
-                    "displayName": {
-                        "zh": "M3：全视盟会营地",
-                        "en": "M3: Allegiance Base Camp"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "28b"
-                },
-                {
-                    "displayName": {
-                        "zh": "M4：皇家客馆",
-                        "en": "M4: Royal Guest House"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "293"
-                },
-                {
-                    "displayName": {
-                        "zh": "M5：通行走廊",
-                        "en": "M5: Access Corridor"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "298"
-                },
-                {
-                    "displayName": {
-                        "zh": "M6：沉没的酒馆",
-                        "en": "M6: Sunken Tavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "29c"
-                },
-                {
-                    "displayName": {
-                        "zh": "M7：皇家图书馆大厅",
-                        "en": "M7: Hall of the Royal Library"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2a0"
-                },
-                {
-                    "displayName": {
-                        "zh": "M8：淹没的图书馆",
-                        "en": "M8: Submerged Library"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2a7"
-                },
-                {
-                    "displayName": {
-                        "zh": "M9：至高之心神庙",
-                        "en": "M9: Temple of the Arch Heart"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2ad"
-                },
-                {
-                    "displayName": {
-                        "zh": "M10：摇摇欲坠的建筑",
-                        "en": "M10: Crumbling Building"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2b5"
-                },
-                {
-                    "displayName": {
-                        "zh": "M11：巨藻林",
-                        "en": "M11: Kelp Forest"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2b9"
-                },
-                {
-                    "displayName": {
-                        "zh": "M12：崖壁小径",
-                        "en": "M12: Cliffside Path"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2bc"
-                },
-                {
-                    "displayName": {
-                        "zh": "M13：别墅",
-                        "en": "M13: Villa"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2be"
-                },
-                {
-                    "displayName": {
-                        "zh": "M14：瞭望塔",
-                        "en": "M14: Watchtower"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2c2"
-                },
-                {
-                    "displayName": {
-                        "zh": "M15：坍塌的守卫塔",
-                        "en": "M15: Collapsed Guard Tower"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2c6"
-                },
-                {
-                    "displayName": {
-                        "zh": "M16：坍塌的废墟",
-                        "en": "M16: Collapsed Ruins"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2cc"
-                },
-                {
-                    "displayName": {
-                        "zh": "M17：通往溟渊的裂隙",
-                        "en": "M17: Rift to the Netherdeep"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2ce"
-                }
-            ],
-            "alonepage": true,
-            "id": "275"
-        },
-        {
-            "displayName": {
-                "zh": "溟渊",
-                "en": "The Netherdeep"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 6
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "溟渊概览",
-                        "en": "Netherdeep Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2d4"
-                },
-                {
-                    "displayName": {
-                        "zh": "溟渊区域",
-                        "en": "Netherdeep Regions"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2e1"
-                },
-                {
-                    "displayName": {
-                        "zh": "悔恨石窟",
-                        "en": "Grottoes of Regret"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2e2"
-                },
-                {
-                    "displayName": {
-                        "zh": "N1：前厅",
-                        "en": "N1: Antechamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2e8"
-                },
-                {
-                    "displayName": {
-                        "zh": "N2：孩童哀歌",
-                        "en": "N2: Child's Lament"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2ec"
-                },
-                {
-                    "displayName": {
-                        "zh": "N3：未忘的谬误",
-                        "en": "N3: Unforgotten Fallacy"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2f7"
-                },
-                {
-                    "displayName": {
-                        "zh": "N4：亡魂萦绕的灰烬",
-                        "en": "N4: Haunted Ashes"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2ff"
-                },
-                {
-                    "displayName": {
-                        "zh": "N5：阿利克辛的避难所",
-                        "en": "N5: Alyxian's Refuge"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "30d"
-                },
-                {
-                    "displayName": {
-                        "zh": "N6：纯真不再",
-                        "en": "N6: Loss of Innocence"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "31f"
-                },
-                {
-                    "displayName": {
-                        "zh": "N7：背叛者之丘之战",
-                        "en": "N7: Battle at the Betrayers' Rise"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "323"
-                },
-                {
-                    "displayName": {
-                        "zh": "N8：毁灭者之矛",
-                        "en": "N8: Ruiner's Spear"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "336"
-                },
-                {
-                    "displayName": {
-                        "zh": "N9：传送门大厅",
-                        "en": "N9: Hall of the Portal"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "33a"
-                },
-                {
-                    "displayName": {
-                        "zh": "狂怒喷口",
-                        "en": "Vents of Fury"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "33c"
-                },
-                {
-                    "displayName": {
-                        "zh": "N10：喷吐绞刑架",
-                        "en": "N10: Belching Gallows"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "340"
-                },
-                {
-                    "displayName": {
-                        "zh": "N11：泡沫洞窟",
-                        "en": "N11: Frothing Hollow"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "345"
-                },
-                {
-                    "displayName": {
-                        "zh": "N12：灼烫深坑",
-                        "en": "N12: Scalding Pit"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "34c"
-                },
-                {
-                    "displayName": {
-                        "zh": "N13：怒火战士",
-                        "en": "N13: Warriors of Wrath"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "351"
-                },
-                {
-                    "displayName": {
-                        "zh": "N14：胭红陵墓",
-                        "en": "N14: Carmine Sepulcher"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "354"
-                },
-                {
-                    "displayName": {
-                        "zh": "N15：近神者之矛",
-                        "en": "N15: Spear of the Apotheon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "35c"
-                },
-                {
-                    "displayName": {
-                        "zh": "N16：茹蒂斯诅咒",
-                        "en": "N16: Curse of Ruidus"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "364"
-                },
-                {
-                    "displayName": {
-                        "zh": "N17：真相之心",
-                        "en": "N17: Heart of Truth"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "36c"
-                },
-                {
-                    "displayName": {
-                        "zh": "N18：哀伤碎片",
-                        "en": "N18: Fragment of Melancholy"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "371"
-                },
-                {
-                    "displayName": {
-                        "zh": "渴望裂谷",
-                        "en": "Chasm of Yearning"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "379"
-                },
-                {
-                    "displayName": {
-                        "zh": "N19：多手洞窟",
-                        "en": "N19: Cavern of Many Hands"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "37e"
-                },
-                {
-                    "displayName": {
-                        "zh": "N20：多目洞窟",
-                        "en": "N20: Cavern of Many Eyes"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "381"
-                },
-                {
-                    "displayName": {
-                        "zh": "N21：多安息洞窟",
-                        "en": "N21: Cavern of Many Peaceful Ends"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "386"
-                },
-                {
-                    "displayName": {
-                        "zh": "N22：多墓洞窟",
-                        "en": "N22: Cavern of Many Graves"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "38a"
-                },
-                {
-                    "displayName": {
-                        "zh": "N23：多未来洞窟",
-                        "en": "N23: Grotto of Many Futures"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "392"
-                },
-                {
-                    "displayName": {
-                        "zh": "N24：多瀑布洞窟",
-                        "en": "N24: Cavern of Many Waterfalls"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "395"
-                },
-                {
-                    "displayName": {
-                        "zh": "N25：憎恨碎片",
-                        "en": "N25: Fragment of Loathing"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3a0"
-                },
-                {
-                    "displayName": {
-                        "zh": "N26：绝望圣所",
-                        "en": "N26: Sanctuary of Despair"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3a9"
-                }
-            ],
-            "alonepage": true,
-            "id": "2d2"
-        },
-        {
-            "displayName": {
-                "zh": "绝望之心",
-                "en": "The Heart of Despair"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 7
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "绝望之心内部",
-                        "en": "Within the Heart"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3af"
-                },
-                {
-                    "displayName": {
-                        "zh": "H1：阿利克辛雕像",
-                        "en": "H1: Statue of Alyxian"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3b3"
-                },
-                {
-                    "displayName": {
-                        "zh": "争夺近神者灵魂之战",
-                        "en": "Battle for the Soul of the Apotheon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ba"
-                },
-                {
-                    "displayName": {
-                        "zh": "重返光明",
-                        "en": "Back into the Light"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3d4"
-                }
-            ],
-            "alonepage": true,
-            "id": "3ad"
-        },
-        {
-            "displayName": {
-                "zh": "生物",
-                "en": "Creatures"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "A"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "使用数据卡",
-                        "en": "Using a Stat Block"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ed"
-                },
-                {
-                    "displayName": {
-                        "zh": "冒险对手",
-                        "en": "Adventuring Rivals"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3f0"
-                },
-                {
-                    "displayName": {
-                        "zh": "生物 A-Z",
-                        "en": "Creatures A-Z"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "40a"
-                },
-                {
-                    "displayName": {
-                        "zh": "一阶段对手",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "艾优·贾贝",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "德莫特·沃尔德",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "加萨利亚德·埃尔迪斯",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "埃尔文·荒行",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "玛吉·锐目",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "二阶段对手",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "艾优·贾贝",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "德莫特·沃尔德",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "加萨利亚德·埃尔迪斯",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "埃尔文·荒行",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "玛吉·锐目",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "三阶段对手",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "艾优·贾贝",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "德莫特·沃尔德",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "加萨利亚德·埃尔迪斯",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "埃尔文·荒行",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "玛吉·锐目",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "底栖魔鱼“阿利克辛”",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "腐化巨鲨",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "死拥水母",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "噬光鮟鱇",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "钴魂僧侣",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "宗门院主",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "宗门渗透者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "宗门特工",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "红梦秘教",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "秘会赞颂者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "秘会入门者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "秘会银舌",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "全视学者",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "学派干员",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "学派掘秘者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "学派首脑",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "蛇口蛮蟹",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "血鳍蛇鳗",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "哀恸鱼",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "3ec"
-        },
-        {
-            "displayName": {
-                "zh": "魔法物品",
-                "en": "Magic Items"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "B"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "月蚀物品",
-                        "en": "Ruidium Items"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "427"
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法物品详述",
-                        "en": "Magic Item Descriptions"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "428"
-                }
-            ],
-            "alonepage": true,
-            "id": "426"
-        },
-        {
-            "displayName": {
-                "zh": "善行奖章",
-                "en": "Medals of Merit"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "C"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "可打印图像",
-                        "en": "Printable Image"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "013"
-                }
-            ],
-            "alonepage": true,
-            "id": "448"
-        },
-        {
-            "displayName": {
-                "zh": "痛苦碎片",
-                "en": "Fragments of Suffering"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "D"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "44c"
-        },
-        {
-            "displayName": {
-                "zh": "故事概念艺术",
-                "en": "Story Concept Art"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "E"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "44d"
-        },
-        {
-            "displayName": {
-                "zh": "海报地图",
-                "en": "Poster Map"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "F"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "44e"
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "CRCotN",
+	"dataType": "adventure",
+	"booktype": "模组",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "CRCotN",
+	"cover": {
+		"path": "covers-CRCotN.webp",
+		"type": "internal"
+	},
+	"published": "2022-03-15",
+	"author": "达林顿出版社",
+	"merge": "",
+	"displayName": {
+		"zh": "Critical Role: 溟渊的呼唤",
+		"en": "Critical Role: Call of the Netherdeep"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "引言：响应召唤",
+				"en": "Introduction: Answering the Call"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "艾桑椎亚世界",
+						"en": "World of Exandria"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "故事梗概",
+						"en": "Story Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "00b"
+				},
+				{
+					"displayName": {
+						"zh": "运作冒险",
+						"en": "Running the Adventure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "00f"
+				},
+				{
+					"displayName": {
+						"zh": "月蚀",
+						"en": "Ruidium"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2db"
+				},
+				{
+					"displayName": {
+						"zh": "竞争对手",
+						"en": "Rivals"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "118"
+				},
+				{
+					"displayName": {
+						"zh": "创建角色",
+						"en": "Character Creation"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "033"
+				},
+				{
+					"displayName": {
+						"zh": "发音指南",
+						"en": "Pronunciation Guide"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03b"
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "一次命运的竞赛",
+				"en": "A Fateful Competition"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ae"
+				},
+				{
+					"displayName": {
+						"zh": "吉高",
+						"en": "Jigow"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03f"
+				},
+				{
+					"displayName": {
+						"zh": "冒险开始",
+						"en": "Adventure Start"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "040"
+				},
+				{
+					"displayName": {
+						"zh": "J1：杂乱区最好的肉馅饼",
+						"en": "J1: Best Pies in the Jumble"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "045"
+				},
+				{
+					"displayName": {
+						"zh": "J2：一次通关",
+						"en": "J2: One-Shot Solution"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "04c"
+				},
+				{
+					"displayName": {
+						"zh": "J3：伊弗隆跃水",
+						"en": "J3: The Ifolon Plunge"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "054"
+				},
+				{
+					"displayName": {
+						"zh": "J4：力量召集令",
+						"en": "J4: Call to Arms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05c"
+				},
+				{
+					"displayName": {
+						"zh": "J5：湿行区稻田收割赛",
+						"en": "J5: Wetwalks Paddywhack"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "061"
+				},
+				{
+					"displayName": {
+						"zh": "J6：放牧天际巨龟",
+						"en": "J6: Herding the Horizonbacks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "067"
+				},
+				{
+					"displayName": {
+						"zh": "J7：谜题与歌谣",
+						"en": "J7: Riddles and Rhymes"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06b"
+				},
+				{
+					"displayName": {
+						"zh": "J8：拉克桑神庙",
+						"en": "J8: Temple of the Luxon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "076"
+				},
+				{
+					"displayName": {
+						"zh": "J9：翻天覆地",
+						"en": "J9: Helter-Skelter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "078"
+				},
+				{
+					"displayName": {
+						"zh": "J10：黑色群岛",
+						"en": "J10: Black Islands"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "079"
+				},
+				{
+					"displayName": {
+						"zh": "翡翠石窟",
+						"en": "The Emerald Grotto"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "07d"
+				},
+				{
+					"displayName": {
+						"zh": "E1：石窟入口",
+						"en": "E1: Grotto Entrance"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "083"
+				},
+				{
+					"displayName": {
+						"zh": "E2：巨藻缠绕",
+						"en": "E2: Kelp Tangle"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "086"
+				},
+				{
+					"displayName": {
+						"zh": "E3：洞穴岔口",
+						"en": "E3: Cavern Fork"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "089"
+				},
+				{
+					"displayName": {
+						"zh": "E4：鬼草丛",
+						"en": "E4: Ghostgrass Patch"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08c"
+				},
+				{
+					"displayName": {
+						"zh": "E5：山崩",
+						"en": "E5: Landslide"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "090"
+				},
+				{
+					"displayName": {
+						"zh": "E6：食人鱼巢穴",
+						"en": "E6: Quipper Den"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "094"
+				},
+				{
+					"displayName": {
+						"zh": "E7：章鱼的花园",
+						"en": "E7: Octopus's Garden"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "097"
+				},
+				{
+					"displayName": {
+						"zh": "E8：急流隧道",
+						"en": "E8: Riptide Tunnel"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09b"
+				},
+				{
+					"displayName": {
+						"zh": "E9：死路？",
+						"en": "E9: Dead End?"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09f"
+				},
+				{
+					"displayName": {
+						"zh": "E10：月鲨巢穴",
+						"en": "E10: Moonshark Lair"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a3"
+				},
+				{
+					"displayName": {
+						"zh": "E11：织月者之门",
+						"en": "E11: Moon Weaver's Gateway"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a8"
+				},
+				{
+					"displayName": {
+						"zh": "E12：莎罕妮的祈祷之地",
+						"en": "E12: Prayer Site of Sehanine"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0aa"
+				},
+				{
+					"displayName": {
+						"zh": "下一步",
+						"en": "Next Steps"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "171"
+				}
+			],
+			"alonepage": true,
+			"id": "03c"
+		},
+		{
+			"displayName": {
+				"zh": "离别",
+				"en": "The Leave-Taking"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ae"
+				},
+				{
+					"displayName": {
+						"zh": "节庆之后",
+						"en": "After the Festival"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b4"
+				},
+				{
+					"displayName": {
+						"zh": "通往巴佐赞之路",
+						"en": "Road to Bazzoxan"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0c1"
+				},
+				{
+					"displayName": {
+						"zh": "与对手队伍重聚",
+						"en": "Reunion with the Rivals"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0cf"
+				},
+				{
+					"displayName": {
+						"zh": "翡翠环路商队驿站",
+						"en": "Emerald Loop Caravan Stop"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d2"
+				},
+				{
+					"displayName": {
+						"zh": "L1：空地入口",
+						"en": "L1: Entrance to the Clearing"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d5"
+				},
+				{
+					"displayName": {
+						"zh": "L2：大尤约",
+						"en": "L2: Big Yuyo"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d7"
+				},
+				{
+					"displayName": {
+						"zh": "L3：牛栏",
+						"en": "L3: Ox Corral"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0da"
+				},
+				{
+					"displayName": {
+						"zh": "L4：冒险者营地",
+						"en": "L4: Adventurers' Camp"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0db"
+				},
+				{
+					"displayName": {
+						"zh": "L5：篝火",
+						"en": "L5: Bonfire"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0dc"
+				},
+				{
+					"displayName": {
+						"zh": "抵达巴佐赞",
+						"en": "Arrival at Bazzoxan"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0de"
+				}
+			],
+			"alonepage": true,
+			"id": "0b2"
+		},
+		{
+			"displayName": {
+				"zh": "巴佐赞",
+				"en": "Bazzoxan"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 3
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ae"
+				},
+				{
+					"displayName": {
+						"zh": "无暇寒暄",
+						"en": "No Time for Pleasantries"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e3"
+				},
+				{
+					"displayName": {
+						"zh": "巴佐赞概览",
+						"en": "Bazzoxan Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ed"
+				},
+				{
+					"displayName": {
+						"zh": "B1：巴佐赞之门",
+						"en": "B1: Gate of Bazzoxan"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0f3"
+				},
+				{
+					"displayName": {
+						"zh": "B2：火葬场",
+						"en": "B2: Crematorium"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0f4"
+				},
+				{
+					"displayName": {
+						"zh": "B3：医务室",
+						"en": "B3: Infirmary"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0fe"
+				},
+				{
+					"displayName": {
+						"zh": "B4：盖特霍德兵营",
+						"en": "B4: Gatehold Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "104"
+				},
+				{
+					"displayName": {
+						"zh": "B5：荒废神庙",
+						"en": "B5: Dilapidated Temple"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "10b"
+				},
+				{
+					"displayName": {
+						"zh": "B6：未忘者之墙",
+						"en": "B6: Wall of the Unforgotten"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "114"
+				},
+				{
+					"displayName": {
+						"zh": "B7：准备室",
+						"en": "B7: The Ready Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "116"
+				},
+				{
+					"displayName": {
+						"zh": "背叛者之丘",
+						"en": "Betrayers' Rise"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "121"
+				},
+				{
+					"displayName": {
+						"zh": "R1：入口",
+						"en": "R1: Entrance"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "129"
+				},
+				{
+					"displayName": {
+						"zh": "R2：孔洞大厅",
+						"en": "R2: Hall of Holes"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "12f"
+				},
+				{
+					"displayName": {
+						"zh": "R3：前厅",
+						"en": "R3: Vestibule"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "132"
+				},
+				{
+					"displayName": {
+						"zh": "R4：空虚之路",
+						"en": "R4: Path of Emptiness"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "137"
+				},
+				{
+					"displayName": {
+						"zh": "R5：鞭笞者之路",
+						"en": "R5: Flagellant's Path"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "139"
+				},
+				{
+					"displayName": {
+						"zh": "R6：忏悔回廊",
+						"en": "R6: Cloister of Penitence"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "13f"
+				},
+				{
+					"displayName": {
+						"zh": "R7：下行阶梯",
+						"en": "R7: Stairs Down"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "142"
+				},
+				{
+					"displayName": {
+						"zh": "R8：蜘蛛圣坛",
+						"en": "R8: Spiders' Chancel"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "143"
+				},
+				{
+					"displayName": {
+						"zh": "R9：狂欢圣殿",
+						"en": "R9: Basilica of Revelry"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "149"
+				},
+				{
+					"displayName": {
+						"zh": "R10：祈求者之坑",
+						"en": "R10: Supplicant's Pit"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14d"
+				},
+				{
+					"displayName": {
+						"zh": "R11：上行阶梯",
+						"en": "R11: Stairs Up"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "151"
+				},
+				{
+					"displayName": {
+						"zh": "R12：受刑者之阈",
+						"en": "R12: Threshold of the Excoriated"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "152"
+				},
+				{
+					"displayName": {
+						"zh": "R13：无光迷宫",
+						"en": "R13: Lightless Labyrinth"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "158"
+				},
+				{
+					"displayName": {
+						"zh": "R14：毁灭者之血泉",
+						"en": "R14: Blood Font of the Ruiner"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15c"
+				},
+				{
+					"displayName": {
+						"zh": "R15：迷雾裂谷",
+						"en": "R15: Misty Chasm"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "160"
+				},
+				{
+					"displayName": {
+						"zh": "R16：艾梵德拉祈祷之地",
+						"en": "R16: Prayer Site of Avandra"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "166"
+				},
+				{
+					"displayName": {
+						"zh": "下一步",
+						"en": "Next Steps"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "171"
+				}
+			],
+			"alonepage": true,
+			"id": "0e0"
+		},
+		{
+			"displayName": {
+				"zh": "希望之珠",
+				"en": "The Jewel of Hope"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 4
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ae"
+				},
+				{
+					"displayName": {
+						"zh": "安卡瑞尔的对手队伍",
+						"en": "Rivals in Ank'Harel"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "17b"
+				},
+				{
+					"displayName": {
+						"zh": "抵达安卡瑞尔",
+						"en": "Arrival in Ank'Harel"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "183"
+				},
+				{
+					"displayName": {
+						"zh": "安卡瑞尔风物志",
+						"en": "Ank'Harel Gazetteer"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18f"
+				},
+				{
+					"displayName": {
+						"zh": "派系故事线",
+						"en": "Faction Story Tracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ca"
+				},
+				{
+					"displayName": {
+						"zh": "水面之下",
+						"en": "What Lies Beneath"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1cb"
+				},
+				{
+					"displayName": {
+						"zh": "赤红诡计",
+						"en": "Vermilion Gambits"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "201"
+				},
+				{
+					"displayName": {
+						"zh": "知识就是力量",
+						"en": "Knowledge Is Power"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "239"
+				}
+			],
+			"alonepage": true,
+			"id": "172"
+		},
+		{
+			"displayName": {
+				"zh": "沉没之城",
+				"en": "The Drowned City"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 5
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ae"
+				},
+				{
+					"displayName": {
+						"zh": "凯尔·莫罗概览",
+						"en": "Cael Morrow Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "27a"
+				},
+				{
+					"displayName": {
+						"zh": "M1：石柱",
+						"en": "M1: Stone Column"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "285"
+				},
+				{
+					"displayName": {
+						"zh": "M2：受魔法防护的入口大厅",
+						"en": "M2: Warded Entrance Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "288"
+				},
+				{
+					"displayName": {
+						"zh": "M3：全视盟会营地",
+						"en": "M3: Allegiance Base Camp"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "28b"
+				},
+				{
+					"displayName": {
+						"zh": "M4：皇家客馆",
+						"en": "M4: Royal Guest House"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "293"
+				},
+				{
+					"displayName": {
+						"zh": "M5：通行走廊",
+						"en": "M5: Access Corridor"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "298"
+				},
+				{
+					"displayName": {
+						"zh": "M6：沉没的酒馆",
+						"en": "M6: Sunken Tavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "29c"
+				},
+				{
+					"displayName": {
+						"zh": "M7：皇家图书馆大厅",
+						"en": "M7: Hall of the Royal Library"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2a0"
+				},
+				{
+					"displayName": {
+						"zh": "M8：淹没的图书馆",
+						"en": "M8: Submerged Library"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2a7"
+				},
+				{
+					"displayName": {
+						"zh": "M9：至高之心神庙",
+						"en": "M9: Temple of the Arch Heart"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2ad"
+				},
+				{
+					"displayName": {
+						"zh": "M10：摇摇欲坠的建筑",
+						"en": "M10: Crumbling Building"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2b5"
+				},
+				{
+					"displayName": {
+						"zh": "M11：巨藻林",
+						"en": "M11: Kelp Forest"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2b9"
+				},
+				{
+					"displayName": {
+						"zh": "M12：崖壁小径",
+						"en": "M12: Cliffside Path"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2bc"
+				},
+				{
+					"displayName": {
+						"zh": "M13：别墅",
+						"en": "M13: Villa"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2be"
+				},
+				{
+					"displayName": {
+						"zh": "M14：瞭望塔",
+						"en": "M14: Watchtower"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2c2"
+				},
+				{
+					"displayName": {
+						"zh": "M15：坍塌的守卫塔",
+						"en": "M15: Collapsed Guard Tower"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2c6"
+				},
+				{
+					"displayName": {
+						"zh": "M16：坍塌的废墟",
+						"en": "M16: Collapsed Ruins"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2cc"
+				},
+				{
+					"displayName": {
+						"zh": "M17：通往溟渊的裂隙",
+						"en": "M17: Rift to the Netherdeep"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2ce"
+				}
+			],
+			"alonepage": true,
+			"id": "275"
+		},
+		{
+			"displayName": {
+				"zh": "溟渊",
+				"en": "The Netherdeep"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 6
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ae"
+				},
+				{
+					"displayName": {
+						"zh": "溟渊概览",
+						"en": "Netherdeep Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2d4"
+				},
+				{
+					"displayName": {
+						"zh": "溟渊区域",
+						"en": "Netherdeep Regions"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2e1"
+				},
+				{
+					"displayName": {
+						"zh": "悔恨石窟",
+						"en": "Grottoes of Regret"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2e2"
+				},
+				{
+					"displayName": {
+						"zh": "N1：前厅",
+						"en": "N1: Antechamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2e8"
+				},
+				{
+					"displayName": {
+						"zh": "N2：孩童哀歌",
+						"en": "N2: Child's Lament"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2ec"
+				},
+				{
+					"displayName": {
+						"zh": "N3：未忘的谬误",
+						"en": "N3: Unforgotten Fallacy"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2f7"
+				},
+				{
+					"displayName": {
+						"zh": "N4：亡魂萦绕的灰烬",
+						"en": "N4: Haunted Ashes"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2ff"
+				},
+				{
+					"displayName": {
+						"zh": "N5：阿利克辛的避难所",
+						"en": "N5: Alyxian's Refuge"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "30d"
+				},
+				{
+					"displayName": {
+						"zh": "N6：纯真不再",
+						"en": "N6: Loss of Innocence"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "31f"
+				},
+				{
+					"displayName": {
+						"zh": "N7：背叛者之丘之战",
+						"en": "N7: Battle at the Betrayers' Rise"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "323"
+				},
+				{
+					"displayName": {
+						"zh": "N8：毁灭者之矛",
+						"en": "N8: Ruiner's Spear"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "336"
+				},
+				{
+					"displayName": {
+						"zh": "N9：传送门大厅",
+						"en": "N9: Hall of the Portal"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "33a"
+				},
+				{
+					"displayName": {
+						"zh": "狂怒喷口",
+						"en": "Vents of Fury"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "33c"
+				},
+				{
+					"displayName": {
+						"zh": "N10：喷吐绞刑架",
+						"en": "N10: Belching Gallows"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "340"
+				},
+				{
+					"displayName": {
+						"zh": "N11：泡沫洞窟",
+						"en": "N11: Frothing Hollow"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "345"
+				},
+				{
+					"displayName": {
+						"zh": "N12：灼烫深坑",
+						"en": "N12: Scalding Pit"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "34c"
+				},
+				{
+					"displayName": {
+						"zh": "N13：怒火战士",
+						"en": "N13: Warriors of Wrath"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "351"
+				},
+				{
+					"displayName": {
+						"zh": "N14：胭红陵墓",
+						"en": "N14: Carmine Sepulcher"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "354"
+				},
+				{
+					"displayName": {
+						"zh": "N15：近神者之矛",
+						"en": "N15: Spear of the Apotheon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "35c"
+				},
+				{
+					"displayName": {
+						"zh": "N16：茹蒂斯诅咒",
+						"en": "N16: Curse of Ruidus"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "364"
+				},
+				{
+					"displayName": {
+						"zh": "N17：真相之心",
+						"en": "N17: Heart of Truth"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "36c"
+				},
+				{
+					"displayName": {
+						"zh": "N18：哀伤碎片",
+						"en": "N18: Fragment of Melancholy"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "371"
+				},
+				{
+					"displayName": {
+						"zh": "渴望裂谷",
+						"en": "Chasm of Yearning"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "379"
+				},
+				{
+					"displayName": {
+						"zh": "N19：多手洞窟",
+						"en": "N19: Cavern of Many Hands"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "37e"
+				},
+				{
+					"displayName": {
+						"zh": "N20：多目洞窟",
+						"en": "N20: Cavern of Many Eyes"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "381"
+				},
+				{
+					"displayName": {
+						"zh": "N21：多安息洞窟",
+						"en": "N21: Cavern of Many Peaceful Ends"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "386"
+				},
+				{
+					"displayName": {
+						"zh": "N22：多墓洞窟",
+						"en": "N22: Cavern of Many Graves"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "38a"
+				},
+				{
+					"displayName": {
+						"zh": "N23：多未来洞窟",
+						"en": "N23: Grotto of Many Futures"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "392"
+				},
+				{
+					"displayName": {
+						"zh": "N24：多瀑布洞窟",
+						"en": "N24: Cavern of Many Waterfalls"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "395"
+				},
+				{
+					"displayName": {
+						"zh": "N25：憎恨碎片",
+						"en": "N25: Fragment of Loathing"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3a0"
+				},
+				{
+					"displayName": {
+						"zh": "N26：绝望圣所",
+						"en": "N26: Sanctuary of Despair"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3a9"
+				}
+			],
+			"alonepage": true,
+			"id": "2d2"
+		},
+		{
+			"displayName": {
+				"zh": "绝望之心",
+				"en": "The Heart of Despair"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 7
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ae"
+				},
+				{
+					"displayName": {
+						"zh": "绝望之心内部",
+						"en": "Within the Heart"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3af"
+				},
+				{
+					"displayName": {
+						"zh": "H1：阿利克辛雕像",
+						"en": "H1: Statue of Alyxian"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3b3"
+				},
+				{
+					"displayName": {
+						"zh": "争夺近神者灵魂之战",
+						"en": "Battle for the Soul of the Apotheon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ba"
+				},
+				{
+					"displayName": {
+						"zh": "重返光明",
+						"en": "Back into the Light"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3d4"
+				}
+			],
+			"alonepage": true,
+			"id": "3ad"
+		},
+		{
+			"displayName": {
+				"zh": "生物",
+				"en": "Creatures"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "A"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "使用数据卡",
+						"en": "Using a Stat Block"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ed"
+				},
+				{
+					"displayName": {
+						"zh": "冒险对手",
+						"en": "Adventuring Rivals"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3f0"
+				},
+				{
+					"displayName": {
+						"zh": "生物A-Z",
+						"en": "Creatures A-Z"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "40a"
+				},
+				{
+					"displayName": {
+						"zh": "一阶段对手",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "艾优·贾贝",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "德莫特·沃尔德",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "加萨利亚德·埃尔迪斯",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "埃尔文·荒行",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "玛吉·锐目",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "二阶段对手",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "艾优·贾贝",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "德莫特·沃尔德",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "加萨利亚德·埃尔迪斯",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "埃尔文·荒行",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "玛吉·锐目",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "三阶段对手",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "艾优·贾贝",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "德莫特·沃尔德",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "加萨利亚德·埃尔迪斯",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "埃尔文·荒行",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "玛吉·锐目",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "底栖魔鱼“阿利克辛”",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "腐化巨鲨",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "死拥水母",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "噬光鮟鱇",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "钴魂僧侣",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "宗门院主",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "宗门渗透者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "宗门特工",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "红梦秘教",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "秘会赞颂者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "秘会入门者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "秘会银舌",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "全视学者",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "学派干员",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "学派掘秘者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "学派首脑",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "蛇口蛮蟹",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "血鳍蛇鳗",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "哀恸鱼",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "3ec"
+		},
+		{
+			"displayName": {
+				"zh": "魔法物品",
+				"en": "Magic Items"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "B"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "月蚀物品",
+						"en": "Ruidium Items"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "427"
+				},
+				{
+					"displayName": {
+						"zh": "魔法物品详述",
+						"en": "Magic Item Descriptions"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "428"
+				}
+			],
+			"alonepage": true,
+			"id": "426"
+		},
+		{
+			"displayName": {
+				"zh": "善行奖章",
+				"en": "Medals of Merit"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "C"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "可打印图像",
+						"en": "Printable Image"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "013"
+				}
+			],
+			"alonepage": true,
+			"id": "448"
+		},
+		{
+			"displayName": {
+				"zh": "痛苦碎片",
+				"en": "Fragments of Suffering"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "D"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "44c"
+		},
+		{
+			"displayName": {
+				"zh": "故事概念艺术",
+				"en": "Story Concept Art"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "E"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "44d"
+		},
+		{
+			"displayName": {
+				"zh": "海报地图",
+				"en": "Poster Map"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "F"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "44e"
+		}
+	]
 }

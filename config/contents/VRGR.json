@@ -1,3555 +1,3555 @@
 {
-    "_hjschema": "出版物",
-    "id": "VRGR",
-    "dataType": "book",
-    "booktype": "扩展&资源",
-    "tag": [
-        "战役设定"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 7,
-    "source": "VRGR",
-    "cover": {
-        "path": "covers-VRGR.webp",
-        "type": "internal"
-    },
-    "published": "2021-05-18",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "范·里希腾的鸦阁魔域指南",
-        "en": "Van Richten's Guide to Ravenloft"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "创建角色",
-                "en": "Character Creation"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "惊惧英雄",
-                        "en": "Haunted Heroes"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "022"
-                },
-                {
-                    "displayName": {
-                        "zh": "血统",
-                        "en": "Lineages"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "029"
-                },
-                {
-                    "displayName": {
-                        "zh": "半血裔",
-                        "en": "Dhampir"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02f"
-                },
-                {
-                    "displayName": {
-                        "zh": "巫咒之子",
-                        "en": "Hexblood"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "041"
-                },
-                {
-                    "displayName": {
-                        "zh": "重生者",
-                        "en": "Reborn"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "053"
-                },
-                {
-                    "displayName": {
-                        "zh": "黑暗赠礼",
-                        "en": "Dark Gifts"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "063"
-                },
-                {
-                    "displayName": {
-                        "zh": "黑暗交易",
-                        "en": "Dark Bargains"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "064"
-                },
-                {
-                    "displayName": {
-                        "zh": "黑暗赠礼描述",
-                        "en": "Dark Gift Descriptions"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "065"
-                },
-                {
-                    "displayName": {
-                        "zh": "子职选项",
-                        "en": "Subclass Options"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08c"
-                },
-                {
-                    "displayName": {
-                        "zh": "背景",
-                        "en": "Backgrounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09c"
-                },
-                {
-                    "displayName": {
-                        "zh": "通用背景特性",
-                        "en": "General Background Features"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09d"
-                },
-                {
-                    "displayName": {
-                        "zh": "恐怖特征",
-                        "en": "Horror Characteristics"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a4"
-                },
-                {
-                    "displayName": {
-                        "zh": "恐怖饰品",
-                        "en": "Horror Trinkets"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b5"
-                }
-            ],
-            "alonepage": true,
-            "id": "019"
-        },
-        {
-            "displayName": {
-                "zh": "创建恐惧领域",
-                "en": "Creating Domains of Dread"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "创建一个黑暗领主",
-                        "en": "Creating a Darklord"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "凶兆映射",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "过往经历",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "本质败坏",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "罪无可恕的腐化",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "丰富一个黑暗领主",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "化为怪物",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "黑暗领主的诞生",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "0b7"
-                },
-                {
-                    "displayName": {
-                        "zh": "创建领域",
-                        "en": "Creating a Domain"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "黑暗领主的阴影",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "无尽的折磨",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "领域概述",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "文化特性",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "怪物",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "迷雾边界",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "冒险",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "领域的崩溃",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "释放你的恐怖",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "0c0"
-                },
-                {
-                    "displayName": {
-                        "zh": "恐怖题材",
-                        "en": "Genres of Horror"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "肉体恐怖",
-                                "en": "Body Horror"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "0cb"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "宇宙恐怖",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "黑暗奇幻",
-                                "en": "Dark Fantasy"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "0d9"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "民间恐怖",
-                                "en": "Folk Horror"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "0e0"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "鬼魂故事",
-                                "en": "Ghost Stories"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "0e7"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "哥特恐怖",
-                                "en": "Gothic Horror"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "0ee"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "其他恐怖题材",
-                                "en": "Other Horror Genres"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "0f5"
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "0ca"
-                },
-                {
-                    "displayName": {
-                        "zh": "宇宙恐怪",
-                        "en": "Cosmic Horror"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d2"
-                }
-            ],
-            "alonepage": true,
-            "id": "0b6"
-        },
-        {
-            "displayName": {
-                "zh": "鸦阁魔域诸领域",
-                "en": "Domains of Ravenloft"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 3
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "鸦阁魔域的基本特性",
-                        "en": "Nature of Ravenloft"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "迷雾",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "魔法与超自然",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "恐惧领域的日常生活",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "0fb"
-                },
-                {
-                    "displayName": {
-                        "zh": "领域特征",
-                        "en": "Featured Domains"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "111"
-                },
-                {
-                    "displayName": {
-                        "zh": "显要特征",
-                        "en": "Noteworthy Features"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "37d"
-                },
-                {
-                    "displayName": {
-                        "zh": "聚落与地点",
-                        "en": "Settlements and Sites"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "37f"
-                },
-                {
-                    "displayName": {
-                        "zh": "施特拉德·冯·扎洛维奇",
-                        "en": "Strahd von Zarovich"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "123"
-                },
-                {
-                    "displayName": {
-                        "zh": "巴洛维亚的冒险",
-                        "en": "Adventures in Barovia"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "131"
-                },
-                {
-                    "displayName": {
-                        "zh": "塔季扬娜的转世",
-                        "en": "Incarnations of Tatyana"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "132"
-                },
-                {
-                    "displayName": {
-                        "zh": "神脑",
-                        "en": "The God-Brain"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "143"
-                },
-                {
-                    "displayName": {
-                        "zh": "血痕的冒险",
-                        "en": "Adventures in Bluetspur"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14c"
-                },
-                {
-                    "displayName": {
-                        "zh": "回到血痕",
-                        "en": "Return to Bluetspur"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14d"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊凡娜·鲍里茨",
-                        "en": "Ivana Boritsi"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "164"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊凡·迪利斯尼亚",
-                        "en": "Ivan Dilisnya"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "173"
-                },
-                {
-                    "displayName": {
-                        "zh": "博卡的冒险",
-                        "en": "Adventures in Borca"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "182"
-                },
-                {
-                    "displayName": {
-                        "zh": "博卡的贵族",
-                        "en": "Nobles of Borca"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "183"
-                },
-                {
-                    "displayName": {
-                        "zh": "博卡的阴谋",
-                        "en": "Intrigue in Borca"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "184"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊凡娜的阴谋",
-                        "en": "Ivana's Intrigues"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "189"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊凡的阴谋",
-                        "en": "Ivan's Intrigues"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18d"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊索尔德和\"忘忧\"",
-                        "en": "Isolde and Nepenthe"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a0"
-                },
-                {
-                    "displayName": {
-                        "zh": "嘉年华的冒险",
-                        "en": "Adventures in the Carnival"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ac"
-                },
-                {
-                    "displayName": {
-                        "zh": "达肯的继承者",
-                        "en": "Inheritors of Darkon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1bb"
-                },
-                {
-                    "displayName": {
-                        "zh": "达肯的冒险",
-                        "en": "Adventures in Darkon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1c6"
-                },
-                {
-                    "displayName": {
-                        "zh": "注亡领域",
-                        "en": "The Doomed Domain"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1c7"
-                },
-                {
-                    "displayName": {
-                        "zh": "赛德拉·德奥内尔",
-                        "en": "Saidra d'Honaire"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1dd"
-                },
-                {
-                    "displayName": {
-                        "zh": "德蒙利尔的冒险",
-                        "en": "Adventures in Dementlieu"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1e8"
-                },
-                {
-                    "displayName": {
-                        "zh": "大假面舞会",
-                        "en": "The Grand Masquerade"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1e9"
-                },
-                {
-                    "displayName": {
-                        "zh": "弗拉德斯卡·德拉科夫",
-                        "en": "Vladeska Drakov"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "201"
-                },
-                {
-                    "displayName": {
-                        "zh": "法尔科夫尼亚的冒险",
-                        "en": "Adventures in Falkovnia"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "20f"
-                },
-                {
-                    "displayName": {
-                        "zh": "莱卡的围攻",
-                        "en": "Siege of Lekar"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "210"
-                },
-                {
-                    "displayName": {
-                        "zh": "安卡霍特普",
-                        "en": "Ankhtepot"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "227"
-                },
-                {
-                    "displayName": {
-                        "zh": "哈拉吉尔的冒险",
-                        "en": "Adventures in Har'Akir"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "235"
-                },
-                {
-                    "displayName": {
-                        "zh": "哈拉吉尔诸神",
-                        "en": "Gods of Har'Akir"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "236"
-                },
-                {
-                    "displayName": {
-                        "zh": "黑暗领主的灵魂",
-                        "en": "The Darklord's Soul"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "237"
-                },
-                {
-                    "displayName": {
-                        "zh": "哈兹里克",
-                        "en": "Hazlik"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "24b"
-                },
-                {
-                    "displayName": {
-                        "zh": "哈兹兰的冒险",
-                        "en": "Adventures in Hazlan"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "25a"
-                },
-                {
-                    "displayName": {
-                        "zh": "濒死领域中的魔法",
-                        "en": "Magic in the Dying Domain"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "25b"
-                },
-                {
-                    "displayName": {
-                        "zh": "哈兹里克之眼",
-                        "en": "The Eye of Hazlik"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "25d"
-                },
-                {
-                    "displayName": {
-                        "zh": "地点",
-                        "en": "Sites"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "266"
-                },
-                {
-                    "displayName": {
-                        "zh": "钱江",
-                        "en": "Tsien Chiang"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "26d"
-                },
-                {
-                    "displayName": {
-                        "zh": "艾卡西的冒险",
-                        "en": "Adventures in I'Cath"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "27b"
-                },
-                {
-                    "displayName": {
-                        "zh": "艾卡西之梦境",
-                        "en": "The Dream of I'Cath"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "27c"
-                },
-                {
-                    "displayName": {
-                        "zh": "拉米亚·瓦萨瓦丹",
-                        "en": "Ramya Vasavadan"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "293"
-                },
-                {
-                    "displayName": {
-                        "zh": "卡拉克里的冒险",
-                        "en": "Adventures in Kalakeri"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2a2"
-                },
-                {
-                    "displayName": {
-                        "zh": "瓦萨瓦丹叛徒",
-                        "en": "Vasavadan Traitors"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2a3"
-                },
-                {
-                    "displayName": {
-                        "zh": "卡拉克里之乱",
-                        "en": "Treachery in Kalakeri"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2a6"
-                },
-                {
-                    "displayName": {
-                        "zh": "哈肯·卢卡斯",
-                        "en": "Harkon Lukas"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2c2"
-                },
-                {
-                    "displayName": {
-                        "zh": "卡塔卡斯的冒险",
-                        "en": "Adventures in Kartakass"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2d0"
-                },
-                {
-                    "displayName": {
-                        "zh": "欲壑难填",
-                        "en": "Insatiable Hungers"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2d1"
-                },
-                {
-                    "displayName": {
-                        "zh": "维克特拉·莫登海姆",
-                        "en": "Viktra Mordenheim"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2e8"
-                },
-                {
-                    "displayName": {
-                        "zh": "拉莫迪亚的冒险",
-                        "en": "Adventures in Lamordia"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2f4"
-                },
-                {
-                    "displayName": {
-                        "zh": "莫登海姆的怪物",
-                        "en": "Mordenheim's Monsters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2f5"
-                },
-                {
-                    "displayName": {
-                        "zh": "威尔弗雷德·戈弗雷",
-                        "en": "Wilfred Godefroy"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "30d"
-                },
-                {
-                    "displayName": {
-                        "zh": "莫登特的冒险",
-                        "en": "Adventures in Mordent"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "31d"
-                },
-                {
-                    "displayName": {
-                        "zh": "闹鬼的莫登特",
-                        "en": "Haunting Mordent"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "31e"
-                },
-                {
-                    "displayName": {
-                        "zh": "杰奎琳·雷尼尔",
-                        "en": "Jacqueline Renier"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "336"
-                },
-                {
-                    "displayName": {
-                        "zh": "黎塞穆洛的冒险",
-                        "en": "Adventures in Richemulot"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "344"
-                },
-                {
-                    "displayName": {
-                        "zh": "啮磨鼠疫",
-                        "en": "The Gnawing Plague"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "345"
-                },
-                {
-                    "displayName": {
-                        "zh": "鼠疫周期",
-                        "en": "Cycle of the Plague"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "34d"
-                },
-                {
-                    "displayName": {
-                        "zh": "主母洛琳达",
-                        "en": "Mother Lorinda"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "361"
-                },
-                {
-                    "displayName": {
-                        "zh": "坦帕斯特的冒险",
-                        "en": "Adventures in Tepest"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "36f"
-                },
-                {
-                    "displayName": {
-                        "zh": "维克塔村与奉献节",
-                        "en": "Viktal and the Tithe"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "370"
-                },
-                {
-                    "displayName": {
-                        "zh": "查库娜",
-                        "en": "Chakuna"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "385"
-                },
-                {
-                    "displayName": {
-                        "zh": "沃拉昆的冒险",
-                        "en": "Adventures in Valachan"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "392"
-                },
-                {
-                    "displayName": {
-                        "zh": "心之试炼",
-                        "en": "The Trial of Hearts"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "393"
-                },
-                {
-                    "displayName": {
-                        "zh": "赛尔 1313 号，悲叹列车",
-                        "en": "Cyre 1313, The Mourning Rail"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "399"
-                },
-                {
-                    "displayName": {
-                        "zh": "弗兰",
-                        "en": "Forlorn"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "39e"
-                },
-                {
-                    "displayName": {
-                        "zh": "艺术岛",
-                        "en": "Ghastria"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3a3"
-                },
-                {
-                    "displayName": {
-                        "zh": "汉纳",
-                        "en": "G'henna"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3a8"
-                },
-                {
-                    "displayName": {
-                        "zh": "母之爱",
-                        "en": "Invidia"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ac"
-                },
-                {
-                    "displayName": {
-                        "zh": "女巫",
-                        "en": "Keening"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3b0"
-                },
-                {
-                    "displayName": {
-                        "zh": "末日",
-                        "en": "Klorr"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3b4"
-                },
-                {
-                    "displayName": {
-                        "zh": "动物岛",
-                        "en": "Markovia"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3b8"
-                },
-                {
-                    "displayName": {
-                        "zh": "梦魇之地",
-                        "en": "The Nightmare Lands"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3bc"
-                },
-                {
-                    "displayName": {
-                        "zh": "尼兰佳",
-                        "en": "Niranjan"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3c1"
-                },
-                {
-                    "displayName": {
-                        "zh": "诺瓦华沙",
-                        "en": "Nova Vaasa"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3c5"
-                },
-                {
-                    "displayName": {
-                        "zh": "灵偶之村",
-                        "en": "Odaire"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3c9"
-                },
-                {
-                    "displayName": {
-                        "zh": "骑手之桥",
-                        "en": "The Rider's Bridge"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3cd"
-                },
-                {
-                    "displayName": {
-                        "zh": "小丑音乐厅",
-                        "en": "Risibilos"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3d2"
-                },
-                {
-                    "displayName": {
-                        "zh": "屠杀剧院",
-                        "en": "Scaena"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3d6"
-                },
-                {
-                    "displayName": {
-                        "zh": "悲痛之海",
-                        "en": "Sea of Sorrows"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3da"
-                },
-                {
-                    "displayName": {
-                        "zh": "暗影之地",
-                        "en": "The Shadowlands"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3df"
-                },
-                {
-                    "displayName": {
-                        "zh": "苏拉涅",
-                        "en": "Souragne"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3e3"
-                },
-                {
-                    "displayName": {
-                        "zh": "司堂顿高地",
-                        "en": "Staunton Bluffs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3e7"
-                },
-                {
-                    "displayName": {
-                        "zh": "托伐戈",
-                        "en": "Tovag"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3eb"
-                },
-                {
-                    "displayName": {
-                        "zh": "维治事务所",
-                        "en": "Vhage Agency"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ef"
-                },
-                {
-                    "displayName": {
-                        "zh": "泽里西亚",
-                        "en": "Zherisia"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3f3"
-                },
-                {
-                    "displayName": {
-                        "zh": "雾中旅人",
-                        "en": "Travelers in the Mists"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "羽卫",
-                                "en": "Keepers of the Feather"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "3f8"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "维斯塔尼人",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "其他组织",
-                                "en": "Other Groups"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "405"
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "3f7"
-                },
-                {
-                    "displayName": {
-                        "zh": "维斯塔尼",
-                        "en": "Vistani"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3fd"
-                },
-                {
-                    "displayName": {
-                        "zh": "迷雾漫游者",
-                        "en": "Mist Wanderers"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "阿拉尼克·雷和亚瑟·塞德威克",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "招来者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "伊拉斯谟·范·里希藤",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "艾斯·德·阿维尼尔",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "菲兰·扎尔霍南",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "詹德·阳星",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "拉丽萨·雪鬃",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "鲁道夫·范·里希藤",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "威瑟梅-狐林孪生姐妹",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "40c"
-                },
-                {
-                    "displayName": {
-                        "zh": "面对黑暗领主",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "恐惧领域出身的角色",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "领域列表",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "巴洛维亚",
-                                "en": "Barovia"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "114"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "血痕",
-                                "en": "Bluetspur"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "136"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "博卡",
-                                "en": "Borca"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "156"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "嘉年华",
-                                "en": "The Carnival"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "193"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "达肯",
-                                "en": "Darkon"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "1ad"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "德蒙利尔",
-                                "en": "Dementlieu"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "1ce"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "法尔科夫尼亚",
-                                "en": "Falkovnia"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "1f4"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "哈拉吉尔",
-                                "en": "Har'Akir"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "217"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "哈兹兰",
-                                "en": "Hazlan"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "23c"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "艾'卡西",
-                                "en": "I'Cath"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "25e"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "卡拉克里",
-                                "en": "Kalakeri"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "284"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "卡塔卡斯",
-                                "en": "Kartakass"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "2b4"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "拉莫迪亚",
-                                "en": "Lamordia"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "2da"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "莫登特",
-                                "en": "Mordent"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "300"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "黎塞穆洛",
-                                "en": "Richemulot"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "328"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "坦帕斯特",
-                                "en": "Tepest"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "353"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "沃拉昆",
-                                "en": "Valachan"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "377"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "其他恐惧领域",
-                                "en": "Other Domains of Dread"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "398"
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "0fa"
-        },
-        {
-            "displayName": {
-                "zh": "恐怖冒险",
-                "en": "Horror Adventures"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 4
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "准备恐怖",
-                        "en": "Preparing for Horror"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "42b"
-                },
-                {
-                    "displayName": {
-                        "zh": "运作恐怖游戏",
-                        "en": "Running Horror Games"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "436"
-                },
-                {
-                    "displayName": {
-                        "zh": "恐惧之后",
-                        "en": "After the Horror"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "451"
-                },
-                {
-                    "displayName": {
-                        "zh": "塔罗卡牌组和通灵板",
-                        "en": "Tarokka Deck and Spirit Board"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "452"
-                },
-                {
-                    "displayName": {
-                        "zh": "恐惧工具组",
-                        "en": "Horror Toolkit"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "诅咒",
-                                "en": "Curses"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": "456"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "恐惧与压力",
-                                "en": "Fear and Stress"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": "472"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "灵异陷阱",
-                                "en": "Haunted Traps"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": "478"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "幸存者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "455"
-                },
-                {
-                    "displayName": {
-                        "zh": "诅咒范例",
-                        "en": "Sample Curses"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "45d"
-                },
-                {
-                    "displayName": {
-                        "zh": "生还者",
-                        "en": "Survivors"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "480"
-                }
-            ],
-            "alonepage": true,
-            "id": "42a"
-        },
-        {
-            "displayName": {
-                "zh": "鸦阁怪物",
-                "en": "Monsters of Ravenloft"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 5
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "恐怖怪物",
-                        "en": "Horror Monsters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "57d"
-                },
-                {
-                    "displayName": {
-                        "zh": "怪物图鉴",
-                        "en": "Bestiary"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "58e"
-                },
-                {
-                    "displayName": {
-                        "zh": "异怪",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "星之子使者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "野兽",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "蛆虫集群与圣甲虫集群",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "构装",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "换身魔偶",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "邪魔",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "无情杀手",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "类人",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "奥西巴斯祭司",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "乌尔米斯特审判官",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "鸦人",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "怪兽",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "尸隐虫",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "小法妖",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "凶咒狼人",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "蚊蝠怪",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "不可名状之恐怖",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "植物",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "捕体植物",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "荚苗",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "亡灵",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "无骨者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "缸中之脑",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "死亡之颅",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "杜拉罕",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "缢语鬼",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "僵尸",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "死灵脓液",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "诺斯费拉图",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "吸血鬼夺心魔",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "丧尸",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "57c"
-        },
-        {
-            "displayName": {
-                "zh": "通灵板",
-                "en": "Spirit Board"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "454"
-        },
-        {
-            "displayName": {
-                "zh": "序言",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "欢迎来到鸦阁魔域",
-                        "en": "Welcome to Ravenloft"
-                    },
-                    "ordinal": {
-                        "type": "chapter",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "000"
-                },
-                {
-                    "displayName": {
-                        "zh": "游戏中的恐怖",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "鸦阁魔域的基本特性",
-                        "en": "Nature of Ravenloft"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0fb"
-                },
-                {
-                    "displayName": {
-                        "zh": "迷雾之地",
-                        "en": "The Land of the Mists"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "黑暗力量",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "迷雾",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "领域",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "黑暗领主",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "冒险者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "00c"
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "创建角色",
-                "en": "Character Creation"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "惊惧英雄",
-                        "en": "Haunted Heroes"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "022"
-                },
-                {
-                    "displayName": {
-                        "zh": "血统",
-                        "en": "Lineages"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "半血裔",
-                                "en": "Dhampir"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": "02f"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "巫咒之子",
-                                "en": "Hexblood"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": "041"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "重生者",
-                                "en": "Reborn"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": "053"
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "029"
-                },
-                {
-                    "displayName": {
-                        "zh": "黑暗赠礼",
-                        "en": "Dark Gifts"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "黑暗交易",
-                                "en": "Dark Bargains"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "064"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "黑暗赠礼描述",
-                                "en": "Dark Gift Descriptions"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [
-                                {
-                                    "displayName": {
-                                        "zh": "灵魂回荡",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "汇灵低语",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "活影子",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "迷雾行者",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "第二形态",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "共生存在",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "死亡之触",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                },
-                                {
-                                    "displayName": {
-                                        "zh": "注视者",
-                                        "en": ""
-                                    },
-                                    "ordinal": {
-                                        "type": "text",
-                                        "identifier": 0
-                                    },
-                                    "source": "",
-                                    "headers": [],
-                                    "alonepage": false,
-                                    "id": ""
-                                }
-                            ],
-                            "alonepage": false,
-                            "id": "065"
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "063"
-                },
-                {
-                    "displayName": {
-                        "zh": "子职选项",
-                        "en": "Subclass Options"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "吟游诗人-精魂学院",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "魔契师-死灵宗主",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "08c"
-                },
-                {
-                    "displayName": {
-                        "zh": "背景",
-                        "en": "Backgrounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "噩梦缠身",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "调查员",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "09c"
-                },
-                {
-                    "displayName": {
-                        "zh": "恐怖饰品",
-                        "en": "Horror Trinkets"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b5"
-                }
-            ],
-            "alonepage": true,
-            "id": "019"
-        },
-        {
-            "displayName": {
-                "zh": "通灵板",
-                "en": "Spirit Board"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "454"
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "VRGR",
+	"dataType": "book",
+	"booktype": "扩展&资源",
+	"tag": [
+		"战役设定"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 7,
+	"source": "VRGR",
+	"cover": {
+		"path": "covers-VRGR.webp",
+		"type": "internal"
+	},
+	"published": "2021-05-18",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "范·里希腾的鸦阁魔域指南",
+		"en": "Van Richten's Guide to Ravenloft"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "创建角色",
+				"en": "Character Creation"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "惊惧英雄",
+						"en": "Haunted Heroes"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "022"
+				},
+				{
+					"displayName": {
+						"zh": "血统",
+						"en": "Lineages"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "029"
+				},
+				{
+					"displayName": {
+						"zh": "半血裔",
+						"en": "Dhampir"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02f"
+				},
+				{
+					"displayName": {
+						"zh": "巫咒之子",
+						"en": "Hexblood"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "041"
+				},
+				{
+					"displayName": {
+						"zh": "重生者",
+						"en": "Reborn"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "053"
+				},
+				{
+					"displayName": {
+						"zh": "黑暗赠礼",
+						"en": "Dark Gifts"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "063"
+				},
+				{
+					"displayName": {
+						"zh": "黑暗交易",
+						"en": "Dark Bargains"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "064"
+				},
+				{
+					"displayName": {
+						"zh": "黑暗赠礼描述",
+						"en": "Dark Gift Descriptions"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "065"
+				},
+				{
+					"displayName": {
+						"zh": "子职选项",
+						"en": "Subclass Options"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08c"
+				},
+				{
+					"displayName": {
+						"zh": "背景",
+						"en": "Backgrounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09c"
+				},
+				{
+					"displayName": {
+						"zh": "通用背景特性",
+						"en": "General Background Features"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09d"
+				},
+				{
+					"displayName": {
+						"zh": "恐怖特征",
+						"en": "Horror Characteristics"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a4"
+				},
+				{
+					"displayName": {
+						"zh": "恐怖饰品",
+						"en": "Horror Trinkets"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b5"
+				}
+			],
+			"alonepage": true,
+			"id": "019"
+		},
+		{
+			"displayName": {
+				"zh": "创建恐惧领域",
+				"en": "Creating Domains of Dread"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "创建一个黑暗领主",
+						"en": "Creating a Darklord"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "凶兆映射",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "过往经历",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "本质败坏",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "罪无可恕的腐化",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "丰富一个黑暗领主",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "化为怪物",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "黑暗领主的诞生",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "0b7"
+				},
+				{
+					"displayName": {
+						"zh": "创建领域",
+						"en": "Creating a Domain"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "黑暗领主的阴影",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "无尽的折磨",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "领域概述",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "文化特性",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "怪物",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "迷雾边界",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "冒险",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "领域的崩溃",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "释放你的恐怖",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "0c0"
+				},
+				{
+					"displayName": {
+						"zh": "恐怖题材",
+						"en": "Genres of Horror"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "肉体恐怖",
+								"en": "Body Horror"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "0cb"
+						},
+						{
+							"displayName": {
+								"zh": "宇宙恐怖",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "黑暗奇幻",
+								"en": "Dark Fantasy"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "0d9"
+						},
+						{
+							"displayName": {
+								"zh": "民间恐怖",
+								"en": "Folk Horror"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "0e0"
+						},
+						{
+							"displayName": {
+								"zh": "鬼魂故事",
+								"en": "Ghost Stories"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "0e7"
+						},
+						{
+							"displayName": {
+								"zh": "哥特恐怖",
+								"en": "Gothic Horror"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "0ee"
+						},
+						{
+							"displayName": {
+								"zh": "其他恐怖题材",
+								"en": "Other Horror Genres"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "0f5"
+						}
+					],
+					"alonepage": false,
+					"id": "0ca"
+				},
+				{
+					"displayName": {
+						"zh": "宇宙恐怪",
+						"en": "Cosmic Horror"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d2"
+				}
+			],
+			"alonepage": true,
+			"id": "0b6"
+		},
+		{
+			"displayName": {
+				"zh": "鸦阁魔域诸领域",
+				"en": "Domains of Ravenloft"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 3
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "鸦阁魔域的基本特性",
+						"en": "Nature of Ravenloft"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "迷雾",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "魔法与超自然",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "恐惧领域的日常生活",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "0fb"
+				},
+				{
+					"displayName": {
+						"zh": "领域特征",
+						"en": "Featured Domains"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "111"
+				},
+				{
+					"displayName": {
+						"zh": "显要特征",
+						"en": "Noteworthy Features"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "37d"
+				},
+				{
+					"displayName": {
+						"zh": "聚落与地点",
+						"en": "Settlements and Sites"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "37f"
+				},
+				{
+					"displayName": {
+						"zh": "施特拉德·冯·扎洛维奇",
+						"en": "Strahd von Zarovich"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "123"
+				},
+				{
+					"displayName": {
+						"zh": "巴洛维亚的冒险",
+						"en": "Adventures in Barovia"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "131"
+				},
+				{
+					"displayName": {
+						"zh": "塔季扬娜的转世",
+						"en": "Incarnations of Tatyana"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "132"
+				},
+				{
+					"displayName": {
+						"zh": "神脑",
+						"en": "The God-Brain"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "143"
+				},
+				{
+					"displayName": {
+						"zh": "血痕的冒险",
+						"en": "Adventures in Bluetspur"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14c"
+				},
+				{
+					"displayName": {
+						"zh": "回到血痕",
+						"en": "Return to Bluetspur"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14d"
+				},
+				{
+					"displayName": {
+						"zh": "伊凡娜·鲍里茨",
+						"en": "Ivana Boritsi"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "164"
+				},
+				{
+					"displayName": {
+						"zh": "伊凡·迪利斯尼亚",
+						"en": "Ivan Dilisnya"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "173"
+				},
+				{
+					"displayName": {
+						"zh": "博卡的冒险",
+						"en": "Adventures in Borca"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "182"
+				},
+				{
+					"displayName": {
+						"zh": "博卡的贵族",
+						"en": "Nobles of Borca"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "183"
+				},
+				{
+					"displayName": {
+						"zh": "博卡的阴谋",
+						"en": "Intrigue in Borca"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "184"
+				},
+				{
+					"displayName": {
+						"zh": "伊凡娜的阴谋",
+						"en": "Ivana's Intrigues"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "189"
+				},
+				{
+					"displayName": {
+						"zh": "伊凡的阴谋",
+						"en": "Ivan's Intrigues"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18d"
+				},
+				{
+					"displayName": {
+						"zh": "伊索尔德和\"忘忧\"",
+						"en": "Isolde and Nepenthe"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a0"
+				},
+				{
+					"displayName": {
+						"zh": "嘉年华的冒险",
+						"en": "Adventures in the Carnival"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ac"
+				},
+				{
+					"displayName": {
+						"zh": "达肯的继承者",
+						"en": "Inheritors of Darkon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1bb"
+				},
+				{
+					"displayName": {
+						"zh": "达肯的冒险",
+						"en": "Adventures in Darkon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1c6"
+				},
+				{
+					"displayName": {
+						"zh": "注亡领域",
+						"en": "The Doomed Domain"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1c7"
+				},
+				{
+					"displayName": {
+						"zh": "赛德拉·德奥内尔",
+						"en": "Saidra d'Honaire"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1dd"
+				},
+				{
+					"displayName": {
+						"zh": "德蒙利尔的冒险",
+						"en": "Adventures in Dementlieu"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1e8"
+				},
+				{
+					"displayName": {
+						"zh": "大假面舞会",
+						"en": "The Grand Masquerade"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1e9"
+				},
+				{
+					"displayName": {
+						"zh": "弗拉德斯卡·德拉科夫",
+						"en": "Vladeska Drakov"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "201"
+				},
+				{
+					"displayName": {
+						"zh": "法尔科夫尼亚的冒险",
+						"en": "Adventures in Falkovnia"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "20f"
+				},
+				{
+					"displayName": {
+						"zh": "莱卡的围攻",
+						"en": "Siege of Lekar"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "210"
+				},
+				{
+					"displayName": {
+						"zh": "安卡霍特普",
+						"en": "Ankhtepot"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "227"
+				},
+				{
+					"displayName": {
+						"zh": "哈拉吉尔的冒险",
+						"en": "Adventures in Har'Akir"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "235"
+				},
+				{
+					"displayName": {
+						"zh": "哈拉吉尔诸神",
+						"en": "Gods of Har'Akir"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "236"
+				},
+				{
+					"displayName": {
+						"zh": "黑暗领主的灵魂",
+						"en": "The Darklord's Soul"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "237"
+				},
+				{
+					"displayName": {
+						"zh": "哈兹里克",
+						"en": "Hazlik"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "24b"
+				},
+				{
+					"displayName": {
+						"zh": "哈兹兰的冒险",
+						"en": "Adventures in Hazlan"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "25a"
+				},
+				{
+					"displayName": {
+						"zh": "濒死领域中的魔法",
+						"en": "Magic in the Dying Domain"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "25b"
+				},
+				{
+					"displayName": {
+						"zh": "哈兹里克之眼",
+						"en": "The Eye of Hazlik"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "25d"
+				},
+				{
+					"displayName": {
+						"zh": "地点",
+						"en": "Sites"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "266"
+				},
+				{
+					"displayName": {
+						"zh": "钱江",
+						"en": "Tsien Chiang"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "26d"
+				},
+				{
+					"displayName": {
+						"zh": "艾卡西的冒险",
+						"en": "Adventures in I'Cath"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "27b"
+				},
+				{
+					"displayName": {
+						"zh": "艾卡西之梦境",
+						"en": "The Dream of I'Cath"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "27c"
+				},
+				{
+					"displayName": {
+						"zh": "拉米亚·瓦萨瓦丹",
+						"en": "Ramya Vasavadan"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "293"
+				},
+				{
+					"displayName": {
+						"zh": "卡拉克里的冒险",
+						"en": "Adventures in Kalakeri"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2a2"
+				},
+				{
+					"displayName": {
+						"zh": "瓦萨瓦丹叛徒",
+						"en": "Vasavadan Traitors"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2a3"
+				},
+				{
+					"displayName": {
+						"zh": "卡拉克里之乱",
+						"en": "Treachery in Kalakeri"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2a6"
+				},
+				{
+					"displayName": {
+						"zh": "哈肯·卢卡斯",
+						"en": "Harkon Lukas"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2c2"
+				},
+				{
+					"displayName": {
+						"zh": "卡塔卡斯的冒险",
+						"en": "Adventures in Kartakass"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2d0"
+				},
+				{
+					"displayName": {
+						"zh": "欲壑难填",
+						"en": "Insatiable Hungers"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2d1"
+				},
+				{
+					"displayName": {
+						"zh": "维克特拉·莫登海姆",
+						"en": "Viktra Mordenheim"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2e8"
+				},
+				{
+					"displayName": {
+						"zh": "拉莫迪亚的冒险",
+						"en": "Adventures in Lamordia"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2f4"
+				},
+				{
+					"displayName": {
+						"zh": "莫登海姆的怪物",
+						"en": "Mordenheim's Monsters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2f5"
+				},
+				{
+					"displayName": {
+						"zh": "威尔弗雷德·戈弗雷",
+						"en": "Wilfred Godefroy"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "30d"
+				},
+				{
+					"displayName": {
+						"zh": "莫登特的冒险",
+						"en": "Adventures in Mordent"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "31d"
+				},
+				{
+					"displayName": {
+						"zh": "闹鬼的莫登特",
+						"en": "Haunting Mordent"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "31e"
+				},
+				{
+					"displayName": {
+						"zh": "杰奎琳·雷尼尔",
+						"en": "Jacqueline Renier"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "336"
+				},
+				{
+					"displayName": {
+						"zh": "黎塞穆洛的冒险",
+						"en": "Adventures in Richemulot"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "344"
+				},
+				{
+					"displayName": {
+						"zh": "啮磨鼠疫",
+						"en": "The Gnawing Plague"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "345"
+				},
+				{
+					"displayName": {
+						"zh": "鼠疫周期",
+						"en": "Cycle of the Plague"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "34d"
+				},
+				{
+					"displayName": {
+						"zh": "主母洛琳达",
+						"en": "Mother Lorinda"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "361"
+				},
+				{
+					"displayName": {
+						"zh": "坦帕斯特的冒险",
+						"en": "Adventures in Tepest"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "36f"
+				},
+				{
+					"displayName": {
+						"zh": "维克塔村与奉献节",
+						"en": "Viktal and the Tithe"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "370"
+				},
+				{
+					"displayName": {
+						"zh": "查库娜",
+						"en": "Chakuna"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "385"
+				},
+				{
+					"displayName": {
+						"zh": "沃拉昆的冒险",
+						"en": "Adventures in Valachan"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "392"
+				},
+				{
+					"displayName": {
+						"zh": "心之试炼",
+						"en": "The Trial of Hearts"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "393"
+				},
+				{
+					"displayName": {
+						"zh": "赛尔1313号，悲叹列车",
+						"en": "Cyre 1313, The Mourning Rail"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "399"
+				},
+				{
+					"displayName": {
+						"zh": "弗兰",
+						"en": "Forlorn"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "39e"
+				},
+				{
+					"displayName": {
+						"zh": "艺术岛",
+						"en": "Ghastria"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3a3"
+				},
+				{
+					"displayName": {
+						"zh": "汉纳",
+						"en": "G'henna"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3a8"
+				},
+				{
+					"displayName": {
+						"zh": "母之爱",
+						"en": "Invidia"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ac"
+				},
+				{
+					"displayName": {
+						"zh": "女巫",
+						"en": "Keening"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3b0"
+				},
+				{
+					"displayName": {
+						"zh": "末日",
+						"en": "Klorr"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3b4"
+				},
+				{
+					"displayName": {
+						"zh": "动物岛",
+						"en": "Markovia"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3b8"
+				},
+				{
+					"displayName": {
+						"zh": "梦魇之地",
+						"en": "The Nightmare Lands"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3bc"
+				},
+				{
+					"displayName": {
+						"zh": "尼兰佳",
+						"en": "Niranjan"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3c1"
+				},
+				{
+					"displayName": {
+						"zh": "诺瓦华沙",
+						"en": "Nova Vaasa"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3c5"
+				},
+				{
+					"displayName": {
+						"zh": "灵偶之村",
+						"en": "Odaire"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3c9"
+				},
+				{
+					"displayName": {
+						"zh": "骑手之桥",
+						"en": "The Rider's Bridge"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3cd"
+				},
+				{
+					"displayName": {
+						"zh": "小丑音乐厅",
+						"en": "Risibilos"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3d2"
+				},
+				{
+					"displayName": {
+						"zh": "屠杀剧院",
+						"en": "Scaena"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3d6"
+				},
+				{
+					"displayName": {
+						"zh": "悲痛之海",
+						"en": "Sea of Sorrows"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3da"
+				},
+				{
+					"displayName": {
+						"zh": "暗影之地",
+						"en": "The Shadowlands"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3df"
+				},
+				{
+					"displayName": {
+						"zh": "苏拉涅",
+						"en": "Souragne"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3e3"
+				},
+				{
+					"displayName": {
+						"zh": "司堂顿高地",
+						"en": "Staunton Bluffs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3e7"
+				},
+				{
+					"displayName": {
+						"zh": "托伐戈",
+						"en": "Tovag"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3eb"
+				},
+				{
+					"displayName": {
+						"zh": "维治事务所",
+						"en": "Vhage Agency"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ef"
+				},
+				{
+					"displayName": {
+						"zh": "泽里西亚",
+						"en": "Zherisia"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3f3"
+				},
+				{
+					"displayName": {
+						"zh": "雾中旅人",
+						"en": "Travelers in the Mists"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "羽卫",
+								"en": "Keepers of the Feather"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "3f8"
+						},
+						{
+							"displayName": {
+								"zh": "维斯塔尼人",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "其他组织",
+								"en": "Other Groups"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "405"
+						}
+					],
+					"alonepage": false,
+					"id": "3f7"
+				},
+				{
+					"displayName": {
+						"zh": "维斯塔尼",
+						"en": "Vistani"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3fd"
+				},
+				{
+					"displayName": {
+						"zh": "迷雾漫游者",
+						"en": "Mist Wanderers"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "阿拉尼克·雷和亚瑟·塞德威克",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "招来者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "伊拉斯谟·范·里希藤",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "艾斯·德·阿维尼尔",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "菲兰·扎尔霍南",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "詹德·阳星",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "拉丽萨·雪鬃",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "鲁道夫·范·里希藤",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "威瑟梅-狐林孪生姐妹",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "40c"
+				},
+				{
+					"displayName": {
+						"zh": "面对黑暗领主",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "恐惧领域出身的角色",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "领域列表",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "巴洛维亚",
+								"en": "Barovia"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "114"
+						},
+						{
+							"displayName": {
+								"zh": "血痕",
+								"en": "Bluetspur"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "136"
+						},
+						{
+							"displayName": {
+								"zh": "博卡",
+								"en": "Borca"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "156"
+						},
+						{
+							"displayName": {
+								"zh": "嘉年华",
+								"en": "The Carnival"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "193"
+						},
+						{
+							"displayName": {
+								"zh": "达肯",
+								"en": "Darkon"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "1ad"
+						},
+						{
+							"displayName": {
+								"zh": "德蒙利尔",
+								"en": "Dementlieu"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "1ce"
+						},
+						{
+							"displayName": {
+								"zh": "法尔科夫尼亚",
+								"en": "Falkovnia"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "1f4"
+						},
+						{
+							"displayName": {
+								"zh": "哈拉吉尔",
+								"en": "Har'Akir"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "217"
+						},
+						{
+							"displayName": {
+								"zh": "哈兹兰",
+								"en": "Hazlan"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "23c"
+						},
+						{
+							"displayName": {
+								"zh": "艾'卡西",
+								"en": "I'Cath"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "25e"
+						},
+						{
+							"displayName": {
+								"zh": "卡拉克里",
+								"en": "Kalakeri"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "284"
+						},
+						{
+							"displayName": {
+								"zh": "卡塔卡斯",
+								"en": "Kartakass"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "2b4"
+						},
+						{
+							"displayName": {
+								"zh": "拉莫迪亚",
+								"en": "Lamordia"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "2da"
+						},
+						{
+							"displayName": {
+								"zh": "莫登特",
+								"en": "Mordent"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "300"
+						},
+						{
+							"displayName": {
+								"zh": "黎塞穆洛",
+								"en": "Richemulot"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "328"
+						},
+						{
+							"displayName": {
+								"zh": "坦帕斯特",
+								"en": "Tepest"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "353"
+						},
+						{
+							"displayName": {
+								"zh": "沃拉昆",
+								"en": "Valachan"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "377"
+						},
+						{
+							"displayName": {
+								"zh": "其他恐惧领域",
+								"en": "Other Domains of Dread"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "398"
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "0fa"
+		},
+		{
+			"displayName": {
+				"zh": "恐怖冒险",
+				"en": "Horror Adventures"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 4
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "准备恐怖",
+						"en": "Preparing for Horror"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "42b"
+				},
+				{
+					"displayName": {
+						"zh": "运作恐怖游戏",
+						"en": "Running Horror Games"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "436"
+				},
+				{
+					"displayName": {
+						"zh": "恐惧之后",
+						"en": "After the Horror"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "451"
+				},
+				{
+					"displayName": {
+						"zh": "塔罗卡牌组和通灵板",
+						"en": "Tarokka Deck and Spirit Board"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "452"
+				},
+				{
+					"displayName": {
+						"zh": "恐惧工具组",
+						"en": "Horror Toolkit"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "诅咒",
+								"en": "Curses"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": "456"
+						},
+						{
+							"displayName": {
+								"zh": "恐惧与压力",
+								"en": "Fear and Stress"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": "472"
+						},
+						{
+							"displayName": {
+								"zh": "灵异陷阱",
+								"en": "Haunted Traps"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": "478"
+						},
+						{
+							"displayName": {
+								"zh": "幸存者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "455"
+				},
+				{
+					"displayName": {
+						"zh": "诅咒范例",
+						"en": "Sample Curses"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "45d"
+				},
+				{
+					"displayName": {
+						"zh": "生还者",
+						"en": "Survivors"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "480"
+				}
+			],
+			"alonepage": true,
+			"id": "42a"
+		},
+		{
+			"displayName": {
+				"zh": "鸦阁怪物",
+				"en": "Monsters of Ravenloft"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 5
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "恐怖怪物",
+						"en": "Horror Monsters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "57d"
+				},
+				{
+					"displayName": {
+						"zh": "怪物图鉴",
+						"en": "Bestiary"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "58e"
+				},
+				{
+					"displayName": {
+						"zh": "异怪",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "星之子使者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "野兽",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "蛆虫集群与圣甲虫集群",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "构装",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "换身魔偶",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "邪魔",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "无情杀手",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "类人",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "奥西巴斯祭司",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "乌尔米斯特审判官",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "鸦人",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "怪兽",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "尸隐虫",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "小法妖",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "凶咒狼人",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "蚊蝠怪",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "不可名状之恐怖",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "植物",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "捕体植物",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "荚苗",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "亡灵",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "无骨者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "缸中之脑",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "死亡之颅",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "杜拉罕",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "缢语鬼",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "僵尸",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "死灵脓液",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "诺斯费拉图",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "吸血鬼夺心魔",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "丧尸",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "57c"
+		},
+		{
+			"displayName": {
+				"zh": "通灵板",
+				"en": "Spirit Board"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "454"
+		},
+		{
+			"displayName": {
+				"zh": "序言",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "欢迎来到鸦阁魔域",
+						"en": "Welcome to Ravenloft"
+					},
+					"ordinal": {
+						"type": "chapter",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "000"
+				},
+				{
+					"displayName": {
+						"zh": "游戏中的恐怖",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "鸦阁魔域的基本特性",
+						"en": "Nature of Ravenloft"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0fb"
+				},
+				{
+					"displayName": {
+						"zh": "迷雾之地",
+						"en": "The Land of the Mists"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "黑暗力量",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "迷雾",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "领域",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "黑暗领主",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "冒险者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "00c"
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "创建角色",
+				"en": "Character Creation"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "惊惧英雄",
+						"en": "Haunted Heroes"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "022"
+				},
+				{
+					"displayName": {
+						"zh": "血统",
+						"en": "Lineages"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "半血裔",
+								"en": "Dhampir"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": "02f"
+						},
+						{
+							"displayName": {
+								"zh": "巫咒之子",
+								"en": "Hexblood"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": "041"
+						},
+						{
+							"displayName": {
+								"zh": "重生者",
+								"en": "Reborn"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": "053"
+						}
+					],
+					"alonepage": true,
+					"id": "029"
+				},
+				{
+					"displayName": {
+						"zh": "黑暗赠礼",
+						"en": "Dark Gifts"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "黑暗交易",
+								"en": "Dark Bargains"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "064"
+						},
+						{
+							"displayName": {
+								"zh": "黑暗赠礼描述",
+								"en": "Dark Gift Descriptions"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [
+								{
+									"displayName": {
+										"zh": "灵魂回荡",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "汇灵低语",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "活影子",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "迷雾行者",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "第二形态",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "共生存在",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "死亡之触",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								},
+								{
+									"displayName": {
+										"zh": "注视者",
+										"en": ""
+									},
+									"ordinal": {
+										"type": "text",
+										"identifier": 0
+									},
+									"source": "",
+									"headers": [],
+									"alonepage": false,
+									"id": ""
+								}
+							],
+							"alonepage": false,
+							"id": "065"
+						}
+					],
+					"alonepage": true,
+					"id": "063"
+				},
+				{
+					"displayName": {
+						"zh": "子职选项",
+						"en": "Subclass Options"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "吟游诗人-精魂学院",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "魔契师-死灵宗主",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "08c"
+				},
+				{
+					"displayName": {
+						"zh": "背景",
+						"en": "Backgrounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "噩梦缠身",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "调查员",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "09c"
+				},
+				{
+					"displayName": {
+						"zh": "恐怖饰品",
+						"en": "Horror Trinkets"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b5"
+				}
+			],
+			"alonepage": true,
+			"id": "019"
+		},
+		{
+			"displayName": {
+				"zh": "通灵板",
+				"en": "Spirit Board"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "454"
+		}
+	]
 }

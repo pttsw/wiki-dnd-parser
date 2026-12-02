@@ -39,7 +39,7 @@ const isFullWidth = (ch: string): boolean => Boolean(ch) && FULL_WIDTH.test(ch);
 const isAsciiAlnum = (ch: string): boolean => Boolean(ch) && ASCII_ALNUM.test(ch);
 
 /** 处理一段未被保护的文本 */
-const normalizeSegment = (segment: string): string => {
+const normalizeSegment = (segment: string, spacing: boolean = true, collapseNameSpaces: boolean = false): string => {
     if (!segment || !CJK_TEXT.test(segment)) return segment;
 
     let text = segment;
@@ -56,7 +56,16 @@ const normalizeSegment = (segment: string): string => {
     // 3) 清理转换后可能出现的叠标点：句末标点后的逗号、重复的逗号/句号
     text = text.replace(/([。！？])\s*[，,]/g, '$1').replace(/，{2,}/g, '，').replace(/。{2,}/g, '。');
 
-    // 4) 中文与英文/数字之间补空格
+    // 4) 名称/标题类字段：去掉中文与英文/数字之间已有的空格
+    if (collapseNameSpaces) {
+        text = text
+            .replace(/([\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF])\s+([A-Za-z0-9])/g, '$1$2')
+            .replace(/([A-Za-z0-9])\s+([\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF])/g, '$1$2');
+    }
+
+    if (!spacing) return text;
+
+    // 5) 中文与英文/数字之间补空格
     let spaced = '';
     for (const ch of text) {
         const prev = spaced.slice(-1);
@@ -77,15 +86,20 @@ const normalizeSegment = (segment: string): string => {
 /**
  * 规范化一段中文文本（含受保护片段的安全处理）。
  */
-export const normalizeChineseText = (input: string): string => {
+export const normalizeChineseText = (
+    input: string,
+    options: { spacing?: boolean; collapseNameSpaces?: boolean } = {}
+): string => {
     if (!input || !CJK_TEXT.test(input)) return input;
+    const spacing = options.spacing !== false;
+    const collapseNameSpaces = options.collapseNameSpaces === true;
 
     const parts = input.split(PROTECTED_SPLIT);
     let result = '';
     for (let i = 0; i < parts.length; i++) {
         // split 带捕获组时，奇数下标是受保护片段
         if (i % 2 === 1) result += parts[i];
-        else result += normalizeSegment(parts[i]);
+        else result += normalizeSegment(parts[i], spacing, collapseNameSpaces);
     }
     return result;
 };
@@ -94,6 +108,12 @@ export const normalizeChineseText = (input: string): string => {
 const SKIP_KEYS = new Set([
     'id', 'uid', 'source', 'ENG_name', 'hash', 'url', 'path', 'code',
     'abbreviation', 'inherits', 'template', 'copy',
+]);
+
+const NAME_KEYS = new Set([
+    'name', 'title', 'caption', 'shortName', 'subclassTitle',
+    'className', 'raceName', 'subclassShortName', 'displayName',
+    'altNames', 'alias',
 ]);
 
 const shouldSkipKey = (key: string): boolean =>
@@ -109,7 +129,8 @@ interface TransformResult {
 export const normalizeJsonValue = (value: any, key = ''): TransformResult => {
     if (typeof value === 'string') {
         if (shouldSkipKey(key)) return { value, changed: false, strings: 0 };
-        const next = normalizeChineseText(value);
+        const isNameKey = NAME_KEYS.has(key);
+        const next = normalizeChineseText(value, { spacing: !isNameKey, collapseNameSpaces: isNameKey });
         return { value: next, changed: next !== value, strings: next !== value ? 1 : 0 };
     }
     if (Array.isArray(value)) {
@@ -153,7 +174,7 @@ interface CacheEntry {
 
 const CACHE_PATH = path.join('repo-cache', 'zh-normalize-cache.json');
 // 规则变化时递增，旧缓存自动失效
-const CACHE_VERSION = 2;
+const CACHE_VERSION = 3;
 
 const loadCache = async (cachePath: string = CACHE_PATH): Promise<Map<string, CacheEntry>> => {
     try {

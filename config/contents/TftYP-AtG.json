@@ -1,3333 +1,3333 @@
 {
-    "_hjschema": "出版物",
-    "id": "TftYP-AtG",
-    "dataType": "adventure",
-    "booktype": "模组",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "TftYP-AtG",
-    "cover": {
-        "path": "covers-TftYP.webp",
-        "type": "internal"
-    },
-    "published": "2017-03-24",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "哈欠传送门故事集：挑战巨人",
-        "en": "Tales from the Yawning Portal: Against the Giants"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "前言",
-                "en": "Preface"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "使用本书",
-                        "en": "Using This Book"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "哈欠传送门",
-                        "en": "The Yawning Portal"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "00d"
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "对抗巨人",
-                "en": "Against the Giants"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运行冒险",
-                        "en": "Running the Adventures"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "01b"
-                },
-                {
-                    "displayName": {
-                        "zh": "定制巨人",
-                        "en": "Customizing the Giants"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "021"
-                },
-                {
-                    "displayName": {
-                        "zh": "运作冒险",
-                        "en": "Running the Adventure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "151"
-                },
-                {
-                    "displayName": {
-                        "zh": "上层区域：总体特征",
-                        "en": "Upper Works: General Features"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "027"
-                },
-                {
-                    "displayName": {
-                        "zh": "上层地点",
-                        "en": "Upper Level Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0cb"
-                },
-                {
-                    "displayName": {
-                        "zh": "1. 前门和门厅",
-                        "en": "1. Front Gate and Foyer"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "035"
-                },
-                {
-                    "displayName": {
-                        "zh": "1B. 塔楼守卫",
-                        "en": "1B. Tower Guard"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "038"
-                },
-                {
-                    "displayName": {
-                        "zh": "2. 副首领的房间",
-                        "en": "2. Subchief's Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03b"
-                },
-                {
-                    "displayName": {
-                        "zh": "3. 宿舍",
-                        "en": "3. Dormitory"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03e"
-                },
-                {
-                    "displayName": {
-                        "zh": "4. 兵营",
-                        "en": "4. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03f"
-                },
-                {
-                    "displayName": {
-                        "zh": "5. 女仆室",
-                        "en": "5. Maids' Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "042"
-                },
-                {
-                    "displayName": {
-                        "zh": "6. 首领大厅",
-                        "en": "6. Hall of the Chief"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "045"
-                },
-                {
-                    "displayName": {
-                        "zh": "7. 酋长妻子的房间",
-                        "en": "7. Chamber of the Chief's Wife"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "048"
-                },
-                {
-                    "displayName": {
-                        "zh": "8. 首领的房间",
-                        "en": "8. Chief's Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "04b"
-                },
-                {
-                    "displayName": {
-                        "zh": "9. 武器室",
-                        "en": "9. Arms Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "04c"
-                },
-                {
-                    "displayName": {
-                        "zh": "10. 小餐厅",
-                        "en": "10. Small Dining Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "04f"
-                },
-                {
-                    "displayName": {
-                        "zh": "10A. 秘密楼梯",
-                        "en": "10A. Secret Stairs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "052"
-                },
-                {
-                    "displayName": {
-                        "zh": "11. 大厅",
-                        "en": "11. Great Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "053"
-                },
-                {
-                    "displayName": {
-                        "zh": "12. 军械库",
-                        "en": "12. Arsenal Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "057"
-                },
-                {
-                    "displayName": {
-                        "zh": "13. 武器室",
-                        "en": "13. Weapons Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "058"
-                },
-                {
-                    "displayName": {
-                        "zh": "14. 主客房",
-                        "en": "14. Main Guest Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05b"
-                },
-                {
-                    "displayName": {
-                        "zh": "15. 公共休息室",
-                        "en": "15. Common Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05e"
-                },
-                {
-                    "displayName": {
-                        "zh": "16. 公共休息室",
-                        "en": "16. Common Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05f"
-                },
-                {
-                    "displayName": {
-                        "zh": "17. 厨房",
-                        "en": "17. Kitchen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "062"
-                },
-                {
-                    "displayName": {
-                        "zh": "18. 厨房工作室",
-                        "en": "18. Kitchen Workroom"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "063"
-                },
-                {
-                    "displayName": {
-                        "zh": "18A. 食品储藏室",
-                        "en": "18A. Pantry"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "064"
-                },
-                {
-                    "displayName": {
-                        "zh": "19. 仆人区",
-                        "en": "19. Servants' Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "194"
-                },
-                {
-                    "displayName": {
-                        "zh": "20. 兽人奴隶区",
-                        "en": "20. Orc Slave Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "066"
-                },
-                {
-                    "displayName": {
-                        "zh": "21. 食人魔住处",
-                        "en": "21. Ogre Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "067"
-                },
-                {
-                    "displayName": {
-                        "zh": "22. 开放庭院",
-                        "en": "22. Open Yard"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06a"
-                },
-                {
-                    "displayName": {
-                        "zh": "23. 警卫室",
-                        "en": "23. Guard Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06b"
-                },
-                {
-                    "displayName": {
-                        "zh": "24. 兵营室",
-                        "en": "24. Barracks Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06c"
-                },
-                {
-                    "displayName": {
-                        "zh": "25. 兵营室",
-                        "en": "25. Barracks Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06d"
-                },
-                {
-                    "displayName": {
-                        "zh": "地下城层：一般特征",
-                        "en": "Dungeon Level: General Features"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "070"
-                },
-                {
-                    "displayName": {
-                        "zh": "地下城层位置",
-                        "en": "Dungeon Level Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "07b"
-                },
-                {
-                    "displayName": {
-                        "zh": "1. 集结区",
-                        "en": "1. Marshaling Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "07c"
-                },
-                {
-                    "displayName": {
-                        "zh": "2. 守护者大厅",
-                        "en": "2. Chamber of the Keeper"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "07d"
-                },
-                {
-                    "displayName": {
-                        "zh": "3. 牢房区",
-                        "en": "3. Cell Block"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "080"
-                },
-                {
-                    "displayName": {
-                        "zh": "4. 前哨站",
-                        "en": "4. Outpost"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "088"
-                },
-                {
-                    "displayName": {
-                        "zh": "5. 兵营",
-                        "en": "5. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "089"
-                },
-                {
-                    "displayName": {
-                        "zh": "6. 兵营",
-                        "en": "6. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08a"
-                },
-                {
-                    "displayName": {
-                        "zh": "7. 熊地精队长的房间",
-                        "en": "7. Chamber of the Bugbear Captain"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08b"
-                },
-                {
-                    "displayName": {
-                        "zh": "8. 前哨站",
-                        "en": "8. Outpost"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08c"
-                },
-                {
-                    "displayName": {
-                        "zh": "9. 兵营",
-                        "en": "9. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08e"
-                },
-                {
-                    "displayName": {
-                        "zh": "10. 营房",
-                        "en": "10. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08f"
-                },
-                {
-                    "displayName": {
-                        "zh": "11. 兵营",
-                        "en": "11. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "090"
-                },
-                {
-                    "displayName": {
-                        "zh": "12. 兵营",
-                        "en": "12. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "093"
-                },
-                {
-                    "displayName": {
-                        "zh": "13. 兵营",
-                        "en": "13. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "094"
-                },
-                {
-                    "displayName": {
-                        "zh": "14. 营房",
-                        "en": "14. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "095"
-                },
-                {
-                    "displayName": {
-                        "zh": "15. 拷问室",
-                        "en": "15. Torture Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "096"
-                },
-                {
-                    "displayName": {
-                        "zh": "16. 武器库和铁匠铺",
-                        "en": "16. Armory and Smithy"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "099"
-                },
-                {
-                    "displayName": {
-                        "zh": "17. 阻塞通道",
-                        "en": "17. Blocked Passage"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09c"
-                },
-                {
-                    "displayName": {
-                        "zh": "17A. 怪异废弃神庙",
-                        "en": "17A. Weird Abandoned Temple"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09d"
-                },
-                {
-                    "displayName": {
-                        "zh": "18. 埋藏的圣器室",
-                        "en": "18. Buried Vestry"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a0"
-                },
-                {
-                    "displayName": {
-                        "zh": "19. 自然洞穴",
-                        "en": "19. Natural Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a1"
-                },
-                {
-                    "displayName": {
-                        "zh": "20. 穴蜥人洞穴",
-                        "en": "20. Troglodyte Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a5"
-                },
-                {
-                    "displayName": {
-                        "zh": "21. 蜥蜴巢穴",
-                        "en": "21. Lizards' Lair"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a8"
-                },
-                {
-                    "displayName": {
-                        "zh": "22. 通往蓄水池的部分清理通道",
-                        "en": "22. Partially Cleared Passage to Cistern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a9"
-                },
-                {
-                    "displayName": {
-                        "zh": "23. 腐肉爬行者洞穴",
-                        "en": "23. Cavern of the Carrion Crawlers"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0aa"
-                },
-                {
-                    "displayName": {
-                        "zh": "24. 储藏室",
-                        "en": "24. Storage Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ad"
-                },
-                {
-                    "displayName": {
-                        "zh": "25. 酒窖",
-                        "en": "25. Wine Cellar"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "26. 清查中画廊",
-                        "en": "26. Gallery Under Clearance"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b1"
-                },
-                {
-                    "displayName": {
-                        "zh": "27. 清理中的房间",
-                        "en": "27. Chamber Under Clearance"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b2"
-                },
-                {
-                    "displayName": {
-                        "zh": "28. 石巨人矿工的住所",
-                        "en": "28. Quarters for Stone Giant Miners"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b3"
-                },
-                {
-                    "displayName": {
-                        "zh": "29. 假宝藏",
-                        "en": "29. False Treasure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b6"
-                },
-                {
-                    "displayName": {
-                        "zh": "30. 被囚禁的守卫",
-                        "en": "30. Imprisoned Guards"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b7"
-                },
-                {
-                    "displayName": {
-                        "zh": "31. 小型宝物室",
-                        "en": "31. Minor Treasure Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b8"
-                },
-                {
-                    "displayName": {
-                        "zh": "32. 密室",
-                        "en": "32. Secret Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0bb"
-                },
-                {
-                    "displayName": {
-                        "zh": "33. 首领的秘密宝库",
-                        "en": "33. Chief's Secret Treasure Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0bc"
-                },
-                {
-                    "displayName": {
-                        "zh": "运作冒险",
-                        "en": "Running the Adventure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "151"
-                },
-                {
-                    "displayName": {
-                        "zh": "上层：一般特征",
-                        "en": "Upper Level: General Features"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0c1"
-                },
-                {
-                    "displayName": {
-                        "zh": "上层地点",
-                        "en": "Upper Level Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0cb"
-                },
-                {
-                    "displayName": {
-                        "zh": "1. 守卫室冰洞",
-                        "en": "1. Guardroom Ice Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0cc"
-                },
-                {
-                    "displayName": {
-                        "zh": "2. 守卫室冰洞",
-                        "en": "2. Guardroom Ice Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0cd"
-                },
-                {
-                    "displayName": {
-                        "zh": "3. 空的冰洞",
-                        "en": "3. Empty Ice Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d0"
-                },
-                {
-                    "displayName": {
-                        "zh": "4. 小冰洞",
-                        "en": "4. Small Ice Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d1"
-                },
-                {
-                    "displayName": {
-                        "zh": "5. 冰洞",
-                        "en": "5. Ice Caverns"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d2"
-                },
-                {
-                    "displayName": {
-                        "zh": "6. 补给品",
-                        "en": "6. Provisions"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d5"
-                },
-                {
-                    "displayName": {
-                        "zh": "7. 洞穴",
-                        "en": "7. Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d8"
-                },
-                {
-                    "displayName": {
-                        "zh": "8. 南方洞穴",
-                        "en": "8. South Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0db"
-                },
-                {
-                    "displayName": {
-                        "zh": "9. 西北室",
-                        "en": "9. Northwest Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0df"
-                },
-                {
-                    "displayName": {
-                        "zh": "10. 东南室",
-                        "en": "10. Southeast Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e0"
-                },
-                {
-                    "displayName": {
-                        "zh": "11. 骨洞",
-                        "en": "11. Cave of Bones"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e3"
-                },
-                {
-                    "displayName": {
-                        "zh": "12. 下层骨洞",
-                        "en": "12. Lower Bone Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e6"
-                },
-                {
-                    "displayName": {
-                        "zh": "13. 冰洞",
-                        "en": "13. Ice Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e9"
-                },
-                {
-                    "displayName": {
-                        "zh": "14. 雾气冰洞",
-                        "en": "14. Misty Ice Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ec"
-                },
-                {
-                    "displayName": {
-                        "zh": "15. 冰洞",
-                        "en": "15. Ice Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ed"
-                },
-                {
-                    "displayName": {
-                        "zh": "16. 外层睡眠区",
-                        "en": "16. Outer Sleeping Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ef"
-                },
-                {
-                    "displayName": {
-                        "zh": "17. 上层休息区",
-                        "en": "17. Upper Sleeping Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0f0"
-                },
-                {
-                    "displayName": {
-                        "zh": "18. 中央休息区",
-                        "en": "18. Middle Sleeping Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0f1"
-                },
-                {
-                    "displayName": {
-                        "zh": "19. 下层睡眠区",
-                        "en": "19. Lower Sleeping Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0f2"
-                },
-                {
-                    "displayName": {
-                        "zh": "20. 冰储存洞",
-                        "en": "20. Ice Storage Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0f3"
-                },
-                {
-                    "displayName": {
-                        "zh": "21. 冰洞",
-                        "en": "21. Ice Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0f4"
-                },
-                {
-                    "displayName": {
-                        "zh": "22. 守卫冰洞",
-                        "en": "22. Guard Ice Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0f5"
-                },
-                {
-                    "displayName": {
-                        "zh": "23. 守卫洞穴",
-                        "en": "23. Guard Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0f8"
-                },
-                {
-                    "displayName": {
-                        "zh": "24. 访客洞穴",
-                        "en": "24. Visitors' Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0fc"
-                },
-                {
-                    "displayName": {
-                        "zh": "25. 访客洞穴",
-                        "en": "25. Visitors' Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ff"
-                },
-                {
-                    "displayName": {
-                        "zh": "26. 特殊访客洞穴",
-                        "en": "26. Special Visitors' Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "102"
-                },
-                {
-                    "displayName": {
-                        "zh": "27. 冬季狼群",
-                        "en": "27. Winter Wolf Pack"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "105"
-                },
-                {
-                    "displayName": {
-                        "zh": "28. 雪覆盖的冰穹",
-                        "en": "28. Snow-Covered Dome of Ice"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "106"
-                },
-                {
-                    "displayName": {
-                        "zh": "29. 白色布丁",
-                        "en": "29. White Puddings"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "107"
-                },
-                {
-                    "displayName": {
-                        "zh": "下层：一般特征",
-                        "en": "Lower Level: General Features"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "108"
-                },
-                {
-                    "displayName": {
-                        "zh": "下层地点",
-                        "en": "Lower Level Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "10f"
-                },
-                {
-                    "displayName": {
-                        "zh": "1. 宏伟入口洞穴",
-                        "en": "1. Grand Entry Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "110"
-                },
-                {
-                    "displayName": {
-                        "zh": "2. 拱顶洞穴",
-                        "en": "2. Vaulted Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "113"
-                },
-                {
-                    "displayName": {
-                        "zh": "2A. 龙之岩架",
-                        "en": "2A. Dragon's Ledge"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "116"
-                },
-                {
-                    "displayName": {
-                        "zh": "3. 废弃的储藏洞",
-                        "en": "3. Abandoned Storage Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "119"
-                },
-                {
-                    "displayName": {
-                        "zh": "4. 废弃洞穴",
-                        "en": "4. Deserted Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "11a"
-                },
-                {
-                    "displayName": {
-                        "zh": "4A. 石块碎石",
-                        "en": "4A. Stone Rubble"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "11d"
-                },
-                {
-                    "displayName": {
-                        "zh": "4B. 饥饿与跳跃",
-                        "en": "4B. Hungry and Hopping"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "120"
-                },
-                {
-                    "displayName": {
-                        "zh": "5. 入口洞穴",
-                        "en": "5. Entrance Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "121"
-                },
-                {
-                    "displayName": {
-                        "zh": "6. 使者洞窟",
-                        "en": "6. Emissaries' Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "122"
-                },
-                {
-                    "displayName": {
-                        "zh": "7. 宾客洞穴",
-                        "en": "7. Guest Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "125"
-                },
-                {
-                    "displayName": {
-                        "zh": "8. 监狱洞穴",
-                        "en": "8. Prison Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "128"
-                },
-                {
-                    "displayName": {
-                        "zh": "9. 仆人区洞窟",
-                        "en": "9. Servants' Quarters Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "12b"
-                },
-                {
-                    "displayName": {
-                        "zh": "10. 前洞",
-                        "en": "10. Antecavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "12e"
-                },
-                {
-                    "displayName": {
-                        "zh": "11. 贾尔的大洞穴",
-                        "en": "11. Great Cavern of the Jarl"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "12f"
-                },
-                {
-                    "displayName": {
-                        "zh": "12. 观众壁龛和宝座台",
-                        "en": "12. Audience Alcove and Throne Dais"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "132"
-                },
-                {
-                    "displayName": {
-                        "zh": "13. 守卫区",
-                        "en": "13. Guard Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "135"
-                },
-                {
-                    "displayName": {
-                        "zh": "14. 厨房",
-                        "en": "14. Kitchen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "136"
-                },
-                {
-                    "displayName": {
-                        "zh": "15. 武器洞穴",
-                        "en": "15. Weapons Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "137"
-                },
-                {
-                    "displayName": {
-                        "zh": "16. 公共区域洞穴",
-                        "en": "16. Common Quarters Caverns"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "138"
-                },
-                {
-                    "displayName": {
-                        "zh": "17. 狗舍洞",
-                        "en": "17. Kennel Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "13b"
-                },
-                {
-                    "displayName": {
-                        "zh": "18. 西室",
-                        "en": "18. West Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "141"
-                },
-                {
-                    "displayName": {
-                        "zh": "19. 东厅",
-                        "en": "19. East Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "142"
-                },
-                {
-                    "displayName": {
-                        "zh": "20. 首领的前洞和战利品大厅",
-                        "en": "20. Jarl's Antecavern and Trophy Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "143"
-                },
-                {
-                    "displayName": {
-                        "zh": "21. 贾尔·格鲁努尔的私人洞穴",
-                        "en": "21. Jarl Grugnur's Private Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "148"
-                },
-                {
-                    "displayName": {
-                        "zh": "运作冒险",
-                        "en": "Running the Adventure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "151"
-                },
-                {
-                    "displayName": {
-                        "zh": "入口层：一般特征",
-                        "en": "Entrance Level: General Features"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "153"
-                },
-                {
-                    "displayName": {
-                        "zh": "入口层位置",
-                        "en": "Entrance Level Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15c"
-                },
-                {
-                    "displayName": {
-                        "zh": "1. 入口通道",
-                        "en": "1. Entry Passage"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15d"
-                },
-                {
-                    "displayName": {
-                        "zh": "1A. 壁龛",
-                        "en": "1A. Alcove"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15e"
-                },
-                {
-                    "displayName": {
-                        "zh": "2. 大厅",
-                        "en": "2. Grand Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15f"
-                },
-                {
-                    "displayName": {
-                        "zh": "3. 宝座室和接见厅",
-                        "en": "3. Throne Room and Audience Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "160"
-                },
-                {
-                    "displayName": {
-                        "zh": "4. 女王仆人的房间",
-                        "en": "4. Chamber of the Queen's Servants"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "163"
-                },
-                {
-                    "displayName": {
-                        "zh": "5. 女王的房间",
-                        "en": "5. Queen's Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "166"
-                },
-                {
-                    "displayName": {
-                        "zh": "6. 国王卫队大厅",
-                        "en": "6. Chamber of the King's Guards"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "169"
-                },
-                {
-                    "displayName": {
-                        "zh": "7. 国王斯努尔的私人房间",
-                        "en": "7. King Snurre's Private Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "16c"
-                },
-                {
-                    "displayName": {
-                        "zh": "8. 多头蛇洞",
-                        "en": "8. Hydra Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "170"
-                },
-                {
-                    "displayName": {
-                        "zh": "9. 国王斯努尔的宝藏洞穴",
-                        "en": "9. King Snurre's Treasure Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "171"
-                },
-                {
-                    "displayName": {
-                        "zh": "10. 军械库综合区",
-                        "en": "10. Arsenal Complex"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "174"
-                },
-                {
-                    "displayName": {
-                        "zh": "10A. 西军械库",
-                        "en": "10A. West Arsenal"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "176"
-                },
-                {
-                    "displayName": {
-                        "zh": "10B. 东部军械库",
-                        "en": "10B. East Arsenal"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "178"
-                },
-                {
-                    "displayName": {
-                        "zh": "11. 奇美拉围栏",
-                        "en": "11. Chimera Pen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "17a"
-                },
-                {
-                    "displayName": {
-                        "zh": "12. 顾问住处",
-                        "en": "12. Advisor's Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "17b"
-                },
-                {
-                    "displayName": {
-                        "zh": "12A. 奥姆比的书房",
-                        "en": "12A. Obmi's Study"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "17e"
-                },
-                {
-                    "displayName": {
-                        "zh": "12B. 奥米尼的卧室",
-                        "en": "12B. Obmi's Bedchamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "181"
-                },
-                {
-                    "displayName": {
-                        "zh": "13. 议事厅",
-                        "en": "13. Council Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "184"
-                },
-                {
-                    "displayName": {
-                        "zh": "13A. 西壁龛",
-                        "en": "13A. West Alcove"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "185"
-                },
-                {
-                    "displayName": {
-                        "zh": "13B. 南壁龛",
-                        "en": "13B. South Alcove"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "188"
-                },
-                {
-                    "displayName": {
-                        "zh": "14. 门卫",
-                        "en": "14. Door Guard"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "189"
-                },
-                {
-                    "displayName": {
-                        "zh": "15. 厨房",
-                        "en": "15. Kitchen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18a"
-                },
-                {
-                    "displayName": {
-                        "zh": "16. 储藏室",
-                        "en": "16. Storage Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18d"
-                },
-                {
-                    "displayName": {
-                        "zh": "17. 宾客室",
-                        "en": "17. Guest Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18e"
-                },
-                {
-                    "displayName": {
-                        "zh": "18. 兵营",
-                        "en": "18. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "191"
-                },
-                {
-                    "displayName": {
-                        "zh": "19. 仆人区",
-                        "en": "19. Servants' Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "194"
-                },
-                {
-                    "displayName": {
-                        "zh": "20. 公共生活区",
-                        "en": "20. Communal Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "197"
-                },
-                {
-                    "displayName": {
-                        "zh": "21. 狗舍入口大厅",
-                        "en": "21. Entry Hall of the Kennels"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "19a"
-                },
-                {
-                    "displayName": {
-                        "zh": "22. 犬舍室",
-                        "en": "22. Kennel Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "19b"
-                },
-                {
-                    "displayName": {
-                        "zh": "23. 狗舍管理员的住处",
-                        "en": "23. Kennel Keeper's Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "19c"
-                },
-                {
-                    "displayName": {
-                        "zh": "24. 岗哨",
-                        "en": "24. Guardpost"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "19f"
-                },
-                {
-                    "displayName": {
-                        "zh": "25. 兵营",
-                        "en": "25. Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a0"
-                },
-                {
-                    "displayName": {
-                        "zh": "第二层：总体特征",
-                        "en": "Second Level: General Features"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a3"
-                },
-                {
-                    "displayName": {
-                        "zh": "第二层地点",
-                        "en": "Second Level Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ac"
-                },
-                {
-                    "displayName": {
-                        "zh": "1. 死者之厅",
-                        "en": "1. Hall of the Dead"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ad"
-                },
-                {
-                    "displayName": {
-                        "zh": "2. 双头巨人守卫室",
-                        "en": "2. Ettin Guards' Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b0"
-                },
-                {
-                    "displayName": {
-                        "zh": "3. 访客室",
-                        "en": "3. Visitors' Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b3"
-                },
-                {
-                    "displayName": {
-                        "zh": "4. 储藏室",
-                        "en": "4. Storage Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b8"
-                },
-                {
-                    "displayName": {
-                        "zh": "5. 公共生活区",
-                        "en": "5. Community Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1bb"
-                },
-                {
-                    "displayName": {
-                        "zh": "6. 铁匠铺",
-                        "en": "6. Smithy"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1be"
-                },
-                {
-                    "displayName": {
-                        "zh": "7. 拷问室",
-                        "en": "7. Torture Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1c1"
-                },
-                {
-                    "displayName": {
-                        "zh": "8. 密室",
-                        "en": "8. Secret Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1d6"
-                },
-                {
-                    "displayName": {
-                        "zh": "9. 巨人崇拜区",
-                        "en": "9. Giants' Worship Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1da"
-                },
-                {
-                    "displayName": {
-                        "zh": "10. 仆人和奴隶的礼拜区",
-                        "en": "10. Servants' and Thralls' Worship Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1db"
-                },
-                {
-                    "displayName": {
-                        "zh": "11. 神职人员区",
-                        "en": "11. Priests' Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1dc"
-                },
-                {
-                    "displayName": {
-                        "zh": "12. 黑暗精灵牧师区",
-                        "en": "12. Drow Clerics' Area"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1de"
-                },
-                {
-                    "displayName": {
-                        "zh": "13. 宾客室",
-                        "en": "13. Guest Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1e3"
-                },
-                {
-                    "displayName": {
-                        "zh": "客房",
-                        "en": "14. Guest Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1e6"
-                },
-                {
-                    "displayName": {
-                        "zh": "15. 巨魔的房间",
-                        "en": "15. Trolls' Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1e9"
-                },
-                {
-                    "displayName": {
-                        "zh": "16. 奴隶围栏",
-                        "en": "16. Thrall Pen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ec"
-                },
-                {
-                    "displayName": {
-                        "zh": "17. 奴隶围栏",
-                        "en": "17. Thrall Pen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ed"
-                },
-                {
-                    "displayName": {
-                        "zh": "第三层：总体特征",
-                        "en": "Third Level: General Features"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ee"
-                },
-                {
-                    "displayName": {
-                        "zh": "第三层地点",
-                        "en": "Third Level Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1f5"
-                },
-                {
-                    "displayName": {
-                        "zh": "1. 洞穴",
-                        "en": "1. Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1f6"
-                },
-                {
-                    "displayName": {
-                        "zh": "2. 发光洞窟",
-                        "en": "2. Glowing Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1f9"
-                },
-                {
-                    "displayName": {
-                        "zh": "3. 洞穴尽头",
-                        "en": "3. Cavern End"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1fa"
-                },
-                {
-                    "displayName": {
-                        "zh": "4. 洞穴",
-                        "en": "4. Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1fb"
-                },
-                {
-                    "displayName": {
-                        "zh": "5. 洞穴",
-                        "en": "5. Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1fc"
-                },
-                {
-                    "displayName": {
-                        "zh": "6. 大型拱顶洞穴",
-                        "en": "6. Great Vaulted Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1fd"
-                },
-                {
-                    "displayName": {
-                        "zh": "7. 宝藏洞穴",
-                        "en": "7. Treasure Trove Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1fe"
-                },
-                {
-                    "displayName": {
-                        "zh": "8. 洞窟",
-                        "en": "8. Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "201"
-                },
-                {
-                    "displayName": {
-                        "zh": "9. 宽阔通道",
-                        "en": "9. Wide Passage"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "204"
-                },
-                {
-                    "displayName": {
-                        "zh": "10. 歌唱之厅",
-                        "en": "10. Singing Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "207"
-                },
-                {
-                    "displayName": {
-                        "zh": "11. 巨魔附属建筑",
-                        "en": "11. Troll Annex"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "20b"
-                },
-                {
-                    "displayName": {
-                        "zh": "12. 巨魔中心",
-                        "en": "12. Troll Central"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "20c"
-                },
-                {
-                    "displayName": {
-                        "zh": "13. 巨魔天堂",
-                        "en": "13. Troll Heaven"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "20d"
-                },
-                {
-                    "displayName": {
-                        "zh": "14. 狭窄洞穴",
-                        "en": "14. Narrow Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "20e"
-                },
-                {
-                    "displayName": {
-                        "zh": "15. 灰色洞窟",
-                        "en": "15. Gray Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "20f"
-                },
-                {
-                    "displayName": {
-                        "zh": "16. 小洞穴",
-                        "en": "16. Small Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "212"
-                },
-                {
-                    "displayName": {
-                        "zh": "17. 宝石洞穴",
-                        "en": "17. Jeweled Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "213"
-                },
-                {
-                    "displayName": {
-                        "zh": "18. 小洞窟",
-                        "en": "18. Small Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "216"
-                },
-                {
-                    "displayName": {
-                        "zh": "19. 火蜥蜴中心",
-                        "en": "19. Salamander Central"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "219"
-                },
-                {
-                    "displayName": {
-                        "zh": "20. 议事厅和黑暗精灵总部",
-                        "en": "20. Council Chamber and Drow HQ"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "21a"
-                }
-            ],
-            "alonepage": true,
-            "id": "01a"
-        },
-        {
-            "displayName": {
-                "zh": "魔法物品",
-                "en": "Magic Items"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "A"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "1b5"
-        },
-        {
-            "displayName": {
-                "zh": "生物",
-                "en": "Creatures"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "B"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "活化桌",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "人马木乃伊",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "恐惧战士",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "灰矮人密探",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "巨虾",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "冰巨蟾",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "巨电鳗",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "巨人骷髅",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "地底巨蜥",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "大丧尸",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "嘎啦-嘎啦",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "藻形水鬼",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "畸形克拉肯",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "涅瑞伊德",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "泥怪之主",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "海狮",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "肖雯·胡克瑞乐",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "布拉福德爵士",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "塞壬",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "塔鲁尔·瓦尔",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "特库兹忒卡奇",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "赛尔学徒",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "赛尔武士",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "吊索荆棘",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "白肚",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "耶斯卓伊",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "生物",
-                        "en": "Creatures"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b6"
-                }
-            ],
-            "alonepage": true,
-            "id": "1b6"
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "TftYP-AtG",
+	"dataType": "adventure",
+	"booktype": "模组",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "TftYP-AtG",
+	"cover": {
+		"path": "covers-TftYP.webp",
+		"type": "internal"
+	},
+	"published": "2017-03-24",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "哈欠传送门故事集：挑战巨人",
+		"en": "Tales from the Yawning Portal: Against the Giants"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "前言",
+				"en": "Preface"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "使用本书",
+						"en": "Using This Book"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "哈欠传送门",
+						"en": "The Yawning Portal"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "00d"
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "对抗巨人",
+				"en": "Against the Giants"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运行冒险",
+						"en": "Running the Adventures"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "01b"
+				},
+				{
+					"displayName": {
+						"zh": "定制巨人",
+						"en": "Customizing the Giants"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "021"
+				},
+				{
+					"displayName": {
+						"zh": "运作冒险",
+						"en": "Running the Adventure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "151"
+				},
+				{
+					"displayName": {
+						"zh": "上层区域：总体特征",
+						"en": "Upper Works: General Features"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "027"
+				},
+				{
+					"displayName": {
+						"zh": "上层地点",
+						"en": "Upper Level Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0cb"
+				},
+				{
+					"displayName": {
+						"zh": "1. 前门和门厅",
+						"en": "1. Front Gate and Foyer"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "035"
+				},
+				{
+					"displayName": {
+						"zh": "1B. 塔楼守卫",
+						"en": "1B. Tower Guard"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "038"
+				},
+				{
+					"displayName": {
+						"zh": "2. 副首领的房间",
+						"en": "2. Subchief's Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03b"
+				},
+				{
+					"displayName": {
+						"zh": "3. 宿舍",
+						"en": "3. Dormitory"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03e"
+				},
+				{
+					"displayName": {
+						"zh": "4. 兵营",
+						"en": "4. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03f"
+				},
+				{
+					"displayName": {
+						"zh": "5. 女仆室",
+						"en": "5. Maids' Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "042"
+				},
+				{
+					"displayName": {
+						"zh": "6. 首领大厅",
+						"en": "6. Hall of the Chief"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "045"
+				},
+				{
+					"displayName": {
+						"zh": "7. 酋长妻子的房间",
+						"en": "7. Chamber of the Chief's Wife"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "048"
+				},
+				{
+					"displayName": {
+						"zh": "8. 首领的房间",
+						"en": "8. Chief's Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "04b"
+				},
+				{
+					"displayName": {
+						"zh": "9. 武器室",
+						"en": "9. Arms Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "04c"
+				},
+				{
+					"displayName": {
+						"zh": "10. 小餐厅",
+						"en": "10. Small Dining Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "04f"
+				},
+				{
+					"displayName": {
+						"zh": "10A. 秘密楼梯",
+						"en": "10A. Secret Stairs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "052"
+				},
+				{
+					"displayName": {
+						"zh": "11. 大厅",
+						"en": "11. Great Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "053"
+				},
+				{
+					"displayName": {
+						"zh": "12. 军械库",
+						"en": "12. Arsenal Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "057"
+				},
+				{
+					"displayName": {
+						"zh": "13. 武器室",
+						"en": "13. Weapons Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "058"
+				},
+				{
+					"displayName": {
+						"zh": "14. 主客房",
+						"en": "14. Main Guest Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05b"
+				},
+				{
+					"displayName": {
+						"zh": "15. 公共休息室",
+						"en": "15. Common Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05e"
+				},
+				{
+					"displayName": {
+						"zh": "16. 公共休息室",
+						"en": "16. Common Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05f"
+				},
+				{
+					"displayName": {
+						"zh": "17. 厨房",
+						"en": "17. Kitchen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "062"
+				},
+				{
+					"displayName": {
+						"zh": "18. 厨房工作室",
+						"en": "18. Kitchen Workroom"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "063"
+				},
+				{
+					"displayName": {
+						"zh": "18A. 食品储藏室",
+						"en": "18A. Pantry"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "064"
+				},
+				{
+					"displayName": {
+						"zh": "19. 仆人区",
+						"en": "19. Servants' Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "194"
+				},
+				{
+					"displayName": {
+						"zh": "20. 兽人奴隶区",
+						"en": "20. Orc Slave Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "066"
+				},
+				{
+					"displayName": {
+						"zh": "21. 食人魔住处",
+						"en": "21. Ogre Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "067"
+				},
+				{
+					"displayName": {
+						"zh": "22. 开放庭院",
+						"en": "22. Open Yard"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06a"
+				},
+				{
+					"displayName": {
+						"zh": "23. 警卫室",
+						"en": "23. Guard Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06b"
+				},
+				{
+					"displayName": {
+						"zh": "24. 兵营室",
+						"en": "24. Barracks Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06c"
+				},
+				{
+					"displayName": {
+						"zh": "25. 兵营室",
+						"en": "25. Barracks Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06d"
+				},
+				{
+					"displayName": {
+						"zh": "地下城层：一般特征",
+						"en": "Dungeon Level: General Features"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "070"
+				},
+				{
+					"displayName": {
+						"zh": "地下城层位置",
+						"en": "Dungeon Level Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "07b"
+				},
+				{
+					"displayName": {
+						"zh": "1. 集结区",
+						"en": "1. Marshaling Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "07c"
+				},
+				{
+					"displayName": {
+						"zh": "2. 守护者大厅",
+						"en": "2. Chamber of the Keeper"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "07d"
+				},
+				{
+					"displayName": {
+						"zh": "3. 牢房区",
+						"en": "3. Cell Block"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "080"
+				},
+				{
+					"displayName": {
+						"zh": "4. 前哨站",
+						"en": "4. Outpost"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "088"
+				},
+				{
+					"displayName": {
+						"zh": "5. 兵营",
+						"en": "5. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "089"
+				},
+				{
+					"displayName": {
+						"zh": "6. 兵营",
+						"en": "6. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08a"
+				},
+				{
+					"displayName": {
+						"zh": "7. 熊地精队长的房间",
+						"en": "7. Chamber of the Bugbear Captain"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08b"
+				},
+				{
+					"displayName": {
+						"zh": "8. 前哨站",
+						"en": "8. Outpost"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08c"
+				},
+				{
+					"displayName": {
+						"zh": "9. 兵营",
+						"en": "9. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08e"
+				},
+				{
+					"displayName": {
+						"zh": "10. 营房",
+						"en": "10. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08f"
+				},
+				{
+					"displayName": {
+						"zh": "11. 兵营",
+						"en": "11. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "090"
+				},
+				{
+					"displayName": {
+						"zh": "12. 兵营",
+						"en": "12. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "093"
+				},
+				{
+					"displayName": {
+						"zh": "13. 兵营",
+						"en": "13. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "094"
+				},
+				{
+					"displayName": {
+						"zh": "14. 营房",
+						"en": "14. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "095"
+				},
+				{
+					"displayName": {
+						"zh": "15. 拷问室",
+						"en": "15. Torture Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "096"
+				},
+				{
+					"displayName": {
+						"zh": "16. 武器库和铁匠铺",
+						"en": "16. Armory and Smithy"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "099"
+				},
+				{
+					"displayName": {
+						"zh": "17. 阻塞通道",
+						"en": "17. Blocked Passage"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09c"
+				},
+				{
+					"displayName": {
+						"zh": "17A. 怪异废弃神庙",
+						"en": "17A. Weird Abandoned Temple"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09d"
+				},
+				{
+					"displayName": {
+						"zh": "18. 埋藏的圣器室",
+						"en": "18. Buried Vestry"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a0"
+				},
+				{
+					"displayName": {
+						"zh": "19. 自然洞穴",
+						"en": "19. Natural Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a1"
+				},
+				{
+					"displayName": {
+						"zh": "20. 穴蜥人洞穴",
+						"en": "20. Troglodyte Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a5"
+				},
+				{
+					"displayName": {
+						"zh": "21. 蜥蜴巢穴",
+						"en": "21. Lizards' Lair"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a8"
+				},
+				{
+					"displayName": {
+						"zh": "22. 通往蓄水池的部分清理通道",
+						"en": "22. Partially Cleared Passage to Cistern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a9"
+				},
+				{
+					"displayName": {
+						"zh": "23. 腐肉爬行者洞穴",
+						"en": "23. Cavern of the Carrion Crawlers"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0aa"
+				},
+				{
+					"displayName": {
+						"zh": "24. 储藏室",
+						"en": "24. Storage Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ad"
+				},
+				{
+					"displayName": {
+						"zh": "25. 酒窖",
+						"en": "25. Wine Cellar"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ae"
+				},
+				{
+					"displayName": {
+						"zh": "26. 清查中画廊",
+						"en": "26. Gallery Under Clearance"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b1"
+				},
+				{
+					"displayName": {
+						"zh": "27. 清理中的房间",
+						"en": "27. Chamber Under Clearance"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b2"
+				},
+				{
+					"displayName": {
+						"zh": "28. 石巨人矿工的住所",
+						"en": "28. Quarters for Stone Giant Miners"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b3"
+				},
+				{
+					"displayName": {
+						"zh": "29. 假宝藏",
+						"en": "29. False Treasure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b6"
+				},
+				{
+					"displayName": {
+						"zh": "30. 被囚禁的守卫",
+						"en": "30. Imprisoned Guards"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b7"
+				},
+				{
+					"displayName": {
+						"zh": "31. 小型宝物室",
+						"en": "31. Minor Treasure Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b8"
+				},
+				{
+					"displayName": {
+						"zh": "32. 密室",
+						"en": "32. Secret Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0bb"
+				},
+				{
+					"displayName": {
+						"zh": "33. 首领的秘密宝库",
+						"en": "33. Chief's Secret Treasure Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0bc"
+				},
+				{
+					"displayName": {
+						"zh": "运作冒险",
+						"en": "Running the Adventure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "151"
+				},
+				{
+					"displayName": {
+						"zh": "上层：一般特征",
+						"en": "Upper Level: General Features"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0c1"
+				},
+				{
+					"displayName": {
+						"zh": "上层地点",
+						"en": "Upper Level Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0cb"
+				},
+				{
+					"displayName": {
+						"zh": "1. 守卫室冰洞",
+						"en": "1. Guardroom Ice Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0cc"
+				},
+				{
+					"displayName": {
+						"zh": "2. 守卫室冰洞",
+						"en": "2. Guardroom Ice Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0cd"
+				},
+				{
+					"displayName": {
+						"zh": "3. 空的冰洞",
+						"en": "3. Empty Ice Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d0"
+				},
+				{
+					"displayName": {
+						"zh": "4. 小冰洞",
+						"en": "4. Small Ice Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d1"
+				},
+				{
+					"displayName": {
+						"zh": "5. 冰洞",
+						"en": "5. Ice Caverns"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d2"
+				},
+				{
+					"displayName": {
+						"zh": "6. 补给品",
+						"en": "6. Provisions"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d5"
+				},
+				{
+					"displayName": {
+						"zh": "7. 洞穴",
+						"en": "7. Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d8"
+				},
+				{
+					"displayName": {
+						"zh": "8. 南方洞穴",
+						"en": "8. South Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0db"
+				},
+				{
+					"displayName": {
+						"zh": "9. 西北室",
+						"en": "9. Northwest Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0df"
+				},
+				{
+					"displayName": {
+						"zh": "10. 东南室",
+						"en": "10. Southeast Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e0"
+				},
+				{
+					"displayName": {
+						"zh": "11. 骨洞",
+						"en": "11. Cave of Bones"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e3"
+				},
+				{
+					"displayName": {
+						"zh": "12. 下层骨洞",
+						"en": "12. Lower Bone Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e6"
+				},
+				{
+					"displayName": {
+						"zh": "13. 冰洞",
+						"en": "13. Ice Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e9"
+				},
+				{
+					"displayName": {
+						"zh": "14. 雾气冰洞",
+						"en": "14. Misty Ice Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ec"
+				},
+				{
+					"displayName": {
+						"zh": "15. 冰洞",
+						"en": "15. Ice Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ed"
+				},
+				{
+					"displayName": {
+						"zh": "16. 外层睡眠区",
+						"en": "16. Outer Sleeping Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ef"
+				},
+				{
+					"displayName": {
+						"zh": "17. 上层休息区",
+						"en": "17. Upper Sleeping Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0f0"
+				},
+				{
+					"displayName": {
+						"zh": "18. 中央休息区",
+						"en": "18. Middle Sleeping Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0f1"
+				},
+				{
+					"displayName": {
+						"zh": "19. 下层睡眠区",
+						"en": "19. Lower Sleeping Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0f2"
+				},
+				{
+					"displayName": {
+						"zh": "20. 冰储存洞",
+						"en": "20. Ice Storage Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0f3"
+				},
+				{
+					"displayName": {
+						"zh": "21. 冰洞",
+						"en": "21. Ice Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0f4"
+				},
+				{
+					"displayName": {
+						"zh": "22. 守卫冰洞",
+						"en": "22. Guard Ice Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0f5"
+				},
+				{
+					"displayName": {
+						"zh": "23. 守卫洞穴",
+						"en": "23. Guard Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0f8"
+				},
+				{
+					"displayName": {
+						"zh": "24. 访客洞穴",
+						"en": "24. Visitors' Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0fc"
+				},
+				{
+					"displayName": {
+						"zh": "25. 访客洞穴",
+						"en": "25. Visitors' Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ff"
+				},
+				{
+					"displayName": {
+						"zh": "26. 特殊访客洞穴",
+						"en": "26. Special Visitors' Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "102"
+				},
+				{
+					"displayName": {
+						"zh": "27. 冬季狼群",
+						"en": "27. Winter Wolf Pack"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "105"
+				},
+				{
+					"displayName": {
+						"zh": "28. 雪覆盖的冰穹",
+						"en": "28. Snow-Covered Dome of Ice"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "106"
+				},
+				{
+					"displayName": {
+						"zh": "29. 白色布丁",
+						"en": "29. White Puddings"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "107"
+				},
+				{
+					"displayName": {
+						"zh": "下层：一般特征",
+						"en": "Lower Level: General Features"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "108"
+				},
+				{
+					"displayName": {
+						"zh": "下层地点",
+						"en": "Lower Level Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "10f"
+				},
+				{
+					"displayName": {
+						"zh": "1. 宏伟入口洞穴",
+						"en": "1. Grand Entry Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "110"
+				},
+				{
+					"displayName": {
+						"zh": "2. 拱顶洞穴",
+						"en": "2. Vaulted Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "113"
+				},
+				{
+					"displayName": {
+						"zh": "2A. 龙之岩架",
+						"en": "2A. Dragon's Ledge"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "116"
+				},
+				{
+					"displayName": {
+						"zh": "3. 废弃的储藏洞",
+						"en": "3. Abandoned Storage Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "119"
+				},
+				{
+					"displayName": {
+						"zh": "4. 废弃洞穴",
+						"en": "4. Deserted Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "11a"
+				},
+				{
+					"displayName": {
+						"zh": "4A. 石块碎石",
+						"en": "4A. Stone Rubble"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "11d"
+				},
+				{
+					"displayName": {
+						"zh": "4B. 饥饿与跳跃",
+						"en": "4B. Hungry and Hopping"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "120"
+				},
+				{
+					"displayName": {
+						"zh": "5. 入口洞穴",
+						"en": "5. Entrance Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "121"
+				},
+				{
+					"displayName": {
+						"zh": "6. 使者洞窟",
+						"en": "6. Emissaries' Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "122"
+				},
+				{
+					"displayName": {
+						"zh": "7. 宾客洞穴",
+						"en": "7. Guest Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "125"
+				},
+				{
+					"displayName": {
+						"zh": "8. 监狱洞穴",
+						"en": "8. Prison Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "128"
+				},
+				{
+					"displayName": {
+						"zh": "9. 仆人区洞窟",
+						"en": "9. Servants' Quarters Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "12b"
+				},
+				{
+					"displayName": {
+						"zh": "10. 前洞",
+						"en": "10. Antecavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "12e"
+				},
+				{
+					"displayName": {
+						"zh": "11. 贾尔的大洞穴",
+						"en": "11. Great Cavern of the Jarl"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "12f"
+				},
+				{
+					"displayName": {
+						"zh": "12. 观众壁龛和宝座台",
+						"en": "12. Audience Alcove and Throne Dais"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "132"
+				},
+				{
+					"displayName": {
+						"zh": "13. 守卫区",
+						"en": "13. Guard Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "135"
+				},
+				{
+					"displayName": {
+						"zh": "14. 厨房",
+						"en": "14. Kitchen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "136"
+				},
+				{
+					"displayName": {
+						"zh": "15. 武器洞穴",
+						"en": "15. Weapons Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "137"
+				},
+				{
+					"displayName": {
+						"zh": "16. 公共区域洞穴",
+						"en": "16. Common Quarters Caverns"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "138"
+				},
+				{
+					"displayName": {
+						"zh": "17. 狗舍洞",
+						"en": "17. Kennel Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "13b"
+				},
+				{
+					"displayName": {
+						"zh": "18. 西室",
+						"en": "18. West Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "141"
+				},
+				{
+					"displayName": {
+						"zh": "19. 东厅",
+						"en": "19. East Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "142"
+				},
+				{
+					"displayName": {
+						"zh": "20. 首领的前洞和战利品大厅",
+						"en": "20. Jarl's Antecavern and Trophy Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "143"
+				},
+				{
+					"displayName": {
+						"zh": "21. 贾尔·格鲁努尔的私人洞穴",
+						"en": "21. Jarl Grugnur's Private Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "148"
+				},
+				{
+					"displayName": {
+						"zh": "运作冒险",
+						"en": "Running the Adventure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "151"
+				},
+				{
+					"displayName": {
+						"zh": "入口层：一般特征",
+						"en": "Entrance Level: General Features"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "153"
+				},
+				{
+					"displayName": {
+						"zh": "入口层位置",
+						"en": "Entrance Level Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15c"
+				},
+				{
+					"displayName": {
+						"zh": "1. 入口通道",
+						"en": "1. Entry Passage"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15d"
+				},
+				{
+					"displayName": {
+						"zh": "1A. 壁龛",
+						"en": "1A. Alcove"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15e"
+				},
+				{
+					"displayName": {
+						"zh": "2. 大厅",
+						"en": "2. Grand Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15f"
+				},
+				{
+					"displayName": {
+						"zh": "3. 宝座室和接见厅",
+						"en": "3. Throne Room and Audience Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "160"
+				},
+				{
+					"displayName": {
+						"zh": "4. 女王仆人的房间",
+						"en": "4. Chamber of the Queen's Servants"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "163"
+				},
+				{
+					"displayName": {
+						"zh": "5. 女王的房间",
+						"en": "5. Queen's Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "166"
+				},
+				{
+					"displayName": {
+						"zh": "6. 国王卫队大厅",
+						"en": "6. Chamber of the King's Guards"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "169"
+				},
+				{
+					"displayName": {
+						"zh": "7. 国王斯努尔的私人房间",
+						"en": "7. King Snurre's Private Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "16c"
+				},
+				{
+					"displayName": {
+						"zh": "8. 多头蛇洞",
+						"en": "8. Hydra Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "170"
+				},
+				{
+					"displayName": {
+						"zh": "9. 国王斯努尔的宝藏洞穴",
+						"en": "9. King Snurre's Treasure Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "171"
+				},
+				{
+					"displayName": {
+						"zh": "10. 军械库综合区",
+						"en": "10. Arsenal Complex"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "174"
+				},
+				{
+					"displayName": {
+						"zh": "10A. 西军械库",
+						"en": "10A. West Arsenal"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "176"
+				},
+				{
+					"displayName": {
+						"zh": "10B. 东部军械库",
+						"en": "10B. East Arsenal"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "178"
+				},
+				{
+					"displayName": {
+						"zh": "11. 奇美拉围栏",
+						"en": "11. Chimera Pen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "17a"
+				},
+				{
+					"displayName": {
+						"zh": "12. 顾问住处",
+						"en": "12. Advisor's Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "17b"
+				},
+				{
+					"displayName": {
+						"zh": "12A. 奥姆比的书房",
+						"en": "12A. Obmi's Study"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "17e"
+				},
+				{
+					"displayName": {
+						"zh": "12B. 奥米尼的卧室",
+						"en": "12B. Obmi's Bedchamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "181"
+				},
+				{
+					"displayName": {
+						"zh": "13. 议事厅",
+						"en": "13. Council Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "184"
+				},
+				{
+					"displayName": {
+						"zh": "13A. 西壁龛",
+						"en": "13A. West Alcove"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "185"
+				},
+				{
+					"displayName": {
+						"zh": "13B. 南壁龛",
+						"en": "13B. South Alcove"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "188"
+				},
+				{
+					"displayName": {
+						"zh": "14. 门卫",
+						"en": "14. Door Guard"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "189"
+				},
+				{
+					"displayName": {
+						"zh": "15. 厨房",
+						"en": "15. Kitchen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18a"
+				},
+				{
+					"displayName": {
+						"zh": "16. 储藏室",
+						"en": "16. Storage Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18d"
+				},
+				{
+					"displayName": {
+						"zh": "17. 宾客室",
+						"en": "17. Guest Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18e"
+				},
+				{
+					"displayName": {
+						"zh": "18. 兵营",
+						"en": "18. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "191"
+				},
+				{
+					"displayName": {
+						"zh": "19. 仆人区",
+						"en": "19. Servants' Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "194"
+				},
+				{
+					"displayName": {
+						"zh": "20. 公共生活区",
+						"en": "20. Communal Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "197"
+				},
+				{
+					"displayName": {
+						"zh": "21. 狗舍入口大厅",
+						"en": "21. Entry Hall of the Kennels"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "19a"
+				},
+				{
+					"displayName": {
+						"zh": "22. 犬舍室",
+						"en": "22. Kennel Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "19b"
+				},
+				{
+					"displayName": {
+						"zh": "23. 狗舍管理员的住处",
+						"en": "23. Kennel Keeper's Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "19c"
+				},
+				{
+					"displayName": {
+						"zh": "24. 岗哨",
+						"en": "24. Guardpost"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "19f"
+				},
+				{
+					"displayName": {
+						"zh": "25. 兵营",
+						"en": "25. Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a0"
+				},
+				{
+					"displayName": {
+						"zh": "第二层：总体特征",
+						"en": "Second Level: General Features"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a3"
+				},
+				{
+					"displayName": {
+						"zh": "第二层地点",
+						"en": "Second Level Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ac"
+				},
+				{
+					"displayName": {
+						"zh": "1. 死者之厅",
+						"en": "1. Hall of the Dead"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ad"
+				},
+				{
+					"displayName": {
+						"zh": "2. 双头巨人守卫室",
+						"en": "2. Ettin Guards' Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b0"
+				},
+				{
+					"displayName": {
+						"zh": "3. 访客室",
+						"en": "3. Visitors' Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b3"
+				},
+				{
+					"displayName": {
+						"zh": "4. 储藏室",
+						"en": "4. Storage Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b8"
+				},
+				{
+					"displayName": {
+						"zh": "5. 公共生活区",
+						"en": "5. Community Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1bb"
+				},
+				{
+					"displayName": {
+						"zh": "6. 铁匠铺",
+						"en": "6. Smithy"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1be"
+				},
+				{
+					"displayName": {
+						"zh": "7. 拷问室",
+						"en": "7. Torture Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1c1"
+				},
+				{
+					"displayName": {
+						"zh": "8. 密室",
+						"en": "8. Secret Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1d6"
+				},
+				{
+					"displayName": {
+						"zh": "9. 巨人崇拜区",
+						"en": "9. Giants' Worship Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1da"
+				},
+				{
+					"displayName": {
+						"zh": "10. 仆人和奴隶的礼拜区",
+						"en": "10. Servants' and Thralls' Worship Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1db"
+				},
+				{
+					"displayName": {
+						"zh": "11. 神职人员区",
+						"en": "11. Priests' Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1dc"
+				},
+				{
+					"displayName": {
+						"zh": "12. 黑暗精灵牧师区",
+						"en": "12. Drow Clerics' Area"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1de"
+				},
+				{
+					"displayName": {
+						"zh": "13. 宾客室",
+						"en": "13. Guest Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1e3"
+				},
+				{
+					"displayName": {
+						"zh": "客房",
+						"en": "14. Guest Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1e6"
+				},
+				{
+					"displayName": {
+						"zh": "15. 巨魔的房间",
+						"en": "15. Trolls' Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1e9"
+				},
+				{
+					"displayName": {
+						"zh": "16. 奴隶围栏",
+						"en": "16. Thrall Pen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ec"
+				},
+				{
+					"displayName": {
+						"zh": "17. 奴隶围栏",
+						"en": "17. Thrall Pen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ed"
+				},
+				{
+					"displayName": {
+						"zh": "第三层：总体特征",
+						"en": "Third Level: General Features"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ee"
+				},
+				{
+					"displayName": {
+						"zh": "第三层地点",
+						"en": "Third Level Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1f5"
+				},
+				{
+					"displayName": {
+						"zh": "1. 洞穴",
+						"en": "1. Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1f6"
+				},
+				{
+					"displayName": {
+						"zh": "2. 发光洞窟",
+						"en": "2. Glowing Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1f9"
+				},
+				{
+					"displayName": {
+						"zh": "3. 洞穴尽头",
+						"en": "3. Cavern End"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1fa"
+				},
+				{
+					"displayName": {
+						"zh": "4. 洞穴",
+						"en": "4. Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1fb"
+				},
+				{
+					"displayName": {
+						"zh": "5. 洞穴",
+						"en": "5. Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1fc"
+				},
+				{
+					"displayName": {
+						"zh": "6. 大型拱顶洞穴",
+						"en": "6. Great Vaulted Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1fd"
+				},
+				{
+					"displayName": {
+						"zh": "7. 宝藏洞穴",
+						"en": "7. Treasure Trove Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1fe"
+				},
+				{
+					"displayName": {
+						"zh": "8. 洞窟",
+						"en": "8. Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "201"
+				},
+				{
+					"displayName": {
+						"zh": "9. 宽阔通道",
+						"en": "9. Wide Passage"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "204"
+				},
+				{
+					"displayName": {
+						"zh": "10. 歌唱之厅",
+						"en": "10. Singing Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "207"
+				},
+				{
+					"displayName": {
+						"zh": "11. 巨魔附属建筑",
+						"en": "11. Troll Annex"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "20b"
+				},
+				{
+					"displayName": {
+						"zh": "12. 巨魔中心",
+						"en": "12. Troll Central"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "20c"
+				},
+				{
+					"displayName": {
+						"zh": "13. 巨魔天堂",
+						"en": "13. Troll Heaven"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "20d"
+				},
+				{
+					"displayName": {
+						"zh": "14. 狭窄洞穴",
+						"en": "14. Narrow Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "20e"
+				},
+				{
+					"displayName": {
+						"zh": "15. 灰色洞窟",
+						"en": "15. Gray Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "20f"
+				},
+				{
+					"displayName": {
+						"zh": "16. 小洞穴",
+						"en": "16. Small Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "212"
+				},
+				{
+					"displayName": {
+						"zh": "17. 宝石洞穴",
+						"en": "17. Jeweled Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "213"
+				},
+				{
+					"displayName": {
+						"zh": "18. 小洞窟",
+						"en": "18. Small Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "216"
+				},
+				{
+					"displayName": {
+						"zh": "19. 火蜥蜴中心",
+						"en": "19. Salamander Central"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "219"
+				},
+				{
+					"displayName": {
+						"zh": "20. 议事厅和黑暗精灵总部",
+						"en": "20. Council Chamber and Drow HQ"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "21a"
+				}
+			],
+			"alonepage": true,
+			"id": "01a"
+		},
+		{
+			"displayName": {
+				"zh": "魔法物品",
+				"en": "Magic Items"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "A"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "1b5"
+		},
+		{
+			"displayName": {
+				"zh": "生物",
+				"en": "Creatures"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "B"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "活化桌",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "人马木乃伊",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "恐惧战士",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "灰矮人密探",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "巨虾",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "冰巨蟾",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "巨电鳗",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "巨人骷髅",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "地底巨蜥",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "大丧尸",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "嘎啦-嘎啦",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "藻形水鬼",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "畸形克拉肯",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "涅瑞伊德",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "泥怪之主",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "海狮",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "肖雯·胡克瑞乐",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "布拉福德爵士",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "塞壬",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "塔鲁尔·瓦尔",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "特库兹忒卡奇",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "赛尔学徒",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "赛尔武士",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "吊索荆棘",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "白肚",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "耶斯卓伊",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "生物",
+						"en": "Creatures"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b6"
+				}
+			],
+			"alonepage": true,
+			"id": "1b6"
+		}
+	]
 }

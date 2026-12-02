@@ -896,6 +896,7 @@ async function generateSourcesJson(
                 source_published: enBook.published || '',
                 name_zh: configName?.zh || (zhBook ? zhBook.name : enBook.name),
                 newest: !legacySources.has(id),
+                Rules2024: isRules2024Source(id),
                 have: Array.from(sourceTypes[id] || [])
             };
         }
@@ -912,6 +913,7 @@ async function generateSourcesJson(
                 source_published: adv.published || '',
                 name_zh: configName?.zh || adv.name,
                 newest: !legacySources.has(id),
+                Rules2024: isRules2024Source(id),
                 have: Array.from(sourceTypes[id] || [])
             };
         }
@@ -931,6 +933,7 @@ async function generateSourcesJson(
                 source_published: sourceInfo.published,
                 name_zh: sourceInfo.name_zh,
                 newest: !legacySources.has(id),
+                Rules2024: isRules2024Source(id),
                 have: Array.from(sourceTypes[id] || [])
             };
         }

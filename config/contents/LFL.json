@@ -1,780 +1,780 @@
 {
-    "_hjschema": "出版物",
-    "id": "LFL",
-    "dataType": "book",
-    "booktype": "",
-    "tag": [
-        "战役设定"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "LFL",
-    "cover": {
-        "path": "covers-LFL.webp",
-        "type": "internal"
-    },
-    "published": "2025-11-18",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "洛温：初光",
-        "en": "Lorwyn: First Light"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "欢迎来到洛温-暗影荒原",
-                "en": "Welcome to Lorwyn-Shadowmoor"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "使用本扩展",
-                        "en": "Using This Supplement"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "洛温的田园诗意",
-                        "en": "The Idyllic Fields of Lorwyn"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "003"
-                },
-                {
-                    "displayName": {
-                        "zh": "暗影荒原的险恶旷野",
-                        "en": "The Sinister Wilds of Shadowmoor"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "007"
-                },
-                {
-                    "displayName": {
-                        "zh": "蚀界",
-                        "en": "Eclipsed Realms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "00c"
-                },
-                {
-                    "displayName": {
-                        "zh": "穿越洛温-暗影荒原",
-                        "en": "Traversing Lorwyn-Shadowmoor"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "00e"
-                },
-                {
-                    "displayName": {
-                        "zh": "洛温-暗影荒原的历史",
-                        "en": "Lorwyn-Shadowmoor's History"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "015"
-                },
-                {
-                    "displayName": {
-                        "zh": "使用此扩展包",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "洛温-暗影荒原起源",
-                "en": "Lorwyn-Shadowmoor Origins"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "背景",
-                        "en": "Backgrounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "洛温专家",
-                                "en": "Lorwyn Expert"
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "影原专家",
-                                "en": "Shadowmoor Expert"
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "018"
-                },
-                {
-                    "displayName": {
-                        "zh": "专长",
-                        "en": "Feats"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": "01b"
-                },
-                {
-                    "displayName": {
-                        "zh": "适配种族",
-                        "en": "Adapting Species"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "024"
-                },
-                {
-                    "displayName": {
-                        "zh": "种族描述",
-                        "en": "Species Descriptions"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "036"
-                },
-                {
-                    "displayName": {
-                        "zh": "种族",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "波尬",
-                                "en": "Boggart"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "精灵",
-                                "en": "Elf"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "仙灵",
-                                "en": "Faerie"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "炎身",
-                                "en": "Flamekin"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "洁英",
-                                "en": "Kithkin"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "洛温幻身灵",
-                                "en": "Lorwyn Changeling"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "霜身",
-                                "en": "Rimekin"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "017"
-        },
-        {
-            "displayName": {
-                "zh": "洛温-暗影荒原志",
-                "en": "Lorwyn-Shadowmoor Gazetteer"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "洛温",
-                        "en": "Lorwyn"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "043"
-                },
-                {
-                    "displayName": {
-                        "zh": "暗影荒原",
-                        "en": "Shadowmoor"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06d"
-                }
-            ],
-            "alonepage": true,
-            "id": "042"
-        },
-        {
-            "displayName": {
-                "zh": "怪物图鉴",
-                "en": "Bestiary"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "调整其他生物",
-                        "en": "Adapting Other Creatures"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08f"
-                },
-                {
-                    "displayName": {
-                        "zh": "生物描述",
-                        "en": "Creature Descriptions"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "096"
-                }
-            ],
-            "alonepage": true,
-            "id": "08e"
-        },
-        {
-            "displayName": {
-                "zh": "洛温冒险",
-                "en": "Lorwyn Adventures"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "艾吉斯",
-                        "en": "The Aeghith"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a6"
-                },
-                {
-                    "displayName": {
-                        "zh": "A1：迎宾会堂",
-                        "en": "A1: Greeting Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "A2：会堂",
-                        "en": "A2: Meeting Halls"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b0"
-                },
-                {
-                    "displayName": {
-                        "zh": "A3：辅助入口",
-                        "en": "A3: Auxiliary Entrance"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b2"
-                },
-                {
-                    "displayName": {
-                        "zh": "A4：储藏室",
-                        "en": "A4: Storage Closets"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b4"
-                },
-                {
-                    "displayName": {
-                        "zh": "A5：导演办公室",
-                        "en": "A5: Director's Office"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b6"
-                },
-                {
-                    "displayName": {
-                        "zh": "A6：社区会堂",
-                        "en": "A6: Community Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b8"
-                },
-                {
-                    "displayName": {
-                        "zh": "A7：放松房间",
-                        "en": "A7: Relaxation Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ba"
-                },
-                {
-                    "displayName": {
-                        "zh": "范例冒险",
-                        "en": "Sample Adventures"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0bc"
-                }
-            ],
-            "alonepage": true,
-            "id": "0a5"
-        },
-        {
-            "displayName": {
-                "zh": "第三章：生物图集",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "三"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "适配生物",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "诺格",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "诺格劫掠者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "诺格狂野巫师",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "梅洛",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "梅洛巧言者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "梅洛演说家",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "巨人",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "洛温巨人",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "影原巨人",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "自然化身",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "瞬息之化身",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "活力之化身",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "LFL",
+	"dataType": "book",
+	"booktype": "",
+	"tag": [
+		"战役设定"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "LFL",
+	"cover": {
+		"path": "covers-LFL.webp",
+		"type": "internal"
+	},
+	"published": "2025-11-18",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "洛温：初光",
+		"en": "Lorwyn: First Light"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "欢迎来到洛温-暗影荒原",
+				"en": "Welcome to Lorwyn-Shadowmoor"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "使用本扩展",
+						"en": "Using This Supplement"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "洛温的田园诗意",
+						"en": "The Idyllic Fields of Lorwyn"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "003"
+				},
+				{
+					"displayName": {
+						"zh": "暗影荒原的险恶旷野",
+						"en": "The Sinister Wilds of Shadowmoor"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "007"
+				},
+				{
+					"displayName": {
+						"zh": "蚀界",
+						"en": "Eclipsed Realms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "00c"
+				},
+				{
+					"displayName": {
+						"zh": "穿越洛温-暗影荒原",
+						"en": "Traversing Lorwyn-Shadowmoor"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "00e"
+				},
+				{
+					"displayName": {
+						"zh": "洛温-暗影荒原的历史",
+						"en": "Lorwyn-Shadowmoor's History"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "015"
+				},
+				{
+					"displayName": {
+						"zh": "使用此扩展包",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "洛温-暗影荒原起源",
+				"en": "Lorwyn-Shadowmoor Origins"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "背景",
+						"en": "Backgrounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "洛温专家",
+								"en": "Lorwyn Expert"
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "影原专家",
+								"en": "Shadowmoor Expert"
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "018"
+				},
+				{
+					"displayName": {
+						"zh": "专长",
+						"en": "Feats"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": "01b"
+				},
+				{
+					"displayName": {
+						"zh": "适配种族",
+						"en": "Adapting Species"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "024"
+				},
+				{
+					"displayName": {
+						"zh": "种族描述",
+						"en": "Species Descriptions"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "036"
+				},
+				{
+					"displayName": {
+						"zh": "种族",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "波尬",
+								"en": "Boggart"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "精灵",
+								"en": "Elf"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "仙灵",
+								"en": "Faerie"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "炎身",
+								"en": "Flamekin"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "洁英",
+								"en": "Kithkin"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "洛温幻身灵",
+								"en": "Lorwyn Changeling"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "霜身",
+								"en": "Rimekin"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "017"
+		},
+		{
+			"displayName": {
+				"zh": "洛温-暗影荒原志",
+				"en": "Lorwyn-Shadowmoor Gazetteer"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "洛温",
+						"en": "Lorwyn"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "043"
+				},
+				{
+					"displayName": {
+						"zh": "暗影荒原",
+						"en": "Shadowmoor"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06d"
+				}
+			],
+			"alonepage": true,
+			"id": "042"
+		},
+		{
+			"displayName": {
+				"zh": "怪物图鉴",
+				"en": "Bestiary"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "调整其他生物",
+						"en": "Adapting Other Creatures"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08f"
+				},
+				{
+					"displayName": {
+						"zh": "生物描述",
+						"en": "Creature Descriptions"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "096"
+				}
+			],
+			"alonepage": true,
+			"id": "08e"
+		},
+		{
+			"displayName": {
+				"zh": "洛温冒险",
+				"en": "Lorwyn Adventures"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "艾吉斯",
+						"en": "The Aeghith"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a6"
+				},
+				{
+					"displayName": {
+						"zh": "A1：迎宾会堂",
+						"en": "A1: Greeting Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ae"
+				},
+				{
+					"displayName": {
+						"zh": "A2：会堂",
+						"en": "A2: Meeting Halls"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b0"
+				},
+				{
+					"displayName": {
+						"zh": "A3：辅助入口",
+						"en": "A3: Auxiliary Entrance"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b2"
+				},
+				{
+					"displayName": {
+						"zh": "A4：储藏室",
+						"en": "A4: Storage Closets"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b4"
+				},
+				{
+					"displayName": {
+						"zh": "A5：导演办公室",
+						"en": "A5: Director's Office"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b6"
+				},
+				{
+					"displayName": {
+						"zh": "A6：社区会堂",
+						"en": "A6: Community Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b8"
+				},
+				{
+					"displayName": {
+						"zh": "A7：放松房间",
+						"en": "A7: Relaxation Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ba"
+				},
+				{
+					"displayName": {
+						"zh": "范例冒险",
+						"en": "Sample Adventures"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0bc"
+				}
+			],
+			"alonepage": true,
+			"id": "0a5"
+		},
+		{
+			"displayName": {
+				"zh": "第三章：生物图集",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "三"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "适配生物",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "诺格",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "诺格劫掠者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "诺格狂野巫师",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "梅洛",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "梅洛巧言者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "梅洛演说家",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "巨人",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "洛温巨人",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "影原巨人",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "自然化身",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "瞬息之化身",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "活力之化身",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

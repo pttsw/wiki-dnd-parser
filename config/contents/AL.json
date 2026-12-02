@@ -1,153 +1,153 @@
 {
-    "_hjschema": "出版物",
-    "displayName": {
-        "zh": "冒险者联盟",
-        "en": "Adventurers League"
-    },
-    "dataType": "book",
-    "id": "AL",
-    "booktype": "贤者谏言&杂项出版物",
-    "tag": [
-        "杂项"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 12,
-    "source": "AL",
-    "cover": {
-        "path": "covers-AL.webp",
-        "type": "internal"
-    },
-    "published": "2016-08-26",
-    "author": "Wizards RPG Team",
-    "merge": "",
-    "contents": [
-        {
-            "ordinal": {
-                "type": "text",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 1
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001",
-                    "displayName": {
-                        "en": "Faction Advancement and Benefits",
-                        "zh": ""
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 2
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "014",
-                    "displayName": {
-                        "en": "Apprenticeship",
-                        "zh": ""
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 3
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "022",
-                    "displayName": {
-                        "en": "Harpers",
-                        "zh": ""
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 4
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "027",
-                    "displayName": {
-                        "en": "Order of the Gauntlet",
-                        "zh": ""
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 5
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02c",
-                    "displayName": {
-                        "en": "Emerald Enclave",
-                        "zh": ""
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 6
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "031",
-                    "displayName": {
-                        "en": "Lords' Alliance",
-                        "zh": ""
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 7
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "036",
-                    "displayName": {
-                        "en": "Zhentarim",
-                        "zh": ""
-                    }
-                }
-            ],
-            "alonepage": true,
-            "id": "000",
-            "displayName": {
-                "en": "Faction Guide",
-                "zh": ""
-            }
-        },
-        {
-            "ordinal": {
-                "type": "text",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "03b",
-            "displayName": {
-                "en": "Further Information",
-                "zh": ""
-            }
-        }
-    ]
+	"_hjschema": "出版物",
+	"displayName": {
+		"zh": "冒险者联盟",
+		"en": "Adventurers League"
+	},
+	"dataType": "book",
+	"id": "AL",
+	"booktype": "贤者谏言&杂项出版物",
+	"tag": [
+		"杂项"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 12,
+	"source": "AL",
+	"cover": {
+		"path": "covers-AL.webp",
+		"type": "internal"
+	},
+	"published": "2016-08-26",
+	"author": "Wizards RPG Team",
+	"merge": "",
+	"contents": [
+		{
+			"ordinal": {
+				"type": "text",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 1
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001",
+					"displayName": {
+						"en": "Faction Advancement and Benefits",
+						"zh": ""
+					}
+				},
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 2
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "014",
+					"displayName": {
+						"en": "Apprenticeship",
+						"zh": ""
+					}
+				},
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 3
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "022",
+					"displayName": {
+						"en": "Harpers",
+						"zh": ""
+					}
+				},
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 4
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "027",
+					"displayName": {
+						"en": "Order of the Gauntlet",
+						"zh": ""
+					}
+				},
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 5
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02c",
+					"displayName": {
+						"en": "Emerald Enclave",
+						"zh": ""
+					}
+				},
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 6
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "031",
+					"displayName": {
+						"en": "Lords' Alliance",
+						"zh": ""
+					}
+				},
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 7
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "036",
+					"displayName": {
+						"en": "Zhentarim",
+						"zh": ""
+					}
+				}
+			],
+			"alonepage": true,
+			"id": "000",
+			"displayName": {
+				"en": "Faction Guide",
+				"zh": ""
+			}
+		},
+		{
+			"ordinal": {
+				"type": "text",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "03b",
+			"displayName": {
+				"en": "Further Information",
+				"zh": ""
+			}
+		}
+	]
 }

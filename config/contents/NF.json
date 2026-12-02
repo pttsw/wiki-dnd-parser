@@ -1,553 +1,553 @@
 {
-    "_hjschema": "出版物",
-    "id": "NF",
-    "dataType": "book",
-    "booktype": "",
-    "tag": [
-        "战役设定"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "NF",
-    "cover": {
-        "path": "covers-NF.webp",
-        "type": "internal"
-    },
-    "published": "2025-11-11",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "耐瑟瑞尔的陨落",
-        "en": "Netheril's Fall"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "前言：见证耐瑟瑞尔的末日",
-                "en": "Introduction: Witness Netheril's Doom"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "使用本扩展",
-                        "en": "Using This Supplement"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "帝国兴衰 The Empire's Rise and Fall",
-                        "en": "The Empire's Rise and Fall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "003"
-                },
-                {
-                    "displayName": {
-                        "zh": "分裂的帝国 An Empire Divided",
-                        "en": "An Empire Divided"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "009"
-                },
-                {
-                    "displayName": {
-                        "zh": "盛世的耐瑟瑞尔 Netheril at its Height",
-                        "en": "Netheril at its Height"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "011"
-                },
-                {
-                    "displayName": {
-                        "zh": "使用此扩展包",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "帝国兴衰 The Empire's Rise and Fall",
-                        "en": "The Empire's Rise and Fall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "003"
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "在耐瑟瑞尔冒险",
-                "en": "Adventuring in Netheril"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "往昔冒险",
-                        "en": "Adventuring in the Past"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "014"
-                },
-                {
-                    "displayName": {
-                        "zh": "耐瑟瑞尔的观念",
-                        "en": "Netherese Sensibilities"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "01d"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊莱纳",
-                        "en": "Eileanar"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "01e"
-                },
-                {
-                    "displayName": {
-                        "zh": "螺湾城",
-                        "en": "Conch"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "040"
-                }
-            ],
-            "alonepage": true,
-            "id": "013"
-        },
-        {
-            "displayName": {
-                "zh": "耐瑟瑞尔语魔法异常",
-                "en": "Netherese Magical Anomalies"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "环境效应",
-                        "en": "Environmental Effects"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05e"
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法危害",
-                        "en": "Magical Hazards"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "065"
-                }
-            ],
-            "alonepage": true,
-            "id": "05d"
-        },
-        {
-            "displayName": {
-                "zh": "穿越时间之门",
-                "en": "Through the Time Gates"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 3
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "关于时间之门",
-                        "en": "About Time Gates"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06e"
-                },
-                {
-                    "displayName": {
-                        "zh": "愚者之针",
-                        "en": "Fool's Needle"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "073"
-                },
-                {
-                    "displayName": {
-                        "zh": "愚者之针冒险",
-                        "en": "Adventure at Fool's Needle"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "077"
-                },
-                {
-                    "displayName": {
-                        "zh": "遗忘密室",
-                        "en": "The Forgotten Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "07e"
-                },
-                {
-                    "displayName": {
-                        "zh": "遗忘密室的冒险",
-                        "en": "Adventure at the Forgotten Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "082"
-                }
-            ],
-            "alonepage": true,
-            "id": "06d"
-        },
-        {
-            "displayName": {
-                "zh": "逃离过去",
-                "en": "Escape From the Past"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 4
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "时间旅行冒险",
-                        "en": "Time-Travel Adventures"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08b"
-                }
-            ],
-            "alonepage": true,
-            "id": "08a"
-        },
-        {
-            "displayName": {
-                "zh": "魔法物品",
-                "en": "Magic Items"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "A"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "普通",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "非普通",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "珍稀",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "09f"
-        },
-        {
-            "displayName": {
-                "zh": "怪物图鉴",
-                "en": "Bestiary"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "B"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "0ae"
-        },
-        {
-            "displayName": {
-                "zh": "附录B：生物图集",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "B"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "费林魔葵",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "费林潜葵",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "费林古葵",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "魔卫",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "釜魔卫",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "绘魔卫",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "地魔卫",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "魔能涡旋",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "NF",
+	"dataType": "book",
+	"booktype": "",
+	"tag": [
+		"战役设定"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "NF",
+	"cover": {
+		"path": "covers-NF.webp",
+		"type": "internal"
+	},
+	"published": "2025-11-11",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "耐瑟瑞尔的陨落",
+		"en": "Netheril's Fall"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "前言：见证耐瑟瑞尔的末日",
+				"en": "Introduction: Witness Netheril's Doom"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "使用本扩展",
+						"en": "Using This Supplement"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "帝国兴衰The Empire's Rise and Fall",
+						"en": "The Empire's Rise and Fall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "003"
+				},
+				{
+					"displayName": {
+						"zh": "分裂的帝国An Empire Divided",
+						"en": "An Empire Divided"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "009"
+				},
+				{
+					"displayName": {
+						"zh": "盛世的耐瑟瑞尔Netheril at its Height",
+						"en": "Netheril at its Height"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "011"
+				},
+				{
+					"displayName": {
+						"zh": "使用此扩展包",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "帝国兴衰The Empire's Rise and Fall",
+						"en": "The Empire's Rise and Fall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "003"
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "在耐瑟瑞尔冒险",
+				"en": "Adventuring in Netheril"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "往昔冒险",
+						"en": "Adventuring in the Past"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "014"
+				},
+				{
+					"displayName": {
+						"zh": "耐瑟瑞尔的观念",
+						"en": "Netherese Sensibilities"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "01d"
+				},
+				{
+					"displayName": {
+						"zh": "伊莱纳",
+						"en": "Eileanar"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "01e"
+				},
+				{
+					"displayName": {
+						"zh": "螺湾城",
+						"en": "Conch"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "040"
+				}
+			],
+			"alonepage": true,
+			"id": "013"
+		},
+		{
+			"displayName": {
+				"zh": "耐瑟瑞尔语魔法异常",
+				"en": "Netherese Magical Anomalies"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "环境效应",
+						"en": "Environmental Effects"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05e"
+				},
+				{
+					"displayName": {
+						"zh": "魔法危害",
+						"en": "Magical Hazards"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "065"
+				}
+			],
+			"alonepage": true,
+			"id": "05d"
+		},
+		{
+			"displayName": {
+				"zh": "穿越时间之门",
+				"en": "Through the Time Gates"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 3
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "关于时间之门",
+						"en": "About Time Gates"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06e"
+				},
+				{
+					"displayName": {
+						"zh": "愚者之针",
+						"en": "Fool's Needle"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "073"
+				},
+				{
+					"displayName": {
+						"zh": "愚者之针冒险",
+						"en": "Adventure at Fool's Needle"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "077"
+				},
+				{
+					"displayName": {
+						"zh": "遗忘密室",
+						"en": "The Forgotten Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "07e"
+				},
+				{
+					"displayName": {
+						"zh": "遗忘密室的冒险",
+						"en": "Adventure at the Forgotten Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "082"
+				}
+			],
+			"alonepage": true,
+			"id": "06d"
+		},
+		{
+			"displayName": {
+				"zh": "逃离过去",
+				"en": "Escape From the Past"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 4
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "时间旅行冒险",
+						"en": "Time-Travel Adventures"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08b"
+				}
+			],
+			"alonepage": true,
+			"id": "08a"
+		},
+		{
+			"displayName": {
+				"zh": "魔法物品",
+				"en": "Magic Items"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "A"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "普通",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "非普通",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "珍稀",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "09f"
+		},
+		{
+			"displayName": {
+				"zh": "怪物图鉴",
+				"en": "Bestiary"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "B"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "0ae"
+		},
+		{
+			"displayName": {
+				"zh": "附录B：生物图集",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "B"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "费林魔葵",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "费林潜葵",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "费林古葵",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "魔卫",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "釜魔卫",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "绘魔卫",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "地魔卫",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "魔能涡旋",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

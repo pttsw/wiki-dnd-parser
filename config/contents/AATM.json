@@ -1,152 +1,152 @@
 {
-    "_hjschema": "出版物",
-    "displayName": {
-        "zh": "冒险地图匣：葬仪社",
-        "en": "Adventure Atlas: The Mortuary"
-    },
-    "dataType": "book",
-    "id": "AATM",
-    "booktype": "电子资源",
-    "tag": [
-        "额外资源"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 8,
-    "source": "AATM",
-    "cover": {
-        "path": "covers-AATM.webp",
-        "type": "internal"
-    },
-    "published": "2023-10-17",
-    "author": "Wizards RPG Team",
-    "merge": "",
-    "contents": [
-        {
-            "ordinal": {
-                "type": "text",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 1
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001",
-                    "displayName": {
-                        "en": "Using This Supplement",
-                        "zh": ""
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 2
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "003",
-                    "displayName": {
-                        "en": "Heralds of Dust",
-                        "zh": ""
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 3
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "00d",
-                    "displayName": {
-                        "en": "The Mortuary",
-                        "zh": ""
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 4
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02c",
-                    "displayName": {
-                        "en": "Appendix: Mortuary Creatures",
-                        "zh": ""
-                    }
-                }
-            ],
-            "alonepage": true,
-            "id": "000",
-            "displayName": {
-                "en": "Adventure Atlas: The Mortuary",
-                "zh": ""
-            }
-        },
-        {
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 1
-                    },
-                    "source": "",
-                    "alonepage": true,
-                    "headers": [],
-                    "id": "02f",
-                    "displayName": {
-                        "en": "Heralds of Dust Exorcist",
-                        "zh": "灰烬先驱·驱魔师"
-                    }
-                },
-                {
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 2
-                    },
-                    "source": "",
-                    "alonepage": true,
-                    "headers": [],
-                    "displayName": {
-                        "en": "Animated Coffin ",
-                        "zh": "活化棺材"
-                    }
-                }
-            ],
-            "alonepage": true,
-            "displayName": {
-                "en": "",
-                "zh": "图鉴"
-            }
-        },
-        {
-            "ordinal": {
-                "type": "credits",
-                "identifier": 3
-            },
-            "source": "",
-            "alonepage": true,
-            "headers": [],
-            "id": "036",
-            "displayName": {
-                "en": "Credits",
-                "zh": ""
-            }
-        }
-    ]
+	"_hjschema": "出版物",
+	"displayName": {
+		"zh": "冒险地图匣：葬仪社",
+		"en": "Adventure Atlas: The Mortuary"
+	},
+	"dataType": "book",
+	"id": "AATM",
+	"booktype": "电子资源",
+	"tag": [
+		"额外资源"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 8,
+	"source": "AATM",
+	"cover": {
+		"path": "covers-AATM.webp",
+		"type": "internal"
+	},
+	"published": "2023-10-17",
+	"author": "Wizards RPG Team",
+	"merge": "",
+	"contents": [
+		{
+			"ordinal": {
+				"type": "text",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 1
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001",
+					"displayName": {
+						"en": "Using This Supplement",
+						"zh": ""
+					}
+				},
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 2
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "003",
+					"displayName": {
+						"en": "Heralds of Dust",
+						"zh": ""
+					}
+				},
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 3
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "00d",
+					"displayName": {
+						"en": "The Mortuary",
+						"zh": ""
+					}
+				},
+				{
+					"ordinal": {
+						"type": "text",
+						"identifier": 4
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02c",
+					"displayName": {
+						"en": "Appendix: Mortuary Creatures",
+						"zh": ""
+					}
+				}
+			],
+			"alonepage": true,
+			"id": "000",
+			"displayName": {
+				"en": "Adventure Atlas: The Mortuary",
+				"zh": ""
+			}
+		},
+		{
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 1
+					},
+					"source": "",
+					"alonepage": true,
+					"headers": [],
+					"id": "02f",
+					"displayName": {
+						"en": "Heralds of Dust Exorcist",
+						"zh": "灰烬先驱·驱魔师"
+					}
+				},
+				{
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 2
+					},
+					"source": "",
+					"alonepage": true,
+					"headers": [],
+					"displayName": {
+						"en": "Animated Coffin ",
+						"zh": "活化棺材"
+					}
+				}
+			],
+			"alonepage": true,
+			"displayName": {
+				"en": "",
+				"zh": "图鉴"
+			}
+		},
+		{
+			"ordinal": {
+				"type": "credits",
+				"identifier": 3
+			},
+			"source": "",
+			"alonepage": true,
+			"headers": [],
+			"id": "036",
+			"displayName": {
+				"en": "Credits",
+				"zh": ""
+			}
+		}
+	]
 }

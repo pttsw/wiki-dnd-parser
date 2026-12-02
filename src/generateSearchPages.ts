@@ -361,7 +361,7 @@ const main = async () => {
             name: decodeTitle(rawName).trim(),
             edition: '',
             sourceLabel,
-            sourceLink: homepageFile ? `出版物首页/${decodeTitle(homepageFile)}` : '',
+            sourceLink: homepageFile ? `${decodeTitle(homepageFile)}` : '',
             displayNameEn: '',
             displayNameZh: '',
         };
@@ -397,7 +397,7 @@ const main = async () => {
 
     for (const [name, entries] of groups) {
         // 「Credits」「制作组」这类章节样板名会命中上百个出版物，单独生成消歧义页没有意义
-        const chapterCount = entries.filter((entry) => entry.category === '模组' || entry.category === '扩展').length;
+        const chapterCount = entries.filter((entry) => entry.category === '' || entry.category === '').length;
         if (chapterCount === entries.length && chapterCount > MAX_CHAPTER_ONLY_ENTRIES) {
             skippedCount += 1;
             continue;

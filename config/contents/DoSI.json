@@ -1,971 +1,971 @@
 {
-    "_hjschema": "出版物",
-    "id": "DoSI",
-    "dataType": "adventure",
-    "booktype": "模组",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "DoSI",
-    "cover": {
-        "path": "covers-DoSI.webp",
-        "type": "internal"
-    },
-    "published": "2022-07-31",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "风骸岛之龙",
-        "en": "Dragons of Stormwreck Isle"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "运作冒险",
-                "en": "Running the Adventure"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "概述",
-                        "en": "Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "开始",
-                        "en": "Getting Started"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "002"
-                },
-                {
-                    "displayName": {
-                        "zh": "被遗忘国度",
-                        "en": "The Forgotten Realms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "003"
-                },
-                {
-                    "displayName": {
-                        "zh": "冒险背景",
-                        "en": "Adventure Background"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "005"
-                },
-                {
-                    "displayName": {
-                        "zh": "地下城主",
-                        "en": "The Dungeon Master"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "008"
-                },
-                {
-                    "displayName": {
-                        "zh": "驶向风骸岛",
-                        "en": "Voyage to Stormwreck Isle"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0cd"
-                },
-                {
-                    "displayName": {
-                        "zh": "解释游戏",
-                        "en": "Explaining the Game"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d2"
-                },
-                {
-                    "displayName": {
-                        "zh": "运行遭遇",
-                        "en": "Run the Encounter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e9"
-                },
-                {
-                    "displayName": {
-                        "zh": "绝活",
-                        "en": "Shenanigans"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ec"
-                },
-                {
-                    "displayName": {
-                        "zh": "总结",
-                        "en": "Wrap Up"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ed"
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "巨龙之憩",
-                "en": "Dragon's Rest"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "欢迎来到巨龙之憩",
-                        "en": "Welcome to Dragon's Rest"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "012"
-                },
-                {
-                    "displayName": {
-                        "zh": "A1: 登山路以及修道院房间",
-                        "en": "A1: Path and Monastic Cells"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "022"
-                },
-                {
-                    "displayName": {
-                        "zh": "A2: 打水房",
-                        "en": "A2: Winch House"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "026"
-                },
-                {
-                    "displayName": {
-                        "zh": "A3: 厨房",
-                        "en": "A3: Kitchen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "028"
-                },
-                {
-                    "displayName": {
-                        "zh": "A4: 图书馆",
-                        "en": "A4: Library"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02a"
-                },
-                {
-                    "displayName": {
-                        "zh": "A5: 巴哈姆特神殿",
-                        "en": "A5: Temple of Bahamut"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02c"
-                },
-                {
-                    "displayName": {
-                        "zh": "修道院任务",
-                        "en": "Cloister Quests"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02f"
-                },
-                {
-                    "displayName": {
-                        "zh": "探索岛屿",
-                        "en": "Exploring the Island"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03e"
-                }
-            ],
-            "alonepage": true,
-            "id": "011"
-        },
-        {
-            "displayName": {
-                "zh": "海藻洞穴",
-                "en": "Seagrow Caves"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "洞穴概述",
-                        "en": "Caves Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "04c"
-                },
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a4"
-                },
-                {
-                    "displayName": {
-                        "zh": "B1: 入口隧道",
-                        "en": "B1: Entrance Tunnel"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "058"
-                },
-                {
-                    "displayName": {
-                        "zh": "B2: 真菌农场",
-                        "en": "B2: Fungus Farm"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05b"
-                },
-                {
-                    "displayName": {
-                        "zh": "B3: 食品储藏室",
-                        "en": "B3: Larder"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "063"
-                },
-                {
-                    "displayName": {
-                        "zh": "B4: 议事圆厅",
-                        "en": "B4: Circle Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "066"
-                },
-                {
-                    "displayName": {
-                        "zh": "B5: 塞娜萨圣殿",
-                        "en": "B5: Sinensa's Sanctum"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "068"
-                },
-                {
-                    "displayName": {
-                        "zh": "B6: 水晶洞穴",
-                        "en": "B6: Crystal Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06b"
-                },
-                {
-                    "displayName": {
-                        "zh": "结束本章",
-                        "en": "Ending This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09e"
-                }
-            ],
-            "alonepage": true,
-            "id": "04b"
-        },
-        {
-            "displayName": {
-                "zh": "被诅咒的船骸",
-                "en": "Cursed Shipwreck"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 3
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "船骸概况",
-                        "en": "Shipwreck Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "073"
-                },
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a4"
-                },
-                {
-                    "displayName": {
-                        "zh": "C1: 主甲板",
-                        "en": "C1: Main Deck"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "079"
-                },
-                {
-                    "displayName": {
-                        "zh": "C2: 前甲板",
-                        "en": "C2: Forecastle"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "07e"
-                },
-                {
-                    "displayName": {
-                        "zh": "C3: 尾甲板",
-                        "en": "C3: Quarterdeck"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "080"
-                },
-                {
-                    "displayName": {
-                        "zh": "C4: 船长室",
-                        "en": "C4: Captain's Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "082"
-                },
-                {
-                    "displayName": {
-                        "zh": "C5: 侧房",
-                        "en": "C5: Galley"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "087"
-                },
-                {
-                    "displayName": {
-                        "zh": "C6: 船员宿舍",
-                        "en": "C6: Crew Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "089"
-                },
-                {
-                    "displayName": {
-                        "zh": "C7: 餐厅",
-                        "en": "C7: Mess Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08d"
-                },
-                {
-                    "displayName": {
-                        "zh": "C8: 下层甲板",
-                        "en": "C8: Lower Deck"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08f"
-                },
-                {
-                    "displayName": {
-                        "zh": "C9: 储藏室",
-                        "en": "C9: Hold"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "094"
-                },
-                {
-                    "displayName": {
-                        "zh": "结束本章",
-                        "en": "Ending This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09e"
-                }
-            ],
-            "alonepage": true,
-            "id": "072"
-        },
-        {
-            "displayName": {
-                "zh": "崖顶天文台",
-                "en": "Clifftop Observatory"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 4
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "天文台概述",
-                        "en": "Observatory Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a2"
-                },
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a4"
-                },
-                {
-                    "displayName": {
-                        "zh": "D1: 鸟瞰台",
-                        "en": "D1: Overlook"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ab"
-                },
-                {
-                    "displayName": {
-                        "zh": "D2: 圆顶大厅废墟",
-                        "en": "D2: Rotunda Ruins"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0ad"
-                },
-                {
-                    "displayName": {
-                        "zh": "D3: 狗头人营地",
-                        "en": "D3: Kobold Camp"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b2"
-                },
-                {
-                    "displayName": {
-                        "zh": "D4: 独立研究院",
-                        "en": "D4: Isolated Study"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b4"
-                },
-                {
-                    "displayName": {
-                        "zh": "D5: 天文台塔楼",
-                        "en": "D5: Observatory Tower"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0b9"
-                },
-                {
-                    "displayName": {
-                        "zh": "D6: 秘密图书馆",
-                        "en": "D6: Secret Library"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0bf"
-                },
-                {
-                    "displayName": {
-                        "zh": "斯帕克兰德的仪式",
-                        "en": "Sparkrender's Ritual"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0c2"
-                },
-                {
-                    "displayName": {
-                        "zh": "结束冒险",
-                        "en": "Ending the Adventure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0c9"
-                }
-            ],
-            "alonepage": true,
-            "id": "0a1"
-        },
-        {
-            "displayName": {
-                "zh": "魔法物品",
-                "en": "Magic Items"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "A"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "使用魔法物品",
-                        "en": "Using a Magic Item"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0cb"
-                },
-                {
-                    "displayName": {
-                        "zh": "物品详述",
-                        "en": "Item Descriptions"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0cc"
-                }
-            ],
-            "alonepage": true,
-            "id": "0ca"
-        },
-        {
-            "displayName": {
-                "zh": "生物",
-                "en": "Creatures"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "B"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "生物数据卡",
-                        "en": "Creature Stat Blocks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0d4"
-                },
-                {
-                    "displayName": {
-                        "zh": "生物描述",
-                        "en": "Creature Descriptions"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0e7"
-                },
-                {
-                    "displayName": {
-                        "zh": "青铜龙茹娜拉",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "烟雾龙兽",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "狗头人修补匠",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "蕈人王塞娜萨",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "孢子仆从八爪鱼",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "塔拉克",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "瓦努斯",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "0d3"
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "DoSI",
+	"dataType": "adventure",
+	"booktype": "模组",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "DoSI",
+	"cover": {
+		"path": "covers-DoSI.webp",
+		"type": "internal"
+	},
+	"published": "2022-07-31",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "风骸岛之龙",
+		"en": "Dragons of Stormwreck Isle"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "运作冒险",
+				"en": "Running the Adventure"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "概述",
+						"en": "Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "开始",
+						"en": "Getting Started"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "002"
+				},
+				{
+					"displayName": {
+						"zh": "被遗忘国度",
+						"en": "The Forgotten Realms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "003"
+				},
+				{
+					"displayName": {
+						"zh": "冒险背景",
+						"en": "Adventure Background"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "005"
+				},
+				{
+					"displayName": {
+						"zh": "地下城主",
+						"en": "The Dungeon Master"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "008"
+				},
+				{
+					"displayName": {
+						"zh": "驶向风骸岛",
+						"en": "Voyage to Stormwreck Isle"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0cd"
+				},
+				{
+					"displayName": {
+						"zh": "解释游戏",
+						"en": "Explaining the Game"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d2"
+				},
+				{
+					"displayName": {
+						"zh": "运行遭遇",
+						"en": "Run the Encounter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e9"
+				},
+				{
+					"displayName": {
+						"zh": "绝活",
+						"en": "Shenanigans"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ec"
+				},
+				{
+					"displayName": {
+						"zh": "总结",
+						"en": "Wrap Up"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ed"
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "巨龙之憩",
+				"en": "Dragon's Rest"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "欢迎来到巨龙之憩",
+						"en": "Welcome to Dragon's Rest"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "012"
+				},
+				{
+					"displayName": {
+						"zh": "A1: 登山路以及修道院房间",
+						"en": "A1: Path and Monastic Cells"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "022"
+				},
+				{
+					"displayName": {
+						"zh": "A2: 打水房",
+						"en": "A2: Winch House"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "026"
+				},
+				{
+					"displayName": {
+						"zh": "A3: 厨房",
+						"en": "A3: Kitchen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "028"
+				},
+				{
+					"displayName": {
+						"zh": "A4: 图书馆",
+						"en": "A4: Library"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02a"
+				},
+				{
+					"displayName": {
+						"zh": "A5: 巴哈姆特神殿",
+						"en": "A5: Temple of Bahamut"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02c"
+				},
+				{
+					"displayName": {
+						"zh": "修道院任务",
+						"en": "Cloister Quests"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02f"
+				},
+				{
+					"displayName": {
+						"zh": "探索岛屿",
+						"en": "Exploring the Island"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03e"
+				}
+			],
+			"alonepage": true,
+			"id": "011"
+		},
+		{
+			"displayName": {
+				"zh": "海藻洞穴",
+				"en": "Seagrow Caves"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "洞穴概述",
+						"en": "Caves Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "04c"
+				},
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a4"
+				},
+				{
+					"displayName": {
+						"zh": "B1: 入口隧道",
+						"en": "B1: Entrance Tunnel"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "058"
+				},
+				{
+					"displayName": {
+						"zh": "B2: 真菌农场",
+						"en": "B2: Fungus Farm"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05b"
+				},
+				{
+					"displayName": {
+						"zh": "B3: 食品储藏室",
+						"en": "B3: Larder"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "063"
+				},
+				{
+					"displayName": {
+						"zh": "B4: 议事圆厅",
+						"en": "B4: Circle Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "066"
+				},
+				{
+					"displayName": {
+						"zh": "B5: 塞娜萨圣殿",
+						"en": "B5: Sinensa's Sanctum"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "068"
+				},
+				{
+					"displayName": {
+						"zh": "B6: 水晶洞穴",
+						"en": "B6: Crystal Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06b"
+				},
+				{
+					"displayName": {
+						"zh": "结束本章",
+						"en": "Ending This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09e"
+				}
+			],
+			"alonepage": true,
+			"id": "04b"
+		},
+		{
+			"displayName": {
+				"zh": "被诅咒的船骸",
+				"en": "Cursed Shipwreck"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 3
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "船骸概况",
+						"en": "Shipwreck Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "073"
+				},
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a4"
+				},
+				{
+					"displayName": {
+						"zh": "C1: 主甲板",
+						"en": "C1: Main Deck"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "079"
+				},
+				{
+					"displayName": {
+						"zh": "C2: 前甲板",
+						"en": "C2: Forecastle"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "07e"
+				},
+				{
+					"displayName": {
+						"zh": "C3: 尾甲板",
+						"en": "C3: Quarterdeck"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "080"
+				},
+				{
+					"displayName": {
+						"zh": "C4: 船长室",
+						"en": "C4: Captain's Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "082"
+				},
+				{
+					"displayName": {
+						"zh": "C5: 侧房",
+						"en": "C5: Galley"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "087"
+				},
+				{
+					"displayName": {
+						"zh": "C6: 船员宿舍",
+						"en": "C6: Crew Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "089"
+				},
+				{
+					"displayName": {
+						"zh": "C7: 餐厅",
+						"en": "C7: Mess Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08d"
+				},
+				{
+					"displayName": {
+						"zh": "C8: 下层甲板",
+						"en": "C8: Lower Deck"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08f"
+				},
+				{
+					"displayName": {
+						"zh": "C9: 储藏室",
+						"en": "C9: Hold"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "094"
+				},
+				{
+					"displayName": {
+						"zh": "结束本章",
+						"en": "Ending This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09e"
+				}
+			],
+			"alonepage": true,
+			"id": "072"
+		},
+		{
+			"displayName": {
+				"zh": "崖顶天文台",
+				"en": "Clifftop Observatory"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 4
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "天文台概述",
+						"en": "Observatory Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a2"
+				},
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a4"
+				},
+				{
+					"displayName": {
+						"zh": "D1: 鸟瞰台",
+						"en": "D1: Overlook"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ab"
+				},
+				{
+					"displayName": {
+						"zh": "D2: 圆顶大厅废墟",
+						"en": "D2: Rotunda Ruins"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0ad"
+				},
+				{
+					"displayName": {
+						"zh": "D3: 狗头人营地",
+						"en": "D3: Kobold Camp"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b2"
+				},
+				{
+					"displayName": {
+						"zh": "D4: 独立研究院",
+						"en": "D4: Isolated Study"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b4"
+				},
+				{
+					"displayName": {
+						"zh": "D5: 天文台塔楼",
+						"en": "D5: Observatory Tower"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0b9"
+				},
+				{
+					"displayName": {
+						"zh": "D6: 秘密图书馆",
+						"en": "D6: Secret Library"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0bf"
+				},
+				{
+					"displayName": {
+						"zh": "斯帕克兰德的仪式",
+						"en": "Sparkrender's Ritual"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0c2"
+				},
+				{
+					"displayName": {
+						"zh": "结束冒险",
+						"en": "Ending the Adventure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0c9"
+				}
+			],
+			"alonepage": true,
+			"id": "0a1"
+		},
+		{
+			"displayName": {
+				"zh": "魔法物品",
+				"en": "Magic Items"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "A"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "使用魔法物品",
+						"en": "Using a Magic Item"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0cb"
+				},
+				{
+					"displayName": {
+						"zh": "物品详述",
+						"en": "Item Descriptions"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0cc"
+				}
+			],
+			"alonepage": true,
+			"id": "0ca"
+		},
+		{
+			"displayName": {
+				"zh": "生物",
+				"en": "Creatures"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "B"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "生物数据卡",
+						"en": "Creature Stat Blocks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0d4"
+				},
+				{
+					"displayName": {
+						"zh": "生物描述",
+						"en": "Creature Descriptions"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0e7"
+				},
+				{
+					"displayName": {
+						"zh": "青铜龙茹娜拉",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "烟雾龙兽",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "狗头人修补匠",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "蕈人王塞娜萨",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "孢子仆从八爪鱼",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "塔拉克",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "瓦努斯",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "0d3"
+		}
+	]
 }

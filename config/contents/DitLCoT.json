@@ -1,504 +1,504 @@
 {
-    "_hjschema": "出版物",
-    "id": "DitLCoT",
-    "dataType": "adventure",
-    "booktype": "模组",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "DitLCoT",
-    "cover": {
-        "path": "covers-DitLCoT.webp",
-        "type": "internal"
-    },
-    "published": "2024-03-26",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "深入失落的索坎斯洞穴",
-        "en": "Descent into the Lost Caverns of Tsojcanth"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "深入失落的索坎斯洞穴",
-                "en": "Descent into the Lost Caverns of Tsojcanth"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "使用本扩展",
-                        "en": "Using This Supplement"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "背景",
-                        "en": "Background"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "005"
-                },
-                {
-                    "displayName": {
-                        "zh": "锦标赛规则",
-                        "en": "Tournament Rules"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "008"
-                },
-                {
-                    "displayName": {
-                        "zh": "失落的洞穴",
-                        "en": "Lost Caverns"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "00d"
-                },
-                {
-                    "displayName": {
-                        "zh": "L1: 入口洞穴",
-                        "en": "L1: Entry Caverns"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "012"
-                },
-                {
-                    "displayName": {
-                        "zh": "L2: 石板室",
-                        "en": "L2: Slate Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "016"
-                },
-                {
-                    "displayName": {
-                        "zh": "L3: 蝙蝠粪覆盖的洞穴",
-                        "en": "L3: Guano-Covered Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "019"
-                },
-                {
-                    "displayName": {
-                        "zh": "L4: 杂乱的洞穴",
-                        "en": "L4: Littered Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "01c"
-                },
-                {
-                    "displayName": {
-                        "zh": "L5: 岩洞",
-                        "en": "L5: Grotto"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "020"
-                },
-                {
-                    "displayName": {
-                        "zh": "L6: 菌类洞穴",
-                        "en": "L6: Fungal Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "023"
-                },
-                {
-                    "displayName": {
-                        "zh": "L7: 黏滑洞穴",
-                        "en": "L7: Slimy Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "026"
-                },
-                {
-                    "displayName": {
-                        "zh": "L8: 恶臭洞穴",
-                        "en": "L8: Stinking Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02b"
-                },
-                {
-                    "displayName": {
-                        "zh": "L9: 蝙蝠走廊",
-                        "en": "L9: Bat Corridor"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02e"
-                },
-                {
-                    "displayName": {
-                        "zh": "L10: 长廊",
-                        "en": "L10: Long Gallery"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "030"
-                },
-                {
-                    "displayName": {
-                        "zh": "L11: 废陋巨人洞穴",
-                        "en": "L11: Fomorian Cave"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "032"
-                },
-                {
-                    "displayName": {
-                        "zh": "L12: 河流壁架",
-                        "en": "L12: River Ledge"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "035"
-                },
-                {
-                    "displayName": {
-                        "zh": "L13: 地下湖",
-                        "en": "L13: Underground Lake"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "038"
-                },
-                {
-                    "displayName": {
-                        "zh": "L14: 蛇怪巢穴",
-                        "en": "L14: Basilisk Den"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03c"
-                },
-                {
-                    "displayName": {
-                        "zh": "L15: 彩虹洞穴",
-                        "en": "L15: Rainbow Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03f"
-                },
-                {
-                    "displayName": {
-                        "zh": "L16: 巨石堆",
-                        "en": "L16: Boulder Heap"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "043"
-                },
-                {
-                    "displayName": {
-                        "zh": "L17: 豪华客厅",
-                        "en": "L17: Lavish Parlor"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "048"
-                },
-                {
-                    "displayName": {
-                        "zh": "L18: 黑水湖",
-                        "en": "L18: Black-Water Lake"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "04e"
-                },
-                {
-                    "displayName": {
-                        "zh": "L19: 水晶洞穴",
-                        "en": "L19: Cave of Crystals"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "053"
-                },
-                {
-                    "displayName": {
-                        "zh": "L20: 池水洞穴",
-                        "en": "L20: Pool Cavern"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "057"
-                },
-                {
-                    "displayName": {
-                        "zh": "结局",
-                        "en": "Conclusion"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05c"
-                },
-                {
-                    "displayName": {
-                        "zh": "附录 A：魔法物品",
-                        "en": "Appendix A: Magic Items"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05d"
-                },
-                {
-                    "displayName": {
-                        "zh": "附录 B：生物",
-                        "en": "Appendix B: Creature"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "062"
-                },
-                {
-                    "displayName": {
-                        "zh": "附录 C：记分表",
-                        "en": "Appendix C: Score Sheet"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "064"
-                },
-                {
-                    "displayName": {
-                        "zh": "附录 D：预制角色",
-                        "en": "Appendix D: Premade Characters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "065"
-                },
-                {
-                    "displayName": {
-                        "zh": "制作组",
-                        "en": "Credits"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06d"
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "附录 B：生物",
-                "en": "Appendix B: Creature"
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "岩精",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "062"
-        },
-        {
-            "displayName": {
-                "zh": "附录 A：魔法物品",
-                "en": "Appendix A: Magic Items"
-            },
-            "ordinal": {
-                "type": "text",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "05d"
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "DitLCoT",
+	"dataType": "adventure",
+	"booktype": "模组",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "DitLCoT",
+	"cover": {
+		"path": "covers-DitLCoT.webp",
+		"type": "internal"
+	},
+	"published": "2024-03-26",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "深入失落的索坎斯洞穴",
+		"en": "Descent into the Lost Caverns of Tsojcanth"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "深入失落的索坎斯洞穴",
+				"en": "Descent into the Lost Caverns of Tsojcanth"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "使用本扩展",
+						"en": "Using This Supplement"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "背景",
+						"en": "Background"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "005"
+				},
+				{
+					"displayName": {
+						"zh": "锦标赛规则",
+						"en": "Tournament Rules"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "008"
+				},
+				{
+					"displayName": {
+						"zh": "失落的洞穴",
+						"en": "Lost Caverns"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "00d"
+				},
+				{
+					"displayName": {
+						"zh": "L1: 入口洞穴",
+						"en": "L1: Entry Caverns"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "012"
+				},
+				{
+					"displayName": {
+						"zh": "L2: 石板室",
+						"en": "L2: Slate Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "016"
+				},
+				{
+					"displayName": {
+						"zh": "L3: 蝙蝠粪覆盖的洞穴",
+						"en": "L3: Guano-Covered Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "019"
+				},
+				{
+					"displayName": {
+						"zh": "L4: 杂乱的洞穴",
+						"en": "L4: Littered Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "01c"
+				},
+				{
+					"displayName": {
+						"zh": "L5: 岩洞",
+						"en": "L5: Grotto"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "020"
+				},
+				{
+					"displayName": {
+						"zh": "L6: 菌类洞穴",
+						"en": "L6: Fungal Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "023"
+				},
+				{
+					"displayName": {
+						"zh": "L7: 黏滑洞穴",
+						"en": "L7: Slimy Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "026"
+				},
+				{
+					"displayName": {
+						"zh": "L8: 恶臭洞穴",
+						"en": "L8: Stinking Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02b"
+				},
+				{
+					"displayName": {
+						"zh": "L9: 蝙蝠走廊",
+						"en": "L9: Bat Corridor"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02e"
+				},
+				{
+					"displayName": {
+						"zh": "L10: 长廊",
+						"en": "L10: Long Gallery"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "030"
+				},
+				{
+					"displayName": {
+						"zh": "L11: 废陋巨人洞穴",
+						"en": "L11: Fomorian Cave"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "032"
+				},
+				{
+					"displayName": {
+						"zh": "L12: 河流壁架",
+						"en": "L12: River Ledge"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "035"
+				},
+				{
+					"displayName": {
+						"zh": "L13: 地下湖",
+						"en": "L13: Underground Lake"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "038"
+				},
+				{
+					"displayName": {
+						"zh": "L14: 蛇怪巢穴",
+						"en": "L14: Basilisk Den"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03c"
+				},
+				{
+					"displayName": {
+						"zh": "L15: 彩虹洞穴",
+						"en": "L15: Rainbow Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03f"
+				},
+				{
+					"displayName": {
+						"zh": "L16: 巨石堆",
+						"en": "L16: Boulder Heap"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "043"
+				},
+				{
+					"displayName": {
+						"zh": "L17: 豪华客厅",
+						"en": "L17: Lavish Parlor"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "048"
+				},
+				{
+					"displayName": {
+						"zh": "L18: 黑水湖",
+						"en": "L18: Black-Water Lake"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "04e"
+				},
+				{
+					"displayName": {
+						"zh": "L19: 水晶洞穴",
+						"en": "L19: Cave of Crystals"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "053"
+				},
+				{
+					"displayName": {
+						"zh": "L20: 池水洞穴",
+						"en": "L20: Pool Cavern"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "057"
+				},
+				{
+					"displayName": {
+						"zh": "结局",
+						"en": "Conclusion"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05c"
+				},
+				{
+					"displayName": {
+						"zh": "附录A：魔法物品",
+						"en": "Appendix A: Magic Items"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05d"
+				},
+				{
+					"displayName": {
+						"zh": "附录B：生物",
+						"en": "Appendix B: Creature"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "062"
+				},
+				{
+					"displayName": {
+						"zh": "附录C：记分表",
+						"en": "Appendix C: Score Sheet"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "064"
+				},
+				{
+					"displayName": {
+						"zh": "附录D：预制角色",
+						"en": "Appendix D: Premade Characters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "065"
+				},
+				{
+					"displayName": {
+						"zh": "制作组",
+						"en": "Credits"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06d"
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "附录B：生物",
+				"en": "Appendix B: Creature"
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "岩精",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "062"
+		},
+		{
+			"displayName": {
+				"zh": "附录A：魔法物品",
+				"en": "Appendix A: Magic Items"
+			},
+			"ordinal": {
+				"type": "text",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "05d"
+		}
+	]
 }

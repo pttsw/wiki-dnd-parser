@@ -1,139 +1,139 @@
 {
-    "_hjschema": "出版物",
-    "id": "2026-05-07",
-    "dataType": "book",
-    "booktype": "",
-    "tag": [
-        "其他"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "DnDBeyondDrops",
-    "cover": {
-        "path": "",
-        "type": "external"
-    },
-    "published": "2026-05-07",
-    "author": "",
-    "merge": "DnDBeyondDrops",
-    "displayName": {
-        "zh": "D&D Beyond Drops：第1批地图包",
-        "en": "D&D Beyond Drops—Fourth Edition Map Bundle"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "",
-                "en": "Fourth Edition Map Bundle"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "",
-                        "en": "Drop-In Encounters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "",
-                        "en": "Dungeons"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "",
-                        "en": "Interiors"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "",
-                        "en": "Taverns"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "",
-                        "en": "Urban"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "",
-                        "en": "Vessels"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "",
-                        "en": "Wilderness"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "2026-05-07",
+	"dataType": "book",
+	"booktype": "",
+	"tag": [
+		"其他"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "DnDBeyondDrops",
+	"cover": {
+		"path": "",
+		"type": "external"
+	},
+	"published": "2026-05-07",
+	"author": "",
+	"merge": "DnDBeyondDrops",
+	"displayName": {
+		"zh": "D&D Beyond Drops：第1批地图包",
+		"en": "D&D Beyond Drops—Fourth Edition Map Bundle"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "",
+				"en": "Fourth Edition Map Bundle"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "",
+						"en": "Drop-In Encounters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "",
+						"en": "Dungeons"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "",
+						"en": "Interiors"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "",
+						"en": "Taverns"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "",
+						"en": "Urban"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "",
+						"en": "Vessels"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "",
+						"en": "Wilderness"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

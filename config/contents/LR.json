@@ -1,350 +1,350 @@
 {
-    "_hjschema": "出版物",
-    "id": "LR",
-    "dataType": "adventure",
-    "booktype": "模组",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "LR",
-    "cover": {
-        "path": "covers-LR.webp",
-        "type": "internal"
-    },
-    "published": "2019-09-19",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "洛卡鱼人崛起",
-        "en": "Locathah Rising"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "简介",
-                "en": "Introduction"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作冒险",
-                        "en": "Running the Adventure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "调整遭遇",
-                        "en": "Adjusting Encounters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "003"
-                },
-                {
-                    "displayName": {
-                        "zh": "冒险开始",
-                        "en": "The Adventure Begins"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "004"
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "黑暗降临",
-                "en": "The Darkening"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "安博里的巨口",
-                        "en": "Umberlee's Maw"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "00d"
-                },
-                {
-                    "displayName": {
-                        "zh": "1. 卡维尔号出现",
-                        "en": "1. Caravel Emergent"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "00f"
-                },
-                {
-                    "displayName": {
-                        "zh": "2. 死者永不逝",
-                        "en": "2. What Is Dead May Never Die"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "011"
-                },
-                {
-                    "displayName": {
-                        "zh": "3. 骨场",
-                        "en": "3. The Boneyard"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "018"
-                },
-                {
-                    "displayName": {
-                        "zh": "4. 休眠的龟人",
-                        "en": "4. Tortle in Torpor"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "01c"
-                },
-                {
-                    "displayName": {
-                        "zh": "5. 饥渴的暴民",
-                        "en": "5. Ravenous Rabble"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "022"
-                },
-                {
-                    "displayName": {
-                        "zh": "6. 等待主人命令",
-                        "en": "6. Awaiting the Master's Orders"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "024"
-                },
-                {
-                    "displayName": {
-                        "zh": "7. 主人",
-                        "en": "7. The Master"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "026"
-                },
-                {
-                    "displayName": {
-                        "zh": "8. 克拉肯碎屑",
-                        "en": "8. Kraken Kibble"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "029"
-                },
-                {
-                    "displayName": {
-                        "zh": "9. 克拉肯祭司的住处",
-                        "en": "9. Quarters of the Kraken Priests"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "031"
-                },
-                {
-                    "displayName": {
-                        "zh": "10. 克拉肯怪",
-                        "en": "10. The Kraken"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "033"
-                },
-                {
-                    "displayName": {
-                        "zh": "11. 奥赫德拉的运河",
-                        "en": "11. Olhydra's Canal"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "038"
-                },
-                {
-                    "displayName": {
-                        "zh": "12. 奥莉德拉的神龛",
-                        "en": "12. Shrine to Olhydra"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "03d"
-                },
-                {
-                    "displayName": {
-                        "zh": "13. 安博里的选择",
-                        "en": "13. Umberlee's Chosen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "041"
-                },
-                {
-                    "displayName": {
-                        "zh": "最终倒计时",
-                        "en": "The Final Countdown"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "045"
-                }
-            ],
-            "alonepage": true,
-            "id": "007"
-        },
-        {
-            "displayName": {
-                "zh": "生物具体数值",
-                "en": "Creature statistics"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "A"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "05c"
-        },
-        {
-            "displayName": {
-                "zh": "洛卡塔族角色",
-                "en": "Locathah Characters"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "B"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "076"
-        },
-        {
-            "displayName": {
-                "zh": "种族-洛卡鱼人",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "LR",
+	"dataType": "adventure",
+	"booktype": "模组",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "LR",
+	"cover": {
+		"path": "covers-LR.webp",
+		"type": "internal"
+	},
+	"published": "2019-09-19",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "洛卡鱼人崛起",
+		"en": "Locathah Rising"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "简介",
+				"en": "Introduction"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作冒险",
+						"en": "Running the Adventure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "调整遭遇",
+						"en": "Adjusting Encounters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "003"
+				},
+				{
+					"displayName": {
+						"zh": "冒险开始",
+						"en": "The Adventure Begins"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "004"
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "黑暗降临",
+				"en": "The Darkening"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "安博里的巨口",
+						"en": "Umberlee's Maw"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "00d"
+				},
+				{
+					"displayName": {
+						"zh": "1. 卡维尔号出现",
+						"en": "1. Caravel Emergent"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "00f"
+				},
+				{
+					"displayName": {
+						"zh": "2. 死者永不逝",
+						"en": "2. What Is Dead May Never Die"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "011"
+				},
+				{
+					"displayName": {
+						"zh": "3. 骨场",
+						"en": "3. The Boneyard"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "018"
+				},
+				{
+					"displayName": {
+						"zh": "4. 休眠的龟人",
+						"en": "4. Tortle in Torpor"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "01c"
+				},
+				{
+					"displayName": {
+						"zh": "5. 饥渴的暴民",
+						"en": "5. Ravenous Rabble"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "022"
+				},
+				{
+					"displayName": {
+						"zh": "6. 等待主人命令",
+						"en": "6. Awaiting the Master's Orders"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "024"
+				},
+				{
+					"displayName": {
+						"zh": "7. 主人",
+						"en": "7. The Master"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "026"
+				},
+				{
+					"displayName": {
+						"zh": "8. 克拉肯碎屑",
+						"en": "8. Kraken Kibble"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "029"
+				},
+				{
+					"displayName": {
+						"zh": "9. 克拉肯祭司的住处",
+						"en": "9. Quarters of the Kraken Priests"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "031"
+				},
+				{
+					"displayName": {
+						"zh": "10. 克拉肯怪",
+						"en": "10. The Kraken"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "033"
+				},
+				{
+					"displayName": {
+						"zh": "11. 奥赫德拉的运河",
+						"en": "11. Olhydra's Canal"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "038"
+				},
+				{
+					"displayName": {
+						"zh": "12. 奥莉德拉的神龛",
+						"en": "12. Shrine to Olhydra"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "03d"
+				},
+				{
+					"displayName": {
+						"zh": "13. 安博里的选择",
+						"en": "13. Umberlee's Chosen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "041"
+				},
+				{
+					"displayName": {
+						"zh": "最终倒计时",
+						"en": "The Final Countdown"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "045"
+				}
+			],
+			"alonepage": true,
+			"id": "007"
+		},
+		{
+			"displayName": {
+				"zh": "生物具体数值",
+				"en": "Creature statistics"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "A"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "05c"
+		},
+		{
+			"displayName": {
+				"zh": "洛卡塔族角色",
+				"en": "Locathah Characters"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "B"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "076"
+		},
+		{
+			"displayName": {
+				"zh": "种族-洛卡鱼人",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

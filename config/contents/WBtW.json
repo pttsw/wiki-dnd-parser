@@ -1,3386 +1,3386 @@
 {
-    "_hjschema": "出版物",
-    "id": "WBtW",
-    "dataType": "adventure",
-    "booktype": "模组",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "WBtW",
-    "cover": {
-        "path": "covers-WBtW.webp",
-        "type": "internal"
-    },
-    "published": "2021-09-21",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "巫光之外的荒野",
-        "en": "The Wild Beyond the Witchlight"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "进入妖精荒野",
-                "en": "Into the Feywild"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "冒险摘要",
-                        "en": "Adventure Summary"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "001"
-                },
-                {
-                    "displayName": {
-                        "zh": "运作冒险",
-                        "en": "Running the Adventure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "004"
-                },
-                {
-                    "displayName": {
-                        "zh": "妖精荒野饰品",
-                        "en": "Feywild Trinkets"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "01a"
-                },
-                {
-                    "displayName": {
-                        "zh": "背景",
-                        "en": "Backgrounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "01b"
-                },
-                {
-                    "displayName": {
-                        "zh": "种族",
-                        "en": "Races"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "02d"
-                },
-                {
-                    "displayName": {
-                        "zh": "角色特征",
-                        "en": "Character Traits"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "044"
-                },
-                {
-                    "displayName": {
-                        "zh": "开始冒险",
-                        "en": "Beginning the Adventure"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "045"
-                },
-                {
-                    "displayName": {
-                        "zh": "发音指南",
-                        "en": "Pronunciation Guide"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05f"
-                }
-            ],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "巫光嘉年华",
-                "en": "Witchlight Carnival"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "356"
-                },
-                {
-                    "displayName": {
-                        "zh": "嘉年华老板",
-                        "en": "Carnival Owners"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "067"
-                },
-                {
-                    "displayName": {
-                        "zh": "女巫之光之手",
-                        "en": "Witchlight Hands"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "074"
-                },
-                {
-                    "displayName": {
-                        "zh": "嘉年华概览",
-                        "en": "Carnival Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "075"
-                },
-                {
-                    "displayName": {
-                        "zh": "嘉年华地点",
-                        "en": "Carnival Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "080"
-                },
-                {
-                    "displayName": {
-                        "zh": "嘉年华活动",
-                        "en": "Carnival Events"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0dc"
-                }
-            ],
-            "alonepage": true,
-            "id": "060"
-        },
-        {
-            "displayName": {
-                "zh": "这里",
-                "en": "Hither"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "356"
-                },
-                {
-                    "displayName": {
-                        "zh": "棱境概览",
-                        "en": "Prismeer Overview"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "102"
-                },
-                {
-                    "displayName": {
-                        "zh": "赫瑟的特点",
-                        "en": "Features of Hither"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "10a"
-                },
-                {
-                    "displayName": {
-                        "zh": "抵达这里",
-                        "en": "Arrival in Hither"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "111"
-                },
-                {
-                    "displayName": {
-                        "zh": "赫瑟的地点",
-                        "en": "Locations in Hither"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "124"
-                },
-                {
-                    "displayName": {
-                        "zh": "衰败",
-                        "en": "Downfall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14b"
-                },
-                {
-                    "displayName": {
-                        "zh": "巴夫洛娜在哪里？",
-                        "en": "Where's Bavlorna?"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14c"
-                },
-                {
-                    "displayName": {
-                        "zh": "湿漉漉的庭院",
-                        "en": "The Soggy Court"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14d"
-                },
-                {
-                    "displayName": {
-                        "zh": "衰败地点",
-                        "en": "Downfall Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14e"
-                },
-                {
-                    "displayName": {
-                        "zh": "D1. 通道",
-                        "en": "D1. Channel"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "14f"
-                },
-                {
-                    "displayName": {
-                        "zh": "D2. 损坏的气球",
-                        "en": "D2. Damaged Balloon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "152"
-                },
-                {
-                    "displayName": {
-                        "zh": "D3. 踏石过河",
-                        "en": "D3. Stepstone Crossing"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "156"
-                },
-                {
-                    "displayName": {
-                        "zh": "D4. 烧毁的气球工厂",
-                        "en": "D4. Burned-out Balloon Factory"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "15a"
-                },
-                {
-                    "displayName": {
-                        "zh": "D5. 喋喋不休的头颅",
-                        "en": "D5. Chattering Heads"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "161"
-                },
-                {
-                    "displayName": {
-                        "zh": "D6. 他皇家陛下古洛普十九世",
-                        "en": "D6. His Royal Majesty Gullop XIX"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "166"
-                },
-                {
-                    "displayName": {
-                        "zh": "D7. 混浊的湖泊",
-                        "en": "D7. Murky Lake"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "16b"
-                },
-                {
-                    "displayName": {
-                        "zh": "D8. 拘留室",
-                        "en": "D8. Holding Cells"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "16e"
-                },
-                {
-                    "displayName": {
-                        "zh": "D9. 试炼场",
-                        "en": "D9. Proving Grounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "172"
-                },
-                {
-                    "displayName": {
-                        "zh": "D10. 小玩意儿、小饰品和魅力",
-                        "en": "D10. Trinket, Bauble, and Charm's"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "178"
-                },
-                {
-                    "displayName": {
-                        "zh": "D11. 沉没宫殿",
-                        "en": "D11. Sinking Palace"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "180"
-                },
-                {
-                    "displayName": {
-                        "zh": "D12. 巴夫洛娜的小屋",
-                        "en": "D12. Bavlorna's Cottage"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "184"
-                },
-                {
-                    "displayName": {
-                        "zh": "D13. 大无吠",
-                        "en": "D13. Big Barkless"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "185"
-                },
-                {
-                    "displayName": {
-                        "zh": "D14. 毒蘑菇地",
-                        "en": "D14. Toadstool Patch"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "189"
-                },
-                {
-                    "displayName": {
-                        "zh": "D15. 啵灵蛙小屋",
-                        "en": "D15. Bullywug Hut"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "18f"
-                },
-                {
-                    "displayName": {
-                        "zh": "D16. 啵灵蛙小屋",
-                        "en": "D16. Bullywug Hut"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "193"
-                },
-                {
-                    "displayName": {
-                        "zh": "D17. 国王山",
-                        "en": "D17. King's Mount"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "198"
-                },
-                {
-                    "displayName": {
-                        "zh": "D18. 巴夫洛娜的坩埚",
-                        "en": "D18. Bavlorna's Cauldron"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "19a"
-                },
-                {
-                    "displayName": {
-                        "zh": "D19. 瞭望塔",
-                        "en": "D19. Watch Tower"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "19f"
-                },
-                {
-                    "displayName": {
-                        "zh": "巴夫洛娜的小屋",
-                        "en": "Bavlorna's Cottage"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a3"
-                },
-                {
-                    "displayName": {
-                        "zh": "B1. 保护池",
-                        "en": "B1. Preservation Pool"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1a6"
-                },
-                {
-                    "displayName": {
-                        "zh": "B2. 剥制标本工作坊",
-                        "en": "B2. Taxidermy Workshop"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ac"
-                },
-                {
-                    "displayName": {
-                        "zh": "B3. 布料储藏室",
-                        "en": "B3. Fabric Storage Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b0"
-                },
-                {
-                    "displayName": {
-                        "zh": "B4. 摇晃的楼梯",
-                        "en": "B4. Rickety Stairs"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b2"
-                },
-                {
-                    "displayName": {
-                        "zh": "B5. 小型宝物堆",
-                        "en": "B5. Trove of Lesser Goodies"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b5"
-                },
-                {
-                    "displayName": {
-                        "zh": "B6. 阳台",
-                        "en": "B6. Balcony"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b7"
-                },
-                {
-                    "displayName": {
-                        "zh": "B7. 走廊",
-                        "en": "B7. Hallway"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1b9"
-                },
-                {
-                    "displayName": {
-                        "zh": "B8. 客房",
-                        "en": "B8. Guest Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1bc"
-                },
-                {
-                    "displayName": {
-                        "zh": "B9. 秘密通道",
-                        "en": "B9. Secret Passage"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1bd"
-                },
-                {
-                    "displayName": {
-                        "zh": "B10. 书房",
-                        "en": "B10. Study"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1c3"
-                },
-                {
-                    "displayName": {
-                        "zh": "B11. 鸟舍",
-                        "en": "B11. Aviary"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ca"
-                },
-                {
-                    "displayName": {
-                        "zh": "B12. 肉品冷藏室",
-                        "en": "B12. Meat Locker"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1cc"
-                },
-                {
-                    "displayName": {
-                        "zh": "B13. 厨房",
-                        "en": "B13. Kitchen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ce"
-                },
-                {
-                    "displayName": {
-                        "zh": "B14. 笼子",
-                        "en": "B14. Cages"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1d0"
-                },
-                {
-                    "displayName": {
-                        "zh": "B15. 食品储藏室",
-                        "en": "B15. Pantry"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1d3"
-                },
-                {
-                    "displayName": {
-                        "zh": "B16. 餐厅",
-                        "en": "B16. Dining Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1d4"
-                },
-                {
-                    "displayName": {
-                        "zh": "B17. 私酿酒厂",
-                        "en": "B17. Hooch Distillery"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1d6"
-                },
-                {
-                    "displayName": {
-                        "zh": "B18. 巴夫洛娜的卧室",
-                        "en": "B18. Bavlorna's Bedroom"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1d8"
-                },
-                {
-                    "displayName": {
-                        "zh": "B19. 巴夫洛娜的宝藏",
-                        "en": "B19. Bavlorna's Hoard"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1df"
-                },
-                {
-                    "displayName": {
-                        "zh": "从赫瑟到那里",
-                        "en": "From Hither to Thither"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1e6"
-                }
-            ],
-            "alonepage": true,
-            "id": "0fd"
-        },
-        {
-            "displayName": {
-                "zh": "那里",
-                "en": "Thither"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 3
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "356"
-                },
-                {
-                    "displayName": {
-                        "zh": "彼处的特征",
-                        "en": "Features of Thither"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1ec"
-                },
-                {
-                    "displayName": {
-                        "zh": "到达彼岸",
-                        "en": "Arrival in Thither"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "1f3"
-                },
-                {
-                    "displayName": {
-                        "zh": "Thither 的地点",
-                        "en": "Locations in Thither"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "200"
-                },
-                {
-                    "displayName": {
-                        "zh": "织布机怪",
-                        "en": "Loomlurch"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "220"
-                },
-                {
-                    "displayName": {
-                        "zh": "接近织布机怪",
-                        "en": "Approaching Loomlurch"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "221"
-                },
-                {
-                    "displayName": {
-                        "zh": "斯卡巴塔在哪里？",
-                        "en": "Where's Skabatha?"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "224"
-                },
-                {
-                    "displayName": {
-                        "zh": "斯卡巴塔的爪牙",
-                        "en": "Skabatha's Minions"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "229"
-                },
-                {
-                    "displayName": {
-                        "zh": "迷失的孩子们",
-                        "en": "Lost Children"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "41a"
-                },
-                {
-                    "displayName": {
-                        "zh": "织布机怪地点",
-                        "en": "Loomlurch Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "22f"
-                },
-                {
-                    "displayName": {
-                        "zh": "L1. 树根桥",
-                        "en": "L1. Root Bridges"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "230"
-                },
-                {
-                    "displayName": {
-                        "zh": "L2. 地精市场",
-                        "en": "L2. Goblin Market"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "232"
-                },
-                {
-                    "displayName": {
-                        "zh": "L3. 客厅",
-                        "en": "L3. Parlor"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "237"
-                },
-                {
-                    "displayName": {
-                        "zh": "L4. 工作室",
-                        "en": "L4. Workshop"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "23e"
-                },
-                {
-                    "displayName": {
-                        "zh": "L5. 夜影奶奶的花园",
-                        "en": "L5. Granny Nightshade's Garden"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "246"
-                },
-                {
-                    "displayName": {
-                        "zh": "L6. 摇摆木马",
-                        "en": "L6. Rocking Horse"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "24f"
-                },
-                {
-                    "displayName": {
-                        "zh": "L7. 锡兵营房",
-                        "en": "L7. Tin Soldier Barracks"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "253"
-                },
-                {
-                    "displayName": {
-                        "zh": "L8. 工厂宿舍",
-                        "en": "L8. Workhouse Dormitory"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "258"
-                },
-                {
-                    "displayName": {
-                        "zh": "L9. 缝纫室",
-                        "en": "L9. Sewing Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "25d"
-                },
-                {
-                    "displayName": {
-                        "zh": "L10. 橱柜",
-                        "en": "L10. Cupboards"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "262"
-                },
-                {
-                    "displayName": {
-                        "zh": "L11. 家谱",
-                        "en": "L11. Family Tree"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "267"
-                },
-                {
-                    "displayName": {
-                        "zh": "L12. 纺织厂",
-                        "en": "L12. Textile Mill"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "26b"
-                },
-                {
-                    "displayName": {
-                        "zh": "L13. 奶奶夜影的厨房",
-                        "en": "L13. Granny Nightshade's Kitchen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "271"
-                },
-                {
-                    "displayName": {
-                        "zh": "L14. 书房",
-                        "en": "L14. Study"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "27b"
-                },
-                {
-                    "displayName": {
-                        "zh": "L15. 红帽区",
-                        "en": "L15. Redcap Patch"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "282"
-                },
-                {
-                    "displayName": {
-                        "zh": "L16. 夜影奶奶的卧室",
-                        "en": "L16. Granny Nightshade's Bedroom"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "284"
-                },
-                {
-                    "displayName": {
-                        "zh": "L17. 鸟舍",
-                        "en": "L17. Aviary"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "28a"
-                },
-                {
-                    "displayName": {
-                        "zh": "从 Thither 到 Yon",
-                        "en": "From Thither to Yon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "291"
-                }
-            ],
-            "alonepage": true,
-            "id": "1e7"
-        },
-        {
-            "displayName": {
-                "zh": "杨",
-                "en": "Yon"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 4
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "356"
-                },
-                {
-                    "displayName": {
-                        "zh": "伊恩的特征",
-                        "en": "Features of Yon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "297"
-                },
-                {
-                    "displayName": {
-                        "zh": "抵达远方",
-                        "en": "Arrival in Yon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "299"
-                },
-                {
-                    "displayName": {
-                        "zh": "远方的地点",
-                        "en": "Locations in Yon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2af"
-                },
-                {
-                    "displayName": {
-                        "zh": "母角山",
-                        "en": "Motherhorn"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2d2"
-                },
-                {
-                    "displayName": {
-                        "zh": "进入母角山",
-                        "en": "Entering Motherhorn"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2d3"
-                },
-                {
-                    "displayName": {
-                        "zh": "接近母角山",
-                        "en": "Approaching Motherhorn"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2d4"
-                },
-                {
-                    "displayName": {
-                        "zh": "恩德琳在哪里？",
-                        "en": "Where's Endelyn?"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2d7"
-                },
-                {
-                    "displayName": {
-                        "zh": "正在制造的悲剧",
-                        "en": "A Tragedy in the Making"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2db"
-                },
-                {
-                    "displayName": {
-                        "zh": "母角山地点",
-                        "en": "Motherhorn Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2e3"
-                },
-                {
-                    "displayName": {
-                        "zh": "M1. 主入口",
-                        "en": "M1. Main Entrance"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2e4"
-                },
-                {
-                    "displayName": {
-                        "zh": "M2. 圆形剧场",
-                        "en": "M2. Amphitheater"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2e8"
-                },
-                {
-                    "displayName": {
-                        "zh": "M3. 舞台左侧",
-                        "en": "M3. Stage Left"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2ee"
-                },
-                {
-                    "displayName": {
-                        "zh": "M4. 道具储藏室",
-                        "en": "M4. Prop Storage"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2f0"
-                },
-                {
-                    "displayName": {
-                        "zh": "M5. 更衣室",
-                        "en": "M5. Dressing Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2f5"
-                },
-                {
-                    "displayName": {
-                        "zh": "M6. 表演者区",
-                        "en": "M6. Performers' Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2fb"
-                },
-                {
-                    "displayName": {
-                        "zh": "M7. 神谕图书馆",
-                        "en": "M7. Oracular Library"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "2ff"
-                },
-                {
-                    "displayName": {
-                        "zh": "M8. 恩德琳的面具收藏",
-                        "en": "M8. Endelyn's Mask Collection"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "309"
-                },
-                {
-                    "displayName": {
-                        "zh": "M9. 背景幕布走廊",
-                        "en": "M9. Backdrop Hallway"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "30b"
-                },
-                {
-                    "displayName": {
-                        "zh": "M10. 影子剧院",
-                        "en": "M10. Shadow Theater"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "30f"
-                },
-                {
-                    "displayName": {
-                        "zh": "M11. 舞台工坊",
-                        "en": "M11. Stage Workshop"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "315"
-                },
-                {
-                    "displayName": {
-                        "zh": "M12. 零件储藏室",
-                        "en": "M12. Parts Storage"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "31c"
-                },
-                {
-                    "displayName": {
-                        "zh": "M13. 工人牢房",
-                        "en": "M13. Worker Cells"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "321"
-                },
-                {
-                    "displayName": {
-                        "zh": "M14. 悲剧天体仪",
-                        "en": "M14. Orrery of Tragedies"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "323"
-                },
-                {
-                    "displayName": {
-                        "zh": "M15. 剧院包厢",
-                        "en": "M15. Theater Boxes"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "328"
-                },
-                {
-                    "displayName": {
-                        "zh": "M16. 暗精灵气球码头",
-                        "en": "M16. Darkling Balloon Dock"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "32a"
-                },
-                {
-                    "displayName": {
-                        "zh": "M17. 监狱",
-                        "en": "M17. Prison"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "32f"
-                },
-                {
-                    "displayName": {
-                        "zh": "M18. 观众室",
-                        "en": "M18. Audience Chamber"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "338"
-                },
-                {
-                    "displayName": {
-                        "zh": "M19. 观景廊",
-                        "en": "M19. Viewing Gallery"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "33d"
-                },
-                {
-                    "displayName": {
-                        "zh": "M20. 纸鸟与隐藏钟楼",
-                        "en": "M20. Paper Birds and Hidden Belfry"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "33f"
-                },
-                {
-                    "displayName": {
-                        "zh": "M21. 翼手龙平台",
-                        "en": "M21. Ornithopter Pad"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "34a"
-                },
-                {
-                    "displayName": {
-                        "zh": "M22. 恩德琳的房间",
-                        "en": "M22. Endelyn's Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "34c"
-                },
-                {
-                    "displayName": {
-                        "zh": "离开 Yon",
-                        "en": "Leaving Yon"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "354"
-                }
-            ],
-            "alonepage": true,
-            "id": "292"
-        },
-        {
-            "displayName": {
-                "zh": "心愿宫殿",
-                "en": "Palace of Heart's Desire"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 5
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "运作本章",
-                        "en": "Running This Chapter"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "356"
-                },
-                {
-                    "displayName": {
-                        "zh": "到达宫殿",
-                        "en": "Arrival at the Palace"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "35e"
-                },
-                {
-                    "displayName": {
-                        "zh": "探索宫殿",
-                        "en": "Exploring the Palace"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "362"
-                },
-                {
-                    "displayName": {
-                        "zh": "下层宫殿地点",
-                        "en": "Lower Palace Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "368"
-                },
-                {
-                    "displayName": {
-                        "zh": "P1. 前门",
-                        "en": "P1. Front Gate"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "369"
-                },
-                {
-                    "displayName": {
-                        "zh": "P2. 宫殿花园",
-                        "en": "P2. Palace Garden"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "36d"
-                },
-                {
-                    "displayName": {
-                        "zh": "P3. 亭子",
-                        "en": "P3. Pavilion"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "372"
-                },
-                {
-                    "displayName": {
-                        "zh": "P4. 立石",
-                        "en": "P4. Standing Stones"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "377"
-                },
-                {
-                    "displayName": {
-                        "zh": "P5. 觉醒之泉",
-                        "en": "P5. Fountain of Awakening"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "379"
-                },
-                {
-                    "displayName": {
-                        "zh": "P6. 伐木工的斧头",
-                        "en": "P6. Woodcutter's Axe"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "37b"
-                },
-                {
-                    "displayName": {
-                        "zh": "P7. 玫瑰园",
-                        "en": "P7. Rose Garden"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "37e"
-                },
-                {
-                    "displayName": {
-                        "zh": "P8. 少女池塘",
-                        "en": "P8. Maiden's Pond"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "383"
-                },
-                {
-                    "displayName": {
-                        "zh": "P9. 嫉妒之塔",
-                        "en": "P9. Envy's Tower"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "388"
-                },
-                {
-                    "displayName": {
-                        "zh": "P10. 愤怒之塔",
-                        "en": "P10. Wrath's Tower"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "38a"
-                },
-                {
-                    "displayName": {
-                        "zh": "P11. 马车房",
-                        "en": "P11. Carriage House"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "38d"
-                },
-                {
-                    "displayName": {
-                        "zh": "P12. 星之大厅",
-                        "en": "P12. Hall of Stars"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "390"
-                },
-                {
-                    "displayName": {
-                        "zh": "P13. 风暴法庭",
-                        "en": "P13. Court of Storms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "392"
-                },
-                {
-                    "displayName": {
-                        "zh": "P14. 螺旋楼梯",
-                        "en": "P14. Spiral Staircases"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "396"
-                },
-                {
-                    "displayName": {
-                        "zh": "P15. 仆人区",
-                        "en": "P15. Servants' Quarters"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "398"
-                },
-                {
-                    "displayName": {
-                        "zh": "P16. 宫殿厨房",
-                        "en": "P16. Palace Kitchen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "39c"
-                },
-                {
-                    "displayName": {
-                        "zh": "P17. 豆茎底部",
-                        "en": "P17. Base of the Beanstalk"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3a0"
-                },
-                {
-                    "displayName": {
-                        "zh": "P18. 宴会厅",
-                        "en": "P18. Banquet Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3a2"
-                },
-                {
-                    "displayName": {
-                        "zh": "P19. 用餐露台",
-                        "en": "P19. Dining Terrace"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3a5"
-                },
-                {
-                    "displayName": {
-                        "zh": "P20. 鸟舍",
-                        "en": "P20. Aviary"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3aa"
-                },
-                {
-                    "displayName": {
-                        "zh": "P21. 档案室",
-                        "en": "P21. Records Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ae"
-                },
-                {
-                    "displayName": {
-                        "zh": "P22. 舞厅",
-                        "en": "P22. Ballroom"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3b3"
-                },
-                {
-                    "displayName": {
-                        "zh": "P23. 圆桌",
-                        "en": "P23. Round Table"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3bc"
-                },
-                {
-                    "displayName": {
-                        "zh": "P24. 毁坏的客房",
-                        "en": "P24. Ruined Staterooms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3c1"
-                },
-                {
-                    "displayName": {
-                        "zh": "P25. 浴室",
-                        "en": "P25. Bathing Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3c2"
-                },
-                {
-                    "displayName": {
-                        "zh": "P26. 更衣室",
-                        "en": "P26. Changing Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3c5"
-                },
-                {
-                    "displayName": {
-                        "zh": "P27. 武器库",
-                        "en": "P27. Armory"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3c7"
-                },
-                {
-                    "displayName": {
-                        "zh": "P28. 图书馆",
-                        "en": "P28. Library"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3c9"
-                },
-                {
-                    "displayName": {
-                        "zh": "P29. 白玫瑰地毯",
-                        "en": "P29. Rug of White Roses"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ce"
-                },
-                {
-                    "displayName": {
-                        "zh": "P30. 泥浆填充塔",
-                        "en": "P30. Sludge-Filled Tower"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3d0"
-                },
-                {
-                    "displayName": {
-                        "zh": "P31. 宝座大厅",
-                        "en": "P31. Throne Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3d6"
-                },
-                {
-                    "displayName": {
-                        "zh": "上宫地点",
-                        "en": "Upper Palace Locations"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3da"
-                },
-                {
-                    "displayName": {
-                        "zh": "P32. 吟游诗人长廊",
-                        "en": "P32. Minstrels' Gallery"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3db"
-                },
-                {
-                    "displayName": {
-                        "zh": "P33. 玻璃雕像",
-                        "en": "P33. Glass Statues"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3dd"
-                },
-                {
-                    "displayName": {
-                        "zh": "P34. 舱口大厅",
-                        "en": "P34. Hall of Hatches"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3e2"
-                },
-                {
-                    "displayName": {
-                        "zh": "P35. 被淹没的大厅",
-                        "en": "P35. Flooded Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3e6"
-                },
-                {
-                    "displayName": {
-                        "zh": "P36. 服装室",
-                        "en": "P36. Costume Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3e9"
-                },
-                {
-                    "displayName": {
-                        "zh": "P37. 怯魔育婴室",
-                        "en": "P37. Dretch Nursery"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3eb"
-                },
-                {
-                    "displayName": {
-                        "zh": "P38. 秘密图书馆",
-                        "en": "P38. Secret Library"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ed"
-                },
-                {
-                    "displayName": {
-                        "zh": "P39. 栖息地",
-                        "en": "P39. Roost"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3ef"
-                },
-                {
-                    "displayName": {
-                        "zh": "P40. 客房区",
-                        "en": "P40. Guest Wing"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3f0"
-                },
-                {
-                    "displayName": {
-                        "zh": "P41. 会说话的门",
-                        "en": "P41. Talking Door"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3f2"
-                },
-                {
-                    "displayName": {
-                        "zh": "P42. 实验室",
-                        "en": "P42. Laboratory"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3f4"
-                },
-                {
-                    "displayName": {
-                        "zh": "P43. 心灵之镜",
-                        "en": "P43. Mirror of Heart's Desire"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3f7"
-                },
-                {
-                    "displayName": {
-                        "zh": "P44. 时间之罐",
-                        "en": "P44. Jars of Time"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3f9"
-                },
-                {
-                    "displayName": {
-                        "zh": "P45. 齐比娜的卧室",
-                        "en": "P45. Zybilna's Bedroom"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3fb"
-                },
-                {
-                    "displayName": {
-                        "zh": "P46. 化妆室",
-                        "en": "P46. Dressing Room"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "3fe"
-                },
-                {
-                    "displayName": {
-                        "zh": "P47. 被毁的书房",
-                        "en": "P47. Destroyed Study"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "400"
-                },
-                {
-                    "displayName": {
-                        "zh": "P48. 角楼",
-                        "en": "P48. Turrets"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "406"
-                },
-                {
-                    "displayName": {
-                        "zh": "P49. 黑书",
-                        "en": "P49. Black Book"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "408"
-                },
-                {
-                    "displayName": {
-                        "zh": "P50. 金库",
-                        "en": "P50. Vault"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "40a"
-                },
-                {
-                    "displayName": {
-                        "zh": "P51. 豆茎塔",
-                        "en": "P51. Beanstalk Tower"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "40e"
-                },
-                {
-                    "displayName": {
-                        "zh": "结束故事",
-                        "en": "Ending the Story"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "412"
-                },
-                {
-                    "displayName": {
-                        "zh": "齐比娜复苏",
-                        "en": "Zybilna Comes Alive"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "413"
-                },
-                {
-                    "displayName": {
-                        "zh": "齐比娜的礼物",
-                        "en": "Zybilna's Gifts"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "41c"
-                }
-            ],
-            "alonepage": true,
-            "id": "355"
-        },
-        {
-            "displayName": {
-                "zh": "魔法物品",
-                "en": "Magic Items"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "A"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "427"
-        },
-        {
-            "displayName": {
-                "zh": "派系",
-                "en": "Factions"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "B"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "沙漏女巫团",
-                        "en": "Hourglass Coven"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "44e"
-                },
-                {
-                    "displayName": {
-                        "zh": "恶毒同盟",
-                        "en": "League of Malevolence"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "46b"
-                },
-                {
-                    "displayName": {
-                        "zh": "勇者之唤",
-                        "en": "Valor's Call"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "494"
-                },
-                {
-                    "displayName": {
-                        "zh": "沙漏集会",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "44d"
-        },
-        {
-            "displayName": {
-                "zh": "生物",
-                "en": "Creatures"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "C"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "捣蛋鬼",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "布嘎矿精",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "D15. 啵灵蛙小屋",
-                        "en": "D15. Bullywug Hut"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "啵灵蛙骑士",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "啵灵蛙王族",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "18f"
-                },
-                {
-                    "displayName": {
-                        "zh": "荟乐菇",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "暗灵",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "暗灵长者",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "巨蜻蜓",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "巨蜗牛",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "兔人",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "兔人强盗",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "兔人狙击手",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "bestiary",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "炸脖龙",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "考芮精",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "活体玩偶",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "快可灵",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "红帽子",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "凌月双子",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "4bd"
-        },
-        {
-            "displayName": {
-                "zh": "角色扮演卡",
-                "en": "Roleplaying Cards"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "D"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "4d2"
-        },
-        {
-            "displayName": {
-                "zh": "舞台恐惧的台词",
-                "en": "Stagefright's Lines"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": "E"
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "4d4"
-        },
-        {
-            "displayName": {
-                "zh": "故事追踪器",
-                "en": "Story Tracker"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "4d6"
-        },
-        {
-            "displayName": {
-                "zh": "生物",
-                "en": "Creatures"
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "C"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "巫先生",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "光先生",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "巫光雇工",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "树人幼苗",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "天狗“锅炉蒸汽”",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "长围巾亚格顿",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "稻草人挠挠",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "移位兽小猫",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "油罐喷喷",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "飞天木马",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "蜜蜂波利内拉",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "蒲公英艾美多",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "玻璃魔像",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "巫后·伊格薇尔伏",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "4bd"
-        },
-        {
-            "displayName": {
-                "zh": "种族",
-                "en": "Races"
-            },
-            "ordinal": {
-                "type": "text",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "仙灵",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "兔人",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "02d"
-        },
-        {
-            "displayName": {
-                "zh": "背景",
-                "en": "Backgrounds"
-            },
-            "ordinal": {
-                "type": "text",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "精界迷失者",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "background",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "巫光雇工",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "01b"
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "WBtW",
+	"dataType": "adventure",
+	"booktype": "模组",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "WBtW",
+	"cover": {
+		"path": "covers-WBtW.webp",
+		"type": "internal"
+	},
+	"published": "2021-09-21",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "巫光之外的荒野",
+		"en": "The Wild Beyond the Witchlight"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "进入妖精荒野",
+				"en": "Into the Feywild"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "冒险摘要",
+						"en": "Adventure Summary"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "001"
+				},
+				{
+					"displayName": {
+						"zh": "运作冒险",
+						"en": "Running the Adventure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "004"
+				},
+				{
+					"displayName": {
+						"zh": "妖精荒野饰品",
+						"en": "Feywild Trinkets"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "01a"
+				},
+				{
+					"displayName": {
+						"zh": "背景",
+						"en": "Backgrounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "01b"
+				},
+				{
+					"displayName": {
+						"zh": "种族",
+						"en": "Races"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "02d"
+				},
+				{
+					"displayName": {
+						"zh": "角色特征",
+						"en": "Character Traits"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "044"
+				},
+				{
+					"displayName": {
+						"zh": "开始冒险",
+						"en": "Beginning the Adventure"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "045"
+				},
+				{
+					"displayName": {
+						"zh": "发音指南",
+						"en": "Pronunciation Guide"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05f"
+				}
+			],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "巫光嘉年华",
+				"en": "Witchlight Carnival"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "356"
+				},
+				{
+					"displayName": {
+						"zh": "嘉年华老板",
+						"en": "Carnival Owners"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "067"
+				},
+				{
+					"displayName": {
+						"zh": "女巫之光之手",
+						"en": "Witchlight Hands"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "074"
+				},
+				{
+					"displayName": {
+						"zh": "嘉年华概览",
+						"en": "Carnival Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "075"
+				},
+				{
+					"displayName": {
+						"zh": "嘉年华地点",
+						"en": "Carnival Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "080"
+				},
+				{
+					"displayName": {
+						"zh": "嘉年华活动",
+						"en": "Carnival Events"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0dc"
+				}
+			],
+			"alonepage": true,
+			"id": "060"
+		},
+		{
+			"displayName": {
+				"zh": "这里",
+				"en": "Hither"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "356"
+				},
+				{
+					"displayName": {
+						"zh": "棱境概览",
+						"en": "Prismeer Overview"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "102"
+				},
+				{
+					"displayName": {
+						"zh": "赫瑟的特点",
+						"en": "Features of Hither"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "10a"
+				},
+				{
+					"displayName": {
+						"zh": "抵达这里",
+						"en": "Arrival in Hither"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "111"
+				},
+				{
+					"displayName": {
+						"zh": "赫瑟的地点",
+						"en": "Locations in Hither"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "124"
+				},
+				{
+					"displayName": {
+						"zh": "衰败",
+						"en": "Downfall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14b"
+				},
+				{
+					"displayName": {
+						"zh": "巴夫洛娜在哪里？",
+						"en": "Where's Bavlorna?"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14c"
+				},
+				{
+					"displayName": {
+						"zh": "湿漉漉的庭院",
+						"en": "The Soggy Court"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14d"
+				},
+				{
+					"displayName": {
+						"zh": "衰败地点",
+						"en": "Downfall Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14e"
+				},
+				{
+					"displayName": {
+						"zh": "D1. 通道",
+						"en": "D1. Channel"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "14f"
+				},
+				{
+					"displayName": {
+						"zh": "D2. 损坏的气球",
+						"en": "D2. Damaged Balloon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "152"
+				},
+				{
+					"displayName": {
+						"zh": "D3. 踏石过河",
+						"en": "D3. Stepstone Crossing"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "156"
+				},
+				{
+					"displayName": {
+						"zh": "D4. 烧毁的气球工厂",
+						"en": "D4. Burned-out Balloon Factory"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "15a"
+				},
+				{
+					"displayName": {
+						"zh": "D5. 喋喋不休的头颅",
+						"en": "D5. Chattering Heads"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "161"
+				},
+				{
+					"displayName": {
+						"zh": "D6. 他皇家陛下古洛普十九世",
+						"en": "D6. His Royal Majesty Gullop XIX"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "166"
+				},
+				{
+					"displayName": {
+						"zh": "D7. 混浊的湖泊",
+						"en": "D7. Murky Lake"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "16b"
+				},
+				{
+					"displayName": {
+						"zh": "D8. 拘留室",
+						"en": "D8. Holding Cells"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "16e"
+				},
+				{
+					"displayName": {
+						"zh": "D9. 试炼场",
+						"en": "D9. Proving Grounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "172"
+				},
+				{
+					"displayName": {
+						"zh": "D10. 小玩意儿、小饰品和魅力",
+						"en": "D10. Trinket, Bauble, and Charm's"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "178"
+				},
+				{
+					"displayName": {
+						"zh": "D11. 沉没宫殿",
+						"en": "D11. Sinking Palace"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "180"
+				},
+				{
+					"displayName": {
+						"zh": "D12. 巴夫洛娜的小屋",
+						"en": "D12. Bavlorna's Cottage"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "184"
+				},
+				{
+					"displayName": {
+						"zh": "D13. 大无吠",
+						"en": "D13. Big Barkless"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "185"
+				},
+				{
+					"displayName": {
+						"zh": "D14. 毒蘑菇地",
+						"en": "D14. Toadstool Patch"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "189"
+				},
+				{
+					"displayName": {
+						"zh": "D15. 啵灵蛙小屋",
+						"en": "D15. Bullywug Hut"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "18f"
+				},
+				{
+					"displayName": {
+						"zh": "D16. 啵灵蛙小屋",
+						"en": "D16. Bullywug Hut"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "193"
+				},
+				{
+					"displayName": {
+						"zh": "D17. 国王山",
+						"en": "D17. King's Mount"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "198"
+				},
+				{
+					"displayName": {
+						"zh": "D18. 巴夫洛娜的坩埚",
+						"en": "D18. Bavlorna's Cauldron"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "19a"
+				},
+				{
+					"displayName": {
+						"zh": "D19. 瞭望塔",
+						"en": "D19. Watch Tower"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "19f"
+				},
+				{
+					"displayName": {
+						"zh": "巴夫洛娜的小屋",
+						"en": "Bavlorna's Cottage"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a3"
+				},
+				{
+					"displayName": {
+						"zh": "B1. 保护池",
+						"en": "B1. Preservation Pool"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1a6"
+				},
+				{
+					"displayName": {
+						"zh": "B2. 剥制标本工作坊",
+						"en": "B2. Taxidermy Workshop"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ac"
+				},
+				{
+					"displayName": {
+						"zh": "B3. 布料储藏室",
+						"en": "B3. Fabric Storage Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b0"
+				},
+				{
+					"displayName": {
+						"zh": "B4. 摇晃的楼梯",
+						"en": "B4. Rickety Stairs"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b2"
+				},
+				{
+					"displayName": {
+						"zh": "B5. 小型宝物堆",
+						"en": "B5. Trove of Lesser Goodies"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b5"
+				},
+				{
+					"displayName": {
+						"zh": "B6. 阳台",
+						"en": "B6. Balcony"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b7"
+				},
+				{
+					"displayName": {
+						"zh": "B7. 走廊",
+						"en": "B7. Hallway"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1b9"
+				},
+				{
+					"displayName": {
+						"zh": "B8. 客房",
+						"en": "B8. Guest Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1bc"
+				},
+				{
+					"displayName": {
+						"zh": "B9. 秘密通道",
+						"en": "B9. Secret Passage"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1bd"
+				},
+				{
+					"displayName": {
+						"zh": "B10. 书房",
+						"en": "B10. Study"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1c3"
+				},
+				{
+					"displayName": {
+						"zh": "B11. 鸟舍",
+						"en": "B11. Aviary"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ca"
+				},
+				{
+					"displayName": {
+						"zh": "B12. 肉品冷藏室",
+						"en": "B12. Meat Locker"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1cc"
+				},
+				{
+					"displayName": {
+						"zh": "B13. 厨房",
+						"en": "B13. Kitchen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ce"
+				},
+				{
+					"displayName": {
+						"zh": "B14. 笼子",
+						"en": "B14. Cages"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1d0"
+				},
+				{
+					"displayName": {
+						"zh": "B15. 食品储藏室",
+						"en": "B15. Pantry"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1d3"
+				},
+				{
+					"displayName": {
+						"zh": "B16. 餐厅",
+						"en": "B16. Dining Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1d4"
+				},
+				{
+					"displayName": {
+						"zh": "B17. 私酿酒厂",
+						"en": "B17. Hooch Distillery"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1d6"
+				},
+				{
+					"displayName": {
+						"zh": "B18. 巴夫洛娜的卧室",
+						"en": "B18. Bavlorna's Bedroom"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1d8"
+				},
+				{
+					"displayName": {
+						"zh": "B19. 巴夫洛娜的宝藏",
+						"en": "B19. Bavlorna's Hoard"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1df"
+				},
+				{
+					"displayName": {
+						"zh": "从赫瑟到那里",
+						"en": "From Hither to Thither"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1e6"
+				}
+			],
+			"alonepage": true,
+			"id": "0fd"
+		},
+		{
+			"displayName": {
+				"zh": "那里",
+				"en": "Thither"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 3
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "356"
+				},
+				{
+					"displayName": {
+						"zh": "彼处的特征",
+						"en": "Features of Thither"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1ec"
+				},
+				{
+					"displayName": {
+						"zh": "到达彼岸",
+						"en": "Arrival in Thither"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "1f3"
+				},
+				{
+					"displayName": {
+						"zh": "Thither的地点",
+						"en": "Locations in Thither"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "200"
+				},
+				{
+					"displayName": {
+						"zh": "织布机怪",
+						"en": "Loomlurch"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "220"
+				},
+				{
+					"displayName": {
+						"zh": "接近织布机怪",
+						"en": "Approaching Loomlurch"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "221"
+				},
+				{
+					"displayName": {
+						"zh": "斯卡巴塔在哪里？",
+						"en": "Where's Skabatha?"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "224"
+				},
+				{
+					"displayName": {
+						"zh": "斯卡巴塔的爪牙",
+						"en": "Skabatha's Minions"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "229"
+				},
+				{
+					"displayName": {
+						"zh": "迷失的孩子们",
+						"en": "Lost Children"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "41a"
+				},
+				{
+					"displayName": {
+						"zh": "织布机怪地点",
+						"en": "Loomlurch Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "22f"
+				},
+				{
+					"displayName": {
+						"zh": "L1. 树根桥",
+						"en": "L1. Root Bridges"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "230"
+				},
+				{
+					"displayName": {
+						"zh": "L2. 地精市场",
+						"en": "L2. Goblin Market"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "232"
+				},
+				{
+					"displayName": {
+						"zh": "L3. 客厅",
+						"en": "L3. Parlor"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "237"
+				},
+				{
+					"displayName": {
+						"zh": "L4. 工作室",
+						"en": "L4. Workshop"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "23e"
+				},
+				{
+					"displayName": {
+						"zh": "L5. 夜影奶奶的花园",
+						"en": "L5. Granny Nightshade's Garden"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "246"
+				},
+				{
+					"displayName": {
+						"zh": "L6. 摇摆木马",
+						"en": "L6. Rocking Horse"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "24f"
+				},
+				{
+					"displayName": {
+						"zh": "L7. 锡兵营房",
+						"en": "L7. Tin Soldier Barracks"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "253"
+				},
+				{
+					"displayName": {
+						"zh": "L8. 工厂宿舍",
+						"en": "L8. Workhouse Dormitory"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "258"
+				},
+				{
+					"displayName": {
+						"zh": "L9. 缝纫室",
+						"en": "L9. Sewing Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "25d"
+				},
+				{
+					"displayName": {
+						"zh": "L10. 橱柜",
+						"en": "L10. Cupboards"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "262"
+				},
+				{
+					"displayName": {
+						"zh": "L11. 家谱",
+						"en": "L11. Family Tree"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "267"
+				},
+				{
+					"displayName": {
+						"zh": "L12. 纺织厂",
+						"en": "L12. Textile Mill"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "26b"
+				},
+				{
+					"displayName": {
+						"zh": "L13. 奶奶夜影的厨房",
+						"en": "L13. Granny Nightshade's Kitchen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "271"
+				},
+				{
+					"displayName": {
+						"zh": "L14. 书房",
+						"en": "L14. Study"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "27b"
+				},
+				{
+					"displayName": {
+						"zh": "L15. 红帽区",
+						"en": "L15. Redcap Patch"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "282"
+				},
+				{
+					"displayName": {
+						"zh": "L16. 夜影奶奶的卧室",
+						"en": "L16. Granny Nightshade's Bedroom"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "284"
+				},
+				{
+					"displayName": {
+						"zh": "L17. 鸟舍",
+						"en": "L17. Aviary"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "28a"
+				},
+				{
+					"displayName": {
+						"zh": "从Thither到Yon",
+						"en": "From Thither to Yon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "291"
+				}
+			],
+			"alonepage": true,
+			"id": "1e7"
+		},
+		{
+			"displayName": {
+				"zh": "杨",
+				"en": "Yon"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 4
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "356"
+				},
+				{
+					"displayName": {
+						"zh": "伊恩的特征",
+						"en": "Features of Yon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "297"
+				},
+				{
+					"displayName": {
+						"zh": "抵达远方",
+						"en": "Arrival in Yon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "299"
+				},
+				{
+					"displayName": {
+						"zh": "远方的地点",
+						"en": "Locations in Yon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2af"
+				},
+				{
+					"displayName": {
+						"zh": "母角山",
+						"en": "Motherhorn"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2d2"
+				},
+				{
+					"displayName": {
+						"zh": "进入母角山",
+						"en": "Entering Motherhorn"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2d3"
+				},
+				{
+					"displayName": {
+						"zh": "接近母角山",
+						"en": "Approaching Motherhorn"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2d4"
+				},
+				{
+					"displayName": {
+						"zh": "恩德琳在哪里？",
+						"en": "Where's Endelyn?"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2d7"
+				},
+				{
+					"displayName": {
+						"zh": "正在制造的悲剧",
+						"en": "A Tragedy in the Making"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2db"
+				},
+				{
+					"displayName": {
+						"zh": "母角山地点",
+						"en": "Motherhorn Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2e3"
+				},
+				{
+					"displayName": {
+						"zh": "M1. 主入口",
+						"en": "M1. Main Entrance"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2e4"
+				},
+				{
+					"displayName": {
+						"zh": "M2. 圆形剧场",
+						"en": "M2. Amphitheater"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2e8"
+				},
+				{
+					"displayName": {
+						"zh": "M3. 舞台左侧",
+						"en": "M3. Stage Left"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2ee"
+				},
+				{
+					"displayName": {
+						"zh": "M4. 道具储藏室",
+						"en": "M4. Prop Storage"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2f0"
+				},
+				{
+					"displayName": {
+						"zh": "M5. 更衣室",
+						"en": "M5. Dressing Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2f5"
+				},
+				{
+					"displayName": {
+						"zh": "M6. 表演者区",
+						"en": "M6. Performers' Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2fb"
+				},
+				{
+					"displayName": {
+						"zh": "M7. 神谕图书馆",
+						"en": "M7. Oracular Library"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "2ff"
+				},
+				{
+					"displayName": {
+						"zh": "M8. 恩德琳的面具收藏",
+						"en": "M8. Endelyn's Mask Collection"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "309"
+				},
+				{
+					"displayName": {
+						"zh": "M9. 背景幕布走廊",
+						"en": "M9. Backdrop Hallway"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "30b"
+				},
+				{
+					"displayName": {
+						"zh": "M10. 影子剧院",
+						"en": "M10. Shadow Theater"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "30f"
+				},
+				{
+					"displayName": {
+						"zh": "M11. 舞台工坊",
+						"en": "M11. Stage Workshop"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "315"
+				},
+				{
+					"displayName": {
+						"zh": "M12. 零件储藏室",
+						"en": "M12. Parts Storage"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "31c"
+				},
+				{
+					"displayName": {
+						"zh": "M13. 工人牢房",
+						"en": "M13. Worker Cells"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "321"
+				},
+				{
+					"displayName": {
+						"zh": "M14. 悲剧天体仪",
+						"en": "M14. Orrery of Tragedies"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "323"
+				},
+				{
+					"displayName": {
+						"zh": "M15. 剧院包厢",
+						"en": "M15. Theater Boxes"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "328"
+				},
+				{
+					"displayName": {
+						"zh": "M16. 暗精灵气球码头",
+						"en": "M16. Darkling Balloon Dock"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "32a"
+				},
+				{
+					"displayName": {
+						"zh": "M17. 监狱",
+						"en": "M17. Prison"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "32f"
+				},
+				{
+					"displayName": {
+						"zh": "M18. 观众室",
+						"en": "M18. Audience Chamber"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "338"
+				},
+				{
+					"displayName": {
+						"zh": "M19. 观景廊",
+						"en": "M19. Viewing Gallery"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "33d"
+				},
+				{
+					"displayName": {
+						"zh": "M20. 纸鸟与隐藏钟楼",
+						"en": "M20. Paper Birds and Hidden Belfry"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "33f"
+				},
+				{
+					"displayName": {
+						"zh": "M21. 翼手龙平台",
+						"en": "M21. Ornithopter Pad"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "34a"
+				},
+				{
+					"displayName": {
+						"zh": "M22. 恩德琳的房间",
+						"en": "M22. Endelyn's Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "34c"
+				},
+				{
+					"displayName": {
+						"zh": "离开Yon",
+						"en": "Leaving Yon"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "354"
+				}
+			],
+			"alonepage": true,
+			"id": "292"
+		},
+		{
+			"displayName": {
+				"zh": "心愿宫殿",
+				"en": "Palace of Heart's Desire"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 5
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "运作本章",
+						"en": "Running This Chapter"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "356"
+				},
+				{
+					"displayName": {
+						"zh": "到达宫殿",
+						"en": "Arrival at the Palace"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "35e"
+				},
+				{
+					"displayName": {
+						"zh": "探索宫殿",
+						"en": "Exploring the Palace"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "362"
+				},
+				{
+					"displayName": {
+						"zh": "下层宫殿地点",
+						"en": "Lower Palace Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "368"
+				},
+				{
+					"displayName": {
+						"zh": "P1. 前门",
+						"en": "P1. Front Gate"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "369"
+				},
+				{
+					"displayName": {
+						"zh": "P2. 宫殿花园",
+						"en": "P2. Palace Garden"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "36d"
+				},
+				{
+					"displayName": {
+						"zh": "P3. 亭子",
+						"en": "P3. Pavilion"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "372"
+				},
+				{
+					"displayName": {
+						"zh": "P4. 立石",
+						"en": "P4. Standing Stones"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "377"
+				},
+				{
+					"displayName": {
+						"zh": "P5. 觉醒之泉",
+						"en": "P5. Fountain of Awakening"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "379"
+				},
+				{
+					"displayName": {
+						"zh": "P6. 伐木工的斧头",
+						"en": "P6. Woodcutter's Axe"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "37b"
+				},
+				{
+					"displayName": {
+						"zh": "P7. 玫瑰园",
+						"en": "P7. Rose Garden"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "37e"
+				},
+				{
+					"displayName": {
+						"zh": "P8. 少女池塘",
+						"en": "P8. Maiden's Pond"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "383"
+				},
+				{
+					"displayName": {
+						"zh": "P9. 嫉妒之塔",
+						"en": "P9. Envy's Tower"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "388"
+				},
+				{
+					"displayName": {
+						"zh": "P10. 愤怒之塔",
+						"en": "P10. Wrath's Tower"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "38a"
+				},
+				{
+					"displayName": {
+						"zh": "P11. 马车房",
+						"en": "P11. Carriage House"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "38d"
+				},
+				{
+					"displayName": {
+						"zh": "P12. 星之大厅",
+						"en": "P12. Hall of Stars"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "390"
+				},
+				{
+					"displayName": {
+						"zh": "P13. 风暴法庭",
+						"en": "P13. Court of Storms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "392"
+				},
+				{
+					"displayName": {
+						"zh": "P14. 螺旋楼梯",
+						"en": "P14. Spiral Staircases"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "396"
+				},
+				{
+					"displayName": {
+						"zh": "P15. 仆人区",
+						"en": "P15. Servants' Quarters"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "398"
+				},
+				{
+					"displayName": {
+						"zh": "P16. 宫殿厨房",
+						"en": "P16. Palace Kitchen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "39c"
+				},
+				{
+					"displayName": {
+						"zh": "P17. 豆茎底部",
+						"en": "P17. Base of the Beanstalk"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3a0"
+				},
+				{
+					"displayName": {
+						"zh": "P18. 宴会厅",
+						"en": "P18. Banquet Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3a2"
+				},
+				{
+					"displayName": {
+						"zh": "P19. 用餐露台",
+						"en": "P19. Dining Terrace"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3a5"
+				},
+				{
+					"displayName": {
+						"zh": "P20. 鸟舍",
+						"en": "P20. Aviary"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3aa"
+				},
+				{
+					"displayName": {
+						"zh": "P21. 档案室",
+						"en": "P21. Records Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ae"
+				},
+				{
+					"displayName": {
+						"zh": "P22. 舞厅",
+						"en": "P22. Ballroom"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3b3"
+				},
+				{
+					"displayName": {
+						"zh": "P23. 圆桌",
+						"en": "P23. Round Table"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3bc"
+				},
+				{
+					"displayName": {
+						"zh": "P24. 毁坏的客房",
+						"en": "P24. Ruined Staterooms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3c1"
+				},
+				{
+					"displayName": {
+						"zh": "P25. 浴室",
+						"en": "P25. Bathing Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3c2"
+				},
+				{
+					"displayName": {
+						"zh": "P26. 更衣室",
+						"en": "P26. Changing Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3c5"
+				},
+				{
+					"displayName": {
+						"zh": "P27. 武器库",
+						"en": "P27. Armory"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3c7"
+				},
+				{
+					"displayName": {
+						"zh": "P28. 图书馆",
+						"en": "P28. Library"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3c9"
+				},
+				{
+					"displayName": {
+						"zh": "P29. 白玫瑰地毯",
+						"en": "P29. Rug of White Roses"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ce"
+				},
+				{
+					"displayName": {
+						"zh": "P30. 泥浆填充塔",
+						"en": "P30. Sludge-Filled Tower"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3d0"
+				},
+				{
+					"displayName": {
+						"zh": "P31. 宝座大厅",
+						"en": "P31. Throne Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3d6"
+				},
+				{
+					"displayName": {
+						"zh": "上宫地点",
+						"en": "Upper Palace Locations"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3da"
+				},
+				{
+					"displayName": {
+						"zh": "P32. 吟游诗人长廊",
+						"en": "P32. Minstrels' Gallery"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3db"
+				},
+				{
+					"displayName": {
+						"zh": "P33. 玻璃雕像",
+						"en": "P33. Glass Statues"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3dd"
+				},
+				{
+					"displayName": {
+						"zh": "P34. 舱口大厅",
+						"en": "P34. Hall of Hatches"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3e2"
+				},
+				{
+					"displayName": {
+						"zh": "P35. 被淹没的大厅",
+						"en": "P35. Flooded Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3e6"
+				},
+				{
+					"displayName": {
+						"zh": "P36. 服装室",
+						"en": "P36. Costume Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3e9"
+				},
+				{
+					"displayName": {
+						"zh": "P37. 怯魔育婴室",
+						"en": "P37. Dretch Nursery"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3eb"
+				},
+				{
+					"displayName": {
+						"zh": "P38. 秘密图书馆",
+						"en": "P38. Secret Library"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ed"
+				},
+				{
+					"displayName": {
+						"zh": "P39. 栖息地",
+						"en": "P39. Roost"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3ef"
+				},
+				{
+					"displayName": {
+						"zh": "P40. 客房区",
+						"en": "P40. Guest Wing"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3f0"
+				},
+				{
+					"displayName": {
+						"zh": "P41. 会说话的门",
+						"en": "P41. Talking Door"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3f2"
+				},
+				{
+					"displayName": {
+						"zh": "P42. 实验室",
+						"en": "P42. Laboratory"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3f4"
+				},
+				{
+					"displayName": {
+						"zh": "P43. 心灵之镜",
+						"en": "P43. Mirror of Heart's Desire"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3f7"
+				},
+				{
+					"displayName": {
+						"zh": "P44. 时间之罐",
+						"en": "P44. Jars of Time"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3f9"
+				},
+				{
+					"displayName": {
+						"zh": "P45. 齐比娜的卧室",
+						"en": "P45. Zybilna's Bedroom"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3fb"
+				},
+				{
+					"displayName": {
+						"zh": "P46. 化妆室",
+						"en": "P46. Dressing Room"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "3fe"
+				},
+				{
+					"displayName": {
+						"zh": "P47. 被毁的书房",
+						"en": "P47. Destroyed Study"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "400"
+				},
+				{
+					"displayName": {
+						"zh": "P48. 角楼",
+						"en": "P48. Turrets"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "406"
+				},
+				{
+					"displayName": {
+						"zh": "P49. 黑书",
+						"en": "P49. Black Book"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "408"
+				},
+				{
+					"displayName": {
+						"zh": "P50. 金库",
+						"en": "P50. Vault"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "40a"
+				},
+				{
+					"displayName": {
+						"zh": "P51. 豆茎塔",
+						"en": "P51. Beanstalk Tower"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "40e"
+				},
+				{
+					"displayName": {
+						"zh": "结束故事",
+						"en": "Ending the Story"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "412"
+				},
+				{
+					"displayName": {
+						"zh": "齐比娜复苏",
+						"en": "Zybilna Comes Alive"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "413"
+				},
+				{
+					"displayName": {
+						"zh": "齐比娜的礼物",
+						"en": "Zybilna's Gifts"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "41c"
+				}
+			],
+			"alonepage": true,
+			"id": "355"
+		},
+		{
+			"displayName": {
+				"zh": "魔法物品",
+				"en": "Magic Items"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "A"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "427"
+		},
+		{
+			"displayName": {
+				"zh": "派系",
+				"en": "Factions"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "B"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "沙漏女巫团",
+						"en": "Hourglass Coven"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "44e"
+				},
+				{
+					"displayName": {
+						"zh": "恶毒同盟",
+						"en": "League of Malevolence"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "46b"
+				},
+				{
+					"displayName": {
+						"zh": "勇者之唤",
+						"en": "Valor's Call"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "494"
+				},
+				{
+					"displayName": {
+						"zh": "沙漏集会",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "44d"
+		},
+		{
+			"displayName": {
+				"zh": "生物",
+				"en": "Creatures"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "C"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "捣蛋鬼",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "布嘎矿精",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "D15. 啵灵蛙小屋",
+						"en": "D15. Bullywug Hut"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "啵灵蛙骑士",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "啵灵蛙王族",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "18f"
+				},
+				{
+					"displayName": {
+						"zh": "荟乐菇",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "暗灵",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "暗灵长者",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "巨蜻蜓",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "巨蜗牛",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "兔人",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "兔人强盗",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "兔人狙击手",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "bestiary",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "炸脖龙",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "考芮精",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "活体玩偶",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "快可灵",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "红帽子",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "凌月双子",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "4bd"
+		},
+		{
+			"displayName": {
+				"zh": "角色扮演卡",
+				"en": "Roleplaying Cards"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "D"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "4d2"
+		},
+		{
+			"displayName": {
+				"zh": "舞台恐惧的台词",
+				"en": "Stagefright's Lines"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": "E"
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "4d4"
+		},
+		{
+			"displayName": {
+				"zh": "故事追踪器",
+				"en": "Story Tracker"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "4d6"
+		},
+		{
+			"displayName": {
+				"zh": "生物",
+				"en": "Creatures"
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "C"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "巫先生",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "光先生",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "巫光雇工",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "树人幼苗",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "天狗“锅炉蒸汽”",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "长围巾亚格顿",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "稻草人挠挠",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "移位兽小猫",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "油罐喷喷",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "飞天木马",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "蜜蜂波利内拉",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "蒲公英艾美多",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "玻璃魔像",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "巫后·伊格薇尔伏",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "4bd"
+		},
+		{
+			"displayName": {
+				"zh": "种族",
+				"en": "Races"
+			},
+			"ordinal": {
+				"type": "text",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "仙灵",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "兔人",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "02d"
+		},
+		{
+			"displayName": {
+				"zh": "背景",
+				"en": "Backgrounds"
+			},
+			"ordinal": {
+				"type": "text",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "精界迷失者",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "background",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "巫光雇工",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "01b"
+		}
+	]
 }

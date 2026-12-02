@@ -1,805 +1,805 @@
 {
-    "_hjschema": "出版物",
-    "id": "ABH",
-    "dataType": "book",
-    "booktype": "",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "",
-    "order": 100,
-    "source": "ABH",
-    "cover": {
-        "path": "covers-ABH.webp",
-        "type": "internal"
-    },
-    "published": "2025-11-11",
-    "author": "威世智 RPG 团队",
-    "merge": "",
-    "displayName": {
-        "zh": "阿斯代伦的饥渴卷册",
-        "en": "Astarion's Book of Hungers"
-    },
-    "contents": [
-        {
-            "displayName": {
-                "zh": "引言：吸血鬼主宰黑夜",
-                "en": "Introduction: Vampires Own the Night"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "吸血角色选项",
-                "en": "Vampiric Character Options"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "角色背景",
-                        "en": "Character Backgrounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "005"
-                },
-                {
-                    "displayName": {
-                        "zh": "狂欢客",
-                        "en": "Carouser"
-                    },
-                    "ordinal": {
-                        "type": "background",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "吸血鬼皈依者",
-                        "en": "Vampire Devotee"
-                    },
-                    "ordinal": {
-                        "type": "background",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "吸血鬼幸存者",
-                        "en": "Vampire Survivor"
-                    },
-                    "ordinal": {
-                        "type": "background",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "角色种族",
-                        "en": "Character Species"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "009"
-                },
-                {
-                    "displayName": {
-                        "zh": "半血裔",
-                        "en": "Dhampir"
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "专长",
-                        "en": "Feats"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "010"
-                },
-                {
-                    "displayName": {
-                        "zh": "起源专长",
-                        "en": "Origin Feats"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "011"
-                },
-                {
-                    "displayName": {
-                        "zh": "通用专长",
-                        "en": "General Feats"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "01c"
-                },
-                {
-                    "displayName": {
-                        "zh": "传奇恩惠专长",
-                        "en": "Epic Boon Feats"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "04b"
-                }
-            ],
-            "alonepage": true,
-            "id": "004"
-        },
-        {
-            "displayName": {
-                "zh": "夜之造物",
-                "en": "Creatures of the Night"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "卡扎多尔·扎尔的家族",
-                        "en": "Cazador Szarr's Family"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05c"
-                },
-                {
-                    "displayName": {
-                        "zh": "邪魔雕像",
-                        "en": "Fiendish Icon"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "收割魔",
-                        "en": "Harvester Devil"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "宣令魔",
-                        "en": "Speaker Devil"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "吸血鬼狱炎魔使",
-                        "en": "Vampire Infernalist"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "吸血鬼卫士",
-                        "en": "Vampire Warden"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": "05b"
-        },
-        {
-            "displayName": {
-                "zh": "与阿斯代伦的冒险",
-                "en": "Adventures with Astarion"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 3
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "鼠道冒险",
-                        "en": "Rat's Run Adventures"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "065"
-                },
-                {
-                    "displayName": {
-                        "zh": "鼠道酒馆与旅馆",
-                        "en": "Rat's Run Tavern and Inn"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "072"
-                },
-                {
-                    "displayName": {
-                        "zh": "R1: 入口通道",
-                        "en": "R1: Entryway"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "07e"
-                },
-                {
-                    "displayName": {
-                        "zh": "R2：主厅",
-                        "en": "R2: Main Hall"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "081"
-                },
-                {
-                    "displayName": {
-                        "zh": "R3: 厨房",
-                        "en": "R3: Kitchen"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "088"
-                },
-                {
-                    "displayName": {
-                        "zh": "R4：储藏室",
-                        "en": "R4: Pantry"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08c"
-                },
-                {
-                    "displayName": {
-                        "zh": "R5: 厕所",
-                        "en": "R5: Privies"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "08f"
-                },
-                {
-                    "displayName": {
-                        "zh": "R6：旅馆走道",
-                        "en": "R6: Inn Walkway"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "091"
-                },
-                {
-                    "displayName": {
-                        "zh": "R7：宽敞的旅馆房间",
-                        "en": "R7: Spacious Inn Rooms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "093"
-                },
-                {
-                    "displayName": {
-                        "zh": "R8：秘密走廊",
-                        "en": "R8: Secret Corridor"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "096"
-                },
-                {
-                    "displayName": {
-                        "zh": "R9：旅馆房间",
-                        "en": "R9: Inn Rooms"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "098"
-                },
-                {
-                    "displayName": {
-                        "zh": "R10：行政办公室",
-                        "en": "R10: Administrative Office"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09a"
-                },
-                {
-                    "displayName": {
-                        "zh": "R11：经理卧室",
-                        "en": "R11: Manager's Bedroom"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "09d"
-                },
-                {
-                    "displayName": {
-                        "zh": "R12: 阁楼",
-                        "en": "R12: Attic"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a2"
-                },
-                {
-                    "displayName": {
-                        "zh": "R13: 藏身处",
-                        "en": "R13: Hideaway"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "0a5"
-                }
-            ],
-            "alonepage": true,
-            "id": "064"
-        },
-        {
-            "displayName": {
-                "zh": "前言",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": 0
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "使用此扩展包",
-                        "en": ""
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": false,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "吸血角色选项",
-                "en": "Vampiric Character Options"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": "一"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "角色背景",
-                        "en": "Character Backgrounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "狂欢客",
-                                "en": "Carouser"
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "吸血鬼皈依者",
-                                "en": "Vampire Devotee"
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "吸血鬼幸存者",
-                                "en": "Vampire Survivor"
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "005"
-                },
-                {
-                    "displayName": {
-                        "zh": "角色种族",
-                        "en": "Character Species"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "半血裔",
-                                "en": "Dhampir"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "009"
-                },
-                {
-                    "displayName": {
-                        "zh": "专长",
-                        "en": "Feats"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "起源专长",
-                                "en": "Origin Feats"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "011"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "通用专长",
-                                "en": "General Feats"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "01c"
-                        },
-                        {
-                            "displayName": {
-                                "zh": "传奇恩惠专长",
-                                "en": "Epic Boon Feats"
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": "04b"
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "010"
-                }
-            ],
-            "alonepage": true,
-            "id": "004"
-        },
-        {
-            "displayName": {
-                "zh": "第二章：黑夜中的生物",
-                "en": ""
-            },
-            "ordinal": {
-                "type": "leastname",
-                "identifier": "二"
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "卡扎多尔·扎尔的家族",
-                        "en": "Cazador Szarr's Family"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "05c"
-                },
-                {
-                    "displayName": {
-                        "zh": "邪魔雕像",
-                        "en": "Fiendish Icon"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "收割魔",
-                        "en": "Harvester Devil"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "吸血鬼卫士",
-                        "en": "Vampire Warden"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "宣令魔",
-                        "en": "Speaker Devil"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "吸血鬼狱炎魔使",
-                        "en": "Vampire Infernalist"
-                    },
-                    "ordinal": {
-                        "type": "bestiary",
-                        "identifier": 0
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        }
-    ]
+	"_hjschema": "出版物",
+	"id": "ABH",
+	"dataType": "book",
+	"booktype": "",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "",
+	"order": 100,
+	"source": "ABH",
+	"cover": {
+		"path": "covers-ABH.webp",
+		"type": "internal"
+	},
+	"published": "2025-11-11",
+	"author": "威世智 RPG 团队",
+	"merge": "",
+	"displayName": {
+		"zh": "阿斯代伦的饥渴卷册",
+		"en": "Astarion's Book of Hungers"
+	},
+	"contents": [
+		{
+			"displayName": {
+				"zh": "引言：吸血鬼主宰黑夜",
+				"en": "Introduction: Vampires Own the Night"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "吸血角色选项",
+				"en": "Vampiric Character Options"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "角色背景",
+						"en": "Character Backgrounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "005"
+				},
+				{
+					"displayName": {
+						"zh": "狂欢客",
+						"en": "Carouser"
+					},
+					"ordinal": {
+						"type": "background",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "吸血鬼皈依者",
+						"en": "Vampire Devotee"
+					},
+					"ordinal": {
+						"type": "background",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "吸血鬼幸存者",
+						"en": "Vampire Survivor"
+					},
+					"ordinal": {
+						"type": "background",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "角色种族",
+						"en": "Character Species"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "009"
+				},
+				{
+					"displayName": {
+						"zh": "半血裔",
+						"en": "Dhampir"
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "专长",
+						"en": "Feats"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "010"
+				},
+				{
+					"displayName": {
+						"zh": "起源专长",
+						"en": "Origin Feats"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "011"
+				},
+				{
+					"displayName": {
+						"zh": "通用专长",
+						"en": "General Feats"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "01c"
+				},
+				{
+					"displayName": {
+						"zh": "传奇恩惠专长",
+						"en": "Epic Boon Feats"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "04b"
+				}
+			],
+			"alonepage": true,
+			"id": "004"
+		},
+		{
+			"displayName": {
+				"zh": "夜之造物",
+				"en": "Creatures of the Night"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "卡扎多尔·扎尔的家族",
+						"en": "Cazador Szarr's Family"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05c"
+				},
+				{
+					"displayName": {
+						"zh": "邪魔雕像",
+						"en": "Fiendish Icon"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "收割魔",
+						"en": "Harvester Devil"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "宣令魔",
+						"en": "Speaker Devil"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "吸血鬼狱炎魔使",
+						"en": "Vampire Infernalist"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "吸血鬼卫士",
+						"en": "Vampire Warden"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": "05b"
+		},
+		{
+			"displayName": {
+				"zh": "与阿斯代伦的冒险",
+				"en": "Adventures with Astarion"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 3
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "鼠道冒险",
+						"en": "Rat's Run Adventures"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "065"
+				},
+				{
+					"displayName": {
+						"zh": "鼠道酒馆与旅馆",
+						"en": "Rat's Run Tavern and Inn"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "072"
+				},
+				{
+					"displayName": {
+						"zh": "R1: 入口通道",
+						"en": "R1: Entryway"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "07e"
+				},
+				{
+					"displayName": {
+						"zh": "R2：主厅",
+						"en": "R2: Main Hall"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "081"
+				},
+				{
+					"displayName": {
+						"zh": "R3: 厨房",
+						"en": "R3: Kitchen"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "088"
+				},
+				{
+					"displayName": {
+						"zh": "R4：储藏室",
+						"en": "R4: Pantry"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08c"
+				},
+				{
+					"displayName": {
+						"zh": "R5: 厕所",
+						"en": "R5: Privies"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "08f"
+				},
+				{
+					"displayName": {
+						"zh": "R6：旅馆走道",
+						"en": "R6: Inn Walkway"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "091"
+				},
+				{
+					"displayName": {
+						"zh": "R7：宽敞的旅馆房间",
+						"en": "R7: Spacious Inn Rooms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "093"
+				},
+				{
+					"displayName": {
+						"zh": "R8：秘密走廊",
+						"en": "R8: Secret Corridor"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "096"
+				},
+				{
+					"displayName": {
+						"zh": "R9：旅馆房间",
+						"en": "R9: Inn Rooms"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "098"
+				},
+				{
+					"displayName": {
+						"zh": "R10：行政办公室",
+						"en": "R10: Administrative Office"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09a"
+				},
+				{
+					"displayName": {
+						"zh": "R11：经理卧室",
+						"en": "R11: Manager's Bedroom"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "09d"
+				},
+				{
+					"displayName": {
+						"zh": "R12: 阁楼",
+						"en": "R12: Attic"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a2"
+				},
+				{
+					"displayName": {
+						"zh": "R13: 藏身处",
+						"en": "R13: Hideaway"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "0a5"
+				}
+			],
+			"alonepage": true,
+			"id": "064"
+		},
+		{
+			"displayName": {
+				"zh": "前言",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": 0
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "使用此扩展包",
+						"en": ""
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": false,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "吸血角色选项",
+				"en": "Vampiric Character Options"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": "一"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "角色背景",
+						"en": "Character Backgrounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "狂欢客",
+								"en": "Carouser"
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "吸血鬼皈依者",
+								"en": "Vampire Devotee"
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "吸血鬼幸存者",
+								"en": "Vampire Survivor"
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "005"
+				},
+				{
+					"displayName": {
+						"zh": "角色种族",
+						"en": "Character Species"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "半血裔",
+								"en": "Dhampir"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "009"
+				},
+				{
+					"displayName": {
+						"zh": "专长",
+						"en": "Feats"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "起源专长",
+								"en": "Origin Feats"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "011"
+						},
+						{
+							"displayName": {
+								"zh": "通用专长",
+								"en": "General Feats"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "01c"
+						},
+						{
+							"displayName": {
+								"zh": "传奇恩惠专长",
+								"en": "Epic Boon Feats"
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": "04b"
+						}
+					],
+					"alonepage": false,
+					"id": "010"
+				}
+			],
+			"alonepage": true,
+			"id": "004"
+		},
+		{
+			"displayName": {
+				"zh": "第二章：黑夜中的生物",
+				"en": ""
+			},
+			"ordinal": {
+				"type": "leastname",
+				"identifier": "二"
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "卡扎多尔·扎尔的家族",
+						"en": "Cazador Szarr's Family"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "05c"
+				},
+				{
+					"displayName": {
+						"zh": "邪魔雕像",
+						"en": "Fiendish Icon"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "收割魔",
+						"en": "Harvester Devil"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "吸血鬼卫士",
+						"en": "Vampire Warden"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "宣令魔",
+						"en": "Speaker Devil"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "吸血鬼狱炎魔使",
+						"en": "Vampire Infernalist"
+					},
+					"ordinal": {
+						"type": "bestiary",
+						"identifier": 0
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		}
+	]
 }

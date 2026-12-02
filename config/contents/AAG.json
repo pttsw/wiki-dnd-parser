@@ -1,733 +1,733 @@
 {
-    "_hjschema": "出版物",
-    "displayName": {
-        "zh": "星界冒险者指南",
-        "en": "Astral Adventurer's Guide"
-    },
-    "dataType": "book",
-    "id": "AAG",
-    "booktype": "扩展&资源",
-    "tag": [
-        "规则扩展"
-    ],
-    "newest": true,
-    "id_zh": "星界书",
-    "order": 7,
-    "source": "AAG",
-    "cover": {
-        "path": "covers-AAG.webp",
-        "type": "internal"
-    },
-    "published": "2022-08-16",
-    "author": "Wizards RPG Team",
-    "merge": "",
-    "contents": [
-        {
-            "displayName": {
-                "zh": "简介：浩瀚的冒险之海",
-                "en": "Introduction: Vast Oceans of Adventure"
-            },
-            "ordinal": {
-                "type": "text",
-                "identifier": 1
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "000"
-        },
-        {
-            "displayName": {
-                "zh": "角色选项",
-                "en": "Character Options"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 2
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "背景",
-                        "en": "Backgrounds"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 1
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "星界浪客 ",
-                                "en": "Astral Drifter "
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 1
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "荒宇人",
-                                "en": "Wildspacer "
-                            },
-                            "ordinal": {
-                                "type": "background",
-                                "identifier": 2
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "005"
-                },
-                {
-                    "displayName": {
-                        "zh": "种族",
-                        "en": "Races"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 2
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "星界精灵 ",
-                                "en": "Astral Elf "
-                            },
-                            "ordinal": {
-                                "type": "race",
-                                "identifier": 1
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "自动侏儒 ",
-                                "en": "Autognome"
-                            },
-                            "ordinal": {
-                                "type": "race",
-                                "identifier": 2
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "诘弗人 ",
-                                "en": "Giff "
-                            },
-                            "ordinal": {
-                                "type": "race",
-                                "identifier": 2
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "鼯猴人",
-                                "en": "Hadozee"
-                            },
-                            "ordinal": {
-                                "type": "race",
-                                "identifier": 4
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "流浆体 ",
-                                "en": "Plasmoid"
-                            },
-                            "ordinal": {
-                                "type": "race",
-                                "identifier": 5
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "螳螂人",
-                                "en": "Thri-kreen "
-                            },
-                            "ordinal": {
-                                "type": "race",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": false,
-                    "id": "00c"
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "星界冒险 ",
-                "en": "Astral Adventuring"
-            },
-            "ordinal": {
-                "type": "chapter",
-                "identifier": 3
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "法驱是如何运作的",
-                        "en": "How Spelljamming Works"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 1
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "054"
-                },
-                {
-                    "displayName": {
-                        "zh": "星光位面",
-                        "en": "The Astral Plane "
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 2
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "失重 ",
-                        "en": "Weightlessness"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 3
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "06d"
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法",
-                        "en": "Magic"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 4
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "空气泡泡",
-                                "en": "Air Bubble "
-                            },
-                            "ordinal": {
-                                "type": "spell",
-                                "identifier": 1
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "创造法驱魔舵",
-                                "en": "Create Spelljamming Helm"
-                            },
-                            "ordinal": {
-                                "type": "spell",
-                                "identifier": 2
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "游鱼服 ",
-                                "en": "Fish Suit "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 3
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "法驱魔舵 ",
-                                "en": " Spelljamming Helm"
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 4
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "荒宇系仪",
-                                "en": "Wildspace Orrery "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 5
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "新法术",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "魔法物品",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": false,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "06e"
-                },
-                {
-                    "displayName": {
-                        "zh": "法驱舰船",
-                        "en": "Spelljamming Ships"
-                    },
-                    "ordinal": {
-                        "type": "text",
-                        "identifier": 5
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": "079"
-                },
-                {
-                    "displayName": {
-                        "zh": "魔法船列表",
-                        "en": "Spelljammer Vessels"
-                    },
-                    "ordinal": {
-                        "type": "chapter",
-                        "identifier": 6
-                    },
-                    "source": "",
-                    "headers": [
-                        {
-                            "displayName": {
-                                "zh": "炮舰 ",
-                                "en": " Bombard "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 1
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "蜻蛉舰 ",
-                                "en": "Damselfly Ship "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 2
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "飞鱼舰 ",
-                                "en": "Flying Fish Ship"
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 3
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "锤头鲨舰",
-                                "en": "Hammerhead Ship"
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 4
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "七鳃鳗舰 ",
-                                "en": "Lamprey Ship "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 5
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "生物舰",
-                                "en": "Living Ship "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 6
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "鹦鹉螺",
-                                "en": "Nautiloid "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 7
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "夜蛛 ",
-                                "en": "Nightspider"
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 8
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "蝎舰 ",
-                                "en": "Scorpion Ship "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 9
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "伯劳鸟舰",
-                                "en": "Shrike Ship "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 10
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "太空帆船",
-                                "en": "Space Galleon "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 11
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "鱿鱼舰",
-                                "en": "Squid Ship "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 12
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "星蛾",
-                                "en": "Star Moth"
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 13
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "海龟舰",
-                                "en": "Turtle Ship "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 14
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "暴君舰",
-                                "en": "Tyrant Ship "
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 15
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "黄蜂舰",
-                                "en": "Wasp Ship"
-                            },
-                            "ordinal": {
-                                "type": "item",
-                                "identifier": 16
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        },
-                        {
-                            "displayName": {
-                                "zh": "伯劳舰",
-                                "en": ""
-                            },
-                            "ordinal": {
-                                "type": "leastname",
-                                "identifier": 0
-                            },
-                            "source": "",
-                            "headers": [],
-                            "alonepage": true,
-                            "id": ""
-                        }
-                    ],
-                    "alonepage": true,
-                    "id": "083"
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "布拉岩城",
-                "en": "The Rock of Bral"
-            },
-            "ordinal": {
-                "type": "text",
-                "identifier": 4
-            },
-            "source": "",
-            "headers": [
-                {
-                    "displayName": {
-                        "zh": "上城",
-                        "en": "High City "
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 1
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "中城",
-                        "en": "Middle City "
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 2
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "下城 ",
-                        "en": "Low City "
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 3
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                },
-                {
-                    "displayName": {
-                        "zh": "布拉之岩底部",
-                        "en": "Underside "
-                    },
-                    "ordinal": {
-                        "type": "leastname",
-                        "identifier": 4
-                    },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "id": ""
-                }
-            ],
-            "alonepage": true,
-            "id": ""
-        },
-        {
-            "displayName": {
-                "zh": "额外魔法船表格",
-                "en": "Additional Spelljammer Tables"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": 5
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "007"
-        },
-        {
-            "displayName": {
-                "zh": "",
-                "en": "Poster Map"
-            },
-            "ordinal": {
-                "type": "appendix",
-                "identifier": 6
-            },
-            "source": "",
-            "headers": [],
-            "alonepage": true,
-            "id": "006"
-        }
-    ]
+	"_hjschema": "出版物",
+	"displayName": {
+		"zh": "星界冒险者指南",
+		"en": "Astral Adventurer's Guide"
+	},
+	"dataType": "book",
+	"id": "AAG",
+	"booktype": "扩展&资源",
+	"tag": [
+		"规则扩展"
+	],
+	"newest": true,
+	"id_zh": "星界书",
+	"order": 7,
+	"source": "AAG",
+	"cover": {
+		"path": "covers-AAG.webp",
+		"type": "internal"
+	},
+	"published": "2022-08-16",
+	"author": "Wizards RPG Team",
+	"merge": "",
+	"contents": [
+		{
+			"displayName": {
+				"zh": "简介：浩瀚的冒险之海",
+				"en": "Introduction: Vast Oceans of Adventure"
+			},
+			"ordinal": {
+				"type": "text",
+				"identifier": 1
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "000"
+		},
+		{
+			"displayName": {
+				"zh": "角色选项",
+				"en": "Character Options"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 2
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "背景",
+						"en": "Backgrounds"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 1
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "星界浪客 ",
+								"en": "Astral Drifter "
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 1
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "荒宇人",
+								"en": "Wildspacer "
+							},
+							"ordinal": {
+								"type": "background",
+								"identifier": 2
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "005"
+				},
+				{
+					"displayName": {
+						"zh": "种族",
+						"en": "Races"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 2
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "星界精灵 ",
+								"en": "Astral Elf "
+							},
+							"ordinal": {
+								"type": "race",
+								"identifier": 1
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "自动侏儒 ",
+								"en": "Autognome"
+							},
+							"ordinal": {
+								"type": "race",
+								"identifier": 2
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "诘弗人 ",
+								"en": "Giff "
+							},
+							"ordinal": {
+								"type": "race",
+								"identifier": 2
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "鼯猴人",
+								"en": "Hadozee"
+							},
+							"ordinal": {
+								"type": "race",
+								"identifier": 4
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "流浆体 ",
+								"en": "Plasmoid"
+							},
+							"ordinal": {
+								"type": "race",
+								"identifier": 5
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "螳螂人",
+								"en": "Thri-kreen "
+							},
+							"ordinal": {
+								"type": "race",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": false,
+					"id": "00c"
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "星界冒险 ",
+				"en": "Astral Adventuring"
+			},
+			"ordinal": {
+				"type": "chapter",
+				"identifier": 3
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "法驱是如何运作的",
+						"en": "How Spelljamming Works"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 1
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "054"
+				},
+				{
+					"displayName": {
+						"zh": "星光位面",
+						"en": "The Astral Plane "
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 2
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "失重 ",
+						"en": "Weightlessness"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 3
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "06d"
+				},
+				{
+					"displayName": {
+						"zh": "魔法",
+						"en": "Magic"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 4
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "空气泡泡",
+								"en": "Air Bubble "
+							},
+							"ordinal": {
+								"type": "spell",
+								"identifier": 1
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "创造法驱魔舵",
+								"en": "Create Spelljamming Helm"
+							},
+							"ordinal": {
+								"type": "spell",
+								"identifier": 2
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "游鱼服 ",
+								"en": "Fish Suit "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 3
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "法驱魔舵 ",
+								"en": " Spelljamming Helm"
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 4
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "荒宇系仪",
+								"en": "Wildspace Orrery "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 5
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "新法术",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "魔法物品",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "text",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": false,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "06e"
+				},
+				{
+					"displayName": {
+						"zh": "法驱舰船",
+						"en": "Spelljamming Ships"
+					},
+					"ordinal": {
+						"type": "text",
+						"identifier": 5
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": "079"
+				},
+				{
+					"displayName": {
+						"zh": "魔法船列表",
+						"en": "Spelljammer Vessels"
+					},
+					"ordinal": {
+						"type": "chapter",
+						"identifier": 6
+					},
+					"source": "",
+					"headers": [
+						{
+							"displayName": {
+								"zh": "炮舰 ",
+								"en": " Bombard "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 1
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "蜻蛉舰 ",
+								"en": "Damselfly Ship "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 2
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "飞鱼舰 ",
+								"en": "Flying Fish Ship"
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 3
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "锤头鲨舰",
+								"en": "Hammerhead Ship"
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 4
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "七鳃鳗舰 ",
+								"en": "Lamprey Ship "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 5
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "生物舰",
+								"en": "Living Ship "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 6
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "鹦鹉螺",
+								"en": "Nautiloid "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 7
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "夜蛛 ",
+								"en": "Nightspider"
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 8
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "蝎舰 ",
+								"en": "Scorpion Ship "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 9
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "伯劳鸟舰",
+								"en": "Shrike Ship "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 10
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "太空帆船",
+								"en": "Space Galleon "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 11
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "鱿鱼舰",
+								"en": "Squid Ship "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 12
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "星蛾",
+								"en": "Star Moth"
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 13
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "海龟舰",
+								"en": "Turtle Ship "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 14
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "暴君舰",
+								"en": "Tyrant Ship "
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 15
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "黄蜂舰",
+								"en": "Wasp Ship"
+							},
+							"ordinal": {
+								"type": "item",
+								"identifier": 16
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						},
+						{
+							"displayName": {
+								"zh": "伯劳舰",
+								"en": ""
+							},
+							"ordinal": {
+								"type": "leastname",
+								"identifier": 0
+							},
+							"source": "",
+							"headers": [],
+							"alonepage": true,
+							"id": ""
+						}
+					],
+					"alonepage": true,
+					"id": "083"
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "布拉岩城",
+				"en": "The Rock of Bral"
+			},
+			"ordinal": {
+				"type": "text",
+				"identifier": 4
+			},
+			"source": "",
+			"headers": [
+				{
+					"displayName": {
+						"zh": "上城",
+						"en": "High City "
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 1
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "中城",
+						"en": "Middle City "
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 2
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "下城 ",
+						"en": "Low City "
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 3
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				},
+				{
+					"displayName": {
+						"zh": "布拉之岩底部",
+						"en": "Underside "
+					},
+					"ordinal": {
+						"type": "leastname",
+						"identifier": 4
+					},
+					"source": "",
+					"headers": [],
+					"alonepage": true,
+					"id": ""
+				}
+			],
+			"alonepage": true,
+			"id": ""
+		},
+		{
+			"displayName": {
+				"zh": "额外魔法船表格",
+				"en": "Additional Spelljammer Tables"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": 5
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "007"
+		},
+		{
+			"displayName": {
+				"zh": "",
+				"en": "Poster Map"
+			},
+			"ordinal": {
+				"type": "appendix",
+				"identifier": 6
+			},
+			"source": "",
+			"headers": [],
+			"alonepage": true,
+			"id": "006"
+		}
+	]
 }
