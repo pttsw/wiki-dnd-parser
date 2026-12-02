@@ -1,0 +1,1342 @@
+{
+    "_hjschema": "出版物",
+    "id": "SCC",
+    "dataType": "book",
+    "booktype": "扩展&资源",
+    "tag": [
+        "战役设定"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 7,
+    "source": "SCC",
+    "cover": {
+        "path": "covers-SCC.webp",
+        "type": "internal"
+    },
+    "published": "2021-12-07",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "斯翠海文：混沌研习",
+        "en": "Strixhaven: A Curriculum of Chaos"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "欢迎来到斯翠海文",
+                "en": "Welcome to Strixhaven"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "关于本书",
+                        "en": "About This Book"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "002"
+                },
+                {
+                    "displayName": {
+                        "zh": "倾向",
+                        "en": "Orientation"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "003"
+                },
+                {
+                    "displayName": {
+                        "zh": "斯翠海文的世界",
+                        "en": "Strixhaven's World"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "007"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险前的情况介绍",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "校园生活",
+                "en": "Life at Strixhaven"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "魔法研习",
+                        "en": "Magical Study"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00c"
+                },
+                {
+                    "displayName": {
+                        "zh": "校区全览",
+                        "en": "Campus Overview"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                },
+                {
+                    "displayName": {
+                        "zh": "衡鉴学院",
+                        "en": "Lorehold College"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01f"
+                },
+                {
+                    "displayName": {
+                        "zh": "粹丽学院",
+                        "en": "Prismari College"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "02e"
+                },
+                {
+                    "displayName": {
+                        "zh": "量析学院",
+                        "en": "Quandrix College"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03d"
+                },
+                {
+                    "displayName": {
+                        "zh": "银毫学院",
+                        "en": "Silverquill College"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "04c"
+                },
+                {
+                    "displayName": {
+                        "zh": "靡华学院",
+                        "en": "Witherbloom College"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "05b"
+                },
+                {
+                    "displayName": {
+                        "zh": "校区全览",
+                        "en": "Campus Overview"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                }
+            ],
+            "alonepage": true,
+            "id": "00b"
+        },
+        {
+            "displayName": {
+                "zh": "角色选项",
+                "en": "Character Options"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 2
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "种族选项",
+                        "en": "Race Option"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "06c"
+                },
+                {
+                    "displayName": {
+                        "zh": "选择学院",
+                        "en": "Choosing a College"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "07b"
+                },
+                {
+                    "displayName": {
+                        "zh": "斯翠海文背景",
+                        "en": "Strixhaven Backgrounds"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "衡鉴学生",
+                                "en": "Lorehold Student"
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "粹丽学生",
+                                "en": "Prismari Student"
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "量析学生",
+                                "en": "Quandrix Student"
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "银毫学生",
+                                "en": "Silverquill Student"
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "靡华学生",
+                                "en": "Witherbloom Student"
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "07d"
+                },
+                {
+                    "displayName": {
+                        "zh": "专长",
+                        "en": "Feats"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "法术",
+                        "en": "Spells"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b2"
+                },
+                {
+                    "displayName": {
+                        "zh": "魔法物品",
+                        "en": "Magic Items"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c7"
+                },
+                {
+                    "displayName": {
+                        "zh": "种族-枭人",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "法术",
+                        "en": "Spells"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b2"
+                }
+            ],
+            "alonepage": true,
+            "id": "06b"
+        },
+        {
+            "displayName": {
+                "zh": "开学正当时",
+                "en": "School Is in Session"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "运行冒险",
+                        "en": "Running the Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d2"
+                },
+                {
+                    "displayName": {
+                        "zh": "斯翠海文跟进表",
+                        "en": "Strixhaven Tracking Sheet"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0dd"
+                },
+                {
+                    "displayName": {
+                        "zh": "课外社团",
+                        "en": "Extracurriculars"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "课外社团",
+                                "en": "Extracurriculars"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0df"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "社团活动增益",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "课外社团",
+                                "en": "Extracurriculars"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0df"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "课外社团",
+                                "en": "Extracurriculars"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0df"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "0df"
+                },
+                {
+                    "displayName": {
+                        "zh": "工作",
+                        "en": "Jobs"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "107"
+                },
+                {
+                    "displayName": {
+                        "zh": "考试",
+                        "en": "Exams"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "11f"
+                },
+                {
+                    "displayName": {
+                        "zh": "人际关系",
+                        "en": "Relationships"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "第零回",
+                                "en": "Session Zero"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "12b"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "使用这些规则",
+                                "en": "Using These Rules"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "12c"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "介绍NPC们",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "关系点数",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "结交朋友和对手",
+                                "en": "Making Friends and Rivals"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "12f"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "深化关系",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "同学",
+                                "en": "Fellow Students"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "134"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "12a"
+                },
+                {
+                    "displayName": {
+                        "zh": "运作冒险",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "0d1"
+        },
+        {
+            "displayName": {
+                "zh": "校园骚乱",
+                "en": "Campus Kerfuffle"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "06d"
+        },
+        {
+            "displayName": {
+                "zh": "猎杀斗法塔",
+                "en": "Hunt for Mage Tower"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 4
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "06e"
+        },
+        {
+            "displayName": {
+                "zh": "范师的假面舞会",
+                "en": "The Magister's Masquerade"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 5
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "06f"
+        },
+        {
+            "displayName": {
+                "zh": "废墟中的清算",
+                "en": "A Reckoning in Ruins"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 6
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "070"
+        },
+        {
+            "displayName": {
+                "zh": "盟友与敌人",
+                "en": "Friends and Foes"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 7
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "使用数据卡",
+                        "en": "Using a Stat Block"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "446"
+                },
+                {
+                    "displayName": {
+                        "zh": "衡鉴学院学者",
+                        "en": "Lorehold Scholars"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "071"
+                },
+                {
+                    "displayName": {
+                        "zh": "欧理可",
+                        "en": "Oriq"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "095"
+                },
+                {
+                    "displayName": {
+                        "zh": "粹丽学院学者",
+                        "en": "Prismari Scholars"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "072"
+                },
+                {
+                    "displayName": {
+                        "zh": "量析学院学者",
+                        "en": "Quandrix Scholars"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "073"
+                },
+                {
+                    "displayName": {
+                        "zh": "银毫学院学者",
+                        "en": "Silverquill Scholars"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "074"
+                },
+                {
+                    "displayName": {
+                        "zh": "靡华学院学者",
+                        "en": "Witherbloom Scholars"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "075"
+                }
+            ],
+            "alonepage": true,
+            "id": "445"
+        },
+        {
+            "displayName": {
+                "zh": "伙伴与敌人",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "古旅人",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "斯翠海文圣法谕",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "斯翠海文校区向导",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "齿轮书库辖员",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "一年级生",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "衡鉴",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "衡鉴学院学者",
+                                "en": "Lorehold Scholars"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "071"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魂灵塑偶苑像",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "维洛马楚·衡鉴",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "遗迹碾磨工",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "驮宝惰兽",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "粹丽",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "粹丽学院学者",
+                                "en": "Prismari Scholars"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "072"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "艺元素苑像",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "加拉泽·粹丽",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "量析",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "量析学院学者",
+                                "en": "Quandrix Scholars"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "073"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "分灵苑像",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "塔纳吉·量析",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "银毫",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "银毫学院学者",
+                                "en": "Silverquill Scholars"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "074"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "墨灵苑像",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "沙垂兹·银毫",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "靡华",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "靡华学院学者",
+                                "en": "Witherbloom Scholars"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "075"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "害虫苑像",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "贝雷卓·靡华",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "河沼泽犬",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "盐碱楚吉兽",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "欧理可",
+                        "en": "Oriq"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "095"
+                },
+                {
+                    "displayName": {
+                        "zh": "猎法妖",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "噬悲无丈魔",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "无丈魔泰坦",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

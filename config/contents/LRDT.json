@@ -1,0 +1,238 @@
+{
+    "_hjschema": "出版物",
+    "id": "LRDT",
+    "dataType": "adventure",
+    "booktype": "模组",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "LRDT",
+    "cover": {
+        "path": "covers-LRDT.webp",
+        "type": "internal"
+    },
+    "published": "2024-04-01",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "红龙传说：乐高冒险",
+        "en": "Red Dragon's Tale: A LEGO Adventure"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "简介",
+                "en": "Introduction"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "关于英雄",
+                        "en": "About the Heroes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "运作冒险",
+                        "en": "Running the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "006"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "场景 1：显而易见的客栈",
+                "en": "Scene 1: Inn Plain Sight"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "00b"
+        },
+        {
+            "displayName": {
+                "zh": "场景 2：草地",
+                "en": "Scene 2: The Meadow"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "018"
+        },
+        {
+            "displayName": {
+                "zh": "场景 3：地牢",
+                "en": "Scene 3: The Dungeon"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "01f"
+        },
+        {
+            "displayName": {
+                "zh": "场景 4：地下室",
+                "en": "Scene 4: The Basement"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "025"
+        },
+        {
+            "displayName": {
+                "zh": "场景 5：塔楼",
+                "en": "Scene 5: The Tower"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "02e"
+        },
+        {
+            "displayName": {
+                "zh": "场景 6：龙",
+                "en": "Scene 6: The Dragon"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "03b"
+        },
+        {
+            "displayName": {
+                "zh": "结局",
+                "en": "Conclusion"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "03f"
+        },
+        {
+            "displayName": {
+                "zh": "非玩家角色",
+                "en": "Nonplayer Characters"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "阿拉克斯·玉鳞",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "埃尔文·堕落灵魂",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "040"
+        },
+        {
+            "displayName": {
+                "zh": "无需 D&D 规则",
+                "en": "Without D&D Rules"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "041"
+        },
+        {
+            "displayName": {
+                "zh": "角色卡",
+                "en": "Character Sheets"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "069"
+        }
+    ]
+}

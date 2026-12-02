@@ -1,0 +1,871 @@
+{
+    "_hjschema": "出版物",
+    "id": "RMBRE",
+    "dataType": "adventure",
+    "booktype": "模组",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "RMBRE",
+    "cover": {
+        "path": "covers-RMR.webp",
+        "type": "internal"
+    },
+    "published": "2019-11-19",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "最瑞克的失落地城：大瑞克之力",
+        "en": "The Lost Dungeon of Rickedness: Big Rick Energy"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "简介",
+                "en": "Introduction"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "运作冒险",
+                        "en": "Running the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "预制角色",
+                        "en": "Pregenerated Characters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "010"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "最瑞克的失落地城",
+                "en": "The Lost Dungeon of Rickedness"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "通用特征",
+                        "en": "General Features"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "012"
+                },
+                {
+                    "displayName": {
+                        "zh": "等级提升",
+                        "en": "Leveling Up"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "013"
+                },
+                {
+                    "displayName": {
+                        "zh": "要是他们死了呢？",
+                        "en": "What If They Die?"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "014"
+                },
+                {
+                    "displayName": {
+                        "zh": "最瑞克的失落地城地点",
+                        "en": "The Lost Dungeon of Rickedness Locations"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "015"
+                },
+                {
+                    "displayName": {
+                        "zh": "地点 1-9",
+                        "en": "Locations 1-9"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                },
+                {
+                    "displayName": {
+                        "zh": "1. 蚊蝠房间",
+                        "en": "1. Stirge Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "019"
+                },
+                {
+                    "displayName": {
+                        "zh": "2. 地精房间",
+                        "en": "2. Goblin Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01c"
+                },
+                {
+                    "displayName": {
+                        "zh": "3. 雕像房间",
+                        "en": "3. Statue Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01e"
+                },
+                {
+                    "displayName": {
+                        "zh": "4. 魔嘴房间",
+                        "en": "4. Magic Mouth Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "023"
+                },
+                {
+                    "displayName": {
+                        "zh": "5. 又一间地精房间",
+                        "en": "5. Another Goblin Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "027"
+                },
+                {
+                    "displayName": {
+                        "zh": "6. 宝物房间",
+                        "en": "6. Treasure Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "02b"
+                },
+                {
+                    "displayName": {
+                        "zh": "7. 第三间地精房间",
+                        "en": "7. Third Goblin Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "030"
+                },
+                {
+                    "displayName": {
+                        "zh": "8. 编剧房间",
+                        "en": "8. Writer's Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "035"
+                },
+                {
+                    "displayName": {
+                        "zh": "9. 腌黄瓜房～～间！",
+                        "en": "9. Pickle Roooom!"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "049"
+                },
+                {
+                    "displayName": {
+                        "zh": "地点 10-19",
+                        "en": "Locations 10-19"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "050"
+                },
+                {
+                    "displayName": {
+                        "zh": "10. 屁股房间",
+                        "en": "10. Butt Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "051"
+                },
+                {
+                    "displayName": {
+                        "zh": "11. 兽人礼物房间",
+                        "en": "11. Orc Gift Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "055"
+                },
+                {
+                    "displayName": {
+                        "zh": "12. 节日晚餐房间",
+                        "en": "12. Festive Dinner Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "05c"
+                },
+                {
+                    "displayName": {
+                        "zh": "13. 法爷房",
+                        "en": "13. Da Mage Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "060"
+                },
+                {
+                    "displayName": {
+                        "zh": "14. 提喻之室",
+                        "en": "14. Synecdoche Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "063"
+                },
+                {
+                    "displayName": {
+                        "zh": "15. 腚失丧尸房间",
+                        "en": "15. Buttless Zombie Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "067"
+                },
+                {
+                    "displayName": {
+                        "zh": "16. 好多门房间",
+                        "en": "16. Many Doors Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "06c"
+                },
+                {
+                    "displayName": {
+                        "zh": "17. 法师房间",
+                        "en": "17. Wizard Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "074"
+                },
+                {
+                    "displayName": {
+                        "zh": "18. 使命必达房间",
+                        "en": "18. Meeseeks Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "079"
+                },
+                {
+                    "displayName": {
+                        "zh": "19. 邪恶时钟房间",
+                        "en": "19. Evil Clock Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "07d"
+                },
+                {
+                    "displayName": {
+                        "zh": "地点 20-29",
+                        "en": "Locations 20-29"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "082"
+                },
+                {
+                    "displayName": {
+                        "zh": "20. 莫蒂……说错了，地精房间",
+                        "en": "20. Mort... Sorry, Goblin Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "083"
+                },
+                {
+                    "displayName": {
+                        "zh": "21. 卫生间房间",
+                        "en": "21. Bathroom Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "088"
+                },
+                {
+                    "displayName": {
+                        "zh": "22. 双腚汤米房间",
+                        "en": "22. Tommy Two-Butts Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "08a"
+                },
+                {
+                    "displayName": {
+                        "zh": "23. 广告房间",
+                        "en": "23. Commercial Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "090"
+                },
+                {
+                    "displayName": {
+                        "zh": "24. 泥怪邪教房间",
+                        "en": "24. Ooze Cult Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "097"
+                },
+                {
+                    "displayName": {
+                        "zh": "25. 海盗房间",
+                        "en": "25. Pirate Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "09e"
+                },
+                {
+                    "displayName": {
+                        "zh": "26. 克隆房间",
+                        "en": "26. Clone Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0a8"
+                },
+                {
+                    "displayName": {
+                        "zh": "27. 沉重之门房间",
+                        "en": "27. Heavy Door Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ac"
+                },
+                {
+                    "displayName": {
+                        "zh": "28. 摇摆房间",
+                        "en": "28. Schwifty Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b2"
+                },
+                {
+                    "displayName": {
+                        "zh": "29. 拟身怪房间",
+                        "en": "29. Mimic Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b6"
+                },
+                {
+                    "displayName": {
+                        "zh": "地点 30-39",
+                        "en": "Locations 30-39"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0bb"
+                },
+                {
+                    "displayName": {
+                        "zh": "30. 病毒房间",
+                        "en": "30. Virus Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "31. 拉杆房间",
+                        "en": "31. Lever Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c1"
+                },
+                {
+                    "displayName": {
+                        "zh": "32. 腚失者礼拜堂房间",
+                        "en": "32. Chapel of the Buttless Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c5"
+                },
+                {
+                    "displayName": {
+                        "zh": "33. 诺斯怪房间",
+                        "en": "33. Nothic Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0cb"
+                },
+                {
+                    "displayName": {
+                        "zh": "34. 弗兰基·弗里姆房间",
+                        "en": "34. Frankie Freem's Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d4"
+                },
+                {
+                    "displayName": {
+                        "zh": "35. 宝藏甜点房",
+                        "en": "35. Treasure Treats Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0e0"
+                },
+                {
+                    "displayName": {
+                        "zh": "36. 善良蝴蝶房间",
+                        "en": "36. Nice Butterfly Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0e8"
+                },
+                {
+                    "displayName": {
+                        "zh": "37. 欢乐骷髅房间",
+                        "en": "37. Fun Skeleton Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0f0"
+                },
+                {
+                    "displayName": {
+                        "zh": "38. 枭熊妈妈房间",
+                        "en": "38. Mama Owlbear Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0f7"
+                },
+                {
+                    "displayName": {
+                        "zh": "39. 头目房间",
+                        "en": "39. Boss Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0fc"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "107"
+                }
+            ],
+            "alonepage": true,
+            "id": "011"
+        },
+        {
+            "displayName": {
+                "zh": "魔法物品",
+                "en": "Magic Items"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "C"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "使用魔法物品",
+                        "en": "Using a Magic Item"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "109"
+                },
+                {
+                    "displayName": {
+                        "zh": "物品详述",
+                        "en": "Item Descriptions"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "10a"
+                }
+            ],
+            "alonepage": true,
+            "id": "108"
+        },
+        {
+            "displayName": {
+                "zh": "生物",
+                "en": "Creatures"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "D"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "生物数据卡",
+                        "en": "Creature Stat Blocks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "111"
+                },
+                {
+                    "displayName": {
+                        "zh": "生物描述",
+                        "en": "Creature Descriptions"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "137"
+                }
+            ],
+            "alonepage": true,
+            "id": "110"
+        },
+        {
+            "displayName": {
+                "zh": "图鉴",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "邪恶巫师",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

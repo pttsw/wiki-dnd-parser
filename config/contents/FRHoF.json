@@ -1,0 +1,1538 @@
+{
+    "_hjschema": "出版物",
+    "id": "FRHoF",
+    "dataType": "book",
+    "booktype": "扩展&资源",
+    "tag": [
+        "战役设定"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 7,
+    "source": "FRHoF",
+    "cover": {
+        "path": "covers-FRHoF.webp",
+        "type": "internal"
+    },
+    "published": "2025-11-11",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "被遗忘的国度：费伦英雄",
+        "en": "Forgotten Realms: Heroes of Faerûn"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "引言：史诗英雄的世界",
+                "en": "Introduction: A World of Epic Heroes"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "欢迎来到费伦",
+                        "en": "Welcome to Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "角色选项",
+                        "en": "Character Options"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00f"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度向导",
+                        "en": "A Guide to the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "141"
+                },
+                {
+                    "displayName": {
+                        "zh": "费伦神",
+                        "en": "Gods of Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "283"
+                },
+                {
+                    "displayName": {
+                        "zh": "奥萝拉的诸国度目录",
+                        "en": "Aurora's Whole Realms Catalog"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c9"
+                },
+                {
+                    "displayName": {
+                        "zh": "费伦中的魔法",
+                        "en": "Magic of Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e7"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度的派系",
+                        "en": "Factions of the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "335"
+                },
+                {
+                    "displayName": {
+                        "zh": "其他资源",
+                        "en": "Other Resources"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00a"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "角色选项",
+                "en": "Character Options"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "角色种族",
+                        "en": "Character Species"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "010"
+                },
+                {
+                    "displayName": {
+                        "zh": "子职",
+                        "en": "Subclasses"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "吟游诗人-皓月学院",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "牧师-知识领域",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "战士-旗将",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "圣武士-巨灵贵族之誓",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "游侠-凛冬行者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "游荡者-三神门徒",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "术士-咒火术法",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "法师-剑咏者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "034"
+                },
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Backgrounds"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "琼达斯海盗",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "死魔区住民",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "焰拳佣兵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "巨灵接触者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "冰上钓客",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "月井朝圣者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "穆尔霍兰德盗墓者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "迷锁守卫者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "莱瑟曼流浪者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "影宗流亡者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "龙巫教信徒",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "翠绿闲庭庇护者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "竖琴手",
+                                "en": "Harpers"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "35f"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "臂铠骑士",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "领主联盟臣属",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "紫龙骑士侍从",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "散塔林会佣兵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "咒火学徒",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "088"
+                },
+                {
+                    "displayName": {
+                        "zh": "专长",
+                        "en": "Feats"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "起源专长",
+                                "en": "Origin Feats"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "09c"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "通用专长",
+                                "en": "General Feats"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0bf"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "传奇恩惠专长",
+                                "en": "Epic Boon Feats"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0ff"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "09b"
+                },
+                {
+                    "displayName": {
+                        "zh": "传奇恩惠专长",
+                        "en": "Epic Boon Feats"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ff"
+                }
+            ],
+            "alonepage": true,
+            "id": "00f"
+        },
+        {
+            "displayName": {
+                "zh": "国度向导",
+                "en": "A Guide to the Realms"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 2
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "国度的历法",
+                        "en": "Time in the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "142"
+                },
+                {
+                    "displayName": {
+                        "zh": "货币",
+                        "en": "Currency"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "14c"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险者们",
+                        "en": "Adventurers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "14d"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度的地区",
+                        "en": "Regions of the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "14e"
+                }
+            ],
+            "alonepage": true,
+            "id": "141"
+        },
+        {
+            "displayName": {
+                "zh": "费伦神",
+                "en": "Gods of Faerûn"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "崇拜的形式",
+                        "en": "Forms of Worship"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "284"
+                },
+                {
+                    "displayName": {
+                        "zh": "死后归宿",
+                        "en": "The Afterlife"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "287"
+                },
+                {
+                    "displayName": {
+                        "zh": "宗教组织",
+                        "en": "Religious Institutions"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "288"
+                },
+                {
+                    "displayName": {
+                        "zh": "神圣魔法",
+                        "en": "Divine Magic"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "28e"
+                },
+                {
+                    "displayName": {
+                        "zh": "费伦诸神",
+                        "en": "Deities of Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "290"
+                }
+            ],
+            "alonepage": true,
+            "id": "283"
+        },
+        {
+            "displayName": {
+                "zh": "奥萝拉的诸国度目录",
+                "en": "Aurora's Whole Realms Catalog"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 4
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "装备",
+                        "en": "Equipment"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a7"
+                },
+                {
+                    "displayName": {
+                        "zh": "机巧奇具",
+                        "en": "Mechanical Wonders"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2d9"
+                },
+                {
+                    "displayName": {
+                        "zh": "坐骑和其他动物",
+                        "en": "Mounts and Other Animals"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2dc"
+                },
+                {
+                    "displayName": {
+                        "zh": "工具",
+                        "en": "Tools"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e0"
+                },
+                {
+                    "displayName": {
+                        "zh": "旅行",
+                        "en": "Travel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e2"
+                },
+                {
+                    "displayName": {
+                        "zh": "载具",
+                        "en": "Vehicles"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e5"
+                },
+                {
+                    "displayName": {
+                        "zh": "坐骑和其他动物",
+                        "en": "Mounts and Other Animals"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2dc"
+                }
+            ],
+            "alonepage": true,
+            "id": "2c9"
+        },
+        {
+            "displayName": {
+                "zh": "费伦中的魔法",
+                "en": "Magic of Faerûn"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 5
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "魔网",
+                        "en": "The Weave"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e8"
+                },
+                {
+                    "displayName": {
+                        "zh": "结阵魔法",
+                        "en": "Circle Magic"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2f4"
+                },
+                {
+                    "displayName": {
+                        "zh": "法术",
+                        "en": "Spells"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "308"
+                }
+            ],
+            "alonepage": true,
+            "id": "2e7"
+        },
+        {
+            "displayName": {
+                "zh": "国度的派系",
+                "en": "Factions of the Realms"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 6
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "派系介绍",
+                        "en": "Faction Descriptions"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "336"
+                },
+                {
+                    "displayName": {
+                        "zh": "特色设施",
+                        "en": "Special Facilities"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "337"
+                },
+                {
+                    "displayName": {
+                        "zh": "派系关系",
+                        "en": "Faction Relationships"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "338"
+                },
+                {
+                    "displayName": {
+                        "zh": "龙巫教",
+                        "en": "Cult of the Dragon"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "339"
+                },
+                {
+                    "displayName": {
+                        "zh": "翠绿闲庭",
+                        "en": "Emerald Enclave"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "34d"
+                },
+                {
+                    "displayName": {
+                        "zh": "竖琴手",
+                        "en": "Harpers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "35f"
+                },
+                {
+                    "displayName": {
+                        "zh": "领主联盟",
+                        "en": "Lords' Alliance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "371"
+                },
+                {
+                    "displayName": {
+                        "zh": "臂铠教团",
+                        "en": "Order of the Gauntlet"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "38e"
+                },
+                {
+                    "displayName": {
+                        "zh": "紫龙骑士团",
+                        "en": "The Purple Dragon Knights"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39f"
+                },
+                {
+                    "displayName": {
+                        "zh": "红袍巫师",
+                        "en": "Red Wizards"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "散塔林会",
+                        "en": "Zhentarim"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3c0"
+                },
+                {
+                    "displayName": {
+                        "zh": "罪犯辛迪加",
+                        "en": "Criminal Syndicates"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d1"
+                },
+                {
+                    "displayName": {
+                        "zh": "其他组织",
+                        "en": "Other Organizations"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d6"
+                },
+                {
+                    "displayName": {
+                        "zh": "罪犯辛迪加",
+                        "en": "Criminal Syndicates"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d1"
+                }
+            ],
+            "alonepage": true,
+            "id": "335"
+        },
+        {
+            "displayName": {
+                "zh": "费伦大陆地图集",
+                "en": "Atlas of Faerûn"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "3e8"
+        },
+        {
+            "displayName": {
+                "zh": "引言：史诗英雄的世界",
+                "en": "Introduction: A World of Epic Heroes"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "欢迎来到费伦",
+                        "en": "Welcome to Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "角色选项",
+                        "en": "Character Options"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00f"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度向导",
+                        "en": "A Guide to the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "141"
+                },
+                {
+                    "displayName": {
+                        "zh": "第三章：费伦的神祇",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": "三"
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "奥萝拉的诸国度目录",
+                        "en": "Aurora's Whole Realms Catalog"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": "四"
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c9"
+                },
+                {
+                    "displayName": {
+                        "zh": "费伦中的魔法",
+                        "en": "Magic of Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e7"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度的派系",
+                        "en": "Factions of the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "335"
+                },
+                {
+                    "displayName": {
+                        "zh": "其他资源",
+                        "en": "Other Resources"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00a"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "国度向导",
+                "en": "A Guide to the Realms"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "国度的历法",
+                        "en": "Time in the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "142"
+                },
+                {
+                    "displayName": {
+                        "zh": "货币",
+                        "en": "Currency"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "14c"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险者们",
+                        "en": "Adventurers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "14d"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度的地区",
+                        "en": "Regions of the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "14e"
+                }
+            ],
+            "alonepage": true,
+            "id": "141"
+        },
+        {
+            "displayName": {
+                "zh": "第三章：费伦的神祇",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": "三"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "崇拜的形式",
+                        "en": "Forms of Worship"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "284"
+                },
+                {
+                    "displayName": {
+                        "zh": "死后归宿",
+                        "en": "The Afterlife"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "287"
+                },
+                {
+                    "displayName": {
+                        "zh": "宗教组织",
+                        "en": "Religious Institutions"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "288"
+                },
+                {
+                    "displayName": {
+                        "zh": "神圣魔法",
+                        "en": "Divine Magic"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "28e"
+                },
+                {
+                    "displayName": {
+                        "zh": "第三章：费伦诸神",
+                        "en": "Chapter 3: Gods of Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "283"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "费伦中的魔法",
+                "en": "Magic of Faerûn"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "魔网",
+                        "en": "The Weave"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e8"
+                },
+                {
+                    "displayName": {
+                        "zh": "结阵魔法",
+                        "en": "Circle Magic"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2f4"
+                },
+                {
+                    "displayName": {
+                        "zh": "法术",
+                        "en": "Spells"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "308"
+                }
+            ],
+            "alonepage": true,
+            "id": "2e7"
+        }
+    ]
+}

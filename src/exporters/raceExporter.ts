@@ -1,4 +1,5 @@
 import { promises as fs } from 'fs';
+import { isRules2024Source } from '../rules2024.js';
 import path from 'path';
 import config, { mwUtil } from '../config.js';
 import { parseContent, tagParser } from '../contentGen.js';
@@ -7,6 +8,7 @@ import { buildFoundryStore } from './foundry.js';
 import {
     appendEnglishShadowFields,
     buildAllSources,
+    buildReprintInfo,
     buildReprintMap,
     buildSuperiorfork,
     collectRelatedIds,
@@ -255,14 +257,17 @@ const buildEntityBase = (
     delete common.page;
     delete common.raceName;
     delete common.raceSource;
+    delete common.basicRules2024;
     delete enOut.source;
     delete enOut.page;
     delete enOut.raceName;
     delete enOut.raceSource;
+    delete enOut.basicRules2024;
     delete zhOut.source;
     delete zhOut.page;
     delete zhOut.raceName;
     delete zhOut.raceSource;
+    delete zhOut.basicRules2024;
 
     applyEntriesHtml(enOut, id, 'en');
     applyEntriesHtml(zhOut, id, 'zh');
@@ -290,7 +295,7 @@ const buildEntityBase = (
         id,
         ...(isHomebrewSource(enItem.source) ? { ishomebrew: true } : {}),
         ...(isPartneredSource(enItem.source) ? { ispartnered: true } : {}),
-        basicRules2024: !!(enItem.basicRules2024 || enItem.edition === 'one' || (typeof enItem.source === 'string' && enItem.source.startsWith('X'))),
+        Rules2024: isRules2024Source(enItem.source),
         ...common,
         ...topLevelExtracted,
         translator,
@@ -301,6 +306,7 @@ const buildEntityBase = (
         },
         allSources: buildAllSources(collectRelatedIds(id, entryMap, reprintMap), entryMap),
         relatedVersions: relatedVersions.size > 0 ? [...relatedVersions] : undefined,
+        ...buildReprintInfo(enItem.reprintedAs, reprintMap.get(id) || []),
         full,
         zh: Object.keys(zhOut).length > 0 ? zhOut : null,
         en: enOut,

@@ -1,4 +1,4 @@
-import { createHash } from 'crypto';
+﻿import { createHash } from 'crypto';
 import path from 'path';
 import XLSX from 'xlsx';
 import { i18nKeyRules, getEnglishOnlyKeys, stripNestedEnglishOnly } from '../i18n.js';
@@ -15,6 +15,16 @@ export interface SubraceReplacement {
     fullENGName: string;
     isStandalonePage: boolean;
 }
+
+/**
+ * 「是否作为单独页面存在」的解析：
+ * false / 'false' / 'False' / '否' / 'no' / '0' 都表示「否」，留空视为「是」。
+ */
+const isStandalonePageFlag = (value: unknown): boolean => {
+    if (value === false) return false;
+    const flag = String(value ?? '').trim().toLowerCase();
+    return !(flag === 'false' || flag === '否' || flag === 'no' || flag === '0');
+};
 
 const _subraceReplacementCache: { map: Map<string, SubraceReplacement>; nameMap: Map<string, SubraceReplacement> } | null = null;
 
@@ -41,7 +51,7 @@ export const loadSubraceReplacementDictionary = (): Map<string, SubraceReplaceme
                 subraceSource,
                 fullName,
                 fullENGName,
-                isStandalonePage: row['是否作为单独页面存在'] !== false && row['是否作为单独页面存在'] !== 'false',
+                isStandalonePage: isStandalonePageFlag(row['是否作为单独页面存在']),
             });
         }
     }
@@ -72,7 +82,7 @@ export const loadSubraceReplacementByNameMap = (): Map<string, SubraceReplacemen
                 subraceSource,
                 fullName,
                 fullENGName,
-                isStandalonePage: row['是否作为单独页面存在'] !== false && row['是否作为单独页面存在'] !== 'false',
+                isStandalonePage: isStandalonePageFlag(row['是否作为单独页面存在']),
             };
             const addKey = (key: string) => {
                 const normalizedKey = key.trim();
@@ -118,6 +128,18 @@ export const parseReprintedAsSources = (
     reprintedAs?: (string | { uid: string; tag?: string })[]
 ): { source: string; page: number }[] => {
     return [];
+};
+
+export const buildReprintInfo = (
+    reprintedAs: (string | { uid: string; tag?: string })[] | undefined,
+    reprintedFrom: string[] = []
+): Record<string, any> => {
+    const targets = normalizeReprintedAs(reprintedAs);
+    return {
+        isReprinted: targets.length > 0,
+        ...(targets.length > 0 ? { reprintedAs: targets } : {}),
+        ...(reprintedFrom.length > 0 ? { reprintedFrom } : {}),
+    };
 };
 
 export const normalizeReprintedAs = (

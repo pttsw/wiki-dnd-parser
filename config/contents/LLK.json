@@ -1,0 +1,563 @@
+{
+    "_hjschema": "出版物",
+    "id": "LLK",
+    "dataType": "adventure",
+    "booktype": "模组",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "LLK",
+    "cover": {
+        "path": "covers-LLK.webp",
+        "type": "internal"
+    },
+    "published": "2018-11-10",
+    "author": "额外生命",
+    "merge": "",
+    "displayName": {
+        "zh": "夸力许的失落实验室",
+        "en": "Lost Laboratory of Kwalish"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "冒险入门指南",
+                "en": "Adventure Primer"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险摘要",
+                        "en": "Adventure Summary"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "003"
+                },
+                {
+                    "displayName": {
+                        "zh": "运作冒险",
+                        "en": "Running the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "005"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险引子",
+                        "en": "Adventure Hooks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00b"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "前往屏障峰的任务",
+                "en": "Mission to the Barrier Peaks"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "地图爱好者",
+                        "en": "The Cartophile"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "雇员",
+                        "en": "Hirelings"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "015"
+                },
+                {
+                    "displayName": {
+                        "zh": "谣言与传说",
+                        "en": "Rumors and Legends"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "027"
+                },
+                {
+                    "displayName": {
+                        "zh": "抵达峰顶",
+                        "en": "Reaching the Peaks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "028"
+                },
+                {
+                    "displayName": {
+                        "zh": "来自屏障峰的小饰品",
+                        "en": "Trinkets from the Barrier Peaks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "02a"
+                }
+            ],
+            "alonepage": true,
+            "id": "02d"
+        },
+        {
+            "displayName": {
+                "zh": "苦恼之躯修道院",
+                "en": "Monastery of the Distressed Body"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 2
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "悬崖边的接近",
+                        "en": "Cliff-Side Approach"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "031"
+                },
+                {
+                    "displayName": {
+                        "zh": "修道院",
+                        "en": "The Monastery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03e"
+                },
+                {
+                    "displayName": {
+                        "zh": "寺院内的位置",
+                        "en": "Locations in the Monastery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "046"
+                },
+                {
+                    "displayName": {
+                        "zh": "继续旅程",
+                        "en": "Onward Journey"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "080"
+                }
+            ],
+            "alonepage": true,
+            "id": "02e"
+        },
+        {
+            "displayName": {
+                "zh": "被粘液淹没的城市",
+                "en": "The Ooze-Flooded City"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "道因·格莱恩",
+                        "en": "Daoine Gloine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "083"
+                },
+                {
+                    "displayName": {
+                        "zh": "会见夸利什",
+                        "en": "Meeting Kwalish"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0aa"
+                },
+                {
+                    "displayName": {
+                        "zh": "结束冒险",
+                        "en": "Concluding the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b2"
+                },
+                {
+                    "displayName": {
+                        "zh": "致谢与最终感谢",
+                        "en": "Acknowledgments and Final Thanks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d8"
+                }
+            ],
+            "alonepage": true,
+            "id": "082"
+        },
+        {
+            "displayName": {
+                "zh": "随机遭遇",
+                "en": "Random Encounters"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "A"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "0b7"
+        },
+        {
+            "displayName": {
+                "zh": "更多选项",
+                "en": "Further Options"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "B"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "地图爱好者",
+                        "en": "The Cartophile"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "玛丽·格蕾麦金",
+                        "en": "Mary Greymalkin"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ee"
+                },
+                {
+                    "displayName": {
+                        "zh": "增强的斯芬克斯",
+                        "en": "The Enhanced Sphinx"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0be"
+                },
+                {
+                    "displayName": {
+                        "zh": "大师",
+                        "en": "The Grand Master"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "罐中之脑",
+                        "en": "Brains in Jars"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c9"
+                },
+                {
+                    "displayName": {
+                        "zh": "更多修道院",
+                        "en": "More Monastery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ce"
+                },
+                {
+                    "displayName": {
+                        "zh": "高级祭司",
+                        "en": "High Priest"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0cf"
+                },
+                {
+                    "displayName": {
+                        "zh": "小玩意",
+                        "en": "Baubles"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d0"
+                },
+                {
+                    "displayName": {
+                        "zh": "深渊宝座之门",
+                        "en": "Abyssal Throne Gate"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d1"
+                },
+                {
+                    "displayName": {
+                        "zh": "夸利什",
+                        "en": "Kwalish"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d2"
+                }
+            ],
+            "alonepage": true,
+            "id": "0bb"
+        },
+        {
+            "displayName": {
+                "zh": "怪物和 NPC",
+                "en": "Monsters and NPCs"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "C"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "0d3"
+        },
+        {
+            "displayName": {
+                "zh": "魔法物品",
+                "en": "Magic Items"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "D"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "0d4"
+        },
+        {
+            "displayName": {
+                "zh": "新法术",
+                "en": "New Spells"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "E"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "0d5"
+        },
+        {
+            "displayName": {
+                "zh": "额外的谣言",
+                "en": "Additional Rumors"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "F"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "0d6"
+        },
+        {
+            "displayName": {
+                "zh": "道因·格莱恩地图",
+                "en": "Daoine Gloine Map"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "0d7"
+        }
+    ]
+}

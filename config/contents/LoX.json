@@ -1,0 +1,605 @@
+{
+    "_hjschema": "出版物",
+    "id": "LoX",
+    "dataType": "adventure",
+    "booktype": "模组",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "LoX",
+    "cover": {
+        "path": "covers-LoX.webp",
+        "type": "internal"
+    },
+    "published": "2022-08-16",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "萨里希斯之光",
+        "en": "Light of Xaryxis"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "引言：荒宇在等待！",
+                "en": "Introduction: Wildspace Awaits!"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险摘要",
+                        "en": "Adventure Summary"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "运作冒险",
+                        "en": "Running the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "004"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "毁灭之种",
+                "en": "Seeds of Destruction"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "第一章：星雨",
+                        "en": "Chapter 1: Astral Rain"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00d"
+                },
+                {
+                    "displayName": {
+                        "zh": "第二章：星蛾来袭",
+                        "en": "Chapter 2: Attack of the Star Moth"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01c"
+                },
+                {
+                    "displayName": {
+                        "zh": "第三章：涉险打捞",
+                        "en": "Chapter 3: Treacherous Salvage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "032"
+                },
+                {
+                    "displayName": {
+                        "zh": "1：船长座椅",
+                        "en": "1: Captain's Chair"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "038"
+                },
+                {
+                    "displayName": {
+                        "zh": "3：法驱魔舵",
+                        "en": "3: Spelljamming Helm"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03b"
+                },
+                {
+                    "displayName": {
+                        "zh": "4：舰桥",
+                        "en": "4: Bridge Floor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03e"
+                },
+                {
+                    "displayName": {
+                        "zh": "6：观测甲板",
+                        "en": "6: Observation Platform"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "040"
+                },
+                {
+                    "displayName": {
+                        "zh": "10：食堂",
+                        "en": "10: Mess Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "042"
+                },
+                {
+                    "displayName": {
+                        "zh": "14：货舱",
+                        "en": "14: Cargo Hold"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "044"
+                },
+                {
+                    "displayName": {
+                        "zh": "17：囚犯室",
+                        "en": "17: Cellblock"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "049"
+                },
+                {
+                    "displayName": {
+                        "zh": "19：储藏室",
+                        "en": "19: Storage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "04c"
+                }
+            ],
+            "alonepage": true,
+            "id": "00c"
+        },
+        {
+            "displayName": {
+                "zh": "虚空的恐怖",
+                "en": "Terrors of the Void"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 2
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "第四章：一个真朋友",
+                        "en": "Chapter 4: A Friend Indeed"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "053"
+                },
+                {
+                    "displayName": {
+                        "zh": "第五章：边境求生",
+                        "en": "Chapter 5: Living on the Edge"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "06c"
+                },
+                {
+                    "displayName": {
+                        "zh": "第六章：棺沿之盟",
+                        "en": "Chapter 6: Grave Alliance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "091"
+                },
+                {
+                    "displayName": {
+                        "zh": "5：法驱魔舵",
+                        "en": "5: Spelljamming Helm"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "13：下层货舱",
+                        "en": "13: Lower Cargo Hold"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0a7"
+                },
+                {
+                    "displayName": {
+                        "zh": "14：禁闭室",
+                        "en": "14: Brig"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0a8"
+                }
+            ],
+            "alonepage": true,
+            "id": "052"
+        },
+        {
+            "displayName": {
+                "zh": "末日空间中的混乱",
+                "en": "Chaos in Doomspace"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "第七章：信任危机",
+                        "en": "Chapter 7: Trust Issues"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "荒宇系统：末日空间",
+                        "en": "Wildspace System: Doomspace"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "第八章：血斗竞技场",
+                        "en": "Chapter 8: Arena of Blood"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0da"
+                },
+                {
+                    "displayName": {
+                        "zh": "1：角斗场",
+                        "en": "1: Arena"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0e5"
+                },
+                {
+                    "displayName": {
+                        "zh": "2：军械库",
+                        "en": "2: Armory"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0e9"
+                },
+                {
+                    "displayName": {
+                        "zh": "3：前厅",
+                        "en": "3: Vestibule"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0eb"
+                },
+                {
+                    "displayName": {
+                        "zh": "4：会客室",
+                        "en": "4: Audience Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ec"
+                },
+                {
+                    "displayName": {
+                        "zh": "5：沃卡斯密室",
+                        "en": "5: Vocath's Sanctum"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0f0"
+                },
+                {
+                    "displayName": {
+                        "zh": "6：私人码头",
+                        "en": "6: Private Dock"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0f3"
+                },
+                {
+                    "displayName": {
+                        "zh": "第九章：不合与外交",
+                        "en": "Chapter 9: Discord and Diplomacy"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "101"
+                }
+            ],
+            "alonepage": true,
+            "id": "0ad"
+        },
+        {
+            "displayName": {
+                "zh": "多宇宙的救世主",
+                "en": "Saviors of the Multiverse"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 4
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "第十章：太空入侵者",
+                        "en": "Chapter 10: Space Invaders"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "11e"
+                },
+                {
+                    "displayName": {
+                        "zh": "荒宇系统：萨里希斯天宇",
+                        "en": "Wildspace System: Xaryxispace"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "130"
+                },
+                {
+                    "displayName": {
+                        "zh": "第十一章：加冕之刻",
+                        "en": "Chapter 11: Crowning Moment"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "143"
+                },
+                {
+                    "displayName": {
+                        "zh": "第十二章：萨里希斯之光",
+                        "en": "Chapter 12: Light of Xaryxis"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "15e"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "16a"
+                },
+                {
+                    "displayName": {
+                        "zh": "更多冒险",
+                        "en": "Further Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "16d"
+                }
+            ],
+            "alonepage": true,
+            "id": "11d"
+        },
+        {
+            "displayName": {
+                "zh": "星体枯萎怪",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "bestiary",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

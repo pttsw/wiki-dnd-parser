@@ -48,7 +48,7 @@ interface WikiClassData {
         fork?: number;
         superior?: string;
     };
-    basicRules2024?: boolean;
+    Rules2024?: boolean;
     zh?: {
         name?: string;
     };
@@ -1103,7 +1103,7 @@ export class WikiPageGenerator {
             const fork = classData.superiorfork?.fork ?? 0;
             if (fork !== 0) continue; // 只处理主职业
 
-            const rulesVersion = classData.basicRules2024 ? '2024' : '2014';
+            const rulesVersion = classData.Rules2024 ? '2024' : '2014';
             const source = classData.mainSource.source;
             const zhName = classData.displayName?.zh?.trim() || classData.zh?.name?.trim() || '';
             const enName = classData.displayName?.en?.trim() || classData.en?.name?.trim() || '';
@@ -1117,7 +1117,7 @@ export class WikiPageGenerator {
         for (const [id, classData] of this.classIndex) {
             const fork = classData.superiorfork?.fork ?? 0;
             const isMainClass = fork === 0;
-            const rulesVersion = classData.basicRules2024 ? '2024' : '2014';
+            const rulesVersion = classData.Rules2024 ? '2024' : '2014';
             const source = classData.mainSource.source;
             const zhName = classData.displayName?.zh?.trim() || classData.zh?.name?.trim() || '';
             const enName = classData.displayName?.en?.trim() || classData.en?.name?.trim() || '';

@@ -1,0 +1,222 @@
+{
+    "_hjschema": "出版物",
+    "displayName": {
+        "zh": "拳斗士职业 (2024)",
+        "en": "The Pugilist Class (2024)"
+    },
+    "id": "Pugilist2024",
+    "dataType": "book",
+    "booktype": "合作第三方",
+    "tag": [],
+    "newest": true,
+    "id_zh": "",
+    "order": 10,
+    "source": "Pugilist2024",
+    "cover": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/Pugilist2024/cover.webp"
+    },
+    "published": "2026-02-03",
+    "author": "Benjamin Huffman",
+    "merge": "",
+    "contents": [
+        {
+            "displayName": {
+                "zh": "拳斗士",
+                "en": "Pugilist"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "犬师拳狩",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "惧恶之手",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "怒雷恶氓",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "街角圣徒",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "方圆擂尊",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "甜蜜科学",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "新武器",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "魔法物品",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "斗殴者",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "街头打手",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "摔跤手",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "好战莽夫",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "拳击手",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

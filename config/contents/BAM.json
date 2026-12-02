@@ -23,6 +23,10 @@
     "merge": "",
     "contents": [
         {
+            "displayName": {
+                "zh": "简介",
+                "en": "Introduction"
+            },
             "ordinal": {
                 "type": "text",
                 "identifier": 1
@@ -30,6 +34,10 @@
             "source": "",
             "headers": [
                 {
+                    "displayName": {
+                        "zh": "星界变体",
+                        "en": "Astral Variants"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 1
@@ -37,13 +45,13 @@
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "003",
-                    "displayName": {
-                        "en": "Astral Variants",
-                        "zh": "星界变体"
-                    }
+                    "id": "003"
                 },
                 {
+                    "displayName": {
+                        "zh": "使用资料卡",
+                        "en": "Using a Stat Block"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 2
@@ -51,13 +59,13 @@
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "006",
-                    "displayName": {
-                        "en": "Using a Stat Block",
-                        "zh": "使用资料卡"
-                    }
+                    "id": "006"
                 },
                 {
+                    "displayName": {
+                        "zh": "星界遭遇",
+                        "en": "Astral Encounters"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 3
@@ -65,1403 +73,2297 @@
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "009",
-                    "displayName": {
-                        "en": "Astral Encounters",
-                        "zh": "星界遭遇"
-                    }
+                    "id": "009"
                 },
                 {
+                    "displayName": {
+                        "zh": "图鉴",
+                        "en": ""
+                    },
                     "ordinal": {
-                        "type": "chapter",
+                        "type": "leastname",
                         "identifier": 4
                     },
                     "source": "",
                     "headers": [
                         {
+                            "displayName": {
+                                "zh": "异怪",
+                                "en": "Aberration"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 1
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "宇宙恐怪",
+                                        "en": "Cosmic Horror"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Cosmic Horrors ",
-                                        "zh": "宇宙惊惧怪"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "美学舰兽",
+                                        "en": "Esthetic "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 2
                                     },
                                     "source": "",
-                                    "alonepage": false,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Esthetic ",
-                                        "zh": "美学舰兽"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "大眼游星 ",
+                                        "en": "Eye Monger "
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 3
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Eye Monger ",
-                                        "zh": "大眼游星 "
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "惊怖魔",
+                                        "en": "Feyr "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 4
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Feyr ",
-                                        "zh": "惊怖魔"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "劫心六足甲",
+                                        "en": "Gaj "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 5
                                     },
                                     "source": "",
-                                    "alonepage": false,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Gaj ",
-                                        "zh": "劫心六足甲"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "纳-萨古",
+                                        "en": "Neh-thalggu"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 6
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Neh-thalggu",
-                                        "zh": "纳-萨古"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "纽吉怪",
+                                        "en": "Neogi"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 7
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "纽吉怪幼体集群",
+                                                "en": "Neogi Hatchling Swarm"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Neogi Hatchling Swarm",
-                                                "zh": "纽吉怪幼体集群"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "纽吉怪海盗",
+                                                "en": "Neogi Pirate"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Neogi Pirate",
-                                                "zh": "纽吉怪海盗"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "纽吉怪虚空猎手",
+                                                "en": "Neogi Void Hunter"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Neogi Void Hunter",
-                                                "zh": "纽吉怪虚空猎手"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Neogi",
-                                        "zh": "纽吉怪"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "灵蠕妖",
+                                        "en": "Psurlons"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 8
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "灵蠕妖",
+                                                "en": "Psurlon"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Psurlon",
-                                                "zh": "灵蠕妖"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "灵蠕妖领袖",
+                                                "en": "Psurlon Leader "
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Psurlon Leader ",
-                                                "zh": "灵蠕妖领袖"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "灵蠕妖假替者",
+                                                "en": "Psurlon Ringer"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": false,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Psurlon Ringer",
-                                                "zh": "灵蠕妖假替者"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Psurlons",
-                                        "zh": "灵蠕妖"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "佐达尔人",
+                                        "en": "Zodar"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 9
                                     },
                                     "source": "",
-                                    "alonepage": false,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Zodar",
-                                        "zh": "佐达尔人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Aberration",
-                                "zh": "异怪"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "野兽",
+                                "en": "Beast"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 2
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "太空鳗鱼",
+                                        "en": "Space Eel "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Space Eel ",
-                                        "zh": "太空鳗鱼"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "太空孔雀鱼",
+                                        "en": "Space Guppy "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 2
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Space Guppy ",
-                                        "zh": "太空孔雀鱼"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "太空仓鼠",
+                                        "en": "Space Hamsters"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 3
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "巨型太空仓鼠",
+                                                "en": "Giant Space Hamster"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Giant Space Hamster",
-                                                "zh": "巨型太空仓鼠"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "太空仓鼠",
+                                                "en": "Space Hamster"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": false,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Space Hamster",
-                                                "zh": "太空仓鼠"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Space Hamsters",
-                                        "zh": "太空仓鼠"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "空信天翁",
+                                        "en": "Space Mollymawk "
+                                    },
                                     "ordinal": {
                                         "type": "leastname",
                                         "identifier": 4
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Space Mollymawk ",
-                                        "zh": "空信天翁"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "太空猪",
+                                        "en": "Space Swine "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 5
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Space Swine ",
-                                        "zh": "太空猪"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Beast",
-                                "zh": "野兽"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "天族",
+                                "en": ""
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 3
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "鲸驮骊",
+                                        "en": "Kindori "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Kindori ",
-                                        "zh": "鲸驮骊"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "雷加尔人",
+                                        "en": "Reigar "
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 2
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "华严",
+                                                "en": "Talarith"
+                                            },
                                             "ordinal": {
                                                 "type": "item",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Talarith",
-                                                "zh": "华严"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "雷加尔人",
+                                                "en": "Reigar "
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Reigar ",
-                                                "zh": "雷加尔人"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Reigar ",
-                                        "zh": "雷加尔人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "星光幽体",
+                                        "en": "Starlight Apparition"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 3
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Starlight Apparition",
-                                        "zh": "星光幽体"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "星海商族",
+                                        "en": "Mercane"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 4
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Mercane ",
-                                        "zh": "星海商族M"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "",
-                                "zh": "天族"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "构装",
+                                "en": "Construct"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 4
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "自动侏儒",
+                                        "en": "Autognome"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Autognome",
-                                        "zh": "自动侏儒"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Construct",
-                                "zh": "构装"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "龙类",
+                                "en": "Dragon"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 5
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "月亮龙",
+                                        "en": "Lunar Dragon "
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "远古月亮龙",
+                                                "en": "Ancient Lunar Dragon"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Ancient Lunar Dragon",
-                                                "zh": "远古月亮龙"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "成年月亮龙 ",
+                                                "en": "Adult Lunar Dragon"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Adult Lunar Dragon",
-                                                "zh": "成年月亮龙 "
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "青年月亮龙 ",
+                                                "en": "Young Lunar Dragon"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Young Lunar Dragon",
-                                                "zh": "青年月亮龙 "
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "月亮龙雏龙",
+                                                "en": " Lunar Dragon Wyrmling "
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 4
                                             },
                                             "source": "",
-                                            "alonepage": false,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": " Lunar Dragon Wyrmling ",
-                                                "zh": "月亮龙雏龙"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Lunar Dragon ",
-                                        "zh": "月亮龙"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "太阳龙",
+                                        "en": "Solar Dragons "
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 2
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "远古太阳龙",
+                                                "en": "Ancient Solar Dragon"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Ancient Solar Dragon",
-                                                "zh": "远古太阳龙"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "成年太阳龙",
+                                                "en": "Adult Solar Dragon"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Adult Solar Dragon",
-                                                "zh": "成年太阳龙"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "青年太阳龙",
+                                                "en": "Young Solar Dragon"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Young Solar Dragon",
-                                                "zh": "青年太阳龙"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "太阳龙雏龙",
+                                                "en": "Solar Dragon Wyrmling"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 4
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Solar Dragon Wyrmling",
-                                                "zh": "太阳龙雏龙"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Solar Dragons ",
-                                        "zh": "太阳龙"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Dragon",
-                                "zh": "龙类"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "元素",
+                                "en": "Elemental"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 6
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "怯蕴阿灵航天士",
+                                        "en": "Chwinga Astronaut"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Chwinga Astronaut",
-                                        "zh": "怯蕴阿灵航天士"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "杀戮彗星",
+                                        "en": "Murder Comet "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 2
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Murder Comet ",
-                                        "zh": "杀戮彗星"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Elemental",
-                                "zh": "元素"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "妖精",
+                                "en": "Fey"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 7
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "多瓦尔企鹅人",
+                                        "en": "Dohwar"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Dohwar",
-                                        "zh": "多瓦尔企鹅人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Fey",
-                                "zh": "妖精"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "邪魔",
+                                "en": "Fiend"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 8
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "太空小丑",
+                                        "en": "Space Clown "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": false,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Space Clown ",
-                                        "zh": "太空小丑"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Fiend",
-                                "zh": "邪魔"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "巨人",
+                                "en": "Giant"
+                            },
                             "ordinal": {
-                                "type": "text",
+                                "type": "leastname",
                                 "identifier": 9
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "巴夏特角兽巨人",
+                                        "en": "Braxat"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Braxat",
-                                        "zh": "巴夏特角兽巨人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "毕罗格四臂巨人",
+                                        "en": "B'rohg"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 2
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "B'rohg",
-                                        "zh": "毕罗格四臂巨人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Giant",
-                                "zh": "巨人"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "类人",
+                                "en": "Humanoid"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 10
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "星界精灵",
+                                        "en": "Astral Elf"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "星界精灵贵族",
+                                                "en": "Astral Elf Aristocrat"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Astral Elf Aristocrat",
-                                                "zh": "星界精灵贵族"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "星界精灵指挥官",
+                                                "en": "Astral Elf Commander"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Astral Elf Commander",
-                                                "zh": "星界精灵指挥官"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "星界精灵荣耀守卫",
+                                                "en": "Astral Elf Honor Guard"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Astral Elf Honor Guard",
-                                                "zh": "星界精灵荣耀守卫"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "星界精灵星辰祭司",
+                                                "en": "Astral Elf Star Priest"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 4
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Astral Elf Star Priest",
-                                                "zh": "星界精灵星辰祭司"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "星界精灵战士",
+                                                "en": "Astral Elf Warrior"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 5
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Astral Elf Warrior",
-                                                "zh": "星界精灵战士"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Astral Elf",
-                                        "zh": "星界精灵"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "诘弗人",
+                                        "en": "Giff"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 2
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "诘弗船员",
+                                                "en": "Giff Shipmate"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Giff Shipmate",
-                                                "zh": "诘弗河马人船员"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "诘弗突击兵",
+                                                "en": "Giff Shock Trooper"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 0
                                             },
                                             "source": "",
-                                            "alonepage": false,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Giff Shock Trooper",
-                                                "zh": "诘弗河马人突击兵"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "诘弗军阀",
+                                                "en": "Giff Warlord"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Giff Warlord",
-                                                "zh": "诘弗河马人军阀 "
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Giff ",
-                                        "zh": "诘弗河马人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "吉斯洋基人",
+                                        "en": "Githyanki "
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 3
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "吉斯洋基人海盗",
+                                                "en": "Githyanki Buccaneer"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Githyanki Buccaneer",
-                                                "zh": "吉斯洋基人海盗"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "吉斯洋基人星辰先知",
+                                                "en": "Githyanki Star Seer"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Githyanki Star Seer",
-                                                "zh": "吉斯洋基人星辰先知"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "吉斯洋基人异质操者",
+                                                "en": "Githyanki Xenomancer"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Githyanki Xenomancer",
-                                                "zh": "吉斯洋基人异构师"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Githyanki ",
-                                        "zh": "吉斯洋基人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "鼯猴人",
+                                        "en": "Hadozees"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 4
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "鼯猴人探索者",
+                                                "en": "Hadozee Explorer"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Hadozee Explorer ",
-                                                "zh": "哈多兹鼯猴人探索者"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "鼯猴人船员",
+                                                "en": "Hadozee Shipmate"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Hadozee Shipmate",
-                                                "zh": "哈多兹鼯猴人船员"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "鼯猴人战士",
+                                                "en": "Hadozee Warrior"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Hadozee Warrior",
-                                                "zh": "哈多兹鼯猴人战士"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Hadozees",
-                                        "zh": "哈多兹鼯猴人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Humanoid",
-                                "zh": "类人"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "怪兽",
+                                "en": "Monstrosity"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 11
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "万足",
+                                        "en": "Megapede"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Megapede ",
-                                        "zh": "超极巨蜈蚣"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "独眼印鱼 ",
+                                        "en": "Scavver "
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 2
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "棕色独眼印鱼",
+                                                "en": "Brown Scavver"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Brown Scavver",
-                                                "zh": "棕色独眼印鱼"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "灰色独眼印鱼",
+                                                "en": "Gray Scavver"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Gray Scavver",
-                                                "zh": "灰色独眼印鱼"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "虚空独眼印鱼",
+                                                "en": "Void Scavver"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Void Scavver",
-                                                "zh": "虚空独眼印鱼"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Scavver ",
-                                        "zh": "独眼印鱼 "
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "沙蜥人",
+                                        "en": "Ssurran"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 3
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "沙蜥人污染者",
+                                                "en": "Ssurran Defiler"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Ssurran Defiler",
-                                                "zh": "索伦蜥蜴人污染者"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "沙蜥人污染者",
+                                                "en": "Ssurran Defiler"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Ssurran Defiler",
-                                                "zh": "索伦蜥蜴人污染者"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Ssurran",
-                                        "zh": "索伦蜥蜴人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "螳螂人",
+                                        "en": "Thri-kreen"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 4
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "螳螂人角斗士",
+                                                "en": "Thri-kreen Gladiator "
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Thri-kreen Gladiator ",
-                                                "zh": "螳螂人角斗士"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "螳螂人猎手",
+                                                "en": "Thri-kreen Hunter "
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Thri-kreen Hunter ",
-                                                "zh": "螳螂人猎手"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "螳螂人秘术师",
+                                                "en": "Thri-kreen Mystic "
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Thri-kreen Mystic ",
-                                                "zh": "螳螂人秘术师"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Thri-kreen",
-                                        "zh": "螳螂人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Monstrosity",
-                                "zh": "怪兽"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "泥怪",
+                                "en": "Ooze"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 12
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "流浆体",
+                                        "en": "Plasmoids"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "流浆体头目",
+                                                "en": "Plasmoid Boss"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Plasmoid Boss",
-                                                "zh": "流浆体头目"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "流浆体探索者",
+                                                "en": "Plasmoid Explorer"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": false,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Plasmoid Explorer",
-                                                "zh": "流浆体探索者"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "流浆体战士",
+                                                "en": "Plasmoid Warrior"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Plasmoid Warrior",
-                                                "zh": "流浆体战士"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Plasmoids",
-                                        "zh": "流浆体"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Ooze",
-                                "zh": "泥怪"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "植物",
+                                "en": "Plant"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 12
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "蔬菜人",
+                                        "en": "Aartuks"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "蔬菜人长者",
+                                                "en": "Aartuk Elder"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Aartuk Elder",
-                                                "zh": "阿尔图克蔬菜人长者"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "蔬菜人怖星者",
+                                                "en": "Aartuk Starhorror"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Aartuk Starhorror",
-                                                "zh": "阿尔图克蔬菜人怖星者"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "蔬菜剪灭人",
+                                                "en": "Aartuk Weedling"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Aartuk Weedling",
-                                                "zh": "阿尔图克蔬菜人剪灭人"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Aartuks",
-                                        "zh": "阿尔图克蔬菜人"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 },
                                 {
+                                    "displayName": {
+                                        "zh": "星舰水蛭",
+                                        "en": "Jammer Leech"
+                                    },
                                     "ordinal": {
                                         "type": "bestiary",
                                         "identifier": 2
                                     },
                                     "source": "",
-                                    "alonepage": false,
                                     "headers": [],
-                                    "displayName": {
-                                        "en": "Jammer Leech",
-                                        "zh": "星舰水蛭"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Plant",
-                                "zh": "植物"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "亡灵",
+                                "en": "Undead"
+                            },
                             "ordinal": {
-                                "type": "chapter",
+                                "type": "leastname",
                                 "identifier": 14
                             },
                             "source": "",
-                            "alonepage": false,
                             "headers": [
                                 {
+                                    "displayName": {
+                                        "zh": "吸血骇盗",
+                                        "en": "Vampirates"
+                                    },
                                     "ordinal": {
-                                        "type": "text",
+                                        "type": "bestiary",
                                         "identifier": 1
                                     },
                                     "source": "",
-                                    "alonepage": true,
                                     "headers": [
                                         {
+                                            "displayName": {
+                                                "zh": "吸血骇盗",
+                                                "en": "Vampirate "
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 1
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Vampirate ",
-                                                "zh": "吸血骇盗"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "吸血骇盗船长",
+                                                "en": "Vampirate Captain"
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 2
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Vampirate Captain",
-                                                "zh": "吸血骇盗船长"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         },
                                         {
+                                            "displayName": {
+                                                "zh": "吸血骇盗魔法师",
+                                                "en": "Vampirate Mage "
+                                            },
                                             "ordinal": {
                                                 "type": "bestiary",
                                                 "identifier": 3
                                             },
                                             "source": "",
-                                            "alonepage": true,
                                             "headers": [],
-                                            "displayName": {
-                                                "en": "Vampirate Mage ",
-                                                "zh": "吸血骇盗魔法师"
-                                            }
+                                            "alonepage": true,
+                                            "id": ""
                                         }
                                     ],
-                                    "displayName": {
-                                        "en": "Vampirates",
-                                        "zh": "吸血骇盗"
-                                    }
+                                    "alonepage": true,
+                                    "id": ""
                                 }
                             ],
-                            "displayName": {
-                                "en": "Undead",
-                                "zh": "亡灵"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         }
                     ],
                     "alonepage": true,
-                    "displayName": {
-                        "en": "",
-                        "zh": "图鉴"
-                    }
+                    "id": ""
                 }
             ],
             "alonepage": true,
-            "id": "000",
-            "displayName": {
-                "en": "Introduction",
-                "zh": "简介"
-            }
+            "id": "000"
         },
         {
+            "displayName": {
+                "zh": "星界变体",
+                "en": "Astral Variants"
+            },
             "ordinal": {
-                "type": "credits",
+                "type": "text",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "003"
+        },
+        {
+            "displayName": {
+                "zh": "使用资料卡",
+                "en": "Using a Stat Block"
+            },
+            "ordinal": {
+                "type": "text",
                 "identifier": 2
             },
             "source": "",
             "headers": [],
             "alonepage": true,
-            "id": "001",
+            "id": "006"
+        },
+        {
             "displayName": {
-                "en": "Credits",
-                "zh": ""
-            }
+                "zh": "星界遭遇",
+                "en": "Astral Encounters"
+            },
+            "ordinal": {
+                "type": "text",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "009"
+        },
+        {
+            "displayName": {
+                "zh": "图鉴",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 4
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "异怪",
+                        "en": "Aberration"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 1
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "宇宙恐怪",
+                                "en": "Cosmic Horror"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "美学舰兽",
+                                "en": "Esthetic "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "大眼游星 ",
+                                "en": "Eye Monger "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 3
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "惊怖魔",
+                                "en": "Feyr "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 4
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "劫心六足甲",
+                                "en": "Gaj "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 5
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "纳-萨古",
+                                "en": "Neh-thalggu"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 6
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "纽吉怪",
+                                "en": "Neogi"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 7
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "灵蠕妖",
+                                "en": "Psurlons"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 8
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "佐达尔人",
+                                "en": "Zodar"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 9
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "野兽",
+                        "en": "Beast"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 2
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "太空鳗鱼",
+                                "en": "Space Eel "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "太空孔雀鱼",
+                                "en": "Space Guppy "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "太空仓鼠",
+                                "en": "Space Hamsters"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 3
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "太空信天翁",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "太空猪",
+                                "en": "Space Swine "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 5
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "天族",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 3
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "鲸驮骊",
+                                "en": "Kindori "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "雷加尔人",
+                                "en": "Reigar "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "星光幽体",
+                                "en": "Starlight Apparition"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 3
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "星海商族",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "构装",
+                        "en": "Construct"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 4
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "自动侏儒",
+                                "en": "Autognome"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "龙类",
+                        "en": "Dragon"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 5
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "月亮龙",
+                                "en": "Lunar Dragon "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "太阳龙",
+                                "en": "Solar Dragons "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "元素",
+                        "en": "Elemental"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 6
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "怯蕴阿灵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "杀戮彗星",
+                                "en": "Murder Comet "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "妖精",
+                        "en": "Fey"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 7
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "多瓦尔企鹅人",
+                                "en": "Dohwar"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "邪魔",
+                        "en": "Fiend"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 8
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "太空小丑",
+                                "en": "Space Clown "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "巨人",
+                        "en": "Giant"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 9
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "巴夏特角兽巨人",
+                                "en": "Braxat"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "毕罗格四臂巨人",
+                                "en": "B'rohg"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "类人",
+                        "en": "Humanoid"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 10
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "星界精灵",
+                                "en": "Astral Elf"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "诘弗人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "吉斯洋基人",
+                                "en": "Githyanki "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 3
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "鼯猴人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "怪兽",
+                        "en": "Monstrosity"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 11
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "万足",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "独眼印鱼 ",
+                                "en": "Scavver "
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "沙蜥人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "螳螂人",
+                                "en": "Thri-kreen"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 4
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "泥怪",
+                        "en": "Ooze"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 12
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "流浆体",
+                                "en": "Plasmoids"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "植物",
+                        "en": "Plant"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 12
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "蔬菜人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "星舰水蛭",
+                                "en": "Jammer Leech"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "亡灵",
+                        "en": "Undead"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 14
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "吸血骇盗",
+                                "en": "Vampirates"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
         }
     ]
 }

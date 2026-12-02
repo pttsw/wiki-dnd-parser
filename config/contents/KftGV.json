@@ -1,0 +1,5053 @@
+{
+    "_hjschema": "出版物",
+    "id": "KftGV",
+    "dataType": "adventure",
+    "booktype": "模组",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "KftGV",
+    "cover": {
+        "path": "covers-KftGV.webp",
+        "type": "internal"
+    },
+    "published": "2023-02-21",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "金色金库的钥匙",
+        "en": "Keys from the Golden Vault"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "引言—一系列盗窃",
+                "en": "Introduction–A Collection of Heists"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "使用冒险",
+                        "en": "Using the Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "运行冒险",
+                        "en": "Running the Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "002"
+                },
+                {
+                    "displayName": {
+                        "zh": "黄金宝库",
+                        "en": "The Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "006"
+                },
+                {
+                    "displayName": {
+                        "zh": "抢劫复杂情况",
+                        "en": "Heist Complications"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00a"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "沼泽泥潭的恶意",
+                "en": "The Murkmire Malevolence"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "求救的呼声",
+                        "en": "A Cry for Help"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "013"
+                },
+                {
+                    "displayName": {
+                        "zh": "开幕式",
+                        "en": "The Opening Gala"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01e"
+                },
+                {
+                    "displayName": {
+                        "zh": "瓦尔肯布夫自然历史博物馆",
+                        "en": "Varkenbluff Museum of Natural History"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "032"
+                },
+                {
+                    "displayName": {
+                        "zh": "V1: 宏伟入口",
+                        "en": "V1: Grand Entrance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "035"
+                },
+                {
+                    "displayName": {
+                        "zh": "V2: 博物馆商店",
+                        "en": "V2: Museum Shops"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03a"
+                },
+                {
+                    "displayName": {
+                        "zh": "V3: 古植物展区",
+                        "en": "V3: Ancient Plants Exhibit"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03d"
+                },
+                {
+                    "displayName": {
+                        "zh": "V4: 古代文化展览",
+                        "en": "V4: Ancient Cultures Exhibit"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "041"
+                },
+                {
+                    "displayName": {
+                        "zh": "V5: 馆长的办公室",
+                        "en": "V5: Curator's Office"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "044"
+                },
+                {
+                    "displayName": {
+                        "zh": "V6: 档案室",
+                        "en": "V6: Records Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "049"
+                },
+                {
+                    "displayName": {
+                        "zh": "V7: 休息室与储藏",
+                        "en": "V7: Break Room and Storage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "04d"
+                },
+                {
+                    "displayName": {
+                        "zh": "V8: 古代生物展览",
+                        "en": "V8: Creatures of the Past Exhibit"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "052"
+                },
+                {
+                    "displayName": {
+                        "zh": "V9: 地下奇观展览",
+                        "en": "V9: Underground Wonders Exhibit"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "055"
+                },
+                {
+                    "displayName": {
+                        "zh": "V10: 考古学展示",
+                        "en": "V10: Archaeology Display"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "059"
+                },
+                {
+                    "displayName": {
+                        "zh": "V11: 挖掘咖啡馆",
+                        "en": "V11: Unearthed Café"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "05c"
+                },
+                {
+                    "displayName": {
+                        "zh": "V12: 史前掠食者展览",
+                        "en": "V12: Prehistoric Predators Exhibit"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "05f"
+                },
+                {
+                    "displayName": {
+                        "zh": "V13: 宝石翼",
+                        "en": "V13: Gemstone Wing"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "064"
+                },
+                {
+                    "displayName": {
+                        "zh": "V14: 通道走廊",
+                        "en": "V14: Access Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "06a"
+                },
+                {
+                    "displayName": {
+                        "zh": "V15: 厕所",
+                        "en": "V15: Privies"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "06b"
+                },
+                {
+                    "displayName": {
+                        "zh": "V16: 地下室",
+                        "en": "V16: Basement"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "06c"
+                },
+                {
+                    "displayName": {
+                        "zh": "V17: 阁楼",
+                        "en": "V17: Attic"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "071"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                },
+                {
+                    "displayName": {
+                        "zh": "穆尔米尔石",
+                        "en": "The Murkmire Stone"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "080"
+                }
+            ],
+            "alonepage": true,
+            "id": "00f"
+        },
+        {
+            "displayName": {
+                "zh": "冥河的谋略",
+                "en": "The Stygian Gambit"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "085"
+                },
+                {
+                    "displayName": {
+                        "zh": "策划盗窃",
+                        "en": "Planning the Heist"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ca"
+                },
+                {
+                    "displayName": {
+                        "zh": "来世赌场",
+                        "en": "The Afterlife Casino"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "091"
+                },
+                {
+                    "displayName": {
+                        "zh": "A1: 码头区",
+                        "en": "A1: Docking Area"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0aa"
+                },
+                {
+                    "displayName": {
+                        "zh": "A2: 阿弗纳斯",
+                        "en": "A2: Avernus"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ac"
+                },
+                {
+                    "displayName": {
+                        "zh": "A3: 迪斯",
+                        "en": "A3: Dis"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "A4: 弥瑙洛斯",
+                        "en": "A4: Minauros"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0af"
+                },
+                {
+                    "displayName": {
+                        "zh": "A5: 马尔博格酒吧",
+                        "en": "A5: Bar Malbolge"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b2"
+                },
+                {
+                    "displayName": {
+                        "zh": "A6: 弗莱格索斯温泉&斯提吉安浴场",
+                        "en": "A6: Phlegethosian Spa & Stygian Baths"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b4"
+                },
+                {
+                    "displayName": {
+                        "zh": "A7: 洗衣房",
+                        "en": "A7: Laundry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b6"
+                },
+                {
+                    "displayName": {
+                        "zh": "A8: 马拉多米尼马戏团",
+                        "en": "A8: Cirque Maladomini"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b7"
+                },
+                {
+                    "displayName": {
+                        "zh": "A9: 卡尼亚",
+                        "en": "A9: Cania"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b9"
+                },
+                {
+                    "displayName": {
+                        "zh": "A10: 瀑布观景台",
+                        "en": "A10: Waterfall Overlook"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c0"
+                },
+                {
+                    "displayName": {
+                        "zh": "A11: 奈瑟斯",
+                        "en": "A11: Nessus"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "A12: 集结区与动物笼",
+                        "en": "A12: Staging Area and Animal Cages"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c6"
+                },
+                {
+                    "displayName": {
+                        "zh": "A13: 员工休息室",
+                        "en": "A13: Employee Lounge"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c9"
+                },
+                {
+                    "displayName": {
+                        "zh": "A14: 昆廷的办公室",
+                        "en": "A14: Quentin's Office"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0cb"
+                },
+                {
+                    "displayName": {
+                        "zh": "A15: 职员办公室",
+                        "en": "A15: Clerk's Office"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d3"
+                },
+                {
+                    "displayName": {
+                        "zh": "A16: 安全办公室",
+                        "en": "A16: Security Office"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d5"
+                },
+                {
+                    "displayName": {
+                        "zh": "A17: 拘留室",
+                        "en": "A17: Holding Cells"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d7"
+                },
+                {
+                    "displayName": {
+                        "zh": "A18: 后走廊",
+                        "en": "A18: Back Hallways"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d9"
+                },
+                {
+                    "displayName": {
+                        "zh": "A19: 金库",
+                        "en": "A19: Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0db"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                }
+            ],
+            "alonepage": true,
+            "id": "081"
+        },
+        {
+            "displayName": {
+                "zh": "伸手摘星",
+                "en": "Reach for the Stars"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险引子",
+                        "en": "Adventure Hooks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "40a"
+                },
+                {
+                    "displayName": {
+                        "zh": "会见埃尔拉",
+                        "en": "Meeting Elra"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0eb"
+                },
+                {
+                    "displayName": {
+                        "zh": "埃尔拉的营地",
+                        "en": "Elra's Camp"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ed"
+                },
+                {
+                    "displayName": {
+                        "zh": "德尔斐宅邸",
+                        "en": "Delphi Mansion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ee"
+                },
+                {
+                    "displayName": {
+                        "zh": "D1: 门厅",
+                        "en": "D1: Foyer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0f5"
+                },
+                {
+                    "displayName": {
+                        "zh": "D2: 餐厅走廊",
+                        "en": "D2: Dining Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0f7"
+                },
+                {
+                    "displayName": {
+                        "zh": "D3: 餐厅",
+                        "en": "D3: Dining Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0f9"
+                },
+                {
+                    "displayName": {
+                        "zh": "D4: 厨房",
+                        "en": "D4: Kitchen"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0fd"
+                },
+                {
+                    "displayName": {
+                        "zh": "D5: 食品储藏室",
+                        "en": "D5: Pantry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ff"
+                },
+                {
+                    "displayName": {
+                        "zh": "D6: 客厅",
+                        "en": "D6: Parlor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "100"
+                },
+                {
+                    "displayName": {
+                        "zh": "D9: 客房",
+                        "en": "D9: Guest Bedrooms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "10d"
+                },
+                {
+                    "displayName": {
+                        "zh": "D10: 阳台",
+                        "en": "D10: Balcony"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "10f"
+                },
+                {
+                    "displayName": {
+                        "zh": "D12: 画廊",
+                        "en": "D12: Gallery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "114"
+                },
+                {
+                    "displayName": {
+                        "zh": "D13: 炼金实验室",
+                        "en": "D13: Alchemy Lab"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "116"
+                },
+                {
+                    "displayName": {
+                        "zh": "D14: 冥想室",
+                        "en": "D14: Meditation Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "119"
+                },
+                {
+                    "displayName": {
+                        "zh": "D15: 马科斯的卧室",
+                        "en": "D15: Markos's Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "11c"
+                },
+                {
+                    "displayName": {
+                        "zh": "D16: 学生宿舍",
+                        "en": "D16: Student Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "11f"
+                },
+                {
+                    "displayName": {
+                        "zh": "D17: 浴室",
+                        "en": "D17: Bathroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "121"
+                },
+                {
+                    "displayName": {
+                        "zh": "D18: 三楼走廊",
+                        "en": "D18: Third-Floor Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "124"
+                },
+                {
+                    "displayName": {
+                        "zh": "D19: 奥术观察室",
+                        "en": "D19: Eldritch Observation Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "125"
+                },
+                {
+                    "displayName": {
+                        "zh": "D20: 组件存储室",
+                        "en": "D20: Component Storage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "129"
+                },
+                {
+                    "displayName": {
+                        "zh": "D21: 星图室",
+                        "en": "D21: Star-Map Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "12a"
+                },
+                {
+                    "displayName": {
+                        "zh": "D22: 储藏室",
+                        "en": "D22: Storage Rooms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "12b"
+                },
+                {
+                    "displayName": {
+                        "zh": "D23: 酒窖",
+                        "en": "D23: Wine Cellar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "12c"
+                },
+                {
+                    "displayName": {
+                        "zh": "D24: 神庙",
+                        "en": "D24: Temple"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "12e"
+                },
+                {
+                    "displayName": {
+                        "zh": "D25: 储藏",
+                        "en": "D25: Storage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "131"
+                },
+                {
+                    "displayName": {
+                        "zh": "D27: 仪式室",
+                        "en": "D27: Ritual Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "137"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                },
+                {
+                    "displayName": {
+                        "zh": "数据卡",
+                        "en": "Stat Blocks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1f0"
+                }
+            ],
+            "alonepage": true,
+            "id": "0e2"
+        },
+        {
+            "displayName": {
+                "zh": "托克沃斯的钟表机械",
+                "en": "Tockworth's Clockworks"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "进入幽暗地域",
+                        "en": "Into the Underdark"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "196"
+                },
+                {
+                    "displayName": {
+                        "zh": "会见镇长",
+                        "en": "Meeting the Mayor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "197"
+                },
+                {
+                    "displayName": {
+                        "zh": "策划盗窃",
+                        "en": "Planning the Heist"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ca"
+                },
+                {
+                    "displayName": {
+                        "zh": "小洛克福德概览",
+                        "en": "Little Lockford Overview"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19c"
+                },
+                {
+                    "displayName": {
+                        "zh": "小洛克福德地点",
+                        "en": "Little Lockford Locations"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a6"
+                },
+                {
+                    "displayName": {
+                        "zh": "L1: 入口与门卫室",
+                        "en": "L1: Entrance and Gatehouse"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a8"
+                },
+                {
+                    "displayName": {
+                        "zh": "L2: 市政厅",
+                        "en": "L2: Town Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ab"
+                },
+                {
+                    "displayName": {
+                        "zh": "L3: 深兄弟修道院",
+                        "en": "L3. Abbey of the Deep Brother"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1af"
+                },
+                {
+                    "displayName": {
+                        "zh": "L4: 医务室",
+                        "en": "L4. Infirmary"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b5"
+                },
+                {
+                    "displayName": {
+                        "zh": "L5: 监狱",
+                        "en": "L5: Jail"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b8"
+                },
+                {
+                    "displayName": {
+                        "zh": "L6: 发电站",
+                        "en": "L6: Power Station"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1bb"
+                },
+                {
+                    "displayName": {
+                        "zh": "L7: 铸造厂",
+                        "en": "L7: Foundry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "L8: 富矿酒馆",
+                        "en": "L8: Motherlode Tavern"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c6"
+                },
+                {
+                    "displayName": {
+                        "zh": "L9: 托克沃斯的工作室",
+                        "en": "L9: Tockworth's Workshop"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1cb"
+                },
+                {
+                    "displayName": {
+                        "zh": "L10: 矿工公会大厅",
+                        "en": "L10: Miners' Guildhall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1dc"
+                },
+                {
+                    "displayName": {
+                        "zh": "L11: 仓库 6",
+                        "en": "L11: Warehouse 6"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1df"
+                },
+                {
+                    "displayName": {
+                        "zh": "L12: 安全中心",
+                        "en": "L12: Security Center"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1e7"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                },
+                {
+                    "displayName": {
+                        "zh": "数据卡",
+                        "en": "Stat Blocks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1f0"
+                }
+            ],
+            "alonepage": true,
+            "id": "192"
+        },
+        {
+            "displayName": {
+                "zh": "杰作纠葛",
+                "en": "Masterpiece Imbroglio"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险引子",
+                        "en": "Adventure Hooks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "40a"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "参观谷仓",
+                        "en": "Barn Visit"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1f9"
+                },
+                {
+                    "displayName": {
+                        "zh": "策划盗窃",
+                        "en": "Planning the Heist"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ca"
+                },
+                {
+                    "displayName": {
+                        "zh": "敏捷之手公会馆",
+                        "en": "Agile Hand Guildhouse"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "203"
+                },
+                {
+                    "displayName": {
+                        "zh": "G1: 前廊",
+                        "en": "G1: Front Porch"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "20f"
+                },
+                {
+                    "displayName": {
+                        "zh": "G3: 楼梯",
+                        "en": "G3: Staircase"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "219"
+                },
+                {
+                    "displayName": {
+                        "zh": "G4: 马车匠的作坊",
+                        "en": "G4: Cartwright's Workshop"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "21d"
+                },
+                {
+                    "displayName": {
+                        "zh": "G5: 马房办公室",
+                        "en": "G5: Livery Office"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "220"
+                },
+                {
+                    "displayName": {
+                        "zh": "G6: 地下室楼梯",
+                        "en": "G6: Basement Staircase"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "225"
+                },
+                {
+                    "displayName": {
+                        "zh": "G7: 服务入口",
+                        "en": "G7: Service Entrance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "227"
+                },
+                {
+                    "displayName": {
+                        "zh": "G8: 庭院",
+                        "en": "G8: Courtyard"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "229"
+                },
+                {
+                    "displayName": {
+                        "zh": "G9: 会议室",
+                        "en": "G9: Conference Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "22b"
+                },
+                {
+                    "displayName": {
+                        "zh": "G10: 主厅",
+                        "en": "G10: Main Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "22d"
+                },
+                {
+                    "displayName": {
+                        "zh": "G11: 厨房",
+                        "en": "G11: Kitchen"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "231"
+                },
+                {
+                    "displayName": {
+                        "zh": "G12: 客厅",
+                        "en": "G12: Parlor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "233"
+                },
+                {
+                    "displayName": {
+                        "zh": "G13: 塔楼圆形大厅",
+                        "en": "G13: Tower Rotunda"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "237"
+                },
+                {
+                    "displayName": {
+                        "zh": "G14: 二楼门厅",
+                        "en": "G14: Upstairs Foyer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "239"
+                },
+                {
+                    "displayName": {
+                        "zh": "G15: L 形走廊",
+                        "en": "G15: L-Shaped Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "23b"
+                },
+                {
+                    "displayName": {
+                        "zh": "G16: 马厩管理员宿舍",
+                        "en": "G16: Stablemaster's Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "23e"
+                },
+                {
+                    "displayName": {
+                        "zh": "G17: 小公共休息室",
+                        "en": "G17: Small Common Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "241"
+                },
+                {
+                    "displayName": {
+                        "zh": "G18: 大公共休息室",
+                        "en": "G18: Large Common Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "242"
+                },
+                {
+                    "displayName": {
+                        "zh": "G19: 北阳台",
+                        "en": "G19. North Balcony"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "244"
+                },
+                {
+                    "displayName": {
+                        "zh": "G20: 私人房间",
+                        "en": "G20: Private Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "247"
+                },
+                {
+                    "displayName": {
+                        "zh": "G21: 格维斯的房间",
+                        "en": "G21: Gwish's Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "24a"
+                },
+                {
+                    "displayName": {
+                        "zh": "G22: 南阳台",
+                        "en": "G22: South Balcony"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "24f"
+                },
+                {
+                    "displayName": {
+                        "zh": "G23: 赃物",
+                        "en": "G23: Stolen Goods"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "252"
+                },
+                {
+                    "displayName": {
+                        "zh": "G24: 埃利克斯的办公室",
+                        "en": "G24: Elix's Office"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "256"
+                },
+                {
+                    "displayName": {
+                        "zh": "G25: 共用卧室",
+                        "en": "G25: Shared Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "259"
+                },
+                {
+                    "displayName": {
+                        "zh": "G26: 达斯克的住处",
+                        "en": "G26: Dusk's Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "25b"
+                },
+                {
+                    "displayName": {
+                        "zh": "G27: 塔顶",
+                        "en": "G27: Tower Peak"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "260"
+                },
+                {
+                    "displayName": {
+                        "zh": "G28: 地窖",
+                        "en": "G28: Cellar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "264"
+                },
+                {
+                    "displayName": {
+                        "zh": "G29: 昏暗水池",
+                        "en": "G29: Murky Pool"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "269"
+                },
+                {
+                    "displayName": {
+                        "zh": "G30: 活板门",
+                        "en": "G30: Trapdoor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "26b"
+                },
+                {
+                    "displayName": {
+                        "zh": "G31: 跟随箭头",
+                        "en": "G31: Follow the Arrows"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "26d"
+                },
+                {
+                    "displayName": {
+                        "zh": "G32: 东方迷宫",
+                        "en": "G32: Eastern Maze"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "270"
+                },
+                {
+                    "displayName": {
+                        "zh": "G33: 西部迷宫",
+                        "en": "G33: Western Maze"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "272"
+                },
+                {
+                    "displayName": {
+                        "zh": "G34: 牢房区",
+                        "en": "G34: Cell Block"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "274"
+                },
+                {
+                    "displayName": {
+                        "zh": "G35: 储藏室",
+                        "en": "G35: Storage Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "279"
+                },
+                {
+                    "displayName": {
+                        "zh": "G36: 储藏室",
+                        "en": "G36: Storage Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "27c"
+                },
+                {
+                    "displayName": {
+                        "zh": "G37: 秘密隧道",
+                        "en": "G37: Secret Tunnel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "27f"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                },
+                {
+                    "displayName": {
+                        "zh": "魔法物品",
+                        "en": "Magic Item"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "282"
+                }
+            ],
+            "alonepage": true,
+            "id": "1f4"
+        },
+        {
+            "displayName": {
+                "zh": "坟墓之斧",
+                "en": "Axe from the Grave"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "蟾跳",
+                        "en": "Toadhop"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "28d"
+                },
+                {
+                    "displayName": {
+                        "zh": "鲭鱼和鳟鱼",
+                        "en": "Mackerel and Trout"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "294"
+                },
+                {
+                    "displayName": {
+                        "zh": "策划盗窃",
+                        "en": "Planning the Heist"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ca"
+                },
+                {
+                    "displayName": {
+                        "zh": "斯卡尔德兰音乐厅",
+                        "en": "Skalderang Conservatory"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2a2"
+                },
+                {
+                    "displayName": {
+                        "zh": "C1: 餐厅",
+                        "en": "C1: Dining Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2b6"
+                },
+                {
+                    "displayName": {
+                        "zh": "C2: 厨房和食品储藏室",
+                        "en": "C2: Kitchen and Pantry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2ba"
+                },
+                {
+                    "displayName": {
+                        "zh": "C3: 仆人宿舍",
+                        "en": "C3: Servants' Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "C4: 画廊",
+                        "en": "C4: Gallery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2bf"
+                },
+                {
+                    "displayName": {
+                        "zh": "C5: 神龛（锁着的）",
+                        "en": "C5: Shrine (Locked)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c1"
+                },
+                {
+                    "displayName": {
+                        "zh": "C6: 夹层",
+                        "en": "C6: Mezzanine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "C7: 学生宿舍",
+                        "en": "C7: Students' Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c5"
+                },
+                {
+                    "displayName": {
+                        "zh": "C8: 浴室",
+                        "en": "C8: Bathroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c6"
+                },
+                {
+                    "displayName": {
+                        "zh": "C9: 赛西安的浴室（锁着的）",
+                        "en": "C9: Sythian's Bathroom (Locked)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "C10: 洗衣房",
+                        "en": "C10: Laundry Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c9"
+                },
+                {
+                    "displayName": {
+                        "zh": "C11: 音乐厅",
+                        "en": "C11: Music Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2cb"
+                },
+                {
+                    "displayName": {
+                        "zh": "C12: 室外阳台",
+                        "en": "C12: Outdoor Balcony"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2ce"
+                },
+                {
+                    "displayName": {
+                        "zh": "C13: 走廊",
+                        "en": "C13: Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2d0"
+                },
+                {
+                    "displayName": {
+                        "zh": "C14: 赛西安的书房",
+                        "en": "C14: Sythian's Study"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2d3"
+                },
+                {
+                    "displayName": {
+                        "zh": "C15: 赛西安的住处（锁着的）",
+                        "en": "C15: Sythian's Quarters (Locked)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2d6"
+                },
+                {
+                    "displayName": {
+                        "zh": "C16: 阁楼",
+                        "en": "C16: Attic"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2da"
+                },
+                {
+                    "displayName": {
+                        "zh": "C17: 图书馆（锁着的）",
+                        "en": "C17: Library (Locked)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2dd"
+                },
+                {
+                    "displayName": {
+                        "zh": "C18: 屋顶",
+                        "en": "C18: Rooftop"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2df"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                },
+                {
+                    "displayName": {
+                        "zh": "西提安·斯考德兰",
+                        "en": "Sythian Skalderang"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e9"
+                }
+            ],
+            "alonepage": true,
+            "id": "289"
+        },
+        {
+            "displayName": {
+                "zh": "维多兰特的金库",
+                "en": "Vidorant's Vault"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "偷走头饰",
+                        "en": "Steal the Diadem"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2ee"
+                },
+                {
+                    "displayName": {
+                        "zh": "预备",
+                        "en": "Preparation"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2f2"
+                },
+                {
+                    "displayName": {
+                        "zh": "金库",
+                        "en": "The Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2f7"
+                },
+                {
+                    "displayName": {
+                        "zh": "T1: 大厅",
+                        "en": "T1: Lobby"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "307"
+                },
+                {
+                    "displayName": {
+                        "zh": "T2: 休息室",
+                        "en": "T2: Break Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "30b"
+                },
+                {
+                    "displayName": {
+                        "zh": "T3: 宝石室",
+                        "en": "T3: Gem Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "30f"
+                },
+                {
+                    "displayName": {
+                        "zh": "T4: 卷轴与药水室",
+                        "en": "T4: Scrolls and Potions Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "316"
+                },
+                {
+                    "displayName": {
+                        "zh": "T5: 文件室",
+                        "en": "T5: Documents Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "31b"
+                },
+                {
+                    "displayName": {
+                        "zh": "T6: 画廊",
+                        "en": "T6: Gallery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "320"
+                },
+                {
+                    "displayName": {
+                        "zh": "T7: 军械库",
+                        "en": "T7: Armory"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "326"
+                },
+                {
+                    "displayName": {
+                        "zh": "T8: 动物园",
+                        "en": "T8: Zoo"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "32a"
+                },
+                {
+                    "displayName": {
+                        "zh": "T9: 图书馆",
+                        "en": "T9: Library"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "32e"
+                },
+                {
+                    "displayName": {
+                        "zh": "T10: 深坑",
+                        "en": "T10: Pit"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "333"
+                },
+                {
+                    "displayName": {
+                        "zh": "T12: 阳台",
+                        "en": "T12: Balcony"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "339"
+                },
+                {
+                    "displayName": {
+                        "zh": "T13: 维多兰特的住所",
+                        "en": "T13: Vidorant's Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "33e"
+                },
+                {
+                    "displayName": {
+                        "zh": "T14: 坚固房间",
+                        "en": "T14: Strong Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "343"
+                },
+                {
+                    "displayName": {
+                        "zh": "T15: 内金库",
+                        "en": "T15: Inner Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "348"
+                },
+                {
+                    "displayName": {
+                        "zh": "维多兰特到达",
+                        "en": "Vidorant Arrives"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "34c"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                }
+            ],
+            "alonepage": true,
+            "id": "2ea"
+        },
+        {
+            "displayName": {
+                "zh": "被诅咒的碎片",
+                "en": "Shard of the Accursed"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "诅咒之碎片",
+                        "en": "The Accursed Shard"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "356"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险引子",
+                        "en": "Adventure Hooks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "40a"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "实情",
+                        "en": "What Really Happened"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "360"
+                },
+                {
+                    "displayName": {
+                        "zh": "奥兹托坎镇",
+                        "en": "Town of Oztocan"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "361"
+                },
+                {
+                    "displayName": {
+                        "zh": "谢卢安的墓",
+                        "en": "Xeluan's Tomb"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "375"
+                },
+                {
+                    "displayName": {
+                        "zh": "X1: 主入口",
+                        "en": "X1: Main Entrance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "378"
+                },
+                {
+                    "displayName": {
+                        "zh": "X2: 前厅",
+                        "en": "X2: Vestibule"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "37b"
+                },
+                {
+                    "displayName": {
+                        "zh": "X3: 箭缝走廊",
+                        "en": "X3: Arrow Slit Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "37e"
+                },
+                {
+                    "displayName": {
+                        "zh": "X4: 大厅",
+                        "en": "X4: Great Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "381"
+                },
+                {
+                    "displayName": {
+                        "zh": "X5: 封锁走廊",
+                        "en": "X5: Barricaded Corridor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "387"
+                },
+                {
+                    "displayName": {
+                        "zh": "X6: 遗忘的花园",
+                        "en": "X6: Forgotten Garden"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "388"
+                },
+                {
+                    "displayName": {
+                        "zh": "X7: 废墟神庙",
+                        "en": "X7: Ruined Shrines"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "38e"
+                },
+                {
+                    "displayName": {
+                        "zh": "X8: 生活区",
+                        "en": "X8: Living Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "391"
+                },
+                {
+                    "displayName": {
+                        "zh": "X9: 储藏室",
+                        "en": "X9: Storage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "395"
+                },
+                {
+                    "displayName": {
+                        "zh": "X10: 埃迪诺的研究室",
+                        "en": "X10: Edino's Study"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "399"
+                },
+                {
+                    "displayName": {
+                        "zh": "X11: 食堂",
+                        "en": "X11: Mess Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39d"
+                },
+                {
+                    "displayName": {
+                        "zh": "X12: 工人休息区",
+                        "en": "X12: Worker Rest Area"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39f"
+                },
+                {
+                    "displayName": {
+                        "zh": "X13: 重建的神庙",
+                        "en": "X13: Reconstructed Shrine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a2"
+                },
+                {
+                    "displayName": {
+                        "zh": "X14: 历史室",
+                        "en": "X14: History Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a6"
+                },
+                {
+                    "displayName": {
+                        "zh": "X15: 西侧上层前厅",
+                        "en": "X15: Upper West Antechamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a8"
+                },
+                {
+                    "displayName": {
+                        "zh": "X16: 阿明塔的住所",
+                        "en": "X16: Aminta's Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3ab"
+                },
+                {
+                    "displayName": {
+                        "zh": "X17: 国库",
+                        "en": "X17: Treasury"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "X18: 夹层",
+                        "en": "X18: Mezzanine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3b1"
+                },
+                {
+                    "displayName": {
+                        "zh": "X19: 战情室",
+                        "en": "X19: War Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3b3"
+                },
+                {
+                    "displayName": {
+                        "zh": "X20: 食品储藏室",
+                        "en": "X20: Food Storage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3b7"
+                },
+                {
+                    "displayName": {
+                        "zh": "X21: 宾客大厅",
+                        "en": "X21: Guest Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3b9"
+                },
+                {
+                    "displayName": {
+                        "zh": "X22: 被监视者的墓穴",
+                        "en": "X22: Crypt of the Watched"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3bd"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                }
+            ],
+            "alonepage": true,
+            "id": "354"
+        },
+        {
+            "displayName": {
+                "zh": "灰烬之心",
+                "en": "Heart of Ashes"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "问题的核心",
+                        "en": "Heart of the Matter"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3cb"
+                },
+                {
+                    "displayName": {
+                        "zh": "策划盗窃",
+                        "en": "Planning the Heist"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ca"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰烬城堡",
+                        "en": "Castle Cinis"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d2"
+                },
+                {
+                    "displayName": {
+                        "zh": "S1: 入口大厅",
+                        "en": "S1: Entry Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d6"
+                },
+                {
+                    "displayName": {
+                        "zh": "S2: 走廊",
+                        "en": "S2: Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d8"
+                },
+                {
+                    "displayName": {
+                        "zh": "S3: 餐厅",
+                        "en": "S3: Dining Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3da"
+                },
+                {
+                    "displayName": {
+                        "zh": "S4: 厨房",
+                        "en": "S4: Kitchen"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3dc"
+                },
+                {
+                    "displayName": {
+                        "zh": "S5：图书馆",
+                        "en": "S5: Library"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3df"
+                },
+                {
+                    "displayName": {
+                        "zh": "S6: 艺术画廊",
+                        "en": "S6: Art Gallery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e1"
+                },
+                {
+                    "displayName": {
+                        "zh": "S7: 石质楼梯",
+                        "en": "S7: Stone Staircase"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e4"
+                },
+                {
+                    "displayName": {
+                        "zh": "S8: 上层走廊",
+                        "en": "S8: Upper Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e5"
+                },
+                {
+                    "displayName": {
+                        "zh": "S9: 客厅",
+                        "en": "S9: Parlor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e7"
+                },
+                {
+                    "displayName": {
+                        "zh": "S10: 纳维斯的卧室",
+                        "en": "S10: Naevys's Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e9"
+                },
+                {
+                    "displayName": {
+                        "zh": "S11: 雷吉娜的卧室",
+                        "en": "S11: Regine's Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3ec"
+                },
+                {
+                    "displayName": {
+                        "zh": "S12: 查尔梅因的卧室",
+                        "en": "S12: Charmayne's Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3ef"
+                },
+                {
+                    "displayName": {
+                        "zh": "S13: 皇家画廊",
+                        "en": "S13: Royal Gallery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3f3"
+                },
+                {
+                    "displayName": {
+                        "zh": "S14: 法师塔",
+                        "en": "S14: Mage Tower"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3f6"
+                },
+                {
+                    "displayName": {
+                        "zh": "S15: 国王的军械库",
+                        "en": "S15: King's Armory"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3f8"
+                },
+                {
+                    "displayName": {
+                        "zh": "S16: 国王的卧室",
+                        "en": "S16: King's Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3fb"
+                },
+                {
+                    "displayName": {
+                        "zh": "S17: 杰罗斯之心",
+                        "en": "S17: Heart of Jhaeros"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3fe"
+                },
+                {
+                    "displayName": {
+                        "zh": "虚空",
+                        "en": "The Void"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "402"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                }
+            ],
+            "alonepage": true,
+            "id": "3c6"
+        },
+        {
+            "displayName": {
+                "zh": "协和快车上的事件",
+                "en": "Affair on the Concordant Express"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险引子",
+                        "en": "Adventure Hooks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "40a"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "格利奇·四元冢",
+                        "en": "Glitch the Quadrone"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "410"
+                },
+                {
+                    "displayName": {
+                        "zh": "协和快车",
+                        "en": "The Concordant Express"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "412"
+                },
+                {
+                    "displayName": {
+                        "zh": "火车车厢",
+                        "en": "Train Cars"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "422"
+                },
+                {
+                    "displayName": {
+                        "zh": "E1: 守车",
+                        "en": "E1: Caboose"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "423"
+                },
+                {
+                    "displayName": {
+                        "zh": "E2: 算盘车",
+                        "en": "E2: Abacus Car"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "427"
+                },
+                {
+                    "displayName": {
+                        "zh": "E3: 水族馆车厢",
+                        "en": "E3: Aquarium Car"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "42a"
+                },
+                {
+                    "displayName": {
+                        "zh": "E4: 货运车厢",
+                        "en": "E4: Cargo Car"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "42d"
+                },
+                {
+                    "displayName": {
+                        "zh": "E5: 平行宇宙天文馆车厢",
+                        "en": "E5: Planartarium Car"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "42f"
+                },
+                {
+                    "displayName": {
+                        "zh": "E6: 客车车厢",
+                        "en": "E6: Passenger Car"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "432"
+                },
+                {
+                    "displayName": {
+                        "zh": "E7: 神庙车厢",
+                        "en": "E7: Temple Car"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "43e"
+                },
+                {
+                    "displayName": {
+                        "zh": "E8: 监狱车厢",
+                        "en": "E8: Jail Car"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "441"
+                },
+                {
+                    "displayName": {
+                        "zh": "E9: 机车车厢",
+                        "en": "E9: Engine Car"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "448"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                }
+            ],
+            "alonepage": true,
+            "id": "407"
+        },
+        {
+            "displayName": {
+                "zh": "帕利塞特大厅的派对",
+                "en": "Party at Paliset Hall"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "遇见菲菲尔",
+                        "en": "Meeting Fifel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "456"
+                },
+                {
+                    "displayName": {
+                        "zh": "策划盗窃",
+                        "en": "Planning the Heist"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ca"
+                },
+                {
+                    "displayName": {
+                        "zh": "洛赫·温尼斯",
+                        "en": "Loch Wynnis"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "45f"
+                },
+                {
+                    "displayName": {
+                        "zh": "日落十字路口",
+                        "en": "Sundown Crossing"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "469"
+                },
+                {
+                    "displayName": {
+                        "zh": "帕利塞特大厅",
+                        "en": "Paliset Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "46c"
+                },
+                {
+                    "displayName": {
+                        "zh": "P1: 喷泉和露台",
+                        "en": "P1: Fountain and Patio"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "473"
+                },
+                {
+                    "displayName": {
+                        "zh": "P2: 门厅",
+                        "en": "P2: Foyer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "477"
+                },
+                {
+                    "displayName": {
+                        "zh": "P3: 衣帽间",
+                        "en": "P3: Coat Check"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "47c"
+                },
+                {
+                    "displayName": {
+                        "zh": "P4: 舞厅",
+                        "en": "P4: Ballroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "47f"
+                },
+                {
+                    "displayName": {
+                        "zh": "P5: 客厅",
+                        "en": "P5: Parlor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "483"
+                },
+                {
+                    "displayName": {
+                        "zh": "P6: 艺术画廊",
+                        "en": "P6: Art Gallery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "486"
+                },
+                {
+                    "displayName": {
+                        "zh": "P7: 宴会厅",
+                        "en": "P7: Banquet Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "48a"
+                },
+                {
+                    "displayName": {
+                        "zh": "P8: 厨房",
+                        "en": "P8: Kitchen"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "48d"
+                },
+                {
+                    "displayName": {
+                        "zh": "P9: 阳台",
+                        "en": "P9: Balcony"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "490"
+                },
+                {
+                    "displayName": {
+                        "zh": "P10: 主卧室",
+                        "en": "P10: Main Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "492"
+                },
+                {
+                    "displayName": {
+                        "zh": "P11: 主浴室",
+                        "en": "P11: Main Bathroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "495"
+                },
+                {
+                    "displayName": {
+                        "zh": "P12: 金库塔",
+                        "en": "P12: Vault Tower"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "498"
+                },
+                {
+                    "displayName": {
+                        "zh": "P13: 梳妆室",
+                        "en": "P13: Vanity"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49d"
+                },
+                {
+                    "displayName": {
+                        "zh": "P14: 客房",
+                        "en": "P14: Guest Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "P15: 客用浴室",
+                        "en": "P15: Guest Bathroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a3"
+                },
+                {
+                    "displayName": {
+                        "zh": "P16: 私人书房",
+                        "en": "P16: Private Study"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a4"
+                },
+                {
+                    "displayName": {
+                        "zh": "P17: 化妆间和更衣室",
+                        "en": "P17: Powder and Fitting Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a7"
+                },
+                {
+                    "displayName": {
+                        "zh": "P18: 地下室",
+                        "en": "P18: Cellar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a9"
+                },
+                {
+                    "displayName": {
+                        "zh": "P19: 仆人住处",
+                        "en": "P19: Servants' Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "P20: 索利塔里裂隙内部",
+                        "en": "P20: Inside the Solitaire Rift"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4af"
+                },
+                {
+                    "displayName": {
+                        "zh": "失落女巫团",
+                        "en": "The Crestfall Coven"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4b4"
+                },
+                {
+                    "displayName": {
+                        "zh": "索利塔里裂缝",
+                        "en": "The Solitaire Cracks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4b7"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                },
+                {
+                    "displayName": {
+                        "zh": "碎片独奏的秘密",
+                        "en": "Secrets of the Shard Solitaire"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4bd"
+                }
+            ],
+            "alonepage": true,
+            "id": "450"
+        },
+        {
+            "displayName": {
+                "zh": "火与黑暗",
+                "en": "Fire and Darkness"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险背景",
+                        "en": "Adventure Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "钩子和奖励",
+                        "en": "Hooks and Rewards"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c4"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用金库",
+                        "en": "Using the Golden Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "策划盗窃",
+                        "en": "Planning the Heist"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ca"
+                },
+                {
+                    "displayName": {
+                        "zh": "硫磺堡",
+                        "en": "Brimstone Hold"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4cf"
+                },
+                {
+                    "displayName": {
+                        "zh": "B1: 桥梁",
+                        "en": "B1: Bridge"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4dc"
+                },
+                {
+                    "displayName": {
+                        "zh": "B2: 门楼",
+                        "en": "B2: Gatehouse"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4de"
+                },
+                {
+                    "displayName": {
+                        "zh": "B3: 监狱塔",
+                        "en": "B3: Prison Tower"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4e2"
+                },
+                {
+                    "displayName": {
+                        "zh": "B4: 监狱院子",
+                        "en": "B4: Prison Yard"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4e5"
+                },
+                {
+                    "displayName": {
+                        "zh": "B5: 内院",
+                        "en": "B5: Inner Yard"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4e9"
+                },
+                {
+                    "displayName": {
+                        "zh": "B6: 上层院子",
+                        "en": "B6: Upper Yard"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4eb"
+                },
+                {
+                    "displayName": {
+                        "zh": "B7: 港口",
+                        "en": "B7: Harbor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ef"
+                },
+                {
+                    "displayName": {
+                        "zh": "B8: 悬崖塔楼",
+                        "en": "B8: Cliff Towers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4f2"
+                },
+                {
+                    "displayName": {
+                        "zh": "B9: 港口塔楼",
+                        "en": "B9: Harbor Towers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4f4"
+                },
+                {
+                    "displayName": {
+                        "zh": "B10: 火巨灵之面",
+                        "en": "B10: Efreeti Face"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4f6"
+                },
+                {
+                    "displayName": {
+                        "zh": "B11: 警卫室",
+                        "en": "B11: Guard Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4f9"
+                },
+                {
+                    "displayName": {
+                        "zh": "B12: 秘密通道",
+                        "en": "B12: Secret Passage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4fb"
+                },
+                {
+                    "displayName": {
+                        "zh": "B13: 监狱牢房",
+                        "en": "B13: Prison Cells"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4fd"
+                },
+                {
+                    "displayName": {
+                        "zh": "B14: 大型监狱牢房",
+                        "en": "B14: Large Prison Cell"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ff"
+                },
+                {
+                    "displayName": {
+                        "zh": "B15: 罪魔营房",
+                        "en": "B15: Erinyes Barracks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "501"
+                },
+                {
+                    "displayName": {
+                        "zh": "B16: 公共休息室",
+                        "en": "B16: Common Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "503"
+                },
+                {
+                    "displayName": {
+                        "zh": "B17: 厨房",
+                        "en": "B17: Kitchen"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "505"
+                },
+                {
+                    "displayName": {
+                        "zh": "B18: 灰矮人营房",
+                        "en": "B18: Duergar Barracks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "508"
+                },
+                {
+                    "displayName": {
+                        "zh": "B19: 储藏室",
+                        "en": "B19: Storeroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "50b"
+                },
+                {
+                    "displayName": {
+                        "zh": "B20: 火蜥蜴营房",
+                        "en": "B20: Salamander Barracks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "50d"
+                },
+                {
+                    "displayName": {
+                        "zh": "B21: 储藏室",
+                        "en": "B21: Storeroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "50f"
+                },
+                {
+                    "displayName": {
+                        "zh": "B22: 前厅",
+                        "en": "B22: Antechamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "B23: 行政办公室",
+                        "en": "B23: Administrative Office"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "514"
+                },
+                {
+                    "displayName": {
+                        "zh": "B24: 内布卡斯的房间",
+                        "en": "B24: Nebukath's Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "517"
+                },
+                {
+                    "displayName": {
+                        "zh": "B25: 接见室",
+                        "en": "B25: Audience Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "51b"
+                },
+                {
+                    "displayName": {
+                        "zh": "B26: 休息室",
+                        "en": "B26: Lounge"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "51f"
+                },
+                {
+                    "displayName": {
+                        "zh": "B27: 门厅",
+                        "en": "B27: Vestibule"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "523"
+                },
+                {
+                    "displayName": {
+                        "zh": "B28: 贾拉尊的房间",
+                        "en": "B28: Jarazoun's Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "526"
+                },
+                {
+                    "displayName": {
+                        "zh": "B29: 弗拉基尔的房间",
+                        "en": "B29: Vrakir's Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "529"
+                },
+                {
+                    "displayName": {
+                        "zh": "B30: 弗拉基尔的半位面",
+                        "en": "B30: Vrakir's Demiplane"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52c"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                }
+            ],
+            "alonepage": true,
+            "id": "4c2"
+        },
+        {
+            "displayName": {
+                "zh": "魔法物品",
+                "en": "Magic Item"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "康斯坦托里的肖像",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "破碎孤石",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "item",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "282"
+        },
+        {
+            "displayName": {
+                "zh": "生物",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "夏梅恩·德墨尔",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "马寇斯·特尔裴",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "克罗库玛肢节",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "发条防御者",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "发条观察者",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "蒂克西·托克沃斯",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "西提安·斯考德兰",
+                        "en": "Sythian Skalderang"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e9"
+                },
+                {
+                    "displayName": {
+                        "zh": "十三号囚犯",
+                        "en": "Prisoner 13"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "143"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

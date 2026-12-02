@@ -23,13 +23,21 @@
     "merge": "",
     "contents": [
         {
+            "displayName": {
+                "zh": "艾奎兹玄有限责任公司",
+                "en": "Acquisitions Incorporated"
+            },
             "ordinal": {
-                "type": "chapter",
+                "type": "leastname",
                 "identifier": 1
             },
             "source": "",
             "headers": [
                 {
+                    "displayName": {
+                        "zh": "说白了只是做生意",
+                        "en": "It's Just Business"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 1
@@ -37,13 +45,13 @@
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "001",
-                    "displayName": {
-                        "en": "It's Just Business",
-                        "zh": "说白了只是做生意"
-                    }
+                    "id": "001"
                 },
                 {
+                    "displayName": {
+                        "zh": "公司发展史",
+                        "en": "A Corporate Prospectus"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 2
@@ -51,13 +59,13 @@
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "003",
-                    "displayName": {
-                        "en": "A Corporate Prospectus",
-                        "zh": "公司发展史"
-                    }
+                    "id": "003"
                 },
                 {
+                    "displayName": {
+                        "zh": "快速创建加盟公司",
+                        "en": "Fast Franchise Generator"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 3
@@ -65,21 +73,17 @@
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "008",
-                    "displayName": {
-                        "en": "Fast Franchise Generator",
-                        "zh": "快速创建加盟公司"
-                    }
+                    "id": "008"
                 }
             ],
             "alonepage": true,
-            "id": "166",
-            "displayName": {
-                "en": "Acquisitions Incorporated",
-                "zh": "艾奎兹玄有限责任公司"
-            }
+            "id": "166"
         },
         {
+            "displayName": {
+                "zh": "发展你的加盟公司",
+                "en": "Growing Your Franchise"
+            },
             "ordinal": {
                 "type": "chapter",
                 "identifier": 2
@@ -87,6 +91,10 @@
             "source": "",
             "headers": [
                 {
+                    "displayName": {
+                        "zh": "特许经营许可",
+                        "en": "Franchise Advancement"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 1
@@ -94,13 +102,13 @@
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "00a",
-                    "displayName": {
-                        "en": "Franchise Advancement",
-                        "zh": "特许经营许可"
-                    }
+                    "id": "00a"
                 },
                 {
+                    "displayName": {
+                        "zh": "公司职位",
+                        "en": "Company Positions"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 2
@@ -108,126 +116,126 @@
                     "source": "",
                     "headers": [
                         {
+                            "displayName": {
+                                "zh": "制图师",
+                                "en": "Cartographer"
+                            },
                             "ordinal": {
-                                "type": "class",
+                                "type": "text",
                                 "identifier": 1
                             },
                             "source": "",
                             "headers": [],
                             "alonepage": true,
-                            "id": "04a",
-                            "displayName": {
-                                "en": "Cartographer",
-                                "zh": "制图师"
-                            }
+                            "id": "04a"
                         },
                         {
+                            "displayName": {
+                                "zh": "决策者",
+                                "en": "Decisionist"
+                            },
                             "ordinal": {
-                                "type": "class",
+                                "type": "leastname",
                                 "identifier": 2
                             },
                             "source": "",
                             "headers": [],
-                            "alonepage": false,
-                            "id": "054",
-                            "displayName": {
-                                "en": "Decisionist",
-                                "zh": "决策者"
-                            }
+                            "alonepage": true,
+                            "id": "054"
                         },
                         {
+                            "displayName": {
+                                "zh": "文件管理员",
+                                "en": "Documancer"
+                            },
                             "ordinal": {
-                                "type": "class",
+                                "type": "text",
                                 "identifier": 3
                             },
                             "source": "",
                             "headers": [],
                             "alonepage": true,
-                            "id": "05e",
-                            "displayName": {
-                                "en": "Documancer",
-                                "zh": "文件管理员"
-                            }
+                            "id": "05e"
                         },
                         {
+                            "displayName": {
+                                "zh": "囤积者",
+                                "en": "Hoardsperson"
+                            },
                             "ordinal": {
-                                "type": "class",
+                                "type": "text",
                                 "identifier": 4
                             },
                             "source": "",
                             "headers": [],
                             "alonepage": true,
-                            "id": "068",
-                            "displayName": {
-                                "en": "Hoardsperson",
-                                "zh": "囤积者"
-                            }
+                            "id": "068"
                         },
                         {
+                            "displayName": {
+                                "zh": "知识贩子",
+                                "en": "Loremonger"
+                            },
                             "ordinal": {
-                                "type": "class",
+                                "type": "text",
                                 "identifier": 5
                             },
                             "source": "",
                             "headers": [],
                             "alonepage": true,
-                            "id": "072",
-                            "displayName": {
-                                "en": "Loremonger",
-                                "zh": "知识贩子"
-                            }
+                            "id": "072"
                         },
                         {
+                            "displayName": {
+                                "zh": "避险者",
+                                "en": "Obviator"
+                            },
                             "ordinal": {
-                                "type": "class",
+                                "type": "text",
                                 "identifier": 6
                             },
                             "source": "",
                             "headers": [],
                             "alonepage": true,
-                            "id": "07c",
-                            "displayName": {
-                                "en": "Obviator",
-                                "zh": "避险者"
-                            }
+                            "id": "07c"
                         },
                         {
+                            "displayName": {
+                                "zh": "玄学师",
+                                "en": "Occultant"
+                            },
                             "ordinal": {
-                                "type": "class",
+                                "type": "text",
                                 "identifier": 7
                             },
                             "source": "",
                             "headers": [],
                             "alonepage": true,
-                            "id": "086",
-                            "displayName": {
-                                "en": "Occultant",
-                                "zh": "玄学师"
-                            }
+                            "id": "086"
                         },
                         {
+                            "displayName": {
+                                "zh": "秘书",
+                                "en": "Secretarian"
+                            },
                             "ordinal": {
-                                "type": "class",
+                                "type": "text",
                                 "identifier": 8
                             },
                             "source": "",
                             "headers": [],
                             "alonepage": true,
-                            "id": "090",
-                            "displayName": {
-                                "en": "Secretarian",
-                                "zh": "秘书"
-                            }
+                            "id": "090"
                         }
                     ],
                     "alonepage": true,
-                    "id": "045",
-                    "displayName": {
-                        "en": "Company Positions",
-                        "zh": "公司职位"
-                    }
+                    "id": "045"
                 },
                 {
+                    "displayName": {
+                        "zh": "公司任务和休整期",
+                        "en": "Franchise Tasks and Downtime"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 3
@@ -235,145 +243,155 @@
                     "source": "",
                     "headers": [
                         {
+                            "displayName": {
+                                "zh": "特许经营许可",
+                                "en": "Franchise Advancement"
+                            },
                             "ordinal": {
                                 "type": "text",
                                 "identifier": 1
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Franchise Restructuring",
-                                "zh": "特许经营重组 "
-                            }
+                            "alonepage": true,
+                            "id": "00a"
                         },
                         {
+                            "displayName": {
+                                "zh": "总部修改",
+                                "en": "Headquarters Modification"
+                            },
                             "ordinal": {
-                                "type": "text",
+                                "type": "leastname",
                                 "identifier": 2
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Headquarters Modification",
-                                "zh": "总部修改"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "营销",
+                                "en": "Marketeering"
+                            },
                             "ordinal": {
-                                "type": "text",
+                                "type": "leastname",
                                 "identifier": 3
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Marketeering",
-                                "zh": "营销"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "德兰企业",
+                                "en": "Dran Enterprises"
+                            },
                             "ordinal": {
                                 "type": "text",
                                 "identifier": 4
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Philanthropic Enterprise",
-                                "zh": "慈善企业"
-                            }
+                            "alonepage": true,
+                            "id": "167"
                         },
                         {
+                            "displayName": {
+                                "zh": "发展你的加盟公司",
+                                "en": "Growing Your Franchise"
+                            },
                             "ordinal": {
                                 "type": "text",
                                 "identifier": 5
                             },
                             "source": "",
-                            "alonepage": false,
                             "headers": [],
-                            "displayName": {
-                                "en": "Running a Franchise ",
-                                "zh": "营运加盟业"
-                            }
+                            "alonepage": true,
+                            "id": "009"
                         },
                         {
+                            "displayName": {
+                                "zh": "技术检查",
+                                "en": "Scrutineering"
+                            },
                             "ordinal": {
-                                "type": "text",
+                                "type": "leastname",
                                 "identifier": 6
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Scrutineering",
-                                "zh": "技术检查"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "可疑商业行为 ",
+                                "en": "Shady Business Practice "
+                            },
                             "ordinal": {
-                                "type": "text",
+                                "type": "leastname",
                                 "identifier": 7
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Shady Business Practice ",
-                                "zh": "可疑商业行为 "
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "闲谈",
+                                "en": "Schmoozing "
+                            },
                             "ordinal": {
-                                "type": "text",
+                                "type": "leastname",
                                 "identifier": 8
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Schmoozing ",
-                                "zh": "闲谈"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "团建",
+                                "en": "Team Building"
+                            },
                             "ordinal": {
-                                "type": "text",
+                                "type": "leastname",
                                 "identifier": 9
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Team Building",
-                                "zh": "团建"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         }
                     ],
                     "alonepage": true,
-                    "id": "09a",
-                    "displayName": {
-                        "en": "Franchise Tasks and Downtime",
-                        "zh": "公司任务和休整期"
-                    }
+                    "id": "09a"
                 }
             ],
             "alonepage": true,
-            "displayName": {
-                "en": "Growing Your Franchise",
-                "zh": "发展你的加盟公司"
-            }
+            "id": ""
         },
         {
+            "displayName": {
+                "zh": "玩家选项",
+                "en": "Player Options"
+            },
             "ordinal": {
-                "type": "chapter",
+                "type": "leastname",
                 "identifier": 3
             },
             "source": "",
             "headers": [
                 {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Backgrounds"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 1
@@ -381,79 +399,84 @@
                     "source": "",
                     "headers": [
                         {
+                            "displayName": {
+                                "zh": "名人冒险家的后裔",
+                                "en": "Celebrity Adventurer's Scion"
+                            },
                             "ordinal": {
                                 "type": "background",
                                 "identifier": 1
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Celebrity Adventurer's Scion",
-                                "zh": "名人冒险家的子孙"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "失败商人",
+                                "en": "Failed Merchant"
+                            },
                             "ordinal": {
                                 "type": "background",
                                 "identifier": 2
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Failed Merchant",
-                                "zh": "失败商人"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "赌徒",
+                                "en": "Gambler"
+                            },
                             "ordinal": {
                                 "type": "background",
                                 "identifier": 3
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Gambler",
-                                "zh": "赌徒"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "起诉人",
+                                "en": "Plaintiff"
+                            },
                             "ordinal": {
                                 "type": "background",
                                 "identifier": 4
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Plaintiff",
-                                "zh": "起诉人"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "竞争对手实习生",
+                                "en": "Rival Intern"
+                            },
                             "ordinal": {
                                 "type": "background",
                                 "identifier": 5
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Rival Intern",
-                                "zh": "竞争对手实习生"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         }
                     ],
                     "alonepage": true,
-                    "id": "0dd",
-                    "displayName": {
-                        "en": "Backgrounds",
-                        "zh": "背景"
-                    }
+                    "id": "0dd"
                 },
                 {
+                    "displayName": {
+                        "zh": "",
+                        "en": "Playing with Class"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 2
@@ -461,26 +484,13 @@
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "0de",
-                    "displayName": {
-                        "en": "Playing with Class",
-                        "zh": ""
-                    }
+                    "id": "0de"
                 },
                 {
-                    "ordinal": {
-                        "type": "race",
-                        "identifier": 3
+                    "displayName": {
+                        "zh": "新法术",
+                        "en": "New Spells"
                     },
-                    "source": "",
-                    "headers": [],
-                    "alonepage": true,
-                    "displayName": {
-                        "en": "Verdan",
-                        "zh": "佛丹人"
-                    }
-                },
-                {
                     "ordinal": {
                         "type": "text",
                         "identifier": 4
@@ -488,105 +498,112 @@
                     "source": "",
                     "headers": [
                         {
+                            "displayName": {
+                                "zh": "扭曲价值",
+                                "en": "Distort Value"
+                            },
                             "ordinal": {
                                 "type": "spell",
                                 "identifier": 1
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Distort Value",
-                                "zh": "扭曲价值"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "快速交友",
+                                "en": "Fast Friends"
+                            },
                             "ordinal": {
                                 "type": "spell",
                                 "identifier": 2
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Fast Friends",
-                                "zh": "快速交友"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "巧舌如簧",
+                                "en": "Gift of Gab"
+                            },
                             "ordinal": {
                                 "type": "spell",
                                 "identifier": 3
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Gift of Gab",
-                                "zh": "巧舌如簧"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "鼓动贪欲",
+                                "en": "Incite Greed"
+                            },
                             "ordinal": {
                                 "type": "spell",
                                 "identifier": 4
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Incite Greed",
-                                "zh": "鼓动贪欲"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "吉姆的发光硬币",
+                                "en": "Jim's Glowing Coin"
+                            },
                             "ordinal": {
                                 "type": "spell",
                                 "identifier": 5
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Jim's Glowing Coin",
-                                "zh": "吉姆的发光硬币"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "吉姆的魔法飞弹",
+                                "en": "Jim's Magic Missile"
+                            },
                             "ordinal": {
                                 "type": "spell",
                                 "identifier": 6
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Jim's Magic Missile",
-                                "zh": "吉姆的魔法飞弹"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         },
                         {
+                            "displayName": {
+                                "zh": "励志演讲",
+                                "en": "Motivational Speech"
+                            },
                             "ordinal": {
                                 "type": "spell",
                                 "identifier": 7
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "displayName": {
-                                "en": "Motivational Speech",
-                                "zh": "励志演讲"
-                            }
+                            "alonepage": true,
+                            "id": ""
                         }
                     ],
                     "alonepage": true,
-                    "id": "163",
-                    "displayName": {
-                        "en": "New Spells",
-                        "zh": "新法术"
-                    }
+                    "id": "163"
                 },
                 {
+                    "displayName": {
+                        "zh": "派系和对手",
+                        "en": "Factions and Rivals"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 5
@@ -594,91 +611,130 @@
                     "source": "",
                     "headers": [
                         {
-                            "ordinal": {
-                                "type": "text",
-                                "identifier": 1
-                            },
-                            "source": "",
-                            "alonepage": true,
-                            "headers": [],
-                            "id": "166",
                             "displayName": {
-                                "en": "Acquisitions Incorporated",
-                                "zh": "艾奎兹玄有限责任公司 "
-                            }
-                        },
-                        {
+                                "zh": "德兰企业",
+                                "en": "Dran Enterprises"
+                            },
                             "ordinal": {
                                 "type": "text",
                                 "identifier": 2
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "167",
-                            "displayName": {
-                                "en": "Dran Enterprises",
-                                "zh": "德兰企业"
-                            }
+                            "alonepage": false,
+                            "id": "167"
                         },
                         {
+                            "displayName": {
+                                "zh": "贵刃集团",
+                                "en": "The Noble Knife"
+                            },
                             "ordinal": {
                                 "type": "text",
                                 "identifier": 2
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "168",
-                            "displayName": {
-                                "en": "The Noble Knife",
-                                "zh": "贵刃集团"
-                            }
+                            "alonepage": false,
+                            "id": "168"
                         },
                         {
+                            "displayName": {
+                                "zh": "银印映影",
+                                "en": "The Silver Sliver"
+                            },
                             "ordinal": {
                                 "type": "text",
                                 "identifier": 4
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "169",
-                            "displayName": {
-                                "en": "The Silver Sliver",
-                                "zh": "银印映影"
-                            }
+                            "alonepage": false,
+                            "id": "169"
                         },
                         {
+                            "displayName": {
+                                "zh": "“六大天王” ",
+                                "en": "The Six"
+                            },
                             "ordinal": {
                                 "type": "text",
                                 "identifier": 5
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "16a",
+                            "alonepage": false,
+                            "id": "16a"
+                        },
+                        {
                             "displayName": {
-                                "en": "The Six",
-                                "zh": "“六大天王” "
-                            }
+                                "zh": "艾奎兹玄",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
                         }
                     ],
                     "alonepage": true,
-                    "id": "165",
+                    "id": "165"
+                },
+                {
                     "displayName": {
-                        "en": "Factions and Rivals",
-                        "zh": "派系和对手"
-                    }
+                        "zh": "游玩各职业（缺乏翻译）",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "种族-佛丹人",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "新法术",
+                        "en": "New Spells"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "163"
                 }
             ],
             "alonepage": true,
-            "displayName": {
-                "en": "Player Options",
-                "zh": "玩家选项"
-            }
+            "id": ""
         },
         {
+            "displayName": {
+                "zh": "",
+                "en": "The Orrery of the Wanderer"
+            },
             "ordinal": {
                 "type": "chapter",
                 "identifier": 4
@@ -686,12 +742,13 @@
             "source": "",
             "headers": [],
             "alonepage": true,
-            "displayName": {
-                "en": "The Orrery of the Wanderer",
-                "zh": ""
-            }
+            "id": ""
         },
         {
+            "displayName": {
+                "zh": "公司成员",
+                "en": "Acq Inc"
+            },
             "ordinal": {
                 "type": "appendix",
                 "identifier": 5
@@ -699,76 +756,80 @@
             "source": "",
             "headers": [
                 {
+                    "displayName": {
+                        "zh": "欧敏·德兰",
+                        "en": "Omin Dran"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 1
                     },
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "16c",
-                    "displayName": {
-                        "en": "Omin Dran",
-                        "zh": "欧敏·德兰"
-                    }
+                    "id": "16c"
                 },
                 {
+                    "displayName": {
+                        "zh": "吉姆·黑魔法",
+                        "en": "Jim Darkmagic"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 2
                     },
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "16d",
-                    "displayName": {
-                        "en": "Jim Darkmagic",
-                        "zh": "吉姆·黑魔法"
-                    }
+                    "id": "16d"
                 },
                 {
+                    "displayName": {
+                        "zh": "维阿里",
+                        "en": "Viari"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 3
                     },
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "16e",
-                    "displayName": {
-                        "en": "Viari",
-                        "zh": "维阿里"
-                    }
+                    "id": "16e"
                 },
                 {
+                    "displayName": {
+                        "zh": "莫尔甘",
+                        "en": "Môrgæn"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 4
                     },
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "16f",
-                    "displayName": {
-                        "en": "Môrgæn",
-                        "zh": "莫尔甘"
-                    }
+                    "id": "16f"
                 },
                 {
+                    "displayName": {
+                        "zh": "法柏贾斯特",
+                        "en": "Flabbergast"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 5
                     },
                     "source": "",
                     "headers": [],
                     "alonepage": true,
-                    "id": "170",
-                    "displayName": {
-                        "en": "Flabbergast",
-                        "zh": "法柏贾斯特"
-                    }
+                    "id": "170"
                 },
                 {
+                    "displayName": {
+                        "zh": "C小队",
+                        "en": "The \"C\" Team"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 6
@@ -776,70 +837,70 @@
                     "source": "",
                     "headers": [
                         {
+                            "displayName": {
+                                "zh": "多纳尔·布里岑",
+                                "en": "Donaar Blit'zen"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 1
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "172",
-                            "displayName": {
-                                "en": "Donaar Blit'zen",
-                                "zh": "多纳尔·布里岑"
-                            }
+                            "alonepage": true,
+                            "id": "172"
                         },
                         {
+                            "displayName": {
+                                "zh": "克里斯·卓尔布 ",
+                                "en": "K'thriss Drow'b"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 2
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "173",
-                            "displayName": {
-                                "en": "K'thriss Drow'b",
-                                "zh": "克里斯·卓尔布 "
-                            }
+                            "alonepage": true,
+                            "id": "173"
                         },
                         {
+                            "displayName": {
+                                "zh": "罗西·贝辛格",
+                                "en": "Rosie Beestinger"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 3
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "174",
-                            "displayName": {
-                                "en": "Rosie Beestinger",
-                                "zh": "罗西·贝辛格"
-                            }
+                            "alonepage": true,
+                            "id": "174"
                         },
                         {
+                            "displayName": {
+                                "zh": "沃勒·邓格瑞斯",
+                                "en": "Walnut Dankgrass"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 4
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "175",
-                            "displayName": {
-                                "en": "Walnut Dankgrass",
-                                "zh": "沃勒·邓格瑞斯"
-                            }
+                            "alonepage": true,
+                            "id": "175"
                         }
                     ],
                     "alonepage": true,
-                    "id": "171",
-                    "displayName": {
-                        "en": "The \"C\" Team",
-                        "zh": "C小队"
-                    }
+                    "id": "171"
                 },
                 {
+                    "displayName": {
+                        "zh": "B小队",
+                        "en": "The \"B\" Team"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 7
@@ -847,70 +908,70 @@
                     "source": "",
                     "headers": [
                         {
+                            "displayName": {
+                                "zh": "芭玛·路提尔",
+                                "en": "Brahma Lutier"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 1
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "177",
-                            "displayName": {
-                                "en": "Brahma Lutier",
-                                "zh": "芭玛·路提尔"
-                            }
+                            "alonepage": true,
+                            "id": "177"
                         },
                         {
+                            "displayName": {
+                                "zh": "奥克·图斯崔 ",
+                                "en": "Oak Truestrike"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 2
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "178",
-                            "displayName": {
-                                "en": "Oak Truestrike",
-                                "zh": "奥克·图斯崔 "
-                            }
+                            "alonepage": true,
+                            "id": "178"
                         },
                         {
+                            "displayName": {
+                                "zh": "潘德拉贡·贝辛格",
+                                "en": "Pendragon Beestinger"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 3
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "179",
-                            "displayName": {
-                                "en": "Pendragon Beestinger",
-                                "zh": "潘德拉贡·贝辛格"
-                            }
+                            "alonepage": true,
+                            "id": "179"
                         },
                         {
+                            "displayName": {
+                                "zh": "费尼克斯·锻砧",
+                                "en": "Phoenix Anvil"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 4
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "17a",
-                            "displayName": {
-                                "en": "Phoenix Anvil",
-                                "zh": "费尼克斯·锻砧"
-                            }
+                            "alonepage": true,
+                            "id": "17a"
                         }
                     ],
                     "alonepage": true,
-                    "id": "176",
-                    "displayName": {
-                        "en": "The \"B\" Team",
-                        "zh": "B小队"
-                    }
+                    "id": "176"
                 },
                 {
+                    "displayName": {
+                        "zh": "德兰家族",
+                        "en": "House Dran"
+                    },
                     "ordinal": {
                         "type": "text",
                         "identifier": 8
@@ -918,63 +979,60 @@
                     "source": "",
                     "headers": [
                         {
+                            "displayName": {
+                                "zh": "奥斯佩莎·德兰",
+                                "en": "Auspicia Dran"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 1
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "17c",
-                            "displayName": {
-                                "en": "Auspicia Dran",
-                                "zh": "奥斯佩莎·德兰"
-                            }
+                            "alonepage": true,
+                            "id": "17c"
                         },
                         {
+                            "displayName": {
+                                "zh": "佩登莎·德兰 ",
+                                "en": "Portentia Dran"
+                            },
                             "ordinal": {
                                 "type": "bestiary",
                                 "identifier": 2
                             },
                             "source": "",
-                            "alonepage": false,
                             "headers": [],
-                            "id": "17d",
-                            "displayName": {
-                                "en": "Portentia Dran",
-                                "zh": "佩登莎·德兰 "
-                            }
+                            "alonepage": true,
+                            "id": "17d"
                         },
                         {
+                            "displayName": {
+                                "zh": "帕博蒂斯·德兰",
+                                "en": "Prophetess Dran"
+                            },
                             "ordinal": {
-                                "type": "bestiary",
+                                "type": "text",
                                 "identifier": 3
                             },
                             "source": "",
-                            "alonepage": true,
                             "headers": [],
-                            "id": "17e",
-                            "displayName": {
-                                "en": "Prophetess Dran",
-                                "zh": "帕博蒂斯·德兰"
-                            }
+                            "alonepage": true,
+                            "id": "17e"
                         }
                     ],
                     "alonepage": true,
-                    "id": "17b",
-                    "displayName": {
-                        "en": "House Dran",
-                        "zh": "德兰家族"
-                    }
+                    "id": "17b"
                 }
             ],
             "alonepage": true,
-            "displayName": {
-                "en": "Acq Inc",
-                "zh": "公司成员"
-            }
+            "id": ""
         },
         {
+            "displayName": {
+                "zh": "怪物",
+                "en": "Monsters"
+            },
             "ordinal": {
                 "type": "appendix",
                 "identifier": 6
@@ -982,106 +1040,112 @@
             "source": "",
             "headers": [
                 {
+                    "displayName": {
+                        "zh": "混沌四足怪 ",
+                        "en": "Chaos Quadrapod"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 1
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Chaos Quadrapod",
-                        "zh": "混沌四足怪 "
-                    }
+                    "alonepage": true,
+                    "id": "0af"
                 },
                 {
+                    "displayName": {
+                        "zh": "发条龙",
+                        "en": "Clockwork Dragon"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 2
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Clockwork Dragon",
-                        "zh": "发条龙"
-                    }
+                    "alonepage": true,
+                    "id": "0b0"
                 },
                 {
+                    "displayName": {
+                        "zh": "深地鸦",
+                        "en": "Deep Crow"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 3
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Deep Crow",
-                        "zh": "深地鸦"
-                    }
+                    "alonepage": true,
+                    "id": "0b1"
                 },
                 {
+                    "displayName": {
+                        "zh": "酒桶机器人",
+                        "en": "Keg Robot"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 4
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Keg Robot",
-                        "zh": "酒桶机器人"
-                    }
+                    "alonepage": true,
+                    "id": "0b3"
                 },
                 {
+                    "displayName": {
+                        "zh": "复生者斯普鲁格斯",
+                        "en": "Splugoth the Returned"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 5
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Splugoth the Returned",
-                        "zh": "复生者斯普鲁格斯"
-                    }
+                    "alonepage": true,
+                    "id": "0b4"
                 },
                 {
+                    "displayName": {
+                        "zh": "标志性派系特征",
+                        "en": "Iconic Faction Features"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 6
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "id": "180",
-                    "displayName": {
-                        "en": "Iconic Faction Features",
-                        "zh": "标志性派系特征"
-                    }
+                    "alonepage": true,
+                    "id": "180"
                 },
                 {
+                    "displayName": {
+                        "zh": "",
+                        "en": "Iconic Franchise Features"
+                    },
                     "ordinal": {
-                        "type": "bestiary",
+                        "type": "text",
                         "identifier": 7
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "id": "195",
-                    "displayName": {
-                        "en": "Iconic Franchise Features",
-                        "zh": ""
-                    }
+                    "alonepage": true,
+                    "id": "195"
                 }
             ],
             "alonepage": true,
-            "displayName": {
-                "en": "Monsters",
-                "zh": "怪物"
-            }
+            "id": ""
         },
         {
+            "displayName": {
+                "zh": "载具",
+                "en": "Vehicles"
+            },
             "ordinal": {
                 "type": "appendix",
                 "identifier": 7
@@ -1089,145 +1153,141 @@
             "source": "",
             "headers": [
                 {
+                    "displayName": {
+                        "zh": "浮空战船",
+                        "en": "Battle Balloon"
+                    },
                     "ordinal": {
-                        "type": "vehicle",
+                        "type": "text",
                         "identifier": 1
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "id": "02c",
-                    "displayName": {
-                        "en": "Battle Balloon",
-                        "zh": "浮空战船"
-                    }
+                    "alonepage": true,
+                    "id": "02c"
                 },
                 {
+                    "displayName": {
+                        "zh": "机械眼魔",
+                        "en": "Mechanical Beholder"
+                    },
                     "ordinal": {
                         "type": "vehicle",
                         "identifier": 2
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Mechanical Beholder",
-                        "zh": "眼魔型动力飞船"
-                    }
+                    "alonepage": true,
+                    "id": ""
                 }
             ],
             "alonepage": true,
-            "displayName": {
-                "en": "Vehicles",
-                "zh": "载具"
-            }
+            "id": ""
         },
         {
+            "displayName": {
+                "zh": "位面游荡仪",
+                "en": ""
+            },
             "ordinal": {
-                "type": "appendix",
+                "type": "item",
                 "identifier": 8
             },
             "source": "",
             "headers": [
                 {
-                    "ordinal": {
-                        "type": "item",
-                        "identifier": 1
-                    },
-                    "source": "",
-                    "alonepage": true,
-                    "headers": [],
                     "displayName": {
-                        "en": "Orrery of the Wanderer",
-                        "zh": "位面游荡仪"
-                    }
-                },
-                {
+                        "zh": "年表仪盘",
+                        "en": "Chronolometer"
+                    },
                     "ordinal": {
                         "type": "item",
                         "identifier": 2
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Chronolometer",
-                        "zh": "年表仪盘"
-                    }
+                    "alonepage": true,
+                    "id": ""
                 },
                 {
+                    "displayName": {
+                        "zh": "维度环",
+                        "en": "Dimensional Loop"
+                    },
                     "ordinal": {
                         "type": "item",
                         "identifier": 3
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Dimensional Loop",
-                        "zh": "维度环"
-                    }
+                    "alonepage": true,
+                    "id": ""
                 },
                 {
+                    "displayName": {
+                        "zh": "遥远齿轮",
+                        "en": "Far Gear"
+                    },
                     "ordinal": {
                         "type": "item",
                         "identifier": 4
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Far Gear",
-                        "zh": "遥远齿轮"
-                    }
+                    "alonepage": true,
+                    "id": ""
                 },
                 {
+                    "displayName": {
+                        "zh": "回溯引擎",
+                        "en": "Rotor of Return"
+                    },
                     "ordinal": {
                         "type": "item",
                         "identifier": 5
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Rotor of Return",
-                        "zh": "回溯引擎"
-                    }
+                    "alonepage": true,
+                    "id": ""
                 },
                 {
+                    "displayName": {
+                        "zh": "旅行表盘",
+                        "en": "Timepiece of Travel"
+                    },
                     "ordinal": {
                         "type": "item",
                         "identifier": 6
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Timepiece of Travel",
-                        "zh": "旅行表盘"
-                    }
+                    "alonepage": true,
+                    "id": ""
                 },
                 {
+                    "displayName": {
+                        "zh": "星轮",
+                        "en": "Wheel of Stars"
+                    },
                     "ordinal": {
                         "type": "item",
                         "identifier": 7
                     },
                     "source": "",
-                    "alonepage": true,
                     "headers": [],
-                    "displayName": {
-                        "en": "Wheel of Stars",
-                        "zh": "星轮"
-                    }
+                    "alonepage": true,
+                    "id": ""
                 }
             ],
             "alonepage": true,
-            "displayName": {
-                "en": "",
-                "zh": "位面游荡仪"
-            }
+            "id": ""
         },
         {
+            "displayName": {
+                "zh": "饰品",
+                "en": "Trinkets"
+            },
             "ordinal": {
                 "type": "appendix",
                 "identifier": 9
@@ -1235,24 +1295,461 @@
             "source": "",
             "headers": [],
             "alonepage": true,
-            "displayName": {
-                "en": "Trinkets",
-                "zh": "饰品"
-            }
+            "id": ""
         },
         {
+            "displayName": {
+                "zh": "附录：公司成员",
+                "en": ""
+            },
             "ordinal": {
-                "type": "credits",
-                "identifier": 10
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "欧敏·德兰",
+                        "en": "Omin Dran"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 1
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "16c"
+                },
+                {
+                    "displayName": {
+                        "zh": "吉姆·黑魔法",
+                        "en": "Jim Darkmagic"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 2
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "16d"
+                },
+                {
+                    "displayName": {
+                        "zh": "维阿里",
+                        "en": "Viari"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 3
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "16e"
+                },
+                {
+                    "displayName": {
+                        "zh": "莫尔甘",
+                        "en": "Môrgæn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 4
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "16f"
+                },
+                {
+                    "displayName": {
+                        "zh": "法柏贾斯特",
+                        "en": "Flabbergast"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 5
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "170"
+                },
+                {
+                    "displayName": {
+                        "zh": "C小队",
+                        "en": "The \"C\" Team"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 6
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "多纳尔·布里岑",
+                                "en": "Donaar Blit'zen"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "172"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "克里斯·卓尔布 ",
+                                "en": "K'thriss Drow'b"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "173"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "罗西·贝辛格",
+                                "en": "Rosie Beestinger"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 3
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "174"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "沃勒·邓格瑞斯",
+                                "en": "Walnut Dankgrass"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 4
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "175"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "171"
+                },
+                {
+                    "displayName": {
+                        "zh": "B小队",
+                        "en": "The \"B\" Team"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 7
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "芭玛·路提尔",
+                                "en": "Brahma Lutier"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "177"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "奥克·图斯崔 ",
+                                "en": "Oak Truestrike"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "178"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "潘德拉贡·贝辛格",
+                                "en": "Pendragon Beestinger"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 3
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "179"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "费尼克斯·锻砧",
+                                "en": "Phoenix Anvil"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 4
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "17a"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "176"
+                },
+                {
+                    "displayName": {
+                        "zh": "德兰家族",
+                        "en": "House Dran"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 8
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "奥斯佩莎·德兰",
+                                "en": "Auspicia Dran"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 1
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "17c"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "佩登莎·德兰 ",
+                                "en": "Portentia Dran"
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 2
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "17d"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "帕博蒂斯·德兰",
+                                "en": "Prophetess Dran"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 3
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "17e"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "17b"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "怪物",
+                "en": "Monsters"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "混沌四足怪 ",
+                        "en": "Chaos Quadrapod"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 1
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0af"
+                },
+                {
+                    "displayName": {
+                        "zh": "发条龙",
+                        "en": "Clockwork Dragon"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 2
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b0"
+                },
+                {
+                    "displayName": {
+                        "zh": "深地鸦",
+                        "en": "Deep Crow"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 3
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b1"
+                },
+                {
+                    "displayName": {
+                        "zh": "酒桶机器人",
+                        "en": "Keg Robot"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 4
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b3"
+                },
+                {
+                    "displayName": {
+                        "zh": "复生者斯普鲁格斯",
+                        "en": "Splugoth the Returned"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 5
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b4"
+                },
+                {
+                    "displayName": {
+                        "zh": "标志性派系特征",
+                        "en": "Iconic Faction Features"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 6
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "180"
+                },
+                {
+                    "displayName": {
+                        "zh": "Iconic Franchise Features",
+                        "en": "Iconic Franchise Features"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 7
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "195"
+                }
+            ],
+            "alonepage": true,
+            "id": "17f"
+        },
+        {
+            "displayName": {
+                "zh": "附录：载具",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "浮空战船",
+                        "en": "Battle Balloon"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 1
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "02c"
+                },
+                {
+                    "displayName": {
+                        "zh": "机械眼魔",
+                        "en": "Mechanical Beholder"
+                    },
+                    "ordinal": {
+                        "type": "vehicle",
+                        "identifier": 2
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "饰品",
+                "en": "Trinkets"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
             },
             "source": "",
             "headers": [],
             "alonepage": true,
-            "id": "0ad",
-            "displayName": {
-                "en": "Credits",
-                "zh": ""
-            }
+            "id": "1b0"
         }
     ]
 }

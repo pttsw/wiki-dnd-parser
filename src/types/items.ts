@@ -254,7 +254,7 @@ export type ItemMastery = {
     source: string;
     page: number;
     srd52?: boolean | string;
-    basicRules2024?: boolean;
+    Rules2024?: boolean;
     freeRules2024?: boolean;
     translator?: string;
     entries: ParagraphGroup;
@@ -496,6 +496,6 @@ export type WikiItemMasteryEntry = {
 
 export type WikiItemMasteryData = WikiData<WikiItemMasteryEntry, 'itemMastery'> & {
     srd52?: boolean | string;
-    basicRules2024?: boolean;
+    Rules2024?: boolean;
     freeRules2024?: boolean;
 };

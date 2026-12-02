@@ -1,4 +1,5 @@
 import { promises as fs } from 'fs';
+import { isRules2024Source } from '../rules2024.js';
 import path from 'path';
 import config, { mwUtil } from '../config.js';
 import { parseContent, tagParser } from '../contentGen.js';
@@ -6,6 +7,7 @@ import { buildFluffStore } from './fluff.js';
 import {
     appendEnglishShadowFields,
     buildAllSources,
+    buildReprintInfo,
     buildReprintMap,
     buildSuperiorfork,
     collectRelatedIds,
@@ -255,7 +257,7 @@ const buildEntityBase = (
         id,
         ...(isHomebrewSource(enItem.source) ? { ishomebrew: true } : {}),
         ...(isPartneredSource(enItem.source) ? { ispartnered: true } : {}),
-        basicRules2024: !!(enItem.basicRules2024 || enItem.edition === 'one' || (typeof enItem.source === 'string' && enItem.source.startsWith('X'))),
+        Rules2024: isRules2024Source(enItem.source),
         ...common,
         translator,
         displayName: getDisplayName(enItem, zhItem),
@@ -265,6 +267,7 @@ const buildEntityBase = (
         },
         allSources: buildAllSources(collectRelatedIds(id, entryMap, reprintMap), entryMap),
         relatedVersions: relatedVersions.size > 0 ? [...relatedVersions] : undefined,
+        ...buildReprintInfo(enItem.reprintedAs, reprintMap.get(id) || []),
         full,
         zh: Object.keys(zhOut).length > 0 ? zhOut : null,
         en: enOut,
@@ -683,7 +686,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         const zhClass = classZhMap.get(id);
 
         const classId = `${enClass.name}|${enClass.source}`;
-        const isBasicRules2024 = enClass.basicRules2024 === true || enClass.edition === 'one' || enClass.source === 'XPHB';
+        const isBasicRules2024 = isRules2024Source(enClass.source);
 
         const sourceMap = new Map<string, Record<string, any>>();
         for (const entry of classData.en.subclass) {
@@ -709,9 +712,9 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         const classes: string[] = [];
         for (const [, subclasses] of subclassMap) {
             if (subclasses.length > 0) {
-                // 优先选择 basicRules2024 与母职业一致的子职业
+                // 优先选择 Rules2024 与母职业一致的子职业
                 const matched = subclasses.find(sub => {
-                    const subIsBasicRules2024 = sub.basicRules2024 === true || sub.edition === 'one' || sub.source === 'XPHB';
+                    const subIsBasicRules2024 = isRules2024Source(sub.source);
                     return subIsBasicRules2024 === isBasicRules2024;
                 });
                 classes.push(getDefaultId(matched || subclasses[0]));
@@ -763,7 +766,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         const superiorClassName = classNameMap.get(enSubclass.className) || enSubclass.className;
         const superiorId = `${superiorClassName}|${enSubclass.classSource}`;
 
-        const subclassIsBasicRules2024 = enSubclass.basicRules2024 === true || enSubclass.edition === 'one' || enSubclass.source === 'XPHB';
+        const subclassIsBasicRules2024 = isRules2024Source(enSubclass.source);
 
         const entityBase = buildEntityBase(
             enSubclass,
@@ -832,9 +835,9 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
     const classWrittenFileNames = new Map<string, Set<string>>();
 
     for (const item of classOutput) {
-        // 特殊处理：Artificer|EFA 强制设置 basicRules2024: true
+        // 特殊处理：Artificer|EFA 强制设置 Rules2024: true
         if (item.id === 'Artificer|EFA') {
-            item.basicRules2024 = true;
+            item.Rules2024 = true;
         }
         const rawClassName = (item.displayName.en || item.id.split('|')[0] || 'other').toLowerCase();
         const className = getTargetFolder(rawClassName);
@@ -862,9 +865,9 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
     const subclassWrittenFileNames = new Map<string, Set<string>>();
 
     for (const item of subclassOutput) {
-        // 特殊处理：Artificer|EFA 的子职业强制设置 basicRules2024: true
+        // 特殊处理：Artificer|EFA 的子职业强制设置 Rules2024: true
         if (item.superiorfork?.superior === 'Artificer|EFA') {
-            item.basicRules2024 = true;
+            item.Rules2024 = true;
         }
 
         const rawClassName = item.superiorfork?.superior?.split('|')[0]?.toLowerCase() || 'other';
@@ -891,14 +894,14 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
     const namelistDir = path.join('./output', 'namelist');
     await fs.mkdir(namelistDir, { recursive: true });
     
-    // 构建主职业 basicRules2024 映射表（按完整职业 ID 匹配，如 "Wizard|PHB"）
+    // 构建主职业 Rules2024 映射表（按完整职业 ID 匹配，如 "Wizard|PHB"）
     const classBasicRulesMap = new Map<string, boolean>();
     for (const item of classOutput) {
         const className = item.id.split('|')[0]; // 提取职业名称（如 "Wizard"）
         const source = item.id.split('|')[1]; // 提取来源（如 "XPHB"）
         
-        // 特殊处理：EFA 来源的奇械师（Artificer）强制设置为 basicRules2024
-        let basicRulesValue = item.basicRules2024 || false;
+        // 特殊处理：EFA 来源的奇械师（Artificer）强制设置为 Rules2024
+        let basicRulesValue = isRules2024Source(item.mainSource?.source || item.source);
         if (className === 'Artificer' && source === 'EFA') {
             basicRulesValue = true;
         }
@@ -912,10 +915,10 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
             const className = item.id.split('|')[0];
             const source = item.id.split('|')[1];
             
-            // 特殊处理：EFA 来源的奇械师（Artificer）强制设置为 basicRules2024
-            let basicRules2024 = item.basicRules2024 || false;
+            // 特殊处理：EFA 来源的奇械师（Artificer）强制设置为 Rules2024
+            let Rules2024 = isRules2024Source(item.mainSource?.source || item.source);
             if (className === 'Artificer' && source === 'EFA') {
-                basicRules2024 = true;
+                Rules2024 = true;
             }
             
             return {
@@ -925,14 +928,14 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
                 name_zh: item.displayName?.zh || item.displayName?.en || '',
                 ...(item.ishomebrew ? { ishomebrew: true } : {}),
                 ...(item.ispartnered ? { ispartnered: true } : {}),
-                basicRules2024,
+                Rules2024,
                 superior: item.superiorfork?.superior || ''
             };
         }),
         ...subclassOutput.map(item => {
             const superiorId = item.superiorfork?.superior || '';
             const parentBasicRules2024 = classBasicRulesMap.get(superiorId) || false;
-            const basicRules2024 = (item.basicRules2024 || false) || parentBasicRules2024;
+            const Rules2024 = isRules2024Source(item.mainSource?.source || item.source) || parentBasicRules2024;
             
             return {
                 id: item.id || '',
@@ -941,7 +944,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
                 name_zh: item.displayName?.zh || item.displayName?.en || '',
                 ...(item.ishomebrew ? { ishomebrew: true } : {}),
                 ...(item.ispartnered ? { ispartnered: true } : {}),
-                basicRules2024,
+                Rules2024,
                 superior: superiorId
             };
         })
@@ -963,7 +966,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         name_zh: item.displayName?.zh || item.displayName?.en || '',
         ...(item.ishomebrew ? { ishomebrew: true } : {}),
         ...(item.ispartnered ? { ispartnered: true } : {}),
-        basicRules2024: item.basicRules2024 || false,
+        Rules2024: isRules2024Source(item.mainSource?.source || item.source),
         superior: item.superiorfork?.superior || ''    }));
     
     const subclassOutputNamelist = {

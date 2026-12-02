@@ -1,0 +1,985 @@
+{
+    "_hjschema": "出版物",
+    "id": "GrimHollowCG24",
+    "dataType": "book",
+    "booktype": "",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "GrimHollowCG24",
+    "cover": {
+        "path": "",
+        "type": "external"
+    },
+    "published": "2025-08-26",
+    "author": "幽灵火焰游戏",
+    "merge": "",
+    "displayName": {
+        "zh": "鬼魅幽谷：战役指南（2024）",
+        "en": "Grim Hollow: Campaign Guide (2024)"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "艾弗瑞斯巢穴集*（无模组）",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "附录A：魔法与剩余价值",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": "A"
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "剩余价值与造物规则",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "专长",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品",
+                                "en": "Magic Items"
+                            },
+                            "ordinal": {
+                                "type": "chapter",
+                                "identifier": 14
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "法术",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "附录B：艾弗瑞斯的生物（有缺）",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": "B"
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "异怪",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "闪电蛛",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "闪电蛛茧",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "闪电蛛集群",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "闪电蛛网",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "骇掠虫",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "骇掠虫猎杀者",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "骇掠虫集群",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "织皮者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "黎明啜饮者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "野兽",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "超凡野兽",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "刃翼",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "天族",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "爱普露思的天使",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "构装",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "龙类",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "元素",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "妖精",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "妖布林",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "骨商",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "邪魔",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "玛利克尔小魔鬼",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "巨人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "类人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "鬣狗人",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "劣狗人",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "疫病鬣狗人",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "鬣狗人暴徒",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "暴乱鬣狗人",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "怪异教士",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "怪异教士",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "怪异传令官",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "安魂学院",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "哀悼乐手",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "弥撒大师",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "疫病狗头人",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "怪兽",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "蚀生娃娃",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "血缚者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "泥怪",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "植物",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "亡灵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "巨魔巫尸",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "巨魔丧尸",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "巨魔巫尸",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "text",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": false,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "格迦佐",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": false,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "玩家包",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "种族",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "枉替之子",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "无形之灵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "子职",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "野蛮人-腐鸦道途",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "吟游诗人-安魂学院",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "牧师-审判领域",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "战士-破锋者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "圣武士-狂热之誓",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "游荡者-厄运使者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "法术",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "魔法物品",
+                        "en": "Magic Items"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 14
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

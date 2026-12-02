@@ -1,0 +1,3171 @@
+{
+    "_hjschema": "出版物",
+    "id": "DMG",
+    "dataType": "book",
+    "booktype": "核心",
+    "tag": [
+        "三宝书"
+    ],
+    "newest": false,
+    "id_zh": "",
+    "order": 5,
+    "source": "DMG",
+    "cover": {
+        "path": "covers-DMG.webp",
+        "type": "internal"
+    },
+    "published": "2014-12-09",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "地下城主指南2014",
+        "en": "Dungeon Master's Guide (2014)"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "简介",
+                "en": "Introduction"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "地下城主",
+                        "en": "The Dungeon Master"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "如何使用本书",
+                        "en": "How to Use This Book"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "002"
+                },
+                {
+                    "displayName": {
+                        "zh": "了解你的玩家",
+                        "en": "Know Your Players"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "006"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "地下城主工坊",
+                "en": "Dungeon Master's Workshop"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 9
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "能力选项",
+                        "en": "Ability Options"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "30c"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险选项",
+                        "en": "Adventuring Options"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "31a"
+                },
+                {
+                    "displayName": {
+                        "zh": "战斗选项",
+                        "en": "Combat Options"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "336"
+                },
+                {
+                    "displayName": {
+                        "zh": "创作怪物",
+                        "en": "Creating a Monster"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "344"
+                },
+                {
+                    "displayName": {
+                        "zh": "创作法术",
+                        "en": "Creating a Spell"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "379"
+                },
+                {
+                    "displayName": {
+                        "zh": "创作魔法物品",
+                        "en": "Creating a Magic Item"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "37d"
+                },
+                {
+                    "displayName": {
+                        "zh": "创作新角色选项",
+                        "en": "Creating New Character Options"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "384"
+                }
+            ],
+            "alonepage": true,
+            "id": "30b"
+        },
+        {
+            "displayName": {
+                "zh": "随机地下城",
+                "en": "Random Dungeons"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "A"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "起始区域",
+                        "en": "Starting Area"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39a"
+                },
+                {
+                    "displayName": {
+                        "zh": "通道",
+                        "en": "Passages"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39b"
+                },
+                {
+                    "displayName": {
+                        "zh": "门",
+                        "en": "Doors"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39c"
+                },
+                {
+                    "displayName": {
+                        "zh": "房间",
+                        "en": "Chambers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39d"
+                },
+                {
+                    "displayName": {
+                        "zh": "楼梯",
+                        "en": "Stairs"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39e"
+                },
+                {
+                    "displayName": {
+                        "zh": "连接区域",
+                        "en": "Connecting Areas"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39f"
+                },
+                {
+                    "displayName": {
+                        "zh": "填充地下城",
+                        "en": "Stocking a Dungeon"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a0"
+                }
+            ],
+            "alonepage": true,
+            "id": "399"
+        },
+        {
+            "displayName": {
+                "zh": "怪物列表",
+                "en": "Monster Lists"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "B"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "3ac"
+        },
+        {
+            "displayName": {
+                "zh": "地图",
+                "en": "Maps"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "C"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "3af"
+        },
+        {
+            "displayName": {
+                "zh": "地下城主激励",
+                "en": "Dungeon Master Inspiration"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "D"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "3b0"
+        },
+        {
+            "displayName": {
+                "zh": "世界之主",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "你的世界",
+                        "en": "A World of Your Own"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 1
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "大环境",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "你的世间诸神",
+                                "en": "Gods of Your World"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "01d"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "绘制战役",
+                                "en": "Mapping Your Campaign"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "029"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "聚居地",
+                                "en": "Settlements"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1cf"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "语言与方言",
+                                "en": "Languages and Dialects"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "053"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "势力与组织",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法于你的世界",
+                                "en": "Magic in Your World"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "06a"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "创作战役",
+                                "en": "Creating a Campaign"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "06f"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "战役事件",
+                                "en": "Campaign Events"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "077"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "游戏风格",
+                                "en": "Play Style"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "08e"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "游戏阶段",
+                                "en": "Tiers of Play"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "098"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "奇幻风格",
+                                "en": "Flavors of Fantasy"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "09e"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "00e"
+                },
+                {
+                    "displayName": {
+                        "zh": "塑造多元宇宙",
+                        "en": "Creating a Multiverse"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 2
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "诸位面",
+                                "en": "The Planes"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0ab"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "位面旅行",
+                                "en": "Planar Travel"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0bb"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "星光位面",
+                                "en": "Astral Plane"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0c0"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "以太位面",
+                                "en": "Ethereal Plane"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0c5"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "妖精荒野",
+                                "en": "Feywild"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0ca"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "堕影冥界",
+                                "en": "Shadowfell"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0d0"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "内层位面",
+                                "en": "Inner Planes"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0d5"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "外层位面",
+                                "en": "Outer Planes"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "0dc"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "其他位面",
+                                "en": "Other Planes"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "116"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "物质位面中的已知世界",
+                                "en": "Known Worlds of the Material Plane"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "11b"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "0aa"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "冒险之主",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "创建冒险",
+                        "en": "Creating Adventures"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 3
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "优秀冒险的基本要素",
+                                "en": "Elements of a Great Adventure"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "11d"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "已出版的冒险",
+                                "en": "Published Adventures"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "126"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "冒险故事结构",
+                                "en": "Adventure Structure"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "127"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "冒险类型",
+                                "en": "Adventure Types"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "12b"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "困境",
+                                "en": "Complications"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "14c"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "创建遭遇",
+                                "en": "Creating Encounters"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "155"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "随机遭遇",
+                                "en": "Random Encounters"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "173"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "11c"
+                },
+                {
+                    "displayName": {
+                        "zh": "创建非玩家角色",
+                        "en": "Creating Nonplayer Characters"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 4
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "设计非玩家角色",
+                                "en": "Designing NPCs"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "17b"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "创建非玩家角色",
+                                "en": "Creating Nonplayer Characters"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "17a"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "接头人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "雇员",
+                                "en": "Hirelings"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "197"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "小角色",
+                                "en": "Extras"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "198"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "反派职业选项",
+                                "en": "Villainous Class Options"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "19c"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "反派职业选项",
+                                "en": "Villainous Class Options"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "牧师-死亡领域",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "圣武士-破誓者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "19c"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "17a"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险环境",
+                        "en": "Adventure Environments"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 5
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "地下城",
+                                "en": "Dungeons"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1a0"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "野外",
+                                "en": "Wilderness"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1c6"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "绘制野外",
+                                "en": "Mapping a Wilderness"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1c9"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "野外求生",
+                                "en": "Wilderness Survival"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1d2"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "聚居地",
+                                "en": "Settlements"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1cf"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "非常规环境",
+                                "en": "Unusual Environments"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1ff"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "陷阱",
+                                "en": "Traps"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "211"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "19f"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险之余",
+                        "en": "Between Adventures"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 6
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "衔接冒险",
+                                "en": "Linking Adventures"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "219"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "战役跟进",
+                                "en": "Campaign Tracking"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "21f"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "周期开支",
+                                "en": "Recurring Expenses"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "229"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "休整期活动",
+                                "en": "Downtime Activities"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "建造要塞",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "狂欢",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "提升声望",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "参与神圣仪式",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "经营生意",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "散布流言",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "受训升级",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "休整期活动",
+                                        "en": "Downtime Activities"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "230"
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "230"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "218"
+                },
+                {
+                    "displayName": {
+                        "zh": "宝藏",
+                        "en": "Treasure"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 7
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "宝藏类型",
+                                "en": "Types of Treasure"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "23d"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "随机宝藏",
+                                "en": "Random Treasure"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "宝石",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "艺术品",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "宝藏",
+                                        "en": "Treasure"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "23c"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "宝藏",
+                                        "en": "Treasure"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "23c"
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "242"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品",
+                                "en": "Magic Items"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "稀有度",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "购买与出售",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "同调",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "被诅咒的物品",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "着装与持用物品",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "激活物品",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "特殊特性",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "248"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品：护甲",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "非普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "极珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "传说",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "多种稀有度",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品：药水",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "非普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "极珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "多种稀有度",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品：戒指",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "非普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "极珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "传说",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品：卷轴",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "多种稀有度（法术卷轴）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品：武器",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "非普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "极珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "传说",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "多种稀有度",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品：法杖",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "非普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "极珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "传说",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品：权杖",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "非普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "极珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "传说",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "多种稀有度",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品：魔杖",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "非普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "极珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "多种稀有度",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品：奇物",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "着装品（斗篷、手套等）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "非普通",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "珍稀",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "极珍稀",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "传说",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "多种稀有度",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "装饰品（护符、头饰等）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "非普通",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "珍稀",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "极珍稀",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "传说",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "其他物件",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [
+                                        {
+                                            "displayName": {
+                                                "zh": "非普通",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "珍稀",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "极珍稀",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "传说",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        },
+                                        {
+                                            "displayName": {
+                                                "zh": "多种稀有度",
+                                                "en": ""
+                                            },
+                                            "ordinal": {
+                                                "type": "leastname",
+                                                "identifier": 0
+                                            },
+                                            "source": "",
+                                            "headers": [],
+                                            "alonepage": true,
+                                            "id": ""
+                                        }
+                                    ],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "智能魔法物品",
+                                "en": "Sentient Magic Items"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "26a"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "神器",
+                                "en": "Artifacts"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "神器",
+                                        "en": "Artifacts"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "274"
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "274"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "随机魔法物品表",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法物品",
+                                        "en": "Magic Items"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "248"
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "其他奖励",
+                                "en": "Other Rewards"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "278"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "23c"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "规则之主",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "运作游戏",
+                        "en": "Running the Game"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 8
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "掷骰之意",
+                                "en": "The Role of Dice"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "293"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "属性值应用",
+                                "en": "Using Ability Scores"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "297"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "探索",
+                                "en": "Exploration"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "2b4"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "物件",
+                                "en": "Objects"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "2cb"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "战斗",
+                                "en": "Combat"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "2d2"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "追逐",
+                                "en": "Chases"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "2ea"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "攻城装备",
+                                "en": "Siege Equipment"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "2f5"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "疾病",
+                                "en": "Diseases"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "2f6"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "毒药",
+                                "en": "Poisons"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "2f8"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "疯狂",
+                                "en": "Madness"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "300"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "经验值",
+                                "en": "Experience Points"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "304"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "289"
+                },
+                {
+                    "displayName": {
+                        "zh": "地下城主工坊",
+                        "en": "Dungeon Master's Workshop"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "属性选用项",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "熟练骰",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "技能变体",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "英雄点数",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "新属性：荣誉和理智",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "冒险选项",
+                                "en": "Adventuring Options"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "心慌与惊恐",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "治疗",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "休息变体",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "枪械",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "爆炸物",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "异域科技",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "情节点数",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "31a"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "战斗",
+                                "en": "Combat"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "先攻变体",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "动作选用项",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "命中掩体",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "扫荡怪群",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "伤患",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "重伤",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "士气",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "2d2"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "创作怪物",
+                                "en": "Creating a Monster"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "344"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "创作法术",
+                                "en": "Creating a Spell"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "379"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "创作魔法物品",
+                                "en": "Creating a Magic Item"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "37d"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "创作新角色选项",
+                                "en": "Creating New Character Options"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "384"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "30b"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

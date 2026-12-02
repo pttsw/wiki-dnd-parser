@@ -4,7 +4,7 @@
 
 - 用途：把 5etools 的中英文数据整理为适合 MediaWiki/灰机Wiki 导入的结构化 JSON 与 HTML 片段。
 - 入口脚本：`src/prepareData.ts`（`npm run start`）。
-- 辅助脚本：`src/getGitRepo.ts`（`npm run getCnRepo`，按需拉取源数据）。\
+- 辅助脚本：`src/getGitRepo.ts`（`npm run getCnRepo`，按需拉取源数据）、`src/importBuquanshu.ts`（`npm run importBuquanshu`，以不全书目录为蓝本生成 `config/contents/测试` 初稿）、`src/refineContentsDrafts.ts`（`npm run refineContents`，补录 5etools 独有节点并修正图鉴类型）。\
   `src/wikiPageGenerator.ts`（`npm run page`，根据 `./output` 目录下输出的 JSON 文件，生成对应的 wiki 内容页面）
   `src/list-files.ts`（`npm run listFiles`，输出output跟page文件对应页面名的收集表格）
   `src/generateRaceTable.ts`（`npm run racetable`，补全`子种族名字替换词典.xlsx`缺失数据）
@@ -68,6 +68,7 @@
   - `data/` -> `./input/5e-cn/data`（中文）
   - `data-bak/` -> `./input/5e-en/data`（英文）
   - 如果数据不在 `./input/.../data`，请手动调整 `src/config.ts`。
+  - 拉取完成后会自动做**中文可读性规范化**（`src/zhNormalizer.ts`）：中文语境里的半角标点转全角、`......` 转 `……`、中英文/数字之间补空格；`{@tag}`/`{{模板}}`/`[[链接]]` 等片段保持原样。homebrew 数据在 `getCnRepo:homebrew` 中同样处理。
 - 目录清单会被 `createOutputFolders` 重置，请避免把其他文件放在 `./output` 下。
 
 json 输出产物（`npm run start`）：
@@ -145,6 +146,7 @@ Wiki 页面输出产物（`npm run page`）：
 - `output_page/变体规则/{来源}/*.wiki`（variantrule）
 - `output_page/载具/{来源}/*.wiki`（vehicle）
 - `output_page/出版物首页/*.wiki`（出版物首页）
+- `output_page/搜索/*.wiki`（按名称生成的搜索页：唯一名称直接重定向，英文名如有对应中文页则重定向到中文页；同名多页面生成 `{{消歧义页}}`，其下注明 `原文：xxx（英文）`，并按「分类 → 5E/5.5E·出版物」或「分类 → 出版物」分组，出版物名链接到 `出版物首页/…`）
 
 Wiki 文件名格式：**中文名.wiki**（按来源分文件夹存放）
 
@@ -280,3 +282,128 @@ HOMEBREW_ZH_DIR: './input/5e-cn/homebrew'   // 中文 homebrew 数据目录
 - `src/contentGen.ts` 会把表格/列表等结构转为 HTML，并统一收集 `{@tag}` 参数。
 - `src/preprocess.ts` 未接入脚本流程，如需使用需自行调用。
 - 默认配置是相对路径，跨平台可用；如数据位置不同请改 `src/config.ts`。
+
+---
+
+## 附加功能（目录导入 / 首页补全 / 搜索页等）
+
+以下功能是基础解析流程之外补充的，均通过 npm 脚本或生成器自动执行。
+
+### 出版物目录工具链（以不全书为蓝本）
+
+| 命令 | 作用 |
+| --- | --- |
+| `npm run importBuquanshu` | 读取 `D:\DND5e_chm\不全书.wcp`（UTF-16LE INI）与 `速查\资源简写.htm`，把 7700+ 目录节点映射到 5etools 出版物 id，输出 `config/contents/测试/<id>.json` 初稿、`_report.json`、`_未匹配建议.md`；自动处理「纸质出版物 / 电子出版物」两个合集；子页面正文合计不超过 100 行时把子节点合并进上级（`alonepage=false`）。 |
+| `npm run refineContents` | 合并 5etools 独有的目录节点（跳过 `credits`），图鉴类节点按 `output` 索引识别类型；没有实际页面的分组节点转为 `leastname` 占位符。 |
+| `npm run fixDraftNames` | 以 `output` 中真实存在的章节/图鉴页面名为准，按 0.6、0.45 两轮阈值修正名称与类型；仍匹配不到的节点转为 `leastname` 占位，避免生成红链。 |
+| `npm run checkContents` | 校验草稿中所有非占位节点在 `output` 里是否存在对应章节或图鉴页面，输出 `_校验报告.json`；不存在的会按书汇总。 |
+
+草稿统一写在 `config/contents/测试/`，确认后再复制到 `config/contents/`；`generateContents` 会按出版物 id 原样使用 `config/contents` 里的 JSON。
+
+### 出版物首页补全
+
+`npm run page` / `npm run page:partnered` 生成 `output_page/出版物首页/*.wiki` 时，由 `src/bookHomepage.ts` 输出完整模板参数：
+
+- **来自出版物 JSON**：中文名、英文名、图像、常用缩写、规则、作者、出版社、出版日期、类别、翻译来源、常用中文昵称；
+- **自动推导**：`规则` 按出版年份加「，2024」；官方书出版社为「威世智」、类别为「威世智第一方出版」，合作第三方则用作者与「第三方出版」；
+- **图像信息**：优先取「制作组」章节 JSON 中 gallery 的「封面故事：……」标题；其次取「封面插画师：xxx / 封面画师：xxx」条目；再次取正文里以「封面」开头的描述；
+- **封面**：使用 JSON 的 `cover.path`；缺失时按 `D:\5etools-img\covers\<id>.webp` 是否存在推断 `covers-<id>.webp`；
+- **网址**：优先 `config/book-extra.json`，否则核心书用固定 D&D Beyond 地址，其余官方书按 `/sources/<id>` 推导；
+- **ISBN**：取 `config/book-extra.json`。
+
+`config/book-extra.json` 支持按出版物 id 覆盖任意字段，重跑 `npm run page` 即可生效：
+
+```json
+{
+  "XXX": {
+    "isbn10": "0786965606",
+    "isbn13": "9780786965601",
+    "url": "https://www.dndbeyond.com/sources/xxx",
+    "imageInfo": "封面描述……",
+    "image": "covers-XXX.webp",
+    "abbr": "XXX",
+    "author": "作者",
+    "publisher": "出版社",
+    "category": "威世智第一方出版"
+  }
+}
+```
+
+配套脚本：
+
+| 命令 | 作用 |
+| --- | --- |
+| `node scripts/fetch-isbn-openlibrary.mjs` | 通过 Open Library 查询 ISBN，校验 ISBN-10/13 校验位、出版年份，并只保留 Wizards 系前缀，合并写入 `config/book-extra.json`。 |
+| `node scripts/fetch-isbn.mjs` | 英文维基百科备用查询（API 容易限流，成功率低）。 |
+
+> 首页模板参数与 wiki 侧 `Module:Book` 的 `book_credit` 对应：`中文名 / 英文名 / 图像 / 图像信息 / 常用缩写 / 规则 / 首席设计师 / 作者 / 出版社 / 制图 / 出版日期 / 类别 / 国际标准书号10 / 国际标准书号13 / 网址 / 翻译来源 / 常用中文昵称`。
+
+### 规则版本标记（Rules2024）
+
+`output/contents` 下每个出版物 JSON 都带 `Rules2024` 布尔字段，图鉴条目（法术/物品/专长/怪物等）也带同名字段且跟随其来源出版物：
+
+- `true`：5.5E（2024 规则）；
+- `false`：5E（2014 规则）。
+
+自动判定规则（2024-09-17 为分界）：
+
+- 出版物必须在官方 books/adventures 列表里（homebrew 合并进来的条目不参与）；
+- 出版日期 `>= 2024-09-17` 自动标 `true`，早于该日期自动标 `false`。
+
+`config/rules-2024.json` 用于处理「末班车」和例外：
+
+```json
+{
+  "sources": [],
+  "legacySources": ["WttHC"]
+}
+```
+
+- `sources`：强制标为 5.5E（`true`），用于出版日期早于 2024-09-17、但实际采用 2024 规则的书；
+- `legacySources`：强制标为 5E（`false`），用于出版日期晚于 2024-09-17、但仍是旧版 5E 规则的书（例如写在前、赶在 5.5E 发布后出版的《怪奇物语：地狱火俱乐部》）。
+
+当前 `legacySources` 登记了 `WttHC`（Stranger Things: Welcome to the Hellfire Club，5E 旧规则）；之后发现类似情况直接加 id 即可，重跑 `npm run start` 生效。
+
+> 说明：图鉴的 `Rules2024` 不再使用 5etools 的「免费基础规则收录」标记，而是直接取该条目 `source` 对应出版物的 `Rules2024`；旧的 `basicRules2024` 字段不再导出。
+
+### 双版本兼容标记（compatible）
+
+每个出版物 JSON 还带 `compatible` 布尔字段，表示「是否同时兼容 5E 与 5.5E 两套规则」：
+
+- `Rules2024 = true` 的书默认 `compatible = true`（2024 规则向下兼容 5E）；
+- 5E 旧规则但声明兼容 2024 规则的书，`Rules2024 = false`、`compatible = true`；
+- 其余老书 `compatible = false`。
+
+`config/rules-2024.json` 的 `compatibleSources` 用于登记「5E 版本、但兼容两套规则」的书：
+
+```json
+{
+  "sources": [],
+  "legacySources": ["WttHC"],
+  "compatibleSources": ["某本5E但兼容2024的书"]
+}
+```
+
+`compatibleSources` 里的书会自动 `Rules2024 = false`、`compatible = true`；`legacySources` 里的书同样视为兼容两套。
+
+### 搜索 / 消歧义页
+
+`npm run searchPages`（或 `search:homebrew`）由 `src/generateSearchPages.ts` 为全部中英文名称生成重定向页与消歧义页，输出到 `output_page/搜索/`，并统计名称、重定向、消歧义数量。
+
+### 中文可读性规范化
+
+`src/zhNormalizer.ts` 统一中文标点（，。；：！？）、清理多余空格与异常引号；`getCnRepo` 拉取 5etools 中文数据后会调用，减少生成页面里的标点问题。
+
+### 子种族名字替换词典
+
+`npm run racetable` / `racetable:homebrew` 由 `src/generateRaceTable.ts` 生成或更新 `config/子种族名字替换词典.xlsx`。其中「是否作为单独页面存在」列由 `src/exporters/shared.ts` 的 `isStandalonePageFlag` 解析，接受 `是/否`、`true/false`、`1/0`、`yes/no` 等写法。
+
+### 命令速查
+
+```
+npm run importBuquanshu   # 不全书 -> config/contents/测试 初稿
+npm run refineContents    # 补录 5etools 独有节点、确定图鉴类型
+npm run fixDraftNames     # 按 output 页面名校准名称，未命中转占位
+npm run checkContents     # 校验草稿页面是否存在
+npm run page:partnered    # 重新生成 JSON + 页面 + 搜索页（含 homebrew）
+```

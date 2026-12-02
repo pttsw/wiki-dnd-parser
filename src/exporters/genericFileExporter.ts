@@ -6,6 +6,7 @@ import type { ExportProfile } from './profileTypes.js';
 import { buildFluffStore } from './fluff.js';
 import {
     buildAllSources,
+    buildReprintInfo,
     buildReprintMap,
     collectRelatedIds,
     escapeFileName,
@@ -20,6 +21,7 @@ import {
 import { isHomebrewMode, HOMEBREW_FILE_MAP, mergeHomebrewBilingual, isHomebrewSource, isPartneredSource } from '../homebrewLoader.js';
 import { namelistRegistry } from '../namelistRegistry.js';
 import { runWithConcurrency } from '../parallelUtils.js';
+import { isRules2024Source } from '../rules2024.js';
 
 type LoggerLike = {
     log: (source: string, message: string) => void;
@@ -216,6 +218,9 @@ const buildEntity = (
     const common = { ...split.common };
     const enOut = { ...split.en };
     const zhOut = { ...split.zh };
+    delete (common as any).basicRules2024;
+    delete (enOut as any).basicRules2024;
+    delete (zhOut as any).basicRules2024;
 
     applyEntriesHtml(enOut, logger, profile.dataType, id, 'en');
     applyEntriesHtml(zhOut, logger, profile.dataType, id, 'zh');
@@ -232,6 +237,7 @@ const buildEntity = (
         id,
         ...(isHomebrewSource(enItem.source) ? { ishomebrew: true } : {}),
         ...(isPartneredSource(enItem.source) ? { ispartnered: true } : {}),
+        Rules2024: isRules2024Source(enItem.source),
         ...common,
         source: enItem.source,
         page: enItem.page || 0,
@@ -243,6 +249,7 @@ const buildEntity = (
         },
         allSources: buildAllSources(collectRelatedIds(id, entryMap, reprintMap), entryMap),
         relatedVersions: relatedVersions.size > 0 ? [...relatedVersions] : undefined,
+        ...buildReprintInfo(enItem.reprintedAs, reprintMap.get(id) || []),
         full,
         zh: Object.keys(zhOut).length > 0 ? zhOut : null,
         en: enOut,

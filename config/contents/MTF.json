@@ -1,0 +1,3986 @@
+{
+    "_hjschema": "出版物",
+    "id": "MTF",
+    "dataType": "book",
+    "booktype": "扩展&资源",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": false,
+    "id_zh": "",
+    "order": 7,
+    "source": "MTF",
+    "cover": {
+        "path": "covers-MTF.webp",
+        "type": "internal"
+    },
+    "published": "2018-05-29",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "魔邓肯的众敌卷册",
+        "en": "Mordenkainen's Tome of Foes"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "血战",
+                "en": "The Blood War"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "伟大的舞蹈",
+                        "en": "The Great Dance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "九狱领主",
+                        "en": "Lords of the Nine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00f"
+                },
+                {
+                    "displayName": {
+                        "zh": "邪魔教团",
+                        "en": "Diabolical Cults"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03e"
+                },
+                {
+                    "displayName": {
+                        "zh": "地狱坎比翁",
+                        "en": "Infernal Cambions"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03f"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "魔鬼定制表格",
+                        "en": "Devil Customization Tables"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "044"
+                },
+                {
+                    "displayName": {
+                        "zh": "无底深渊的王子",
+                        "en": "Princes of the Abyss"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "045"
+                },
+                {
+                    "displayName": {
+                        "zh": "领主与他们的奴仆",
+                        "en": "Lords and Their Thralls"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "052"
+                },
+                {
+                    "displayName": {
+                        "zh": "恶魔恩惠",
+                        "en": "Demonic Boons"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "065"
+                },
+                {
+                    "displayName": {
+                        "zh": "恶魔坎比翁",
+                        "en": "Demonic Cambions"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "066"
+                },
+                {
+                    "displayName": {
+                        "zh": "恶魔定制表格",
+                        "en": "Demon Customization Tables"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "06b"
+                },
+                {
+                    "displayName": {
+                        "zh": "邪恶教派",
+                        "en": "Fiendish Cults"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "06c"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "矮人和灰矮人",
+                "en": "Dwarves and Duergar"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "战争的深根",
+                        "en": "The Deep Roots of War"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c1"
+                },
+                {
+                    "displayName": {
+                        "zh": "矮人",
+                        "en": "Dwarves"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c4"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰矮人",
+                        "en": "Duergar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a7"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰矮人角色",
+                        "en": "Duergar Characters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "103"
+                },
+                {
+                    "displayName": {
+                        "zh": "矮人（灰矮人)",
+                        "en": "Dwarf (Duergar)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "矮人表格",
+                        "en": "Dwarf Tables"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "104"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰矮人表格",
+                        "en": "Duergar Tables"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "108"
+                }
+            ],
+            "alonepage": true,
+            "id": "0c0"
+        },
+        {
+            "displayName": {
+                "zh": "吉斯人及其无尽战争",
+                "en": "Gith and Their Endless War"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 4
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "吉斯洋基人",
+                        "en": "Githyanki"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "13c"
+                },
+                {
+                    "displayName": {
+                        "zh": "吉斯泽莱人",
+                        "en": "Githzerai"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "131"
+                },
+                {
+                    "displayName": {
+                        "zh": "吉斯人角色",
+                        "en": "Gith Characters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "13f"
+                },
+                {
+                    "displayName": {
+                        "zh": "吉斯人（吉斯洋基人)",
+                        "en": "Gith (Githyanki)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "吉斯人（吉斯泽莱人)",
+                        "en": "Gith (Githzerai)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "吉斯人表格",
+                        "en": "Gith Tables"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "141"
+                }
+            ],
+            "alonepage": true,
+            "id": "10c"
+        },
+        {
+            "displayName": {
+                "zh": "怪物图鉴",
+                "en": "Bestiary"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 6
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "怨魂",
+                        "en": "Allip"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "197"
+                },
+                {
+                    "displayName": {
+                        "zh": "星界巨舰兽",
+                        "en": "Astral Dreadnought"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "198"
+                },
+                {
+                    "displayName": {
+                        "zh": "潜猎兽",
+                        "en": "Balhannoth"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "199"
+                },
+                {
+                    "displayName": {
+                        "zh": "分灵妖",
+                        "en": "Berbalang"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19a"
+                },
+                {
+                    "displayName": {
+                        "zh": "骨爪",
+                        "en": "Boneclaw"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19b"
+                },
+                {
+                    "displayName": {
+                        "zh": "掮尸者",
+                        "en": "Cadaver Collector"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19c"
+                },
+                {
+                    "displayName": {
+                        "zh": "锁喉怪",
+                        "en": "Choker"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19d"
+                },
+                {
+                    "displayName": {
+                        "zh": "发条机械",
+                        "en": "Clockworks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19e"
+                },
+                {
+                    "displayName": {
+                        "zh": "尸魔花",
+                        "en": "Corpse Flower"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19f"
+                },
+                {
+                    "displayName": {
+                        "zh": "败契者",
+                        "en": "Deathlock"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a0"
+                },
+                {
+                    "displayName": {
+                        "zh": "恶魔",
+                        "en": "Demons"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a1"
+                },
+                {
+                    "displayName": {
+                        "zh": "恶魔：恶魔领主",
+                        "en": "Demons: Demon Lords"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a2"
+                },
+                {
+                    "displayName": {
+                        "zh": "迪洛矮人",
+                        "en": "Derro"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a3"
+                },
+                {
+                    "displayName": {
+                        "zh": "魔鬼",
+                        "en": "Devils"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a4"
+                },
+                {
+                    "displayName": {
+                        "zh": "魔鬼：大魔鬼",
+                        "en": "Devils: Archdevils"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "卓尔",
+                        "en": "Drow"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a6"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰矮人",
+                        "en": "Duergar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a7"
+                },
+                {
+                    "displayName": {
+                        "zh": "圣灵幻影",
+                        "en": "Eidolon"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a8"
+                },
+                {
+                    "displayName": {
+                        "zh": "雅灵",
+                        "en": "Eladrin"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a9"
+                },
+                {
+                    "displayName": {
+                        "zh": "上古元素",
+                        "en": "Elder Elementals"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1aa"
+                },
+                {
+                    "displayName": {
+                        "zh": "元素侍从",
+                        "en": "Elemental Myrmidons"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ab"
+                },
+                {
+                    "displayName": {
+                        "zh": "冰鲵",
+                        "en": "Frost Salamander"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ac"
+                },
+                {
+                    "displayName": {
+                        "zh": "诘弗人",
+                        "en": "Giff"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ad"
+                },
+                {
+                    "displayName": {
+                        "zh": "吉斯人",
+                        "en": "Gith"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰袋兽",
+                        "en": "Gray Render"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1af"
+                },
+                {
+                    "displayName": {
+                        "zh": "嚎兽",
+                        "en": "Howler"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b0"
+                },
+                {
+                    "displayName": {
+                        "zh": "地刺虫",
+                        "en": "Kruthiks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b1"
+                },
+                {
+                    "displayName": {
+                        "zh": "猎杀者",
+                        "en": "Marut"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b2"
+                },
+                {
+                    "displayName": {
+                        "zh": "鬾魊",
+                        "en": "Meazel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b3"
+                },
+                {
+                    "displayName": {
+                        "zh": "那加帕",
+                        "en": "Nagpa"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b4"
+                },
+                {
+                    "displayName": {
+                        "zh": "伏行夜影",
+                        "en": "Nightwalker"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b5"
+                },
+                {
+                    "displayName": {
+                        "zh": "蚀心软泥",
+                        "en": "Oblex"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b6"
+                },
+                {
+                    "displayName": {
+                        "zh": "食人魔们",
+                        "en": "Ogres"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b7"
+                },
+                {
+                    "displayName": {
+                        "zh": "猎魔蛛",
+                        "en": "Retriever"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b8"
+                },
+                {
+                    "displayName": {
+                        "zh": "影灵",
+                        "en": "Shadar-kai"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b9"
+                },
+                {
+                    "displayName": {
+                        "zh": "潜伏客",
+                        "en": "Skulk"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ba"
+                },
+                {
+                    "displayName": {
+                        "zh": "骸骨之主",
+                        "en": "Skull Lord"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1bb"
+                },
+                {
+                    "displayName": {
+                        "zh": "哀恸魔",
+                        "en": "Sorrowsworn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "星之子",
+                        "en": "Star Spawn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1bd"
+                },
+                {
+                    "displayName": {
+                        "zh": "骑蛛",
+                        "en": "Steeders"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1be"
+                },
+                {
+                    "displayName": {
+                        "zh": "钢铁掠食兽",
+                        "en": "Steel Predator"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1bf"
+                },
+                {
+                    "displayName": {
+                        "zh": "诅咒石化人",
+                        "en": "Stone Cursed"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c0"
+                },
+                {
+                    "displayName": {
+                        "zh": "剑下鬼",
+                        "en": "Sword Wraith"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c1"
+                },
+                {
+                    "displayName": {
+                        "zh": "龟人们",
+                        "en": "Tortles"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c2"
+                },
+                {
+                    "displayName": {
+                        "zh": "巨魔",
+                        "en": "Trolls"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "吸血鬼迷雾",
+                        "en": "Vampiric Mist"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c4"
+                },
+                {
+                    "displayName": {
+                        "zh": "尤格罗斯魔",
+                        "en": "Yugoloths"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c5"
+                }
+            ],
+            "alonepage": true,
+            "id": "194"
+        },
+        {
+            "displayName": {
+                "zh": "背景",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "九狱君王",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "矮人",
+                        "en": "Dwarves"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c4"
+                },
+                {
+                    "displayName": {
+                        "zh": "精灵（雅灵)",
+                        "en": "Elf (Eladrin)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "分裂的种族",
+                                "en": "A Race Divided"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "06e"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "精灵的族群",
+                                "en": "The Elven Diaspora"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "06f"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "生于冥想之中",
+                                "en": "Living in Reverie"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "070"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "精灵的视点",
+                                "en": "The Elven Outlook"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "078"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "精灵与魔法",
+                                "en": "Elves and Magic"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "07f"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "席尔德林",
+                                "en": "The Seldarine"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "科瑞隆·拉瑞利安",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "哈娜丽·瑟拉妮尔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "拉贝拉斯·因诺维斯",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "瑞里芬·莱勒菲",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "莎罕妮·月弓",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "深海·塞悉拉",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "阿梵多",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "083"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "永聚岛",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "雅灵与妖精荒野",
+                                "en": "Eladrin and the Feywild"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "093"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "卓尔",
+                                "en": "Drow"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "罗丝本尊的映射",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "血与毒的社会",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "母系统治",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "暗夜劫掠者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "奴隶与地位",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "席尔德林",
+                                        "en": "The Seldarine"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "083"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔网连接",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "蜡融妖",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "卓尔",
+                                        "en": "Drow"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "1a6"
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1a6"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "鸦后与影灵",
+                                "en": "The Raven Queen and the Shadar-kai"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "鸦后的起源",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "陨落之后",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "鸦后的仆役",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "0ac"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "吉斯人（吉斯洋基人)",
+                        "en": "Gith (Githyanki)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "半身人和侏儒",
+                        "en": "Halflings and Gnomes"
+                    },
+                    "ordinal": {
+                        "type": "chapter",
+                        "identifier": 5
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "144"
+                },
+                {
+                    "displayName": {
+                        "zh": "定制表格",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "恶魔定制表格",
+                                "en": "Demon Customization Tables"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "06b"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "半身人和侏儒",
+                                "en": "Halflings and Gnomes"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "144"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "吉斯人",
+                                "en": "Gith"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1ae"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "邪魔教团",
+                        "en": "Diabolical Cults"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03e"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "种族",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "提夫林亚种",
+                        "en": "Tiefling Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "精灵亚种",
+                        "en": "Elf Subraces"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0bd"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰矮人",
+                        "en": "Duergar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a7"
+                },
+                {
+                    "displayName": {
+                        "zh": "吉斯人（吉斯洋基人)",
+                        "en": "Gith (Githyanki)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "侏儒",
+                        "en": "Gnomes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "167"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "图鉴",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "异怪",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "潜猎兽",
+                                "en": "Balhannoth"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "199"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "分灵妖",
+                                "en": "Berbalang"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "19a"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "锁喉怪",
+                                "en": "Choker"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "19d"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "星之子",
+                                "en": "Star Spawn"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "星之子战栗者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "星之子巨怪",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "星之子",
+                                        "en": "Star Spawn"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "1bd"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "星之子切裂者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "星之子先知",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1bd"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "野兽",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "骑蛛",
+                                "en": "Steeders"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1be"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "构装",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "掮尸者",
+                                "en": "Cadaver Collector"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "19c"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "发条机械",
+                                "en": "Clockworks"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "钢铁眼镜蛇",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "橡木投射机",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "青铜监视者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "岩石守卫者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "19e"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "猎杀者",
+                                "en": "Marut"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1b2"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "钢铁掠食兽",
+                                "en": "Steel Predator"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1bf"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "诅咒石化人",
+                                "en": "Stone Cursed"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1c0"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "地狱火机车",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "猎魔蛛",
+                                "en": "Retriever"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1b8"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "元素",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "上古元素",
+                                "en": "Elder Elementals"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "利维坦",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "菲涅克斯",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "古岚",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "扎拉坦",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1aa"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "元素侍从",
+                                "en": "Elemental Myrmidons"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1ab"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "冰鲵",
+                                "en": "Frost Salamander"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1ac"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "妖精",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "雅灵",
+                                "en": "Eladrin"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "春之雅灵",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "夏之雅灵",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "秋之雅灵",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "冬之雅灵",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1a9"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "邪魔",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "恶魔",
+                                "en": "Demons"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "懒惰魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "铁骑魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "布雷祖魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "恶灵魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "食尸魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "狼蛇魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "掠魂魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "畸魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "巨颅魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "水鳗魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "深渊行尸",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1a1"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "恶魔：恶魔领主",
+                                "en": "Demons: Demon Lords"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "巴弗灭",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "狄摩高根",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "弗拉兹厄鲁",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "格拉兹特",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "朱庇莱克斯",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "奥喀斯",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "耶诺古",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "祖格莫伊",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1a2"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔鬼",
+                                "en": "Devils"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "亚比莎龙魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "安祖魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "莫瑞魔（军团魔）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魇骑魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "臃肿魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "奥顿魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1a4"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔鬼：大魔鬼",
+                                "en": "Devils: Archdevils"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "巴艾尔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "格殷永",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "胡提金",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "摩洛克",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "提提威鲁斯",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "扎瑞尔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1a5"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "尤格罗斯魔",
+                                "en": "Yugoloths"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "披甲罗斯魔（卡诺罗斯魔）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "强硬罗斯魔（德格罗斯魔）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "水生罗斯魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "引渡罗斯魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "瘟疫罗斯魔（欧诺罗斯魔）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "督裁罗斯魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1c5"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "嚎兽",
+                                "en": "Howler"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1b0"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "巨人",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "食人魔",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "食人魔攻城锤",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "食人魔弩炮手",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "食人魔链斗士",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "食人魔轿舆",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "巨魔",
+                                "en": "Trolls"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "恐怖巨魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "腐朽巨魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灵体巨魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "毒液巨魔",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1c3"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "类人",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "迪洛矮人",
+                                "en": "Derro"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1a3"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "卓尔",
+                                "en": "Drow"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "卓尔蜘蛛法师",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "卓尔受宠侍父",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "卓尔家族指挥",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "卓尔审判官",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "卓尔主母",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "卓尔幽影刃",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1a6"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "灰矮人",
+                                "en": "Duergar"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "灰矮人霸主",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灰矮人凿岩者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灰矮人凯沃拉骑兵",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灰矮人心灵大师",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灰矮人尖啸者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灰矮人魂刃使",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灰矮人岩石守卫",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灰矮人督军",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灰矮人萨隆长枪兵",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1a7"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "诘弗河马人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "吉斯人（吉斯洋基人)",
+                                "en": "Gith (Githyanki)"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "吉斯洋基人",
+                                        "en": "Githyanki"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "13c"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "吉斯泽莱人",
+                                        "en": "Githzerai"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "131"
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "鬾魊",
+                                "en": "Meazel"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1b3"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "那加帕",
+                                "en": "Nagpa"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1b4"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "影灵",
+                                "en": "Shadar-kai"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "幽暗编织者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "影舞者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灵魂贩子",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1b9"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "潜伏客",
+                                "en": "Skulk"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1ba"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "龟人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "怪兽",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "星界巨舰兽",
+                                "en": "Astral Dreadnought"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "198"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "灰袋兽",
+                                "en": "Gray Render"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1af"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "地刺虫",
+                                "en": "Kruthiks"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1b1"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "哀恸魔",
+                                "en": "Sorrowsworn"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "愤怒",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "饥饿",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "孤独",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "失落",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "悲惨",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1bc"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "泥怪",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "蚀心软泥",
+                                "en": "Oblex"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1b6"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "植物",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "尸魔花",
+                                "en": "Corpse Flower"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "19f"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "亡灵",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "怨魂",
+                                "en": "Allip"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "197"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "骨爪",
+                                "en": "Boneclaw"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "19b"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "败契者",
+                                "en": "Deathlock"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1a0"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "圣灵幻影",
+                                "en": "Eidolon"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1a8"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "伏形夜影",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "骸骨之主",
+                                "en": "Skull Lord"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1bb"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "剑魂（剑之缚灵）",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "吸血鬼迷雾",
+                                "en": "Vampiric Mist"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1c4"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "上古邪物的祝福",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

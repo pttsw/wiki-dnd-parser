@@ -1,4 +1,5 @@
 import { promises as fs } from 'fs';
+import { isRules2024Source } from '../rules2024.js';
 import path from 'path';
 
 interface SpellData {
@@ -18,7 +19,7 @@ interface SpellData {
         name: string;
         source: string;
     }>;
-    basicRules2024?: boolean;
+    Rules2024?: boolean;
     ishomebrew?: boolean;
     ispartnered?: boolean;
 }
@@ -38,7 +39,7 @@ const generateSpellNameList = async (
         name_zh: item.displayName?.zh || item.displayName?.en || '',
         level: item.level ?? 0,
         classes: item.classes ?? [],
-        basicRules2024: !!item.basicRules2024,
+        Rules2024: isRules2024Source(item.source),
         ...(item.ishomebrew ? { ishomebrew: true } : {}),
         ...(item.ispartnered ? { ispartnered: true } : {})
     }));

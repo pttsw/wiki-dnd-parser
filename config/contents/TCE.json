@@ -1,0 +1,2438 @@
+{
+    "_hjschema": "出版物",
+    "id": "TCE",
+    "dataType": "book",
+    "booktype": "扩展&资源",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 7,
+    "source": "TCE",
+    "cover": {
+        "path": "covers-TCE.webp",
+        "type": "internal"
+    },
+    "published": "2020-11-17",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "塔莎的万事坩埚",
+        "en": "Tasha's Cauldron of Everything"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "使用本书",
+                "en": "Using This Book"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "在这里，你能找到",
+                        "en": "What You'll Find Within"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "001"
+                },
+                {
+                    "displayName": {
+                        "zh": "这都是可选的",
+                        "en": "It's All Optional"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "002"
+                },
+                {
+                    "displayName": {
+                        "zh": "需谨记的十条规则",
+                        "en": "Ten Rules to Remember"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "004"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "角色选项",
+                "en": "Character Options"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "定制你的出身",
+                        "en": "Customizing Your Origin"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "011"
+                },
+                {
+                    "displayName": {
+                        "zh": "转换技能",
+                        "en": "Changing a Skill"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "017"
+                },
+                {
+                    "displayName": {
+                        "zh": "转换子职",
+                        "en": "Changing Your Subclass"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                },
+                {
+                    "displayName": {
+                        "zh": "各个世界中的奇械师",
+                        "en": "Artificers in Many Worlds"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01c"
+                },
+                {
+                    "displayName": {
+                        "zh": "专长",
+                        "en": "Feats"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ce"
+                },
+                {
+                    "displayName": {
+                        "zh": "定制角色",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "定制血统",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "职业",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "野蛮人",
+                                "en": "Barbarian"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "狂野魔法道途",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "野兽道途",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "07b"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "吟游诗人",
+                                "en": "Bard"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "创造学院",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "雄辩学院",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "08b"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "牧师",
+                                "en": "Cleric"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "秩序领域",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "和平领域",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "暮光领域",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "09d"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "德鲁伊",
+                                "en": "Druid"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "孢子结社",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "星辰结社（旧版）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "野火结社",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "0be"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "战士",
+                                "en": "Fighter"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "符文骑士",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "灵能武士（旧版）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "战技选项",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "战斗大师构筑",
+                                        "en": "Battle Master Builds"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "013"
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "0da"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "武僧",
+                                "en": "Monk"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "命流宗（旧版）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "星我宗",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "112"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "圣武士",
+                                "en": "Paladin"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "荣耀之誓（旧版）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "守望之誓",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "12d"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "游侠",
+                                "en": "Ranger"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "妖精漫游者（旧版）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "集群牧者",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "驯兽师伴侣（旧版）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "150"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "游荡者",
+                                "en": "Rogue"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "鬼魅",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魂刃（旧版）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "172"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "术士",
+                                "en": "Sorcerer"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "畸变心智",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "时械之魂（旧版）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "186"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔契师",
+                                "en": "Warlock"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "魔能祈唤选项",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "深海意志",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "巨灵",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "19d"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "法师",
+                                "en": "Wizard"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "剑咏（旧版）",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "书士会",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "1bc"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "奇械师",
+                                "en": "Artificer"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "炼金师",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔炮师",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "战地匠师",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "装甲师",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "leastname",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "奇械师",
+                                        "en": "Artificer"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "01b"
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "奇械师",
+                                        "en": "Artificer"
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": true,
+                                    "id": "01b"
+                                }
+                            ],
+                            "alonepage": true,
+                            "id": "01b"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "010"
+        },
+        {
+            "displayName": {
+                "zh": "团队赞助人",
+                "en": "Group Patrons"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 2
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "如何运作赞助者",
+                        "en": "How Patrons Work"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1df"
+                },
+                {
+                    "displayName": {
+                        "zh": "示例赞助人",
+                        "en": "Example Patrons"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1e3"
+                },
+                {
+                    "displayName": {
+                        "zh": "我是大老板",
+                        "en": "Being Your Own Patron"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "236"
+                }
+            ],
+            "alonepage": true,
+            "id": "1de"
+        },
+        {
+            "displayName": {
+                "zh": "魔法杂物间",
+                "en": "Magical Miscellany"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "法术",
+                        "en": "Spells"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "法术列表",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "个性化法术",
+                                "en": "Personalizing Spells"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": "2bc"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "法术详述",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "戏法",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "一环",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "二环",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "三环",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "四环",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "五环",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "六环",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "七环",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "九环",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": false,
+                    "id": "238"
+                },
+                {
+                    "displayName": {
+                        "zh": "魔法物品",
+                        "en": "Magic Items"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "魔法物品列表",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法物品详述",
+                                "en": "Magic Item Descriptions"
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "非普通",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "极珍稀",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "神器",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法刺青",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": "2bf"
+                        }
+                    ],
+                    "alonepage": false,
+                    "id": "2bd"
+                },
+                {
+                    "displayName": {
+                        "zh": "魔法文身",
+                        "en": "Magic Tattoos"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2be"
+                }
+            ],
+            "alonepage": true,
+            "id": "237"
+        },
+        {
+            "displayName": {
+                "zh": "地下城主工具",
+                "en": "Dungeon Master's Tools"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 4
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "第零回",
+                        "en": "Session Zero"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "341"
+                },
+                {
+                    "displayName": {
+                        "zh": "协力者",
+                        "en": "Sidekicks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "349"
+                },
+                {
+                    "displayName": {
+                        "zh": "协力者",
+                        "en": "Sidekicks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "349"
+                },
+                {
+                    "displayName": {
+                        "zh": "协力者",
+                        "en": "Sidekicks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "349"
+                },
+                {
+                    "displayName": {
+                        "zh": "协力者",
+                        "en": "Sidekicks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "349"
+                },
+                {
+                    "displayName": {
+                        "zh": "与怪物进行交涉",
+                        "en": "Parleying with Monsters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "375"
+                },
+                {
+                    "displayName": {
+                        "zh": "环境灾害",
+                        "en": "Environmental Hazards"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "378"
+                },
+                {
+                    "displayName": {
+                        "zh": "谜题",
+                        "en": "Puzzles"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39c"
+                },
+                {
+                    "displayName": {
+                        "zh": "为何使用谜题？",
+                        "en": "Why Use Puzzles?"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39d"
+                },
+                {
+                    "displayName": {
+                        "zh": "生物画作",
+                        "en": "Creature Paintings"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a2"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒失步伐",
+                        "en": "Reckless Steps"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a9"
+                },
+                {
+                    "displayName": {
+                        "zh": "骷髅钥匙",
+                        "en": "Skeleton Keys"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3b2"
+                },
+                {
+                    "displayName": {
+                        "zh": "所有的美物",
+                        "en": "All That Glitters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "眼魔之眼",
+                        "en": "Eye of the Beholder"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3cb"
+                },
+                {
+                    "displayName": {
+                        "zh": "四乘四",
+                        "en": "Four by Four"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d7"
+                },
+                {
+                    "displayName": {
+                        "zh": "虚幻岛",
+                        "en": "Illusive Island"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e0"
+                },
+                {
+                    "displayName": {
+                        "zh": "材料成分",
+                        "en": "Material Components"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3ef"
+                },
+                {
+                    "displayName": {
+                        "zh": "仅限成员",
+                        "en": "Members Only"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3fd"
+                },
+                {
+                    "displayName": {
+                        "zh": "确切零钱",
+                        "en": "Exact Change"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "409"
+                },
+                {
+                    "displayName": {
+                        "zh": "四象",
+                        "en": "Four Elements"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "411"
+                },
+                {
+                    "displayName": {
+                        "zh": "鬼祟走廊",
+                        "en": "Haunted Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "41e"
+                },
+                {
+                    "displayName": {
+                        "zh": "菜单上有什么",
+                        "en": "What's on the Menu"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "42b"
+                },
+                {
+                    "displayName": {
+                        "zh": "谜题讲义",
+                        "en": "Puzzle Handouts"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "438"
+                }
+            ],
+            "alonepage": true,
+            "id": "340"
+        },
+        {
+            "displayName": {
+                "zh": "团队赞助人",
+                "en": "Group Patrons"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "犯罪集团",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "行会",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "教团",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "军事组织",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "君主",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "权贵",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "学术机构",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "远古存在",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "自己成为赞助者",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "1de"
+        },
+        {
+            "displayName": {
+                "zh": "地下城主工具",
+                "en": "Dungeon Master's Tools"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "第零回",
+                        "en": "Session Zero"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "341"
+                },
+                {
+                    "displayName": {
+                        "zh": "协力者",
+                        "en": "Sidekicks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "施法者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "武者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "专家",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "349"
+                },
+                {
+                    "displayName": {
+                        "zh": "与怪物进行交涉",
+                        "en": "Parleying with Monsters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "检视怪物",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "怪物偏好",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "375"
+                },
+                {
+                    "displayName": {
+                        "zh": "环境灾害",
+                        "en": "Environmental Hazards"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "超自然区域",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "祝福之辉",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "遥远国度",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "闹鬼",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "虫灾",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "镜像区",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "心灵共振",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法崩溃",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魔法现象",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "奥法风暴",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "情感回荡",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔法泉",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "魔菇",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "拟身怪群落",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "原初果实",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "奇异道路",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "自然灾害",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "雪崩",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "落水",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "坠落至生物上",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "自然灾害的法术替代品",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "text",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "378"
+                },
+                {
+                    "displayName": {
+                        "zh": "谜题",
+                        "en": "Puzzles"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "生物画作",
+                                "en": "Creature Paintings"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "3a2"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "冒失步伐",
+                                "en": "Reckless Steps"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "3a9"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "骷髅钥匙",
+                                "en": "Skeleton Keys"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "3b2"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "金玉其外",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "眼魔之眼",
+                                "en": "Eye of the Beholder"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "3cb"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "四乘四",
+                                "en": "Four by Four"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "3d7"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "虚幻岛",
+                                "en": "Illusive Island"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "3e0"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "材料成分",
+                                "en": "Material Components"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "3ef"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "仅限成员",
+                                "en": "Members Only"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "3fd"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "确切零钱",
+                                "en": "Exact Change"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "409"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "四元素",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "鬼祟走廊",
+                                "en": "Haunted Hallway"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "41e"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "菜单上有什么",
+                                "en": "What's on the Menu"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "42b"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "玩家展示用材料",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "39c"
+                }
+            ],
+            "alonepage": true,
+            "id": "340"
+        }
+    ]
+}

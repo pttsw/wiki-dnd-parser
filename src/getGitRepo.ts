@@ -4,6 +4,7 @@ import { execSync } from 'child_process';
 import path from 'path';
 import config from './config.js';
 import { resolveCopiesInBothDirectories, resolveCopiesInHomebrewDirectories } from './copyResolver.js';
+import { normalizeChineseDirectory } from './zhNormalizer.js';
 
 interface ChangedArray {
     name: string;
@@ -1473,6 +1474,13 @@ const getHomebrewRepoData = async (
         consolidateHomebrewData(zhHomebrewDataPath),
     ]);
     console.log(`[${getTimestamp()}] homebrew 数据合并完成`);
+
+    // 第4步：中文可读性规范化（半角标点、省略号、中英间距）
+    console.log(`[${getTimestamp()}] 开始 homebrew 中文可读性规范化...`);
+    const homebrewZhNorm = await normalizeChineseDirectory(zhHomebrewDataPath);
+    console.log(
+        `[${getTimestamp()}] homebrew 中文规范化完成：扫描 ${homebrewZhNorm.files} 个文件，改写 ${homebrewZhNorm.changedFiles} 个（${homebrewZhNorm.changedStrings} 处），用时 ${(homebrewZhNorm.elapsedMs / 1000).toFixed(1)}s`
+    );
 };
 
 (async () => {
@@ -1572,6 +1580,13 @@ const getHomebrewRepoData = async (
     } else {
         console.log(`[${getTimestamp()}] SUCCESS: _copy 处理完成！`);
     }
-    
+
+    // 中文可读性规范化（半角标点 → 全角、...... → ……、中英文之间补空格）
+    console.log(`[${getTimestamp()}] 开始中文可读性规范化...`);
+    const zhNorm = await normalizeChineseDirectory(zhDataPath);
+    console.log(
+        `[${getTimestamp()}] 中文规范化完成：扫描 ${zhNorm.files} 个文件，改写 ${zhNorm.changedFiles} 个（${zhNorm.changedStrings} 处），用时 ${(zhNorm.elapsedMs / 1000).toFixed(1)}s`
+    );
+
     // console.log(`[${getTimestamp()}] success`);
 })();

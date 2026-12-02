@@ -23,9 +23,42 @@ interface SubraceFromXlsx {
     子种族来源: string;
     子种族全名: string;
     原名全文: string;
+    是否作为单独页面存在?: string;
 }
 
-const XLSX_HEADER = ['母种族', '母种族原名', '母种族来源', '子种族缀名', '缀名原名', '子种族来源', '子种族全名', '原名全文'];
+const XLSX_HEADER = ['母种族', '母种族原名', '母种族来源', '子种族缀名', '缀名原名', '子种族来源', '子种族全名', '原名全文', '是否作为单独页面存在'];
+
+/** 表格里的名字可能带全角/半角括号或多余空格，比较前统一处理 */
+const normalizeKeyPart = (value: unknown): string =>
+    String(value ?? '')
+        .replace(/（/g, '(')
+        .replace(/）/g, ')')
+        .replace(/\s+/g, '')
+        .toLowerCase();
+
+/** 组合出「母种族/子种族 × 中英文」的所有匹配键，避免因中文名缺失或括号写法不同重复新增 */
+const buildMatchKeys = (
+    parentNames: string[],
+    suffixNames: string[],
+    parentSource: string,
+    subraceSource: string
+): string[] => {
+    const parents = parentNames.filter(Boolean);
+    const suffixes = suffixNames.filter(Boolean);
+    const ps = normalizeKeyPart(parentSource);
+    const ss = normalizeKeyPart(subraceSource);
+    const keys = new Set<string>();
+    for (const parent of parents) {
+        for (const suffix of (suffixes.length ? suffixes : [''])) {
+            keys.add(`${normalizeKeyPart(parent)}|${ps}|${normalizeKeyPart(suffix)}|${ss}`);
+        }
+    }
+    return [...keys];
+};
+
+/** 去掉名字里的括号补充（如「精灵（赞迪卡）」→「精灵」），用于拼接全名 */
+const baseName = (value: string): string =>
+    String(value ?? '').replace(/[（(][^）)]*[）)]/g, '').trim();
 
 const loadRaceData = async (): Promise<{ race: any[]; subrace: any[] }> => {
     const filePath = fromRoot('input', '5e-cn', 'data', 'races.json');
@@ -165,8 +198,10 @@ const generateFullName = (subrace: SubraceFromInput): { fullName: string; fullEN
     }
 
     return {
-        fullName: `${subrace.subraceName}${subrace.raceName}`,
-        fullENGName: `${subrace.subraceENGName} ${subrace.raceENGName}`,
+        fullName: `${subrace.subraceName}${baseName(subrace.raceName)}`,
+        fullENGName: subrace.subraceENGName
+            ? `${subrace.subraceENGName} ${baseName(subrace.raceENGName)}`.trim()
+            : baseName(subrace.raceENGName),
     };
 };
 
@@ -179,17 +214,31 @@ const main = async () => {
     const inputSubraces = extractSubracesFromInput(raceData);
     const xlsxKeySet = new Set<string>();
 
+    // 已存在的条目：中英文名都参与匹配，避免中文缺失/括号写法不同导致重复新增
     for (const row of rows) {
-        const key = `${row.母种族}|${row.母种族来源}|${row.缀名原名 || ''}|${row.子种族来源}`;
-        xlsxKeySet.add(key);
+        const parentNames = [row.母种族原名, row.母种族].filter(Boolean) as string[];
+        const suffixNames = [row.缀名原名, row.子种族缀名].filter(Boolean) as string[];
+        for (const key of buildMatchKeys(parentNames, suffixNames, row.母种族来源, row.子种族来源)) {
+            xlsxKeySet.add(key);
+        }
     }
 
     const missing: SubraceFromInput[] = [];
+    const seenMissing = new Set<string>();
     for (const sub of inputSubraces) {
-        const key = `${sub.raceName}|${sub.raceSource}|${sub.subraceENGName}|${sub.subraceSource}`;
-        if (!xlsxKeySet.has(key)) {
-            missing.push(sub);
-        }
+        if (!sub.raceName && !sub.raceENGName) continue;
+        const keys = buildMatchKeys(
+            [sub.raceENGName, sub.raceName],
+            [sub.subraceENGName, sub.subraceName],
+            sub.raceSource,
+            sub.subraceSource
+        );
+        if (keys.some((key) => xlsxKeySet.has(key))) continue;
+        // 同一次运行里也不要重复添加
+        const uniqueKey = keys[0] || `${sub.raceName}|${sub.raceSource}|${sub.subraceENGName}|${sub.subraceSource}`;
+        if (seenMissing.has(uniqueKey)) continue;
+        seenMissing.add(uniqueKey);
+        missing.push(sub);
     }
 
     if (missing.length === 0) {
@@ -197,16 +246,14 @@ const main = async () => {
         return;
     }
 
-    console.log(`发现 ${missing.length} 个缺失的子种族，正在补充...`);
+    const dryRun = process.argv.includes('--dry-run');
+    console.log(`发现 ${missing.length} 个缺失的子种族${dryRun ? '（dry-run，不写入）' : ''}：`);
 
+    const newRows: SubraceFromXlsx[] = [];
     for (const sub of missing) {
         const { fullName, fullENGName } = generateFullName(sub);
         console.log(`  + ${sub.raceName} | ${sub.subraceName} -> ${fullName}`);
-    }
-
-    for (const sub of missing) {
-        const { fullName, fullENGName } = generateFullName(sub);
-        const newRow: SubraceFromXlsx = {
+        newRows.push({
             母种族: sub.raceName,
             母种族原名: sub.raceENGName,
             母种族来源: sub.raceSource,
@@ -215,18 +262,28 @@ const main = async () => {
             子种族来源: sub.subraceSource,
             子种族全名: fullName,
             原名全文: fullENGName,
-        };
-        rows.push(newRow);
+            是否作为单独页面存在: '',
+        });
     }
 
-    const newWorksheet = XLSX.utils.json_to_sheet(rows, { header: XLSX_HEADER });
-    workbook.Sheets[sheetName] = newWorksheet;
+    if (dryRun) {
+        console.log('dry-run 结束，未写入文件');
+        return;
+    }
+
+    // 追加到现有工作表，保留其它 sheet 和已有数据（不再整表重建）
+    const worksheet = workbook.Sheets[sheetName];
+    XLSX.utils.sheet_add_json(worksheet, newRows, {
+        header: XLSX_HEADER,
+        skipHeader: true,
+        origin: -1,
+    });
 
     const outputPath = fromRoot('config', '子种族名字替换词典.xlsx');
     XLSX.writeFile(workbook, outputPath);
 
     console.log(`✓ 已补充 ${missing.length} 个子种族到 ${outputPath}`);
-    console.log(`  总计：${rows.length} 个子种族`);
+    console.log(`  总计：${rows.length + newRows.length} 个子种族`);
 };
 
 main().catch(console.error);

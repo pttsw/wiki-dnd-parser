@@ -1,4 +1,5 @@
 import {
+import { isRules2024Source } from './rules2024.js';
     BookContents,
     BookFile,
     BookFileEntry,
@@ -831,7 +832,7 @@ class ItemMasteryMgr implements DataMgr<ItemMastery> {
                     html: parseContent(enMastery.entries || []),
                 },
                 srd52: enMastery.srd52,
-                basicRules2024: enMastery.basicRules2024,
+                Rules2024: isRules2024Source(enMastery.source),
                 freeRules2024: enMastery.freeRules2024,
             };
 
@@ -1093,6 +1094,7 @@ class BaseItemMgr implements DataMgr<ItemFileEntry> {
             );
 
             const common = { ...split.common };
+            delete (common as any).basicRules2024;
             if (weaponGroup.common) {
                 applyWeaponDerived(weaponGroup.common, enItem);
                 common.weapon = weaponGroup.common;
@@ -1142,7 +1144,7 @@ class BaseItemMgr implements DataMgr<ItemFileEntry> {
                 dataType: 'item',
                 uid: `item_${id}`,
                 id: id,
-                basicRules2024: !!((enItem as any).basicRules2024 || (enItem as any).edition === 'one' || (typeof enItem.source === 'string' && enItem.source.startsWith('X'))),
+                Rules2024: isRules2024Source((enItem as any).source),
                 ...common,
                 translator,
                 isBaseItem: true,
@@ -1364,6 +1366,7 @@ class ItemMgr implements DataMgr<ItemFileEntry> {
             );
 
             const common = { ...split.common };
+            delete (common as any).basicRules2024;
             if (weaponGroup.common) {
                 applyWeaponDerived(weaponGroup.common, enItem);
                 common.weapon = weaponGroup.common;
@@ -1646,6 +1649,7 @@ class MagicVariantMgr implements DataMgr<MagicVariantEntry> {
             );
 
             const common = { ...split.common };
+            delete (common as any).basicRules2024;
             if (weaponGroup.common) {
                 common.weapon = weaponGroup.common;
             }
@@ -1701,7 +1705,7 @@ class MagicVariantMgr implements DataMgr<MagicVariantEntry> {
                 dataType: 'item',
                 uid: `item_${id}`,
                 id: id,
-                basicRules2024: !!((enItem as any).basicRules2024 || (enItem as any).edition === 'one' || (typeof enItem.source === 'string' && enItem.source.startsWith('X'))),
+                Rules2024: isRules2024Source((enItem as any).source),
                 ...common,
                 translator,
                 rarity: enItem.inherits?.rarity || enItem.rarity,
@@ -1922,6 +1926,7 @@ class SpellMgr implements DataMgr<SpellFileEntry> {
                 englishOnlyKeys: getEnglishOnlyKeys('spell'),
             });
             const common = { ...split.common };
+            delete (common as any).basicRules2024;
             const enOut = { ...split.en };
             const zhOut = { ...split.zh };
 
@@ -1952,7 +1957,7 @@ class SpellMgr implements DataMgr<SpellFileEntry> {
                 dataType: 'spell',
                 uid: `spell_${id}`,
                 id: id,
-                basicRules2024: !!((enSpell as any).basicRules2024 || (enSpell as any).edition === 'one' || (typeof enSpell.source === 'string' && enSpell.source.startsWith('X'))),
+                Rules2024: isRules2024Source((enSpell as any).source),
                 ...common,
                 translator,
                 displayName: {

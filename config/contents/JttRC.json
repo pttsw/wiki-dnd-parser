@@ -1,0 +1,3180 @@
+{
+    "_hjschema": "出版物",
+    "id": "JttRC",
+    "dataType": "adventure",
+    "booktype": "模组",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "JttRC",
+    "cover": {
+        "path": "covers-JttRC.webp",
+        "type": "internal"
+    },
+    "published": "2022-07-19",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "耀光城之旅",
+        "en": "Journeys through the Radiant Citadel"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "欢迎来到耀光城",
+                "en": "Welcome to the Radiant Citadel"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "使用冒险",
+                        "en": "Using the Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "001"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "耀光城",
+                "en": "The Radiant Citadel"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "特性",
+                        "en": "Features"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a6"
+                },
+                {
+                    "displayName": {
+                        "zh": "值得注意的地点",
+                        "en": "Noteworthy Sites"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52f"
+                },
+                {
+                    "displayName": {
+                        "zh": "和谐宝石",
+                        "en": "Concord Jewels"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "017"
+                },
+                {
+                    "displayName": {
+                        "zh": "城堡中的生活",
+                        "en": "Life in the Citadel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01a"
+                },
+                {
+                    "displayName": {
+                        "zh": "城堡的群体",
+                        "en": "Groups of the Citadel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "021"
+                },
+                {
+                    "displayName": {
+                        "zh": "城堡防御",
+                        "en": "Citadel Defenses"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "035"
+                },
+                {
+                    "displayName": {
+                        "zh": "进入城砦",
+                        "en": "Entering the Citadel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "036"
+                },
+                {
+                    "displayName": {
+                        "zh": "传说与故事",
+                        "en": "Legends and Lore"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "037"
+                },
+                {
+                    "displayName": {
+                        "zh": "城堡冒险",
+                        "en": "Citadel Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "038"
+                },
+                {
+                    "displayName": {
+                        "zh": "使用堡垒",
+                        "en": "Using the Citadel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "039"
+                }
+            ],
+            "alonepage": true,
+            "id": "00d"
+        },
+        {
+            "displayName": {
+                "zh": "腌制遗产",
+                "en": "Salted Legacy"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "欢迎来到市场",
+                        "en": "Welcome to the Market"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "041"
+                },
+                {
+                    "displayName": {
+                        "zh": "市场调查",
+                        "en": "Market Investigations"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "056"
+                },
+                {
+                    "displayName": {
+                        "zh": "市场游戏",
+                        "en": "Market Games"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "05a"
+                },
+                {
+                    "displayName": {
+                        "zh": "商家知道什么",
+                        "en": "What Vendors Know"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "072"
+                },
+                {
+                    "displayName": {
+                        "zh": "揭示情节",
+                        "en": "Revealing the Plot"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "077"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "Siabsungkoh 地名志",
+                        "en": "Siabsungkoh Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "07e"
+                },
+                {
+                    "displayName": {
+                        "zh": "温灵",
+                        "en": "Wynling"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "08e"
+                }
+            ],
+            "alonepage": true,
+            "id": "03c"
+        },
+        {
+            "displayName": {
+                "zh": "血书",
+                "en": "Written in Blood"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "前往响声之地",
+                        "en": "To the Rattle"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b1"
+                },
+                {
+                    "displayName": {
+                        "zh": "废弃的农舍",
+                        "en": "Fallen Farmhouse"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "基安娜的农舍",
+                        "en": "Kianna's Farmhouse"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c0"
+                },
+                {
+                    "displayName": {
+                        "zh": "F1: 杂草丛生的院子",
+                        "en": "F1: Overgrown Yard"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "F2: 门廊",
+                        "en": "F2: Porch"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c6"
+                },
+                {
+                    "displayName": {
+                        "zh": "F3: 客厅",
+                        "en": "F3: Living Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "F4: 卧室",
+                        "en": "F4: Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ca"
+                },
+                {
+                    "displayName": {
+                        "zh": "F5: 餐厅",
+                        "en": "F5: Dining Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0cd"
+                },
+                {
+                    "displayName": {
+                        "zh": "F6: 厨房",
+                        "en": "F6: Kitchen"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0cf"
+                },
+                {
+                    "displayName": {
+                        "zh": "F7: 地窖和隧道",
+                        "en": "F7: Cellar and Tunnel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d2"
+                },
+                {
+                    "displayName": {
+                        "zh": "F8: 洞穴",
+                        "en": "F8: Cavern"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d4"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "神息地名志",
+                        "en": "Godsbreath Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0dc"
+                },
+                {
+                    "displayName": {
+                        "zh": "灵魂震颤者",
+                        "en": "Soul Shaker"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0eb"
+                }
+            ],
+            "alonepage": true,
+            "id": "08f"
+        },
+        {
+            "displayName": {
+                "zh": "空心矿井的恶魔",
+                "en": "The Fiend of Hollow Mine"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "欢迎来到米尔帕祖尔",
+                        "en": "Welcome to Milpazul"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0f7"
+                },
+                {
+                    "displayName": {
+                        "zh": "恶魔的身份",
+                        "en": "The Fiend's Identity"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "10a"
+                },
+                {
+                    "displayName": {
+                        "zh": "一个叫做霍洛的小镇",
+                        "en": "A Town Called Hollow"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "10d"
+                },
+                {
+                    "displayName": {
+                        "zh": "废弃矿井",
+                        "en": "Hollow Mine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "11a"
+                },
+                {
+                    "displayName": {
+                        "zh": "H1: 矿井入口",
+                        "en": "H1: Mine Entrance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "11d"
+                },
+                {
+                    "displayName": {
+                        "zh": "H2: 特奥辛的住处",
+                        "en": "H2: Teocín's Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "121"
+                },
+                {
+                    "displayName": {
+                        "zh": "H3: 尸体处理",
+                        "en": "H3: Corpse Disposal"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "126"
+                },
+                {
+                    "displayName": {
+                        "zh": "H4: 塞拉皮奥的住处",
+                        "en": "H4: Serapio's Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "128"
+                },
+                {
+                    "displayName": {
+                        "zh": "H5: 哀嚎洞穴",
+                        "en": "H5: Wailing Cavern"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "12d"
+                },
+                {
+                    "displayName": {
+                        "zh": "H6: 通往圣西塔的隧道",
+                        "en": "H6: Tunnel to San Citlán"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "131"
+                },
+                {
+                    "displayName": {
+                        "zh": "被铭记之夜",
+                        "en": "Night of the Remembered"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "134"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "圣西特兰地名词典",
+                        "en": "San Citlán Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "151"
+                },
+                {
+                    "displayName": {
+                        "zh": "疫魔鸮",
+                        "en": "Tlacatecolo"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "161"
+                }
+            ],
+            "alonepage": true,
+            "id": "0ec"
+        },
+        {
+            "displayName": {
+                "zh": "罪恶的代价",
+                "en": "Wages of Vice"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "黄金之河",
+                        "en": "The River of Gold"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "169"
+                },
+                {
+                    "displayName": {
+                        "zh": "正在狩猎",
+                        "en": "On the Hunt"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "176"
+                },
+                {
+                    "displayName": {
+                        "zh": "游行的危险",
+                        "en": "Peril at the Parade"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "18e"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "Zinda 地名志",
+                        "en": "Zinda Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "199"
+                }
+            ],
+            "alonepage": true,
+            "id": "162"
+        },
+        {
+            "displayName": {
+                "zh": "前辈的罪孽",
+                "en": "Sins of Our Elders"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "恐惧的循环",
+                        "en": "Cycle of Dread"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1af"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "探索耶奥尼多",
+                        "en": "Exploring Yeonido"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c2"
+                },
+                {
+                    "displayName": {
+                        "zh": "萦绕的记忆",
+                        "en": "Lingering Memories"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1dd"
+                },
+                {
+                    "displayName": {
+                        "zh": "过去之灵",
+                        "en": "Spirit of the Past"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1de"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "耶奥尼多地名志",
+                        "en": "Yeonido Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1e7"
+                }
+            ],
+            "alonepage": true,
+            "id": "1aa"
+        },
+        {
+            "displayName": {
+                "zh": "黄金对傻瓜和王子",
+                "en": "Gold for Fools and Princes"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "矿井中的死亡",
+                        "en": "Death in the Mines"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "20e"
+                },
+                {
+                    "displayName": {
+                        "zh": "阿尼萨学院",
+                        "en": "Anisa Academy"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "212"
+                },
+                {
+                    "displayName": {
+                        "zh": "金矿鼠",
+                        "en": "The Goldwarren"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "21a"
+                },
+                {
+                    "displayName": {
+                        "zh": "G1: 交叉隧道",
+                        "en": "G1: Junction Tunnel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "220"
+                },
+                {
+                    "displayName": {
+                        "zh": "G2: 西南隧道",
+                        "en": "G2: Southwest Tunnel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "226"
+                },
+                {
+                    "displayName": {
+                        "zh": "G3: 新挖的洞穴",
+                        "en": "G3: Newly Dug Caverns"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "228"
+                },
+                {
+                    "displayName": {
+                        "zh": "G4: 废弃的挖掘场",
+                        "en": "G4: Abandoned Excavation"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "22a"
+                },
+                {
+                    "displayName": {
+                        "zh": "G5: 金虫巢穴",
+                        "en": "G5: Aurumvorax Nest"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "22b"
+                },
+                {
+                    "displayName": {
+                        "zh": "超越金仓",
+                        "en": "Beyond the Goldwarren"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "230"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "桑萨帝国地名志",
+                        "en": "Sensa Empire Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "235"
+                },
+                {
+                    "displayName": {
+                        "zh": "吞金兽们",
+                        "en": "Aurumvoraxes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "245"
+                }
+            ],
+            "alonepage": true,
+            "id": "1f6"
+        },
+        {
+            "displayName": {
+                "zh": "毁灭之路",
+                "en": "Trail of Destruction"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "探索埃提萨拉",
+                        "en": "Exploring Etizalan"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "256"
+                },
+                {
+                    "displayName": {
+                        "zh": "上山之路",
+                        "en": "The Way Up"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "258"
+                },
+                {
+                    "displayName": {
+                        "zh": "双子神观星台",
+                        "en": "Twin Gods Observatory"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "293"
+                },
+                {
+                    "displayName": {
+                        "zh": "前往大门",
+                        "en": "Traveling to the Gate"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "26b"
+                },
+                {
+                    "displayName": {
+                        "zh": "启蒙之门",
+                        "en": "Gate of Illumination"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "270"
+                },
+                {
+                    "displayName": {
+                        "zh": "I1: 山洞入口",
+                        "en": "I1: Cave Entrance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "274"
+                },
+                {
+                    "displayName": {
+                        "zh": "I2: 历史大厅",
+                        "en": "I2: Hall of Histories"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "275"
+                },
+                {
+                    "displayName": {
+                        "zh": "I3: 祝福纪念",
+                        "en": "I3: Blessings Memorial"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "27a"
+                },
+                {
+                    "displayName": {
+                        "zh": "I4: 被劫掠的纪念馆",
+                        "en": "I4: Raided Memorial"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "27c"
+                },
+                {
+                    "displayName": {
+                        "zh": "I5: 准备室",
+                        "en": "I5: Preparation Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "281"
+                },
+                {
+                    "displayName": {
+                        "zh": "I6: 火山口",
+                        "en": "I6: Caldera"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "287"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "特莱特佩克地名志",
+                        "en": "Tletepec Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "28e"
+                },
+                {
+                    "displayName": {
+                        "zh": "岩浆美西螈",
+                        "en": "Tlexolotl"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "29d"
+                }
+            ],
+            "alonepage": true,
+            "id": "248"
+        },
+        {
+            "displayName": {
+                "zh": "在曼尼瓦沙的迷雾中",
+                "en": "In the Mists of Manivarsha"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "毁灭风暴",
+                        "en": "Storm of Destruction"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2a7"
+                },
+                {
+                    "displayName": {
+                        "zh": "从萨戈尔普尔出发",
+                        "en": "Venturing from Sagorpur"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2af"
+                },
+                {
+                    "displayName": {
+                        "zh": "沼泽森林",
+                        "en": "The Swamp Forest"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2b8"
+                },
+                {
+                    "displayName": {
+                        "zh": "手之森林",
+                        "en": "Forest of Hands"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c1"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "尚克布米地名词典",
+                        "en": "Shankhabhumi Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2d2"
+                },
+                {
+                    "displayName": {
+                        "zh": "河灵",
+                        "en": "Riverine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e2"
+                }
+            ],
+            "alonepage": true,
+            "id": "29e"
+        },
+        {
+            "displayName": {
+                "zh": "纠缠根须之间",
+                "en": "Between Tangled Roots"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "穿越天桥",
+                        "en": "Traveling the Skybridge"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "30b"
+                },
+                {
+                    "displayName": {
+                        "zh": "兰巴克卢哈",
+                        "en": "Lambakluha"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "32c"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "达亚隆地名志",
+                        "en": "Dayawlongon Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "328"
+                },
+                {
+                    "displayName": {
+                        "zh": "巴库纳瓦",
+                        "en": "Bakunawa"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "337"
+                }
+            ],
+            "alonepage": true,
+            "id": "2e6"
+        },
+        {
+            "displayName": {
+                "zh": "太阳的阴影",
+                "en": "Shadow of the Sun"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "市集的混乱",
+                        "en": "Chaos at the Bazaar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "35f"
+                },
+                {
+                    "displayName": {
+                        "zh": "狮子的请求",
+                        "en": "The Lions' Plea"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "371"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰烬继承人藏身地",
+                        "en": "Ashen Heir Hideout"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "379"
+                },
+                {
+                    "displayName": {
+                        "zh": "A1: 庭院",
+                        "en": "A1: Courtyard"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "37c"
+                },
+                {
+                    "displayName": {
+                        "zh": "A2: 祈祷大厅",
+                        "en": "A2: Prayer Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "37f"
+                },
+                {
+                    "displayName": {
+                        "zh": "A3: 走廊",
+                        "en": "A3: Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "383"
+                },
+                {
+                    "displayName": {
+                        "zh": "A4: 月神花园",
+                        "en": "A4: Selenic Garden"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "384"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰烬之后",
+                        "en": "After the Ashes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "38b"
+                },
+                {
+                    "displayName": {
+                        "zh": "暮光玫瑰",
+                        "en": "The Twilight Rose"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "38d"
+                },
+                {
+                    "displayName": {
+                        "zh": "审判基座",
+                        "en": "Pedestal of Judgment"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "394"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "阿卡林·桑加地名志",
+                        "en": "Akharin Sangar Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "仙神",
+                        "en": "Pari"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3bc"
+                }
+            ],
+            "alonepage": true,
+            "id": "338"
+        },
+        {
+            "displayName": {
+                "zh": "夜海的慰藉",
+                "en": "The Nightsea's Succor"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "不安的死者",
+                        "en": "The Restless Dead"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3c4"
+                },
+                {
+                    "displayName": {
+                        "zh": "杰奈城堡",
+                        "en": "Castle Djaynai"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "420"
+                },
+                {
+                    "displayName": {
+                        "zh": "夜之狂欢者",
+                        "en": "The Night Revelers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d6"
+                },
+                {
+                    "displayName": {
+                        "zh": "祖先舞蹈屋",
+                        "en": "Ancestors' Danse House"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "421"
+                },
+                {
+                    "displayName": {
+                        "zh": "前往夜海",
+                        "en": "To the Nightsea"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e7"
+                },
+                {
+                    "displayName": {
+                        "zh": "抵达贾尼亚",
+                        "en": "Arrival in Janya"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3ed"
+                },
+                {
+                    "displayName": {
+                        "zh": "失落之爱壕沟",
+                        "en": "Trench of Love Lost"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "422"
+                },
+                {
+                    "displayName": {
+                        "zh": "T1: 沟渠",
+                        "en": "T1: Trench"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "40c"
+                },
+                {
+                    "displayName": {
+                        "zh": "T2: 残骸",
+                        "en": "T2: Wreck"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "40e"
+                },
+                {
+                    "displayName": {
+                        "zh": "T3: 破碎入口",
+                        "en": "T3: Broken Entry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "410"
+                },
+                {
+                    "displayName": {
+                        "zh": "T4: 黑曜石宝座",
+                        "en": "T4: Obsidian Throne"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "411"
+                },
+                {
+                    "displayName": {
+                        "zh": "T5: 被遗忘的图书馆",
+                        "en": "T5: Forgotten Library"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "416"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "杰奈和贾尼亚地名志",
+                        "en": "Djaynai and Janya Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "41d"
+                },
+                {
+                    "displayName": {
+                        "zh": "祟魂",
+                        "en": "Haint"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "42e"
+                }
+            ],
+            "alonepage": true,
+            "id": "3bd"
+        },
+        {
+            "displayName": {
+                "zh": "埋葬的王朝",
+                "en": "Buried Dynasty"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "老城区",
+                        "en": "The Old City"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "492"
+                },
+                {
+                    "displayName": {
+                        "zh": "Y1: 仆人区",
+                        "en": "Y1: Servants' Quarters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "44e"
+                },
+                {
+                    "displayName": {
+                        "zh": "Y2: 被毁入口",
+                        "en": "Y2: Destroyed Entry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "453"
+                },
+                {
+                    "displayName": {
+                        "zh": "Y3: 王座厅",
+                        "en": "Y3: Throne Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "457"
+                },
+                {
+                    "displayName": {
+                        "zh": "Y4: 接待大厅",
+                        "en": "Y4: Receiving Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "45d"
+                },
+                {
+                    "displayName": {
+                        "zh": "Y5: 卧室",
+                        "en": "Y5: Bedchamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "461"
+                },
+                {
+                    "displayName": {
+                        "zh": "Y6: 地下花园",
+                        "en": "Y6: Underground Garden"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "463"
+                },
+                {
+                    "displayName": {
+                        "zh": "秘密岩洞",
+                        "en": "Secret Grotto"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "46c"
+                },
+                {
+                    "displayName": {
+                        "zh": "S1: 翡翠魔像墓",
+                        "en": "S1: Jade Golem Tomb"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "46f"
+                },
+                {
+                    "displayName": {
+                        "zh": "S2: 走廊壁龛",
+                        "en": "S2: Hallway Alcoves"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "476"
+                },
+                {
+                    "displayName": {
+                        "zh": "S3: 文档凹室",
+                        "en": "S3: Documents Alcove"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "478"
+                },
+                {
+                    "displayName": {
+                        "zh": "S4: 龙之岩洞",
+                        "en": "S4: Dragon Grotto"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "479"
+                },
+                {
+                    "displayName": {
+                        "zh": "S5: 出口隧道",
+                        "en": "S5: Exit Tunnel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "47f"
+                },
+                {
+                    "displayName": {
+                        "zh": "意外观众",
+                        "en": "Surprise Audience"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "480"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "永靖地名志",
+                        "en": "Yongjing Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "48c"
+                }
+            ],
+            "alonepage": true,
+            "id": "42f"
+        },
+        {
+            "displayName": {
+                "zh": "隐形山上的兰花",
+                "en": "Orchids of the Invisible Mountain"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Background"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "49f"
+                },
+                {
+                    "displayName": {
+                        "zh": "开始冒险",
+                        "en": "Starting the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "穿越平原",
+                        "en": "Across the Llanos"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4b4"
+                },
+                {
+                    "displayName": {
+                        "zh": "幽灵兰花台地",
+                        "en": "Ghost Orchid Tepui"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "A1: 瀑布潭",
+                        "en": "A1: Waterfall Pool"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4bf"
+                },
+                {
+                    "displayName": {
+                        "zh": "A2: 古老雕像",
+                        "en": "A2: Ancient Statue"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c1"
+                },
+                {
+                    "displayName": {
+                        "zh": "A3: 瀑布攀登",
+                        "en": "A3: Waterfall Ascent"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c5"
+                },
+                {
+                    "displayName": {
+                        "zh": "A4: 特普伊高原",
+                        "en": "A4: Tepui Plateau"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "A5: 坠毁的飞艇",
+                        "en": "A5: Crashed Airship"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ca"
+                },
+                {
+                    "displayName": {
+                        "zh": "水晶洞穴",
+                        "en": "Crystal Caves"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ce"
+                },
+                {
+                    "displayName": {
+                        "zh": "C1: 皮肤之池",
+                        "en": "C1: Pool of Skins"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4d1"
+                },
+                {
+                    "displayName": {
+                        "zh": "C2: 冥想角落",
+                        "en": "C2: Meditation Nook"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4d5"
+                },
+                {
+                    "displayName": {
+                        "zh": "C3: 口哨大厅",
+                        "en": "C3: Whistling Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4d9"
+                },
+                {
+                    "displayName": {
+                        "zh": "C4: 兰花洞穴",
+                        "en": "C4: Orchid Cavern"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4da"
+                },
+                {
+                    "displayName": {
+                        "zh": "C5: 鬼兰之树",
+                        "en": "C5: Ghost Orchid Tree"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4de"
+                },
+                {
+                    "displayName": {
+                        "zh": "C6: 沉睡之石",
+                        "en": "C6: The Sleeping Stone"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4e3"
+                },
+                {
+                    "displayName": {
+                        "zh": "C7: 污染之池",
+                        "en": "C7: Polluted Pool"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4e8"
+                },
+                {
+                    "displayName": {
+                        "zh": "特普伊的命运",
+                        "en": "The Tepui's Fate"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ea"
+                },
+                {
+                    "displayName": {
+                        "zh": "返回洛斯平原",
+                        "en": "Back across the Llanos"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ef"
+                },
+                {
+                    "displayName": {
+                        "zh": "银貘修道院",
+                        "en": "Silver Tapir Monastery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4f5"
+                },
+                {
+                    "displayName": {
+                        "zh": "干旱长老",
+                        "en": "The Drought Elder"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4f9"
+                },
+                {
+                    "displayName": {
+                        "zh": "D1: 卵室",
+                        "en": "D1: Egg Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4fe"
+                },
+                {
+                    "displayName": {
+                        "zh": "D2: 死胡同",
+                        "en": "D2: Dead End"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "503"
+                },
+                {
+                    "displayName": {
+                        "zh": "D3: 虚空行者",
+                        "en": "D3: Void Striders"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "505"
+                },
+                {
+                    "displayName": {
+                        "zh": "D4: 意识的残迹",
+                        "en": "D4: Vestige of Consciousness"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "508"
+                },
+                {
+                    "displayName": {
+                        "zh": "D5: 下颌步道",
+                        "en": "D5: Mandible Walk"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "50d"
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "512"
+                },
+                {
+                    "displayName": {
+                        "zh": "阿塔瓜地理志",
+                        "en": "Atagua Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "513"
+                },
+                {
+                    "displayName": {
+                        "zh": "吹哨者",
+                        "en": "Whistler"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "522"
+                }
+            ],
+            "alonepage": true,
+            "id": "49e"
+        },
+        {
+            "displayName": {
+                "zh": "超越耀光城",
+                "en": "Beyond the Radiant Citadel"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "泰伊布帝国",
+                        "en": "Tayyib Empire"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "524"
+                },
+                {
+                    "displayName": {
+                        "zh": "海之",
+                        "en": "Umizu"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "52e"
+                }
+            ],
+            "alonepage": true,
+            "id": "523"
+        },
+        {
+            "displayName": {
+                "zh": "魔法物品-世界吊床",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "生物",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "吹哨者",
+                        "en": "Whistler"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "522"
+                },
+                {
+                    "displayName": {
+                        "zh": "吞金兽",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "吞金兽",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "吞金兽巢穴首领",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "祟魂",
+                        "en": "Haint"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "42e"
+                },
+                {
+                    "displayName": {
+                        "zh": "仙神",
+                        "en": "Pari"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "岩浆美西螈",
+                        "en": "Tlexolotl"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "29d"
+                },
+                {
+                    "displayName": {
+                        "zh": "疫魔鸮",
+                        "en": "Tlacatecolo"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "161"
+                },
+                {
+                    "displayName": {
+                        "zh": "灵魂震颤者",
+                        "en": "Soul Shaker"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0eb"
+                },
+                {
+                    "displayName": {
+                        "zh": "河灵",
+                        "en": "Riverine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e2"
+                },
+                {
+                    "displayName": {
+                        "zh": "巴库纳瓦",
+                        "en": "Bakunawa"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "337"
+                },
+                {
+                    "displayName": {
+                        "zh": "温灵",
+                        "en": "Wynling"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "08e"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

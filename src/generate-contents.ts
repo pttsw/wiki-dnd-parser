@@ -1,5 +1,7 @@
 import './bootstrap.js';
+import { getExcludedPublicationIds } from './publicationFilter.js';
 import fs from 'fs/promises';
+import { readFileSync } from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { runParallel } from './parallelUtils.js';
@@ -337,6 +339,50 @@ function findBookById(books: any[], id: string): any | undefined {
     return books.find((b: any) => b.id === id);
 }
 
+let officialBookIdSet: Set<string> = new Set();
+let officialAdventureIdSet: Set<string> = new Set();
+
+// 2024 规则（5.5E）判定：自动按 2024-09-17 分界，config/rules-2024.json 可强制覆盖
+interface Rules2024Config {
+    force: Set<string>;
+    legacy: Set<string>;
+    compatible: Set<string>;
+}
+let rules2024Cache: Rules2024Config | null = null;
+const getRules2024 = (): Rules2024Config => {
+    if (rules2024Cache) return rules2024Cache;
+    try {
+        const raw = readFileSync('config/rules-2024.json', 'utf-8').replace(/^\uFEFF/, '');
+        const data = JSON.parse(raw);
+        rules2024Cache = {
+            force: new Set<string>(Array.isArray(data?.sources) ? data.sources.map(String) : []),
+            legacy: new Set<string>(Array.isArray(data?.legacySources) ? data.legacySources.map(String) : []),
+            compatible: new Set<string>(Array.isArray(data?.compatibleSources) ? data.compatibleSources.map(String) : []),
+        };
+    } catch {
+        rules2024Cache = { force: new Set<string>(), legacy: new Set<string>(), compatible: new Set<string>() };
+    }
+    return rules2024Cache;
+};
+
+const isCompatibleWithBoth = (book: any, Rules2024: boolean): boolean => {
+    const id = String(book?.id || '');
+    if (Rules2024) return true;
+    const rules = getRules2024();
+    return rules.legacy.has(id) || rules.compatible.has(id);
+};
+
+const is2024Rules = (book: any, officialIds: Set<string>): boolean => {
+    const id = String(book?.id || '');
+    if (!officialIds.has(id)) return false;
+    if (book?.__homebrew) return false;
+    const rules = getRules2024();
+    if (rules.legacy.has(id)) return false;
+    if (rules.force.has(id)) return true;
+    const published = String(book?.published || '');
+    return published >= '2024-09-17';
+};
+
 function convertToOutputFormat(
     enBook: any,
     zhBook: any,
@@ -378,6 +424,8 @@ function convertToOutputFormat(
         published: enBook.published || '',
         author: zhBook?.author || enBook.author || '',
         merge: '',
+        Rules2024: is2024Rules(enBook, type === 'book' ? officialBookIdSet : officialAdventureIdSet),
+        compatible: isCompatibleWithBoth(enBook, is2024Rules(enBook, type === 'book' ? officialBookIdSet : officialAdventureIdSet)),
     };
 
     const zhName = zhBook?.name || '';
@@ -412,6 +460,9 @@ export const generateContents = async () => {
             getLegacySources(),
         ]);
 
+        officialBookIdSet = new Set<string>([...(booksEn.book || []), ...(booksZh.book || [])].map((b: any) => String(b.id)));
+        officialAdventureIdSet = new Set<string>([...(adventuresEn.adventure || []), ...(adventuresZh.adventure || [])].map((a: any) => String(a.id)));
+
         // homebrew 模式：合并 homebrew book/adventure 元数据
         if (isHomebrewMode) {
             const [enHbBooks, zhHbBooks, enHbAdvs, zhHbAdvs] = await Promise.all([
@@ -424,10 +475,10 @@ export const generateContents = async () => {
             if (!booksZh.book) booksZh.book = [];
             if (!adventuresEn.adventure) adventuresEn.adventure = [];
             if (!adventuresZh.adventure) adventuresZh.adventure = [];
-            for (const f of enHbBooks) { if (f.book) booksEn.book.push(...f.book); }
-            for (const f of zhHbBooks) { if (f.book) booksZh.book.push(...f.book); }
-            for (const f of enHbAdvs) { if (f.adventure) adventuresEn.adventure.push(...f.adventure); }
-            for (const f of zhHbAdvs) { if (f.adventure) adventuresZh.adventure.push(...f.adventure); }
+            for (const f of enHbBooks) { if (f.book) { for (const b of f.book) b.__homebrew = true; booksEn.book.push(...f.book); } }
+            for (const f of zhHbBooks) { if (f.book) { for (const b of f.book) b.__homebrew = true; booksZh.book.push(...f.book); } }
+            for (const f of enHbAdvs) { if (f.adventure) { for (const a of f.adventure) a.__homebrew = true; adventuresEn.adventure.push(...f.adventure); } }
+            for (const f of zhHbAdvs) { if (f.adventure) { for (const a of f.adventure) a.__homebrew = true; adventuresZh.adventure.push(...f.adventure); } }
         }
 
         const existingIds = new Set(existingContents.filter(f => f.endsWith('.json')).map(f => f.replace('.json', '')));
@@ -454,6 +505,15 @@ export const generateContents = async () => {
         }
         if (Array.isArray(adventuresEn.adventure)) {
             adventuresEn.adventure.forEach((a: any) => allAdventureIds.add(a.id));
+        }
+
+        const excludedIds = getExcludedPublicationIds();
+        for (const id of excludedIds) {
+            allBookIds.delete(id);
+            allAdventureIds.delete(id);
+        }
+        if (excludedIds.size > 0) {
+            console.log(`[generateContents] 排除清单: ${[...excludedIds].join(', ')}`);
         }
 
         let generatedBookCount = 0;
@@ -483,6 +543,8 @@ export const generateContents = async () => {
                         }
                         const data = JSON.parse(content);
                         data.dataType = 'book';
+                        data.Rules2024 = is2024Rules(enBook || zhBook, officialBookIdSet);
+                        data.compatible = isCompatibleWithBoth(enBook || zhBook, data.Rules2024);
                         await fs.writeFile(destPath, JSON.stringify(data, null, 4), 'utf-8');
                         copiedCount++;
                     } catch (err) {
@@ -529,6 +591,8 @@ export const generateContents = async () => {
                         }
                         const data = JSON.parse(content);
                         data.dataType = 'adventure';
+                        data.Rules2024 = is2024Rules(enAdventure || zhAdventure, officialAdventureIdSet);
+                        data.compatible = isCompatibleWithBoth(enAdventure || zhAdventure, data.Rules2024);
                         await fs.writeFile(destPath, JSON.stringify(data, null, 4), 'utf-8');
                         copiedCount++;
                     } catch (err) {
@@ -555,6 +619,59 @@ export const generateContents = async () => {
             },
         })), contentConcurrency);
         
+        // 额外出版物：config/contents 中不属于 books/adventures 列表的条目也输出（用于合并父出版物等）
+        let extraPublished = 0;
+        try {
+            for (const file of await fs.readdir(extraConfig.CONFIG_CONTENTS_DIR)) {
+                if (!file.endsWith('.json')) continue;
+                const id = file.slice(0, -'.json'.length);
+                if (allBookIds.has(id) || allAdventureIds.has(id) || excludedIds.has(id)) continue;
+                try {
+                    let raw = await fs.readFile(path.join(extraConfig.CONFIG_CONTENTS_DIR, file), 'utf-8');
+                    if (raw.charCodeAt(0) === 0xFEFF) raw = raw.slice(1);
+                    const data = JSON.parse(raw);
+                    const dataType = data.dataType === 'adventure' ? 'adventure' : 'book';
+                    data.dataType = dataType;
+                    if (typeof data.Rules2024 !== 'boolean') data.Rules2024 = false;
+                    if (typeof data.compatible !== 'boolean') data.compatible = data.Rules2024 === true;
+                    const targetDir = dataType === 'adventure' ? outputAdventureDir : outputBookDir;
+                    await fs.writeFile(path.join(targetDir, `${id}.json`), JSON.stringify(data, null, 4), 'utf-8');
+                    if (dataType === 'adventure') allAdventureIds.add(id); else allBookIds.add(id);
+                    extraPublished++;
+                } catch {
+                    // 单个文件失败不影响其他
+                }
+            }
+        } catch {
+            // config 目录不存在时忽略
+        }
+        if (extraPublished > 0) {
+            console.log(`[generateContents] 额外出版物: ${extraPublished} 个（来自 config/contents）`);
+        }
+
+        // 清理上次运行遗留、本次数据中已不存在的出版物目录文件
+        const pruneStale = async (dir: string, keep: Set<string>): Promise<number> => {
+            let removed = 0;
+            try {
+                for (const file of await fs.readdir(dir)) {
+                    if (!file.endsWith('.json')) continue;
+                    const id = file.slice(0, -'.json'.length);
+                    if (!keep.has(id)) {
+                        await fs.rm(path.join(dir, file), { force: true });
+                        removed++;
+                    }
+                }
+            } catch {
+                // 目录不存在时忽略
+            }
+            return removed;
+        };
+        const removedBook = await pruneStale(outputBookDir, allBookIds);
+        const removedAdventure = await pruneStale(outputAdventureDir, allAdventureIds);
+        if (removedBook + removedAdventure > 0) {
+            console.log(`[generateContents] 清理过期目录: 书籍 ${removedBook} 个，模组 ${removedAdventure} 个`);
+        }
+
         console.log(`[generateContents] 生成书籍目录: ${generatedBookCount} 个`);
         console.log(`[generateContents] 生成模组目录: ${generatedAdventureCount} 个`);
         console.log(`[generateContents] 复制/合并已有目录: ${copiedCount} 个`);

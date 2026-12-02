@@ -1,0 +1,1553 @@
+{
+    "_hjschema": "出版物",
+    "id": "SCAG",
+    "dataType": "book",
+    "booktype": "扩展&资源",
+    "tag": [
+        "战役设定"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 7,
+    "source": "SCAG",
+    "cover": {
+        "path": "covers-SCAG.webp",
+        "type": "internal"
+    },
+    "published": "2015-11-03",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "剑湾冒险者指南",
+        "en": "Sword Coast Adventurer's Guide"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "前言",
+                "en": "Preface"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "欢迎来到国度",
+                "en": "Welcome to the Realms"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "剑湾与北地",
+                        "en": "The Sword Coast and the North"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "090"
+                },
+                {
+                    "displayName": {
+                        "zh": "托瑞尔及其中各地区",
+                        "en": "Toril and Its Lands"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "008"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度的历法",
+                        "en": "Time in the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "02b"
+                },
+                {
+                    "displayName": {
+                        "zh": "简史",
+                        "en": "A Brief History"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "035"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度中的魔法",
+                        "en": "Magic in the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度中的宗教",
+                        "en": "Religion in the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "04e"
+                },
+                {
+                    "displayName": {
+                        "zh": "费伦诸神",
+                        "en": "The Gods of Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "059"
+                },
+                {
+                    "displayName": {
+                        "zh": "托瑞尔诸地",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "国度中的魔法",
+                        "en": "Magic in the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "043"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度中的宗教",
+                        "en": "Religion in the Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "04e"
+                },
+                {
+                    "displayName": {
+                        "zh": "费伦诸神",
+                        "en": "The Gods of Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "059"
+                },
+                {
+                    "displayName": {
+                        "zh": "费伦诸神",
+                        "en": "The Gods of Faerûn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "059"
+                }
+            ],
+            "alonepage": true,
+            "id": "001"
+        },
+        {
+            "displayName": {
+                "zh": "剑湾与北地",
+                "en": "The Sword Coast and the North"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 2
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "给 DM 的提示：让国度成为你的世界",
+                        "en": "Note to the DM: Making the Realms Yours"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "091"
+                },
+                {
+                    "displayName": {
+                        "zh": "领主联盟",
+                        "en": "The Lords' Alliance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "092"
+                },
+                {
+                    "displayName": {
+                        "zh": "北地的矮人要塞",
+                        "en": "Dwarfholds of the North"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b1"
+                },
+                {
+                    "displayName": {
+                        "zh": "诸岛国",
+                        "en": "Island Kingdoms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c0"
+                },
+                {
+                    "displayName": {
+                        "zh": "独立国度",
+                        "en": "Independent Realms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0db"
+                },
+                {
+                    "displayName": {
+                        "zh": "幽暗地域",
+                        "en": "The Underdark"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "129"
+                },
+                {
+                    "displayName": {
+                        "zh": "诸岛国",
+                        "en": "Island Kingdoms"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c0"
+                }
+            ],
+            "alonepage": true,
+            "id": "090"
+        },
+        {
+            "displayName": {
+                "zh": "国度诸种族",
+                "en": "Races of the Realms"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "矮人",
+                        "en": "Dwarves"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "132"
+                },
+                {
+                    "displayName": {
+                        "zh": "矮人（灰矮人)",
+                        "en": "Dwarf (Duergar)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "精灵",
+                        "en": "Elves"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "13e"
+                },
+                {
+                    "displayName": {
+                        "zh": "半身人",
+                        "en": "Halflings"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "153"
+                },
+                {
+                    "displayName": {
+                        "zh": "半身人（鬼智)",
+                        "en": "Halfling (Ghostwise)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "人类",
+                        "en": "Humans"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "15c"
+                },
+                {
+                    "displayName": {
+                        "zh": "龙裔",
+                        "en": "Dragonborn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "174"
+                },
+                {
+                    "displayName": {
+                        "zh": "侏儒",
+                        "en": "Gnomes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "179"
+                },
+                {
+                    "displayName": {
+                        "zh": "侏儒（地底/斯涅布力)",
+                        "en": "Gnome (Deep/Svirfneblin)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "半精灵",
+                        "en": "Half-Elves"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "185"
+                },
+                {
+                    "displayName": {
+                        "zh": "半精灵（变体；水生精灵血统)",
+                        "en": "Half-Elf (Variant; Aquatic Elf Descent)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "半精灵（变体；卓尔血统)",
+                        "en": "Half-Elf (Variant; Drow Descent)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "半精灵（变体；月精灵或日精灵血统)",
+                        "en": "Half-Elf (Variant; Moon Elf or Sun Elf Descent)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "半精灵（变体；木精灵血统)",
+                        "en": "Half-Elf (Variant; Wood Elf Descent)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "半兽人",
+                        "en": "Half-Orcs"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "18a"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林",
+                        "en": "Tieflings"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "192"
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林（变体；地狱遗赠)",
+                        "en": "Tiefling (Variant; Infernal Legacy)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林（变体；魔鬼之舌)",
+                        "en": "Tiefling (Variant; Devil's Tongue)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林（变体；地狱火)",
+                        "en": "Tiefling (Variant; Hellfire)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林（变体；飞翼)",
+                        "en": "Tiefling (Variant; Winged)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "阿斯莫",
+                        "en": "Aasimar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "198"
+                }
+            ],
+            "alonepage": true,
+            "id": "131"
+        },
+        {
+            "displayName": {
+                "zh": "职业",
+                "en": "Classes"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 4
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "野蛮人",
+                        "en": "Barbarians"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "战狂道途",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "图腾武者道途（补充）",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "19a"
+                },
+                {
+                    "displayName": {
+                        "zh": "原初道途",
+                        "en": "Primal Paths"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19b"
+                },
+                {
+                    "displayName": {
+                        "zh": "吟游诗人",
+                        "en": "Bards"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19c"
+                },
+                {
+                    "displayName": {
+                        "zh": "竖琴手联盟",
+                        "en": "The Harpers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19d"
+                },
+                {
+                    "displayName": {
+                        "zh": "吟游诗人学院",
+                        "en": "Bardic Colleges"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19f"
+                },
+                {
+                    "displayName": {
+                        "zh": "乐器",
+                        "en": "Musical Instruments"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a3"
+                },
+                {
+                    "displayName": {
+                        "zh": "牧师",
+                        "en": "Clerics"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "奥秘领域",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1a4"
+                },
+                {
+                    "displayName": {
+                        "zh": "神圣领域",
+                        "en": "Divine Domain"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a5"
+                },
+                {
+                    "displayName": {
+                        "zh": "德鲁伊",
+                        "en": "Druids"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a6"
+                },
+                {
+                    "displayName": {
+                        "zh": "德鲁伊结社",
+                        "en": "Druid Circles"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a7"
+                },
+                {
+                    "displayName": {
+                        "zh": "战士",
+                        "en": "Fighters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "紫龙骑士/旗将（旧版）",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1ad"
+                },
+                {
+                    "displayName": {
+                        "zh": "武术范型",
+                        "en": "Martial Archetype"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "武僧",
+                        "en": "Monks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "日魂宗（旧版）",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "永亡宗",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1af"
+                },
+                {
+                    "displayName": {
+                        "zh": "武僧修道会",
+                        "en": "Monastic Orders"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b0"
+                },
+                {
+                    "displayName": {
+                        "zh": "修行宗派",
+                        "en": "Monastic Traditions"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ba"
+                },
+                {
+                    "displayName": {
+                        "zh": "圣武士",
+                        "en": "Paladins"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "王冠之誓",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1bb"
+                },
+                {
+                    "displayName": {
+                        "zh": "圣武士教团",
+                        "en": "Paladin Orders"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "神圣誓言",
+                        "en": "Sacred Oath"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c0"
+                },
+                {
+                    "displayName": {
+                        "zh": "游侠",
+                        "en": "Rangers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c1"
+                },
+                {
+                    "displayName": {
+                        "zh": "游荡者",
+                        "en": "Rogues"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "策士（旧版）",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "风流剑客（旧版）",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1c6"
+                },
+                {
+                    "displayName": {
+                        "zh": "游荡者范型",
+                        "en": "Roguish Archetypes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c7"
+                },
+                {
+                    "displayName": {
+                        "zh": "术士",
+                        "en": "Sorcerers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "风暴术法（旧版）",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "术法起源",
+                        "en": "Sorcerous Origin"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1cd"
+                },
+                {
+                    "displayName": {
+                        "zh": "魔契师",
+                        "en": "Warlocks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "不朽者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1ce"
+                },
+                {
+                    "displayName": {
+                        "zh": "异界宗主",
+                        "en": "Otherworldly Patron"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d3"
+                },
+                {
+                    "displayName": {
+                        "zh": "法师",
+                        "en": "Wizards"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "剑咏（旧版）",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1d4"
+                },
+                {
+                    "displayName": {
+                        "zh": "法师集团",
+                        "en": "Wizardly Groups"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d5"
+                },
+                {
+                    "displayName": {
+                        "zh": "奥术传承",
+                        "en": "Arcane Tradition"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d9"
+                },
+                {
+                    "displayName": {
+                        "zh": "术士、魔契师和法师的戏法",
+                        "en": "Cantrips for Sorcerers, Warlocks, and Wizards"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1de"
+                },
+                {
+                    "displayName": {
+                        "zh": "新戏法",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "新戏法详述（旧版）",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "199"
+        },
+        {
+            "displayName": {
+                "zh": "背景",
+                "en": "Backgrounds"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 5
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "城市守卫",
+                        "en": "City Watch"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "宗族工匠",
+                        "en": "Clan Crafter"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "与世隔绝的学者",
+                        "en": "Cloistered Scholar"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "朝臣",
+                        "en": "Courtier"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "派系特工",
+                        "en": "Faction Agent"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "远行者",
+                        "en": "Far Traveler"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "继承人",
+                        "en": "Inheritor"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "老佣兵",
+                        "en": "Mercenary Veteran"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "城市猎人",
+                        "en": "Urban Bounty Hunter"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "乌斯伽部族成员",
+                        "en": "Uthgardt Tribe Member"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "深水人贵族",
+                        "en": "Waterdhavian Noble"
+                    },
+                    "ordinal": {
+                        "type": "background",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "骑士团成员",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "1df"
+        },
+        {
+            "displayName": {
+                "zh": "国度诸种族",
+                "en": "Races of the Realms"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "灰矮人（旧版）",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "地底侏儒（旧版）",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "鬼智半身人",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "半精灵（变体；水生精灵血统)",
+                        "en": "Half-Elf (Variant; Aquatic Elf Descent)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "提夫林（变体；地狱遗赠)",
+                        "en": "Tiefling (Variant; Infernal Legacy)"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "131"
+        },
+        {
+            "displayName": {
+                "zh": "职业",
+                "en": "Classes"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "199"
+        }
+    ]
+}

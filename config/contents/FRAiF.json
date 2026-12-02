@@ -1,0 +1,3057 @@
+{
+    "_hjschema": "出版物",
+    "id": "FRAiF",
+    "dataType": "book",
+    "booktype": "",
+    "tag": [
+        "战役设定"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "FRAiF",
+    "cover": {
+        "path": "covers-FRAiF.webp",
+        "type": "internal"
+    },
+    "published": "2025-11-11",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "被遗忘的国度：费伦冒险",
+        "en": "Forgotten Realms: Adventures in Faerûn"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "引言：冒险的世界",
+                "en": "Introduction: A World of Adventure"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "使用本书",
+                        "en": "Using This Book"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "002"
+                },
+                {
+                    "displayName": {
+                        "zh": "其他资源",
+                        "en": "Other Resources"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "003"
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "运营国度",
+                "en": "Running the Realms"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "创作奇幻史诗",
+                        "en": "Creating Epic Fantasy"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "005"
+                },
+                {
+                    "displayName": {
+                        "zh": "史诗天命",
+                        "en": "Epic Destinies"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00e"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度传说",
+                        "en": "Realms Lore"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "013"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险",
+                        "en": "Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                },
+                {
+                    "displayName": {
+                        "zh": "谦卑山上的诅咒",
+                        "en": "The Curse on Humble Hill"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01a"
+                },
+                {
+                    "displayName": {
+                        "zh": "强盗贵族",
+                        "en": "Robber Baron"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01f"
+                },
+                {
+                    "displayName": {
+                        "zh": "页岩尖塔修道院围攻战",
+                        "en": "The Siege of Shalespire Priory"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "029"
+                },
+                {
+                    "displayName": {
+                        "zh": "哭泣女神",
+                        "en": "The Weeping Goddess"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "032"
+                },
+                {
+                    "displayName": {
+                        "zh": "狂怒林地",
+                        "en": "Fury Grove"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "03b"
+                },
+                {
+                    "displayName": {
+                        "zh": "暗影石",
+                        "en": "The Tenebrous Stone"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "041"
+                },
+                {
+                    "displayName": {
+                        "zh": "被掘出的危险",
+                        "en": "Disinterred Danger"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "047"
+                },
+                {
+                    "displayName": {
+                        "zh": "沉没森林",
+                        "en": "The Drowning Forest"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "04f"
+                },
+                {
+                    "displayName": {
+                        "zh": "失落黎明",
+                        "en": "The Lost Dawn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "054"
+                },
+                {
+                    "displayName": {
+                        "zh": "安哈尔的狼",
+                        "en": "Wolves of Amphail"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "05a"
+                },
+                {
+                    "displayName": {
+                        "zh": "阿塔尔之眼",
+                        "en": "The Eyes of At'ar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "062"
+                },
+                {
+                    "displayName": {
+                        "zh": "安全屋对峙",
+                        "en": "Safe House Standoff"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "067"
+                },
+                {
+                    "displayName": {
+                        "zh": "泪落",
+                        "en": "Tears Fall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "06d"
+                },
+                {
+                    "displayName": {
+                        "zh": "幽影守卫",
+                        "en": "Shadow of the Watch"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "071"
+                },
+                {
+                    "displayName": {
+                        "zh": "谎言水井",
+                        "en": "Well of Lies"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "078"
+                },
+                {
+                    "displayName": {
+                        "zh": "破碎的镜子",
+                        "en": "Broken Mirrors"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "07e"
+                },
+                {
+                    "displayName": {
+                        "zh": "一不做二不休",
+                        "en": "In for a Penny"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "088"
+                },
+                {
+                    "displayName": {
+                        "zh": "地狱船舶",
+                        "en": "Hell Ship"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "08e"
+                },
+                {
+                    "displayName": {
+                        "zh": "移山填海",
+                        "en": "Moving Mountains"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "093"
+                },
+                {
+                    "displayName": {
+                        "zh": "夏光典礼",
+                        "en": "Summerlight Ceremony"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "099"
+                },
+                {
+                    "displayName": {
+                        "zh": "维尔肖隆的宝库",
+                        "en": "The Vault of Velsharoon"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "09e"
+                },
+                {
+                    "displayName": {
+                        "zh": "龙族宝珠",
+                        "en": "Dragon Orb"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0a7"
+                },
+                {
+                    "displayName": {
+                        "zh": "震颤瘟疫的回响",
+                        "en": "Echoes of the Shaking Plague"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ad"
+                },
+                {
+                    "displayName": {
+                        "zh": "灰烬信徒",
+                        "en": "The Ashen Faithful"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0b3"
+                },
+                {
+                    "displayName": {
+                        "zh": "丝绸与苦难",
+                        "en": "Silk and Suffering"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0bb"
+                },
+                {
+                    "displayName": {
+                        "zh": "飞行堡垒",
+                        "en": "The Flying Fortress"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0c5"
+                },
+                {
+                    "displayName": {
+                        "zh": "敌破者角撞",
+                        "en": "The Foehammer Horn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0cc"
+                },
+                {
+                    "displayName": {
+                        "zh": "索巴尔的枯萎术",
+                        "en": "The Blight on Soubar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d6"
+                },
+                {
+                    "displayName": {
+                        "zh": "神话罗达纳姆之秘",
+                        "en": "Mystery of Myth Rodarnum"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0db"
+                },
+                {
+                    "displayName": {
+                        "zh": "不安的永恒",
+                        "en": "A Restless Eternity"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0e5"
+                },
+                {
+                    "displayName": {
+                        "zh": "骸骨泰坦的恐惧行军",
+                        "en": "Dread March of the Bone Titan"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0eb"
+                },
+                {
+                    "displayName": {
+                        "zh": "火焰之心",
+                        "en": "Heart of Fire"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0f4"
+                }
+            ],
+            "alonepage": true,
+            "id": "004"
+        },
+        {
+            "displayName": {
+                "zh": "谷地",
+                "en": "The Dalelands"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 2
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "谷地战役",
+                        "en": "Dalelands Campaigns"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0fd"
+                },
+                {
+                    "displayName": {
+                        "zh": "谷地人民",
+                        "en": "People of the Dalelands"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "102"
+                },
+                {
+                    "displayName": {
+                        "zh": "科曼索与迷斯卓诺",
+                        "en": "Cormanthor and Myth Drannor"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "107"
+                },
+                {
+                    "displayName": {
+                        "zh": "谷地公报",
+                        "en": "Dalelands Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "11b"
+                },
+                {
+                    "displayName": {
+                        "zh": "谷地传说",
+                        "en": "Dalelands Stories"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "177"
+                },
+                {
+                    "displayName": {
+                        "zh": "谷地冲突",
+                        "en": "Dalelands Conflicts"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "17b"
+                },
+                {
+                    "displayName": {
+                        "zh": "地下城主工具箱",
+                        "en": "DM's Toolbox"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "43a"
+                },
+                {
+                    "displayName": {
+                        "zh": "达马拉墓穴",
+                        "en": "The Tomb of Damara"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "192"
+                },
+                {
+                    "displayName": {
+                        "zh": "恢复弗里代尔",
+                        "en": "Restoring Freedale"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19f"
+                },
+                {
+                    "displayName": {
+                        "zh": "转化庙宇",
+                        "en": "The Temple of Transmutation"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a6"
+                },
+                {
+                    "displayName": {
+                        "zh": "1: 巴克斯顿小屋",
+                        "en": "1: Baxton Cottage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a9"
+                },
+                {
+                    "displayName": {
+                        "zh": "2：十字路口",
+                        "en": "2: Crossroads"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1aa"
+                },
+                {
+                    "displayName": {
+                        "zh": "3: 瞭望员",
+                        "en": "3: Lookout"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ab"
+                },
+                {
+                    "displayName": {
+                        "zh": "4: 坠机残骸",
+                        "en": "4: Crash Wreckage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ac"
+                },
+                {
+                    "displayName": {
+                        "zh": "5: 藏身处",
+                        "en": "5: Hideout"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ad"
+                },
+                {
+                    "displayName": {
+                        "zh": "6：遗迹",
+                        "en": "6: Ruins"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "7: 警卫室",
+                        "en": "7: Guard Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1af"
+                },
+                {
+                    "displayName": {
+                        "zh": "8: 变化系法术室",
+                        "en": "8: Transmutation Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b0"
+                },
+                {
+                    "displayName": {
+                        "zh": "9：莱莎的巢穴",
+                        "en": "9: Letha's Lair"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b1"
+                },
+                {
+                    "displayName": {
+                        "zh": "10：精类附属",
+                        "en": "10: Fey Annex"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b2"
+                }
+            ],
+            "alonepage": true,
+            "id": "0fb"
+        },
+        {
+            "displayName": {
+                "zh": "冰风谷",
+                "en": "Icewind Dale"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冰风谷战役",
+                        "en": "Icewind Dale Campaigns"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b5"
+                },
+                {
+                    "displayName": {
+                        "zh": "冰风谷居民",
+                        "en": "People of Icewind Dale"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ba"
+                },
+                {
+                    "displayName": {
+                        "zh": "冰风谷的魔法",
+                        "en": "Magic of Icewind Dale"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c9"
+                },
+                {
+                    "displayName": {
+                        "zh": "极地生存",
+                        "en": "Arctic Survival"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d0"
+                },
+                {
+                    "displayName": {
+                        "zh": "十镇地理志",
+                        "en": "Ten-Towns Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1e6"
+                },
+                {
+                    "displayName": {
+                        "zh": "十镇之外",
+                        "en": "Beyond Ten-Towns"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "233"
+                },
+                {
+                    "displayName": {
+                        "zh": "冰风谷冲突",
+                        "en": "Icewind Dale Conflicts"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "23d"
+                },
+                {
+                    "displayName": {
+                        "zh": "地下城主工具箱",
+                        "en": "DM's Toolbox"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "43a"
+                },
+                {
+                    "displayName": {
+                        "zh": "温暖的代价",
+                        "en": "The Cost of Warmth"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "254"
+                },
+                {
+                    "displayName": {
+                        "zh": "夺回恐惧",
+                        "en": "Retaking the Terror"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "25d"
+                },
+                {
+                    "displayName": {
+                        "zh": "杜根的炼狱",
+                        "en": "Dougan's Hell"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "266"
+                },
+                {
+                    "displayName": {
+                        "zh": "地底苏醒之物",
+                        "en": "What Wakes Below"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "26f"
+                }
+            ],
+            "alonepage": true,
+            "id": "1b3"
+        },
+        {
+            "displayName": {
+                "zh": "卡林珊",
+                "en": "Calimshan"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 4
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "卡林珊战役",
+                        "en": "Calimshan Campaigns"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "27c"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡林珊人民",
+                        "en": "People of Calimshan"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "281"
+                },
+                {
+                    "displayName": {
+                        "zh": "元素巨灵派系",
+                        "en": "Genie Factions"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2ef"
+                },
+                {
+                    "displayName": {
+                        "zh": "机巧奇具",
+                        "en": "Mechanical Wonders"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "28a"
+                },
+                {
+                    "displayName": {
+                        "zh": "沙漠生存",
+                        "en": "Desert Survival"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "28f"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡林珊地理志",
+                        "en": "Calimshan Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2a3"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡林港地理志",
+                        "en": "Calimport Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡林珊故事",
+                        "en": "Calimshan Stories"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2de"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡林珊冲突",
+                        "en": "Calimshan Conflicts"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2e2"
+                },
+                {
+                    "displayName": {
+                        "zh": "地下城主工具箱",
+                        "en": "DM's Toolbox"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "43a"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡林姆渡口",
+                        "en": "Calim Crossing"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2fb"
+                },
+                {
+                    "displayName": {
+                        "zh": "被长久遗忘的诸神",
+                        "en": "Gods Long Forgotten"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "304"
+                },
+                {
+                    "displayName": {
+                        "zh": "达拉巴德诅咒",
+                        "en": "The Dallabad Curse"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "308"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡林曼农阴谋",
+                        "en": "The Calimemnon Conspiracy"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "30f"
+                }
+            ],
+            "alonepage": true,
+            "id": "27a"
+        },
+        {
+            "displayName": {
+                "zh": "月影群岛",
+                "en": "Moonshae Isles"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 5
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "月影群岛战役",
+                        "en": "Moonshaes Campaigns"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "31c"
+                },
+                {
+                    "displayName": {
+                        "zh": "月影群岛居民",
+                        "en": "People of the Moonshaes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "321"
+                },
+                {
+                    "displayName": {
+                        "zh": "月影群岛的魔法",
+                        "en": "Magic of the Moonshaes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "329"
+                },
+                {
+                    "displayName": {
+                        "zh": "探索月影群岛",
+                        "en": "Navigating the Moonshaes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "333"
+                },
+                {
+                    "displayName": {
+                        "zh": "月影群岛地志",
+                        "en": "Moonshae Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "342"
+                },
+                {
+                    "displayName": {
+                        "zh": "月影群岛故事",
+                        "en": "Moonshae Isles Stories"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "36d"
+                },
+                {
+                    "displayName": {
+                        "zh": "月影群岛冲突",
+                        "en": "Moonshae Conflicts"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "372"
+                },
+                {
+                    "displayName": {
+                        "zh": "地下城主工具箱",
+                        "en": "DM's Toolbox"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "43a"
+                },
+                {
+                    "displayName": {
+                        "zh": "突袭水井",
+                        "en": "The Rushdown Well"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "38c"
+                },
+                {
+                    "displayName": {
+                        "zh": "瓶中传讯",
+                        "en": "Message in a Bottle"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "394"
+                },
+                {
+                    "displayName": {
+                        "zh": "银手号残骸",
+                        "en": "Wreck of the Silverhand"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39c"
+                },
+                {
+                    "displayName": {
+                        "zh": "奥斯特利亚条约",
+                        "en": "The Treaty of Ostoria"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a6"
+                }
+            ],
+            "alonepage": true,
+            "id": "31a"
+        },
+        {
+            "displayName": {
+                "zh": "博德之门",
+                "en": "Baldur's Gate"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 6
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "博德之门战役",
+                        "en": "Baldur's Gate Campaigns"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3b1"
+                },
+                {
+                    "displayName": {
+                        "zh": "博德之门的权力",
+                        "en": "Power in Baldur's Gate"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3b6"
+                },
+                {
+                    "displayName": {
+                        "zh": "博德之门的人民",
+                        "en": "People of Baldur's Gate"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "博德之门的危险",
+                        "en": "Danger in Baldur's Gate"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3c4"
+                },
+                {
+                    "displayName": {
+                        "zh": "博德之门地理志",
+                        "en": "Baldur's Gate Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d0"
+                },
+                {
+                    "displayName": {
+                        "zh": "博德之门故事",
+                        "en": "Baldur's Gate Stories"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "42c"
+                },
+                {
+                    "displayName": {
+                        "zh": "博德之门冲突",
+                        "en": "Baldur's Gate Conflicts"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "431"
+                },
+                {
+                    "displayName": {
+                        "zh": "地下城主工具箱",
+                        "en": "DM's Toolbox"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "43a"
+                },
+                {
+                    "displayName": {
+                        "zh": "利齿之潮",
+                        "en": "Tide of Teeth"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "446"
+                },
+                {
+                    "displayName": {
+                        "zh": "血夜",
+                        "en": "Blood Night"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "454"
+                },
+                {
+                    "displayName": {
+                        "zh": "发条记忆",
+                        "en": "Clockwork Memories"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "45e"
+                },
+                {
+                    "displayName": {
+                        "zh": "幽影议会",
+                        "en": "The Shadow Parliament"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "46b"
+                }
+            ],
+            "alonepage": true,
+            "id": "3d3"
+        },
+        {
+            "displayName": {
+                "zh": "莱斯昌托斯的失落图书馆",
+                "en": "The Lost Library of Lethchauntos"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 7
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "莱斯昌托斯的失落图书馆",
+                        "en": "The Lost Library of Lethchauntos"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "475"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险",
+                        "en": "Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                },
+                {
+                    "displayName": {
+                        "zh": "设计舞台",
+                        "en": "Choosing a Setting"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险",
+                        "en": "Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险",
+                        "en": "Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险",
+                        "en": "Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                },
+                {
+                    "displayName": {
+                        "zh": "前往图书馆",
+                        "en": "Traveling to the Library"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "图书馆特色",
+                        "en": "Library Features"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "1: 警卫站",
+                        "en": "1: Guard Station"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "2：兵营",
+                        "en": "2: Barrack"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "3: 洞窟",
+                        "en": "3: Cavern"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "4：巢穴",
+                        "en": "4: Den"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "5：储藏室",
+                        "en": "5: Supply Room"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "6: 展示室",
+                        "en": "6: Display Room"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "7: 客房",
+                        "en": "7: Guest Quarters"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "8: 欧瑞恩",
+                        "en": "8: Rotunda"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "9: 召唤密阁",
+                        "en": "9: Summoning Chamber"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "10: 冥想室",
+                        "en": "10: Meditation Alcove"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "11：金库",
+                        "en": "11: Vault"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "12：客厅",
+                        "en": "12: Sitting Room"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "13: 鲍威尔的卧室",
+                        "en": "13: Powell's Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "14: 空卧室",
+                        "en": "14: Empty Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "15：私密",
+                        "en": "15: Privy"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "16：画廊",
+                        "en": "16: Gallery"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "莱斯昌托斯的失落图书馆",
+                        "en": "The Lost Library of Lethchauntos"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "475"
+                },
+                {
+                    "displayName": {
+                        "zh": "18：熔炉",
+                        "en": "18: Forge"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "19: 裂隙",
+                        "en": "19: Chasm"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "结局",
+                        "en": "Conclusion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "474"
+                },
+                {
+                    "displayName": {
+                        "zh": "纳瑟伦",
+                        "en": "The Nathlum"
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险",
+                        "en": "Adventures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "018"
+                }
+            ],
+            "alonepage": true,
+            "id": "475"
+        },
+        {
+            "displayName": {
+                "zh": "魔法物品",
+                "en": "Magic Items"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 8
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "4e2"
+        },
+        {
+            "displayName": {
+                "zh": "怪物图鉴",
+                "en": "Bestiary"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 9
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "按区域分类的怪物",
+                        "en": "Monsters by Region"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "50f"
+                },
+                {
+                    "displayName": {
+                        "zh": "邪教徒们",
+                        "en": "Cultists"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d2"
+                },
+                {
+                    "displayName": {
+                        "zh": "深龙",
+                        "en": "Deep Dragons"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d4"
+                },
+                {
+                    "displayName": {
+                        "zh": "罗丝卓尔",
+                        "en": "Drow of Lolth"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d6"
+                },
+                {
+                    "displayName": {
+                        "zh": "秘偶",
+                        "en": "Nimblewrights"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1de"
+                },
+                {
+                    "displayName": {
+                        "zh": "费林魔葵",
+                        "en": "Phaerimm"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1df"
+                },
+                {
+                    "displayName": {
+                        "zh": "锈蚀者",
+                        "en": "Rusted"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1e2"
+                },
+                {
+                    "displayName": {
+                        "zh": "萨马斯特",
+                        "en": "Sammaster"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "296"
+                },
+                {
+                    "displayName": {
+                        "zh": "灵龙",
+                        "en": "Spirit Dragons"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "298"
+                },
+                {
+                    "displayName": {
+                        "zh": "散提拉军",
+                        "en": "Zhentilar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "29e"
+                }
+            ],
+            "alonepage": true,
+            "id": "50e"
+        },
+        {
+            "displayName": {
+                "zh": "费伦大陆地图集",
+                "en": "Atlas of Faerûn"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "55b"
+        },
+        {
+            "displayName": {
+                "zh": "引言：冒险的世界",
+                "en": "Introduction: A World of Adventure"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "使用本书",
+                        "en": "Using This Book"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "002"
+                },
+                {
+                    "displayName": {
+                        "zh": "其余资源",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "第一章：运作国度*",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": "一"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "创作奇幻史诗",
+                        "en": "Creating Epic Fantasy"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "005"
+                },
+                {
+                    "displayName": {
+                        "zh": "史诗天命",
+                        "en": "Epic Destinies"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "00e"
+                },
+                {
+                    "displayName": {
+                        "zh": "国度传说",
+                        "en": "Realms Lore"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "013"
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "第九章：生物图集",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": "九"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "NPC",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "卡拉斯·彻伯瑞",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "堕落女王",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "碧哈·巴比尔",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "曼松",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "兹兰",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "瓦琳德拉·影帷",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "萨马斯特",
+                                "en": "Sammaster"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "296"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "罗丝卓尔",
+                        "en": "Drow of Lolth"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "罗丝卓尔",
+                                "en": "Drow of Lolth"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1d6"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "罗丝卓尔精英武者",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "罗丝卓尔魔法师",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "罗丝卓尔",
+                                "en": "Drow of Lolth"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "1d6"
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1d6"
+                },
+                {
+                    "displayName": {
+                        "zh": "费林魔葵",
+                        "en": "Phaerimm"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "费林幼葵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "费林游葵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1df"
+                },
+                {
+                    "displayName": {
+                        "zh": "散提拉军",
+                        "en": "Zhentilar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "散提拉军士兵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "散提拉军班恩圣武士",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "29e"
+                },
+                {
+                    "displayName": {
+                        "zh": "深龙",
+                        "en": "Deep Dragons"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "深龙雏龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "青年深龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "成年深龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "远古深龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1d4"
+                },
+                {
+                    "displayName": {
+                        "zh": "秘偶",
+                        "en": "Nimblewrights"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "秘偶座驾",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "秘偶警卫",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "秘偶巨擎",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1de"
+                },
+                {
+                    "displayName": {
+                        "zh": "灵龙",
+                        "en": "Spirit Dragons"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "灵龙雏龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "青年灵龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "成年灵龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "远古灵龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "298"
+                },
+                {
+                    "displayName": {
+                        "zh": "锈蚀者",
+                        "en": "Rusted"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "锈蚀狂战士",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "锈蚀贝希摩斯",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "锈蚀蛟龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1e2"
+                },
+                {
+                    "displayName": {
+                        "zh": "邪教徒们",
+                        "en": "Cultists"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "巴尔邪教徒",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "班恩邪教徒",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "米尔寇邪教徒",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "1d2"
+                },
+                {
+                    "displayName": {
+                        "zh": "变形蛛",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "极地蛇",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "天鹅之女",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "飞龙人",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "犸拉之兽",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "摩安多孢子",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "死亡三神门徒",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

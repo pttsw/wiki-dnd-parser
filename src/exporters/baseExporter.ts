@@ -1,9 +1,11 @@
 import { promises as fs } from 'fs';
+import { isRules2024Source } from '../rules2024.js';
 import path from 'path';
 import config, { mwUtil } from '../config.js';
 import { parseContent } from '../contentGen.js';
 import { buildFluffStore } from './fluff.js';
 import {
+    buildReprintInfo,
     appendEnglishShadowFields,
     buildAllSources,
     buildReprintMap,
@@ -138,6 +140,9 @@ const defaultBuildEntity = (
     const common = { ...split.common };
     const enOut = { ...split.en };
     const zhOut = { ...split.zh };
+    delete (common as any).basicRules2024;
+    delete (enOut as any).basicRules2024;
+    delete (zhOut as any).basicRules2024;
 
     applyEntriesHtml(enOut, dataType, id, 'en');
     applyEntriesHtml(zhOut, dataType, id, 'zh');
@@ -158,7 +163,7 @@ const defaultBuildEntity = (
         id,
         ...(isHomebrewSource(enItem.source) ? { ishomebrew: true } : {}),
         ...(isPartneredSource(enItem.source) ? { ispartnered: true } : {}),
-        basicRules2024: !!(enItem.basicRules2024 || enItem.edition === 'one' || (typeof enItem.source === 'string' && enItem.source.startsWith('X'))),
+        Rules2024: isRules2024Source(enItem.source),
         ...common,
         source: enItem.source,
         page: enItem.page || 0,
@@ -170,6 +175,7 @@ const defaultBuildEntity = (
         },
         allSources: buildAllSources(collectRelatedIds(id, entryMap, reprintMap), entryMap),
         relatedVersions: relatedVersions.size > 0 ? [...relatedVersions] : undefined,
+        ...buildReprintInfo(enItem.reprintedAs, reprintMap.get(id) || []),
         full,
         zh: Object.keys(zhOut).length > 0 ? zhOut : null,
         en: enOut,

@@ -75,8 +75,8 @@ export const runAdventureExporter = async (): Promise<AdventureExporterResult> =
                         src: data.source,
                         name_en: data.displayName?.en || '',
                         name_zh: data.displayName?.zh || data.displayName?.en || '',
-                        ...(data.ishomebrew ? { ishomebrew: true } : {}),
-                        ...(data.ispartnered ? { ispartnered: true } : {})
+                        ishomebrew: Boolean(data.ishomebrew),
+                        ispartnered: Boolean(data.ispartnered)
                     });
                 }
             } catch {

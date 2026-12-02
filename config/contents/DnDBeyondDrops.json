@@ -1,0 +1,124 @@
+{
+    "_hjschema": "出版物",
+    "id": "DnDBeyondDrops",
+    "dataType": "book",
+    "booktype": "扩展",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "DnDBeyondDrops",
+    "cover": {
+        "path": "",
+        "type": "internal"
+    },
+    "published": "2026-05-07",
+    "author": "Wizards RPG Team",
+    "merge": "",
+    "displayName": {
+        "zh": "D&D Beyond Drops地图包",
+        "en": "D&D Beyond Drops Map Bundle"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "D&D Beyond Drops：第1批地图包",
+                "en": "D&D Beyond Drops—Fourth Edition Map Bundle"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "D&D Beyond Drops：第2批地图包",
+                "en": "D&D Beyond Drops—Horror Maps"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "D&D Beyond Drops：第3批地图包",
+                "en": "D&D Beyond Drops—Elemental Maps"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "D&D Beyond Drops：第4批地图包",
+                "en": "D&D Beyond Drops—Sewer Maps"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "D&D Beyond Drops：第5批地图包",
+                "en": "D&D Beyond Drops—Arcane Maps"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "D&D Beyond Drops：第6批地图包",
+                "en": "D&D Beyond Drops—Shadowfell Maps"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "D&D Beyond Drops：第7批地图包",
+                "en": "D&D Beyond Drops—Celestial Maps"
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": ""
+        }
+    ]
+}

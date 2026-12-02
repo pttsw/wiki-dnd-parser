@@ -1,0 +1,3467 @@
+{
+    "_hjschema": "出版物",
+    "id": "DSotDQ",
+    "dataType": "adventure",
+    "booktype": "模组",
+    "tag": [
+        "规则扩展"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "DSotDQ",
+    "cover": {
+        "path": "covers-DSotDQ.webp",
+        "type": "internal"
+    },
+    "published": "2022-11-22",
+    "author": "威世智 RPG 团队",
+    "merge": "",
+    "displayName": {
+        "zh": "龙枪：龙后之影",
+        "en": "Dragonlance: Shadow of the Dragon Queen"
+    },
+    "contents": [
+        {
+            "displayName": {
+                "zh": "克莱恩上硝烟起",
+                "en": "War Comes to Krynn"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "使用本书",
+                        "en": "Using This Book"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "002"
+                },
+                {
+                    "displayName": {
+                        "zh": "克莱恩的历史",
+                        "en": "History of Krynn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "003"
+                },
+                {
+                    "displayName": {
+                        "zh": "巨龙大军",
+                        "en": "The Dragon Armies"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "009"
+                },
+                {
+                    "displayName": {
+                        "zh": "长枪之战",
+                        "en": "The War of the Lance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "00a"
+                },
+                {
+                    "displayName": {
+                        "zh": "安塞隆风土志",
+                        "en": "Life on Ansalon"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "012"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡拉曼地区",
+                        "en": "Kalaman Region"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "017"
+                },
+                {
+                    "displayName": {
+                        "zh": "宗教与神",
+                        "en": "Religion and the Gods"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "01c"
+                },
+                {
+                    "displayName": {
+                        "zh": "信仰与诸神",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "善良诸神",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "中立诸神",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "邪恶诸神",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "000"
+        },
+        {
+            "displayName": {
+                "zh": "创建角色",
+                "en": "Character Creation"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 1
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "克莱恩的居民",
+                        "en": "Peoples of Krynn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "037"
+                },
+                {
+                    "displayName": {
+                        "zh": "种族选项",
+                        "en": "Race Option"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "04e"
+                },
+                {
+                    "displayName": {
+                        "zh": "组织",
+                        "en": "Organizations"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "05d"
+                },
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Backgrounds"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "072"
+                },
+                {
+                    "displayName": {
+                        "zh": "专长",
+                        "en": "Feats"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "07e"
+                },
+                {
+                    "displayName": {
+                        "zh": "术士子职",
+                        "en": "Sorcerer Subclass"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "089"
+                }
+            ],
+            "alonepage": true,
+            "id": "036"
+        },
+        {
+            "displayName": {
+                "zh": "战争序曲",
+                "en": "Prelude to War"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 2
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "概述",
+                        "en": "Overview"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "092"
+                },
+                {
+                    "displayName": {
+                        "zh": "运作冒险",
+                        "en": "Running the Adventure"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "093"
+                },
+                {
+                    "displayName": {
+                        "zh": "冒险流程",
+                        "en": "Adventure Flow"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "098"
+                },
+                {
+                    "displayName": {
+                        "zh": "龙后威胁",
+                        "en": "The Dragon Queen's Threat"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0a6"
+                },
+                {
+                    "displayName": {
+                        "zh": "角色关联",
+                        "en": "Character Connections"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0aa"
+                },
+                {
+                    "displayName": {
+                        "zh": "发音指南",
+                        "en": "Pronunciation Guide"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ae"
+                },
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Preludes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0af"
+                }
+            ],
+            "alonepage": true,
+            "id": "091"
+        },
+        {
+            "displayName": {
+                "zh": "家园焚毁之时",
+                "en": "When Home Burns"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 3
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "运作本章",
+                        "en": "Running This Chapter"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e9"
+                },
+                {
+                    "displayName": {
+                        "zh": "抵达沃格勒",
+                        "en": "Arriving in Vogler"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d7"
+                },
+                {
+                    "displayName": {
+                        "zh": "沃格勒地理志",
+                        "en": "Vogler Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0d9"
+                },
+                {
+                    "displayName": {
+                        "zh": "最终告别",
+                        "en": "Final Farewell"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "0ea"
+                },
+                {
+                    "displayName": {
+                        "zh": "离别赠礼",
+                        "en": "Parting Gift"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "108"
+                },
+                {
+                    "displayName": {
+                        "zh": "翠鸟节",
+                        "en": "The Kingfisher Festival"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "116"
+                },
+                {
+                    "displayName": {
+                        "zh": "高丘背叛",
+                        "en": "Betrayal at High Hill"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "121"
+                },
+                {
+                    "displayName": {
+                        "zh": "回到沃格勒",
+                        "en": "Back in Vogler"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "135"
+                },
+                {
+                    "displayName": {
+                        "zh": "观测仇敌",
+                        "en": "Sighting the Enemy"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "138"
+                },
+                {
+                    "displayName": {
+                        "zh": "命运之日",
+                        "en": "A Fateful Morning"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "13a"
+                },
+                {
+                    "displayName": {
+                        "zh": "沃格勒入侵",
+                        "en": "Invasion of Vogler"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "153"
+                }
+            ],
+            "alonepage": true,
+            "id": "0d4"
+        },
+        {
+            "displayName": {
+                "zh": "战争之影",
+                "en": "Shadow of War"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 4
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "运作本章",
+                        "en": "Running This Chapter"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e9"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡拉曼地理志",
+                        "en": "Kalaman Gazetteer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "16f"
+                },
+                {
+                    "displayName": {
+                        "zh": "抵达卡拉曼",
+                        "en": "Arriving in Kalaman"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "17c"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡拉曼城堡",
+                        "en": "Castle Kalaman"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "183"
+                },
+                {
+                    "displayName": {
+                        "zh": "给魔法师的传讯",
+                        "en": "Message for a Mage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "198"
+                },
+                {
+                    "displayName": {
+                        "zh": "报导责任",
+                        "en": "Reporting for Duty"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "19c"
+                },
+                {
+                    "displayName": {
+                        "zh": "第一任务",
+                        "en": "The First Mission"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1a3"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡拉曼任务",
+                        "en": "Missions for Kalaman"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1b1"
+                },
+                {
+                    "displayName": {
+                        "zh": "轮望哨站",
+                        "en": "Wheelwatch Outpost"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1c0"
+                },
+                {
+                    "displayName": {
+                        "zh": "W1: 庭院",
+                        "en": "W1: Courtyard"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1cb"
+                },
+                {
+                    "displayName": {
+                        "zh": "W2: 南守卫塔",
+                        "en": "W2: South Guard Towers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ce"
+                },
+                {
+                    "displayName": {
+                        "zh": "W3：西北警卫塔楼",
+                        "en": "W3: Northwest Guard Tower"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d0"
+                },
+                {
+                    "displayName": {
+                        "zh": "W4: 东北要塞",
+                        "en": "W4: Northeast Fortification"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d2"
+                },
+                {
+                    "displayName": {
+                        "zh": "W5: 兵营",
+                        "en": "W5: Barracks"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d5"
+                },
+                {
+                    "displayName": {
+                        "zh": "W6: 监狱",
+                        "en": "W6: Prison"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1d7"
+                },
+                {
+                    "displayName": {
+                        "zh": "W7: 储藏室",
+                        "en": "W7: Storage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1db"
+                },
+                {
+                    "displayName": {
+                        "zh": "W8: 伤势稳定",
+                        "en": "W8: Stable"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1dc"
+                },
+                {
+                    "displayName": {
+                        "zh": "W9: 厨房",
+                        "en": "W9: Kitchen"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1de"
+                },
+                {
+                    "displayName": {
+                        "zh": "锻钢泉战斗",
+                        "en": "Battle at Steel Springs"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1e2"
+                },
+                {
+                    "displayName": {
+                        "zh": "领主的抵达",
+                        "en": "The Lord's Arrival"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "1ed"
+                },
+                {
+                    "displayName": {
+                        "zh": "被洗劫的地下墓穴",
+                        "en": "Raided Catacombs"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "205"
+                },
+                {
+                    "displayName": {
+                        "zh": "R1: 骑士会堂",
+                        "en": "R1: Hall of Knights"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "20e"
+                },
+                {
+                    "displayName": {
+                        "zh": "R2: 墓穴",
+                        "en": "R2: Crypts"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "210"
+                },
+                {
+                    "displayName": {
+                        "zh": "R3：锻钢墓穴",
+                        "en": "R3: Tomb of Vaunted Steel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "214"
+                },
+                {
+                    "displayName": {
+                        "zh": "R4：骏马会堂",
+                        "en": "R4: Hall of Steeds"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "219"
+                },
+                {
+                    "displayName": {
+                        "zh": "R5：失落纪念碑",
+                        "en": "R5: Monument of the Lost"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "21c"
+                },
+                {
+                    "displayName": {
+                        "zh": "R6：荣耀圣坛",
+                        "en": "R6: Shrine of the Honored"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "21f"
+                },
+                {
+                    "displayName": {
+                        "zh": "R7：英雄墓穴",
+                        "en": "R7: Tomb of Heroes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "223"
+                }
+            ],
+            "alonepage": true,
+            "id": "16c"
+        },
+        {
+            "displayName": {
+                "zh": "北方荒原",
+                "en": "The Northern Wastes"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 5
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "运作本章",
+                        "en": "Running This Chapter"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e9"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡拉曼的绝望",
+                        "en": "Desperation in Kalaman"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "231"
+                },
+                {
+                    "displayName": {
+                        "zh": "深入荒原",
+                        "en": "Into the Wastes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "23a"
+                },
+                {
+                    "displayName": {
+                        "zh": "探索荒原",
+                        "en": "Exploring the Wastes"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "24c"
+                },
+                {
+                    "displayName": {
+                        "zh": "C1: 神龛入口",
+                        "en": "C1: Shrine Entrance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "270"
+                },
+                {
+                    "displayName": {
+                        "zh": "C2: 祭坛室",
+                        "en": "C2: Altar Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "273"
+                },
+                {
+                    "displayName": {
+                        "zh": "C3: 净化室",
+                        "en": "C3: Cleansing Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "276"
+                },
+                {
+                    "displayName": {
+                        "zh": "C4: 大厅",
+                        "en": "C4: Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "278"
+                },
+                {
+                    "displayName": {
+                        "zh": "C5: 地下墓穴",
+                        "en": "C5: Crypt"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "279"
+                },
+                {
+                    "displayName": {
+                        "zh": "C6: 供奉室",
+                        "en": "C6: Offering Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "27d"
+                },
+                {
+                    "displayName": {
+                        "zh": "D1: 入口室",
+                        "en": "D1: Entry Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "28e"
+                },
+                {
+                    "displayName": {
+                        "zh": "D2: 废弃宿舍",
+                        "en": "D2: Abandoned Dormitories"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "292"
+                },
+                {
+                    "displayName": {
+                        "zh": "D3: 下层密室",
+                        "en": "D3: Lower Chambers"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "294"
+                },
+                {
+                    "displayName": {
+                        "zh": "D4: 被封锁的房间",
+                        "en": "D4: Barricaded Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "29b"
+                },
+                {
+                    "displayName": {
+                        "zh": "D5: 尖塔深处",
+                        "en": "D5: Spire Depths"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "29e"
+                },
+                {
+                    "displayName": {
+                        "zh": "E1: 第一层",
+                        "en": "E1: First Level"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2ad"
+                },
+                {
+                    "displayName": {
+                        "zh": "E2: 第二层",
+                        "en": "E2: Second Level"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2b2"
+                },
+                {
+                    "displayName": {
+                        "zh": "E3: 第三层",
+                        "en": "E3: Third Level"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2b6"
+                },
+                {
+                    "displayName": {
+                        "zh": "E4: 第四层",
+                        "en": "E4: Fourth Level"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2bb"
+                },
+                {
+                    "displayName": {
+                        "zh": "E5: 堕影冥界广袤",
+                        "en": "E5: Shadowfell Expanse"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2be"
+                },
+                {
+                    "displayName": {
+                        "zh": "F1: 水晶洞穴",
+                        "en": "F1: Crystal Cave"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2d3"
+                },
+                {
+                    "displayName": {
+                        "zh": "F2: 下降悬崖",
+                        "en": "F2: Descending Cliffs"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2d6"
+                },
+                {
+                    "displayName": {
+                        "zh": "F3: 沙坑",
+                        "en": "F3: Sand Pit"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2d8"
+                },
+                {
+                    "displayName": {
+                        "zh": "I1: 木桥与湖泊",
+                        "en": "I1: Wooden Bridge and Lake"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2f7"
+                },
+                {
+                    "displayName": {
+                        "zh": "I2: 主入口",
+                        "en": "I2: Main Entrance"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2f9"
+                },
+                {
+                    "displayName": {
+                        "zh": "I3: 瞭望塔",
+                        "en": "I3: Watchtower"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2fc"
+                },
+                {
+                    "displayName": {
+                        "zh": "I4: 囚犯笼",
+                        "en": "I4: Prisoner Cages"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "2ff"
+                },
+                {
+                    "displayName": {
+                        "zh": "I5: 齐洛克的小屋",
+                        "en": "I5: Zirrok's Hut"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "305"
+                }
+            ],
+            "alonepage": true,
+            "id": "22e"
+        },
+        {
+            "displayName": {
+                "zh": "失落之名城",
+                "en": "City of Lost Names"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 6
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "运作本章",
+                        "en": "Running This Chapter"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e9"
+                },
+                {
+                    "displayName": {
+                        "zh": "城市历史",
+                        "en": "History of the City"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "321"
+                },
+                {
+                    "displayName": {
+                        "zh": "记忆之路",
+                        "en": "Path of Memories"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "325"
+                },
+                {
+                    "displayName": {
+                        "zh": "M1: 背叛大厅",
+                        "en": "M1: Hall of Betrayal"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "329"
+                },
+                {
+                    "displayName": {
+                        "zh": "M2: 倒下的商店",
+                        "en": "M2: Fallen Shop"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "32b"
+                },
+                {
+                    "displayName": {
+                        "zh": "M3: 洪水通道",
+                        "en": "M3: Flooded Passage"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "32d"
+                },
+                {
+                    "displayName": {
+                        "zh": "M4: 酒窖",
+                        "en": "M4: Wine Cellar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "32f"
+                },
+                {
+                    "displayName": {
+                        "zh": "M5: 骨制护手",
+                        "en": "M5: Bone Gauntlet"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "332"
+                },
+                {
+                    "displayName": {
+                        "zh": "M6: 被淹没的酒馆",
+                        "en": "M6: Flooded Tavern"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "335"
+                },
+                {
+                    "displayName": {
+                        "zh": "M7: 过去之幽灵",
+                        "en": "M7: Ghosts of the Past"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "339"
+                },
+                {
+                    "displayName": {
+                        "zh": "M8: 法师的工作坊",
+                        "en": "M8: Wizard's Workshop"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "33c"
+                },
+                {
+                    "displayName": {
+                        "zh": "M9: 德梅林的公寓",
+                        "en": "M9: Demelin's Apartment"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "33e"
+                },
+                {
+                    "displayName": {
+                        "zh": "高等魔法的考验",
+                        "en": "Test of High Sorcery"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "34c"
+                },
+                {
+                    "displayName": {
+                        "zh": "城市景观",
+                        "en": "View of the City"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "35b"
+                },
+                {
+                    "displayName": {
+                        "zh": "探索城市",
+                        "en": "Exploring the City"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "360"
+                },
+                {
+                    "displayName": {
+                        "zh": "塔克西丝的堡垒",
+                        "en": "Bastion of Takhisis"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "469"
+                },
+                {
+                    "displayName": {
+                        "zh": "被占领的宅邸",
+                        "en": "Occupied Mansion"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "36c"
+                },
+                {
+                    "displayName": {
+                        "zh": "O1: 外部",
+                        "en": "O1: Exterior"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "36f"
+                },
+                {
+                    "displayName": {
+                        "zh": "O2: 门厅",
+                        "en": "O2: Foyer"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "373"
+                },
+                {
+                    "displayName": {
+                        "zh": "O3: 马车房",
+                        "en": "O3: Carriage House"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "375"
+                },
+                {
+                    "displayName": {
+                        "zh": "O4: 客厅",
+                        "en": "O4: Salon"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "379"
+                },
+                {
+                    "displayName": {
+                        "zh": "O5: 下层走廊",
+                        "en": "O5: Lower Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "37c"
+                },
+                {
+                    "displayName": {
+                        "zh": "O6: 厨房",
+                        "en": "O6: Kitchen"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "37d"
+                },
+                {
+                    "displayName": {
+                        "zh": "O7: 食品储藏室",
+                        "en": "O7: Pantry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "380"
+                },
+                {
+                    "displayName": {
+                        "zh": "O8: 会客厅",
+                        "en": "O8: Drawing Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "384"
+                },
+                {
+                    "displayName": {
+                        "zh": "O9: 上层走廊",
+                        "en": "O9: Upper Hallway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "386"
+                },
+                {
+                    "displayName": {
+                        "zh": "O10: 主卧室",
+                        "en": "O10: Master Bedroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "387"
+                },
+                {
+                    "displayName": {
+                        "zh": "O11: 图书馆",
+                        "en": "O11: Library"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "38b"
+                },
+                {
+                    "displayName": {
+                        "zh": "帕拉丁神庙",
+                        "en": "Temple of Paladine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "38f"
+                },
+                {
+                    "displayName": {
+                        "zh": "P1: 堤道",
+                        "en": "P1: Causeway"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "392"
+                },
+                {
+                    "displayName": {
+                        "zh": "P2: 林地堤",
+                        "en": "P2: Wooded Berm"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "395"
+                },
+                {
+                    "displayName": {
+                        "zh": "P3: 湖泊",
+                        "en": "P3: Lake"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "399"
+                },
+                {
+                    "displayName": {
+                        "zh": "P4: 中殿",
+                        "en": "P4: Nave"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "39c"
+                },
+                {
+                    "displayName": {
+                        "zh": "P5: 准备室",
+                        "en": "P5: Preparation Chamber"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a0"
+                },
+                {
+                    "displayName": {
+                        "zh": "P6: 教区长住宅",
+                        "en": "P6: Rectory"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a3"
+                },
+                {
+                    "displayName": {
+                        "zh": "P7: 圣坛",
+                        "en": "P7: Chancel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3a6"
+                },
+                {
+                    "displayName": {
+                        "zh": "天堂的门槛",
+                        "en": "Threshold of the Heavens"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3ab"
+                },
+                {
+                    "displayName": {
+                        "zh": "T1: 广场",
+                        "en": "T1: Plaza"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3af"
+                },
+                {
+                    "displayName": {
+                        "zh": "T2: 入口",
+                        "en": "T2: Entry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3b3"
+                },
+                {
+                    "displayName": {
+                        "zh": "T3: 塔楼监控",
+                        "en": "T3: Tower Monitoring"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3b7"
+                },
+                {
+                    "displayName": {
+                        "zh": "T4: 能量场",
+                        "en": "T4: Energy Field"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3bc"
+                },
+                {
+                    "displayName": {
+                        "zh": "T5: 无人机监控",
+                        "en": "T5: Drone Monitoring"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3c0"
+                },
+                {
+                    "displayName": {
+                        "zh": "T6: 城市概览",
+                        "en": "T6: City Overview"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3c3"
+                },
+                {
+                    "displayName": {
+                        "zh": "T7: 通信",
+                        "en": "T7: Communications"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3c5"
+                },
+                {
+                    "displayName": {
+                        "zh": "T8: 导航",
+                        "en": "T8: Navigation"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3c8"
+                },
+                {
+                    "displayName": {
+                        "zh": "T9: 占卜室",
+                        "en": "T9: Scrying Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3cb"
+                },
+                {
+                    "displayName": {
+                        "zh": "T10: 桥梁",
+                        "en": "T10: Bridge"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d0"
+                },
+                {
+                    "displayName": {
+                        "zh": "城市崛起",
+                        "en": "The City Rises"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3d9"
+                },
+                {
+                    "displayName": {
+                        "zh": "逃离敌人",
+                        "en": "Escaping the Enemy"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e2"
+                }
+            ],
+            "alonepage": true,
+            "id": "31e"
+        },
+        {
+            "displayName": {
+                "zh": "卡拉曼的围城",
+                "en": "Siege of Kalaman"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 7
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "运作本章",
+                        "en": "Running This Chapter"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3e9"
+                },
+                {
+                    "displayName": {
+                        "zh": "仓促撤退",
+                        "en": "A Hasty Retreat"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3eb"
+                },
+                {
+                    "displayName": {
+                        "zh": "返回卡拉曼",
+                        "en": "Return to Kalaman"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3f3"
+                },
+                {
+                    "displayName": {
+                        "zh": "恐惧之日",
+                        "en": "Day of Dread"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3f8"
+                },
+                {
+                    "displayName": {
+                        "zh": "恐怖之夜",
+                        "en": "Night of Terror"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "3fe"
+                },
+                {
+                    "displayName": {
+                        "zh": "卡拉曼之战",
+                        "en": "Battle of Kalaman"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "40d"
+                },
+                {
+                    "displayName": {
+                        "zh": "飞翔的堡垒",
+                        "en": "The Flying Citadel"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "426"
+                },
+                {
+                    "displayName": {
+                        "zh": "S1: 隧道",
+                        "en": "S1: Tunnels"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "42d"
+                },
+                {
+                    "displayName": {
+                        "zh": "S2: 入口",
+                        "en": "S2: Entry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "430"
+                },
+                {
+                    "displayName": {
+                        "zh": "S3: 埋葬墓穴",
+                        "en": "S3: Burial Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "432"
+                },
+                {
+                    "displayName": {
+                        "zh": "S4: 克莫斯的神龛",
+                        "en": "S4: Chemosh's Shrine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "436"
+                },
+                {
+                    "displayName": {
+                        "zh": "S5: 圣器室",
+                        "en": "S5: Vestry"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "43b"
+                },
+                {
+                    "displayName": {
+                        "zh": "S6: 精灵地下墓穴",
+                        "en": "S6: Elven Catacombs"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "43e"
+                },
+                {
+                    "displayName": {
+                        "zh": "S7: 马达尔的墓",
+                        "en": "S7: Madar's Tomb"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "440"
+                },
+                {
+                    "displayName": {
+                        "zh": "S8: 奇西连的墓穴",
+                        "en": "S8: Cithcillion's Tomb"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "442"
+                },
+                {
+                    "displayName": {
+                        "zh": "S9: 特纳德里亚的陵墓",
+                        "en": "S9: Tenadria's Tomb"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "446"
+                },
+                {
+                    "displayName": {
+                        "zh": "S10: 走廊",
+                        "en": "S10: Corridors"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "44b"
+                },
+                {
+                    "displayName": {
+                        "zh": "S11: 瓦砾与废墟",
+                        "en": "S11: Rubble and Ruin"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "44c"
+                },
+                {
+                    "displayName": {
+                        "zh": "S12: 圣所",
+                        "en": "S12: Sanctuary"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "451"
+                },
+                {
+                    "displayName": {
+                        "zh": "S13: 宝藏库",
+                        "en": "S13: Treasure Vault"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "456"
+                },
+                {
+                    "displayName": {
+                        "zh": "S14: 原始祭坛",
+                        "en": "S14: Primordial Altar"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "459"
+                },
+                {
+                    "displayName": {
+                        "zh": "S15: 龙裔卫戍",
+                        "en": "S15: Draconian Garrison"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "45e"
+                },
+                {
+                    "displayName": {
+                        "zh": "S16: 书房",
+                        "en": "S16: Study"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "460"
+                },
+                {
+                    "displayName": {
+                        "zh": "S17: 图书馆",
+                        "en": "S17: Library"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "462"
+                },
+                {
+                    "displayName": {
+                        "zh": "S18: 龙裔战争室",
+                        "en": "S18: Draconian War Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "464"
+                },
+                {
+                    "displayName": {
+                        "zh": "S19: 牢房",
+                        "en": "S19: Cells"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "466"
+                },
+                {
+                    "displayName": {
+                        "zh": "S20: 储藏室",
+                        "en": "S20: Storeroom"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "467"
+                },
+                {
+                    "displayName": {
+                        "zh": "S21: 废墟大厅",
+                        "en": "S21: Ruined Hall"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "46a"
+                },
+                {
+                    "displayName": {
+                        "zh": "S22: 努塔里神龛",
+                        "en": "S22: Nuitari's Shrine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "46e"
+                },
+                {
+                    "displayName": {
+                        "zh": "S23: 哀悼圣所",
+                        "en": "S23: Mourning Sanctum"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "472"
+                },
+                {
+                    "displayName": {
+                        "zh": "S24: 萨尔贡纳斯的神龛",
+                        "en": "S24: Sargonnas's Shrine"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "479"
+                },
+                {
+                    "displayName": {
+                        "zh": "S25: 索思爵士的王座室",
+                        "en": "S25: Lord Soth's Throne Room"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "47b"
+                },
+                {
+                    "displayName": {
+                        "zh": "龙族大军溃败",
+                        "en": "Dragon Army Rout"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "487"
+                },
+                {
+                    "displayName": {
+                        "zh": "胜利的卡拉曼",
+                        "en": "Kalaman Victorious"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "492"
+                }
+            ],
+            "alonepage": true,
+            "id": "3e8"
+        },
+        {
+            "displayName": {
+                "zh": "装备和魔法物品",
+                "en": "Gear and Magic Items"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "A"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "冒险用品",
+                        "en": "Adventuring Gear"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "498"
+                },
+                {
+                    "displayName": {
+                        "zh": "侏儒攻城武器",
+                        "en": "Gnome Siege Weapons"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "49e"
+                },
+                {
+                    "displayName": {
+                        "zh": "魔法物品",
+                        "en": "Magic Items"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "4a6"
+                }
+            ],
+            "alonepage": true,
+            "id": "497"
+        },
+        {
+            "displayName": {
+                "zh": "盟友与敌人",
+                "en": "Friends and Foes"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "B"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "随机遭遇",
+                        "en": "Random Encounters"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": false,
+                    "id": "4af"
+                },
+                {
+                    "displayName": {
+                        "zh": "生物",
+                        "en": "Creatures"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4b0"
+                },
+                {
+                    "displayName": {
+                        "zh": "构装",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "伊斯塔自动机械",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "龙类",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "四足亚龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "龙军亚龙",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "荒原亚龙",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "类人",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "龙军部队",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "卡拉曼士兵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "“火眼“坎萨尔迪",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "坎德人游击兵",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "劳哉特",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "赤色灾星",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "怪兽",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "龙人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "奥瑞克龙人",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "巴兹龙人",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "波扎克龙人",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "卡帕克龙人",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "西瓦克龙人",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": false,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "亡灵",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "安克洛死兽",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "卡拉多克",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "亡骸龙",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [
+                                {
+                                    "displayName": {
+                                        "zh": "次等亡骸龙",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                },
+                                {
+                                    "displayName": {
+                                        "zh": "高等亡骸龙",
+                                        "en": ""
+                                    },
+                                    "ordinal": {
+                                        "type": "bestiary",
+                                        "identifier": 0
+                                    },
+                                    "source": "",
+                                    "headers": [],
+                                    "alonepage": false,
+                                    "id": ""
+                                }
+                            ],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "骸骨骑士",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "索思爵士",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "bestiary",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "魏斯滕·克恩",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": false,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "4ae"
+        },
+        {
+            "displayName": {
+                "zh": "协力者",
+                "en": "Sidekicks"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "C"
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "战争中的盟友",
+                        "en": "Allies at War"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "4ce"
+                }
+            ],
+            "alonepage": true,
+            "id": "4cd"
+        },
+        {
+            "displayName": {
+                "zh": "故事概念艺术",
+                "en": "Story Concept Art"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "D"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "4d5"
+        },
+        {
+            "displayName": {
+                "zh": "地图",
+                "en": "Maps"
+            },
+            "ordinal": {
+                "type": "appendix",
+                "identifier": "E"
+            },
+            "source": "",
+            "headers": [],
+            "alonepage": true,
+            "id": "4d6"
+        },
+        {
+            "displayName": {
+                "zh": "创立角色",
+                "en": ""
+            },
+            "ordinal": {
+                "type": "leastname",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "克莱恩的居民",
+                        "en": "Peoples of Krynn"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "矮人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "S6: 精灵地下墓穴",
+                                "en": "S6: Elven Catacombs"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "43e"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "侏儒攻城武器",
+                                "en": "Gnome Siege Weapons"
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": "49e"
+                        },
+                        {
+                            "displayName": {
+                                "zh": "人类",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "新种族-坎德人",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "leastname",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": true,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "037"
+                },
+                {
+                    "displayName": {
+                        "zh": "组织",
+                        "en": "Organizations"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "索兰尼亚骑士团",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "高等术法会",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "text",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "05d"
+                },
+                {
+                    "displayName": {
+                        "zh": "背景",
+                        "en": "Backgrounds"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [
+                        {
+                            "displayName": {
+                                "zh": "索兰尼亚骑士",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        },
+                        {
+                            "displayName": {
+                                "zh": "高等术法会大法师",
+                                "en": ""
+                            },
+                            "ordinal": {
+                                "type": "background",
+                                "identifier": 0
+                            },
+                            "source": "",
+                            "headers": [],
+                            "alonepage": false,
+                            "id": ""
+                        }
+                    ],
+                    "alonepage": true,
+                    "id": "072"
+                },
+                {
+                    "displayName": {
+                        "zh": "专长",
+                        "en": "Feats"
+                    },
+                    "ordinal": {
+                        "type": "text",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": "07e"
+                },
+                {
+                    "displayName": {
+                        "zh": "术士-月之术法",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "leastname",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": ""
+        },
+        {
+            "displayName": {
+                "zh": "协力者",
+                "en": "Sidekicks"
+            },
+            "ordinal": {
+                "type": "chapter",
+                "identifier": 0
+            },
+            "source": "",
+            "headers": [
+                {
+                    "displayName": {
+                        "zh": "安迪尔·瓦尔马科斯",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "阿伊克·约尔",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "赫里格·昂德鲁克",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "艾芮亚德",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "蕾芙娜·德雷克弘",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                },
+                {
+                    "displayName": {
+                        "zh": "藤姆·藤宝",
+                        "en": ""
+                    },
+                    "ordinal": {
+                        "type": "bestiary",
+                        "identifier": 0
+                    },
+                    "source": "",
+                    "headers": [],
+                    "alonepage": true,
+                    "id": ""
+                }
+            ],
+            "alonepage": true,
+            "id": "4cd"
+        }
+    ]
+}

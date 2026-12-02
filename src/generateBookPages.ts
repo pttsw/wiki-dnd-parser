@@ -3,6 +3,8 @@ import * as fs from 'fs/promises';
 import * as path from 'path';
 import { TagParser } from './contentGen.js';
 import { runWithConcurrency } from './parallelUtils.js';
+import { buildPublicationHomepage } from './bookHomepage.js';
+import { getExcludedPublicationIds } from './publicationFilter.js';
 
 const numberToChinese = (num: number): string => {
     const digits = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
@@ -88,6 +90,7 @@ interface BookContentConfig {
         zh?: string;
         en?: string;
     };
+    merge?: string;
     contents?: Array<{
         id: string;
         name?: string;
@@ -575,15 +578,26 @@ const processAdventure = async (adventureDir: string, bookId: string): Promise<{
 const generatePublicationHomepages = async (): Promise<void> => {
     const homepageDir = './output_page/出版物首页';
     await fs.mkdir(homepageDir, { recursive: true });
+    const writtenHomepage = new Set<string>();
 
+    const excludedForHomepage = getExcludedPublicationIds();
     for (const [bookId, config] of bookConfigs) {
+        if (excludedForHomepage.has(bookId)) continue;
         const bookName = getBookName(bookId);
         const nameZh = bookName.zh || bookId;
         const nameEn = bookName.en || bookId;
 
         if (nameZh) {
             const zhFilePath = path.join(homepageDir, `${sanitizeFileSegment(nameZh)}.wiki`);
-            const zhContent = `{{出版物首页|${bookId}}}\n`;
+            writtenHomepage.add(zhFilePath);
+            let zhContent: string;
+            const mergeTarget = config?.merge ? bookConfigs.get(String(config.merge)) : null;
+            if (mergeTarget) {
+                const targetZh = mergeTarget?.displayName?.zh || mergeTarget?.displayName?.en || String(config.merge);
+                zhContent = `#重定向[[${targetZh}]]\n`;
+            } else {
+                zhContent = await buildPublicationHomepage(bookId, config);
+            }
             
             if (!writtenFiles.has(zhFilePath)) {
                 await fs.writeFile(zhFilePath, zhContent, 'utf-8');
@@ -593,7 +607,10 @@ const generatePublicationHomepages = async (): Promise<void> => {
 
         if (nameEn && nameEn !== nameZh) {
             const enFilePath = path.join(homepageDir, `${sanitizeFileSegment(nameEn)}.wiki`);
-            const enContent = `#重定向[[${nameZh || nameEn}]]\n`;
+            writtenHomepage.add(enFilePath);
+            const mergeTargetEn = config?.merge ? bookConfigs.get(String(config.merge)) : null;
+            const enTarget = mergeTargetEn ? (mergeTargetEn?.displayName?.zh || mergeTargetEn?.displayName?.en || String(config.merge)) : (nameZh || nameEn);
+            const enContent = `#重定向[[${enTarget}]]\n`;
             
             if (!writtenFiles.has(enFilePath)) {
                 await fs.writeFile(enFilePath, enContent, 'utf-8');
@@ -603,7 +620,10 @@ const generatePublicationHomepages = async (): Promise<void> => {
 
         if (bookId && bookId !== nameZh && bookId !== nameEn) {
             const idFilePath = path.join(homepageDir, `${sanitizeFileSegment(bookId)}.wiki`);
-            const idContent = `#重定向[[${nameZh || nameEn || bookId}]]\n`;
+            writtenHomepage.add(idFilePath);
+            const mergeTargetId = config?.merge ? bookConfigs.get(String(config.merge)) : null;
+            const idTarget = mergeTargetId ? (mergeTargetId?.displayName?.zh || mergeTargetId?.displayName?.en || String(config.merge)) : (nameZh || nameEn || bookId);
+            const idContent = `#重定向[[${idTarget}]]\n`;
             
             if (!writtenFiles.has(idFilePath)) {
                 await fs.writeFile(idFilePath, idContent, 'utf-8');
@@ -612,6 +632,22 @@ const generatePublicationHomepages = async (): Promise<void> => {
         }
     }
 
+    let removedHomepage = 0;
+    try {
+        for (const file of await fs.readdir(homepageDir)) {
+            if (!file.endsWith('.wiki')) continue;
+            const filePath = path.join(homepageDir, file);
+            if (!writtenHomepage.has(filePath)) {
+                await fs.rm(filePath, { force: true });
+                removedHomepage++;
+            }
+        }
+    } catch {
+        // 忽略清理错误
+    }
+    if (removedHomepage > 0) {
+        console.error(`清理过期出版物首页: ${removedHomepage} 个`);
+    }
     console.error(`生成出版物首页完成，共 ${bookConfigs.size} 个出版物`);
 };
 
@@ -630,9 +666,10 @@ const generateAll = async (): Promise<{
     await loadBookConfigs();
     console.error('配置加载完成！');
 
+    const excludedIds = getExcludedPublicationIds();
     const booksDir = './output/book';
     try {
-        const bookDirs = await fs.readdir(booksDir);
+        const bookDirs = (await fs.readdir(booksDir)).filter((id) => !excludedIds.has(id));
         for (const bookDirName of bookDirs) {
             const bookDir = path.join(booksDir, bookDirName);
             try {
@@ -654,7 +691,7 @@ const generateAll = async (): Promise<{
 
     const adventuresDir = './output/adventure';
     try {
-        const adventureDirs = await fs.readdir(adventuresDir);
+        const adventureDirs = (await fs.readdir(adventuresDir)).filter((id) => !excludedIds.has(id));
         for (const adventureDirName of adventureDirs) {
             const adventureDir = path.join(adventuresDir, adventureDirName);
             try {

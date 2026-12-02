@@ -1,4 +1,5 @@
 import './bootstrap.js';
+import { isRules2024Source } from './rules2024.js';
 import {
     BookContents,
     BookFile,
@@ -87,7 +88,7 @@ import { runSpellExporter } from './exporters/spellExporter.js';
 import { runBestiaryExporter } from './exporters/bestiaryExporter.js';
 import { runItemExporter } from './exporters/itemExporter.js';
 import { runFeatExporter } from './exporters/featExporter.js';
-import { escapeFileName, loadSubraceReplacementByNameMap, sectionTextIdMap, SubraceReplacement } from './exporters/shared.js';
+import { buildReprintInfo, escapeFileName, loadSubraceReplacementByNameMap, sectionTextIdMap, SubraceReplacement } from './exporters/shared.js';
 import { generateContents } from './generate-contents.js';
 import { splitBooks } from './split-books.js';
 import { isHomebrewMode, isPartneredMode, mergeHomebrewBilingual, loadHomebrewByKeys, mergeHomebrewData, HOMEBREW_FILE_MAP, collectHomebrewItemSources, isHomebrewSource, isPartneredSource, collectNonPartneredSourceIds } from './homebrewLoader.js';
@@ -1794,6 +1795,7 @@ class FeatMgr implements DataMgr<FeatFileEntry> {
                 englishOnlyKeys: getEnglishOnlyKeys('feat'),
             });
             const common = { ...split.common };
+            delete (common as any).basicRules2024;
             const enOut: WikiFeatEntry = {
                 ...split.en,
                 name: enFeat.name,
@@ -1862,6 +1864,7 @@ class FeatMgr implements DataMgr<FeatFileEntry> {
                 id: id,
                 ...(isHomebrewSource(enFeat.source) ? { ishomebrew: true } : {}),
                 ...(isPartneredSource(enFeat.source) ? { ispartnered: true } : {}),
+                Rules2024: isRules2024Source(enFeat.source),
                 ...common,
                 translator,
                 displayName: {
@@ -1879,6 +1882,7 @@ class FeatMgr implements DataMgr<FeatFileEntry> {
                 },
                 allSources,
                 relatedVersions: relatedVersions.size > 0 ? [...relatedVersions] : undefined,
+                ...(buildReprintInfo(enFeat.reprintedAs, this.reprintMap.get(id) || []) as any),
                 en: enOut,
                 zh: Object.keys(zhOut).length > 0 ? zhOut : null,
             };
@@ -2379,7 +2383,7 @@ class ItemMasteryMgr implements DataMgr<ItemMastery> {
                     html: parseContent(enMastery.entries || []),
                 },
                 srd52: enMastery.srd52,
-                basicRules2024: enMastery.basicRules2024,
+                Rules2024: isRules2024Source(enMastery.source),
                 freeRules2024: enMastery.freeRules2024,
             };
 
@@ -2645,6 +2649,7 @@ class BaseItemMgr implements DataMgr<ItemFileEntry> {
             );
 
             const common = { ...split.common };
+            delete (common as any).basicRules2024;
             
             // 确保ItemGroup的items字段被包含在common对象中，并为没有来源的物品添加|DMG后缀
             if ('items' in enItem && Array.isArray(enItem.items)) {
@@ -2736,7 +2741,7 @@ class BaseItemMgr implements DataMgr<ItemFileEntry> {
                 id: id,
                 ...(isHomebrewSource(enItem.source) ? { ishomebrew: true } : {}),
                 ...(isPartneredSource(enItem.source) ? { ispartnered: true } : {}),
-                basicRules2024: !!((enItem as any).basicRules2024 || (enItem as any).edition === 'one' || (typeof enItem.source === 'string' && enItem.source.startsWith('X'))),
+                Rules2024: isRules2024Source((enItem as any).source),
                 ...common,
                 translator,
                 isBaseItem: true,
@@ -2758,6 +2763,7 @@ class BaseItemMgr implements DataMgr<ItemFileEntry> {
                 },
                 allSources,
                 relatedVersions: relatedVersions.size > 0 ? [...relatedVersions] : undefined,
+                ...(buildReprintInfo(enItem.reprintedAs, this.reprintMap.get(id) || []) as any),
                 zh: Object.keys(zhOut).length > 0 ? zhOut : null,
                 en: enOut,
                 charge: enItem.charges
@@ -3221,6 +3227,7 @@ class ItemMgr implements DataMgr<ItemFileEntry> {
             );
 
             const common = { ...split.common };
+            delete (common as any).basicRules2024;
             
             // 确保ItemGroup的items字段被包含在common对象中，并为没有来源的物品添加|DMG后缀
             if ('items' in enItem && Array.isArray(enItem.items)) {
@@ -3313,7 +3320,7 @@ class ItemMgr implements DataMgr<ItemFileEntry> {
                 id: id,
                 ...(isHomebrewSource(enItem.source) ? { ishomebrew: true } : {}),
                 ...(isPartneredSource(enItem.source) ? { ispartnered: true } : {}),
-                basicRules2024: !!((enItem as any).basicRules2024 || (enItem as any).edition === 'one' || (typeof enItem.source === 'string' && enItem.source.startsWith('X'))),
+                Rules2024: isRules2024Source((enItem as any).source),
                 ...common,
                 translator,
                 isBaseItem: false,
@@ -3335,6 +3342,7 @@ class ItemMgr implements DataMgr<ItemFileEntry> {
                 },
                 allSources,
                 relatedVersions: relatedVersions.size > 0 ? [...relatedVersions] : undefined,
+                ...(buildReprintInfo(enItem.reprintedAs, this.reprintMap.get(id) || []) as any),
                 zh: Object.keys(zhOut).length > 0 ? zhOut : null,
                 en: enOut,
 
@@ -3847,6 +3855,7 @@ class MagicVariantMgr implements DataMgr<MagicVariantEntry> {
         );
 
         const common = { ...split.common };
+            delete (common as any).basicRules2024;
         delete common.bonusWeapon;
         delete common.critThreshold;
 
@@ -3949,7 +3958,7 @@ class MagicVariantMgr implements DataMgr<MagicVariantEntry> {
             id: opts.id,
             ...(isHomebrewSource(opts.source) ? { ishomebrew: true } : {}),
             ...(isPartneredSource(opts.source) ? { ispartnered: true } : {}),
-            basicRules2024: !!(enItem.basicRules2024 || enItem.edition === 'one' || (typeof enItem.source === 'string' && enItem.source.startsWith('X'))),
+            Rules2024: isRules2024Source(enItem.source),
             ...common,
             translator,
             rarity: opts.rarity ?? enItem.rarity,
@@ -4700,6 +4709,7 @@ class SpellMgr implements DataMgr<SpellFileEntry> {
                 englishOnlyKeys: getEnglishOnlyKeys('spell'),
             });
             const common = { ...split.common };
+            delete (common as any).basicRules2024;
             const enOut = { ...split.en };
             const zhOut = { ...split.zh };
 
@@ -4734,7 +4744,7 @@ class SpellMgr implements DataMgr<SpellFileEntry> {
                 id: id,
                 ...(isHomebrewSource(enSpell.source) ? { ishomebrew: true } : {}),
                 ...(isPartneredSource(enSpell.source) ? { ispartnered: true } : {}),
-                basicRules2024: !!((enSpell as any).basicRules2024 || (enSpell as any).edition === 'one' || (typeof enSpell.source === 'string' && enSpell.source.startsWith('X'))),
+                Rules2024: isRules2024Source((enSpell as any).source),
                 ...common,
                 translator,
                 displayName: {
@@ -4752,6 +4762,7 @@ class SpellMgr implements DataMgr<SpellFileEntry> {
                 },
                 allSources: buildAllSources(relatedIds),
                 relatedVersions: relatedVersions.size > 0 ? [...relatedVersions] : undefined,
+                ...(buildReprintInfo(enSpell.reprintedAs, this.reprintMap.get(id) || []) as any),
                 en: enOut,
                 zh: Object.keys(zhOut).length > 0 ? zhOut : null,
                 level: enSpell.level,
@@ -5036,6 +5047,7 @@ class BestiaryMgr implements DataMgr<MonsterFileEntry> {
 
             const split = splitBestiaryRecord(enMonster, zhMonster);
             const common = { ...split.common };
+            delete (common as any).basicRules2024;
             const enOut = { ...split.en };
             const zhOut = { ...split.zh };
             const translator = extractTranslator(common, enOut, zhOut, zhMonster, enMonster);
@@ -5049,7 +5061,7 @@ class BestiaryMgr implements DataMgr<MonsterFileEntry> {
                 id,
                 ...(isHomebrewSource(enMonster.source) ? { ishomebrew: true } : {}),
                 ...(isPartneredSource(enMonster.source) ? { ispartnered: true } : {}),
-                basicRules2024: !!(enMonster.basicRules2024 || enMonster.edition === 'one' || (typeof enMonster.source === 'string' && enMonster.source.startsWith('X'))),
+                Rules2024: isRules2024Source(enMonster.source),
                 ...common,
                 referenceSources,
                 translator,
@@ -5068,6 +5080,7 @@ class BestiaryMgr implements DataMgr<MonsterFileEntry> {
                 },
                 allSources: buildAllSources(collectRelatedIds(id)),
                 relatedVersions: relatedVersions.size > 0 ? [...relatedVersions] : undefined,
+                ...(buildReprintInfo(enMonster.reprintedAs, this.reprintMap.get(id) || []) as any),
                 full: fullEn || fullZh ? { en: fullEn, zh: fullZh } : undefined,
                 zh: Object.keys(zhOut).length > 0 ? zhOut : null,
                 en: enOut,
@@ -5123,7 +5136,7 @@ class BestiaryMgr implements DataMgr<MonsterFileEntry> {
                 id,
                 ...(isHomebrewSource(source) ? { ishomebrew: true } : {}),
                 ...(isPartneredSource(source) ? { ispartnered: true } : {}),
-                basicRules2024: !!(typeof source === 'string' && source.startsWith('X')),
+                Rules2024: isRules2024Source(source),
                 ...common,
                 referenceSources: [],
                 translator,
