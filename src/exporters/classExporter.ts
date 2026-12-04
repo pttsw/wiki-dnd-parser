@@ -438,21 +438,30 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         const allFeatures = [...classData.en.classFeature, ...classData.zh.classFeature];
         
         for (const feature of allFeatures) {
-            const featureName = feature.name || feature.ENG_name || '';
+            const names = [feature.name, feature.ENG_name].filter(Boolean) as string[];
             const className = feature.className || '';
-            const classSource = feature.classSource || feature.source || '';
+            const classSource = feature.classSource || '';
+            const featureSource = feature.source || classSource;
+            const subclassShortName = feature.subclassShortName || '';
             const level = feature.level || 0;
-            
-            if (!featureName || !className) continue;
-            
-            const keys = [];
-            keys.push(`${featureName}|${className}|${classSource}|${level}`);
-            keys.push(`${featureName}|${className}|${classSource}||${level}`);
-            keys.push(`${featureName}|${className}||${level}`);
-            
-            for (const key of keys) {
-                if (!map.has(key)) {
-                    map.set(key, feature);
+
+            if (names.length === 0 || !className) continue;
+
+            for (const featureName of names) {
+                const keys = [
+                    // 5etools classFeature 引用格式：Name|ClassName|SubclassShortName|Level|Source
+                    `${featureName}|${className}|${subclassShortName}|${level}|${featureSource}`,
+                    `${featureName}|${className}||${level}|${featureSource}`,
+                    `${featureName}|${className}|${subclassShortName}|${level}|${classSource}`,
+                    `${featureName}|${className}||${level}|${classSource}`,
+                    // 无来源的旧格式
+                    `${featureName}|${className}|${classSource}|${level}`,
+                    `${featureName}|${className}||${level}`,
+                ];
+                for (const key of keys) {
+                    if (!map.has(key)) {
+                        map.set(key, feature);
+                    }
                 }
             }
         }
@@ -462,6 +471,18 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
     
     const classFeatureMap = buildClassFeatureMap();
     
+    const parseFeatureRef = (ref: string): { name: string; level: number; source: string; className: string; subclass: string } | null => {
+        if (typeof ref !== 'string' || !ref.includes('|')) return null;
+        const parts = ref.split('|');
+        return {
+            name: parts[0] || '',
+            className: parts[1] || '',
+            subclass: parts[2] || '',
+            level: Number(parts[3]) || 0,
+            source: parts[4] || '',
+        };
+    };
+
     const expandClassFeatures = (features: any[]): any[] => {
         const result: any[] = [];
         
@@ -474,7 +495,11 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
                     expandRefClassFeatureInEntries(expanded);
                     result.push(expanded);
                 } else {
-                    result.push(item);
+                    // 解析不到完整特性时，至少保留名称与等级，避免 wiki 端只剩空占位
+                    const ref = parseFeatureRef(item);
+                    result.push(ref
+                        ? { name: ref.name, ENG_name: ref.name, level: ref.level, source: ref.source || undefined }
+                        : item);
                 }
             } else if (item && typeof item === 'object') {
                 if (item.type === 'refClassFeature' && item.classFeature) {
@@ -488,9 +513,16 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
                         result.push(item);
                     }
                 } else if (item.classFeature && item.gainSubclassFeature === true) {
-                    // 递归处理条目内的 refClassFeature
-                    expandRefClassFeatureInEntries(item);
-                    result.push(item);
+                    const ref = parseFeatureRef(item.classFeature);
+                    const enriched = { ...item };
+                    if (ref) {
+                        if (!enriched.name) enriched.name = ref.name;
+                        if (!enriched.ENG_name) enriched.ENG_name = ref.name;
+                        if (!enriched.level) enriched.level = ref.level;
+                        if (!enriched.source) enriched.source = ref.source || undefined;
+                    }
+                    expandRefClassFeatureInEntries(enriched);
+                    result.push(enriched);
                 } else {
                     // 递归处理条目内的 refClassFeature
                     expandRefClassFeatureInEntries(item);

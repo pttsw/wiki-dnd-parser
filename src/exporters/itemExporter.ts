@@ -36,14 +36,20 @@ const generateItemNameList = async (
         ...(item.ispartnered ? { ispartnered: true } : {})
     }));
 
-    const output = {
-        type: 'item',
-        data: namelistData
-    };
+    // wiki 单页有大小限制，Itemnamelist 拆成两份输出
+    const mid = Math.ceil(namelistData.length / 2);
+    const parts = [namelistData.slice(0, mid), namelistData.slice(mid)];
 
-    const outputPath = path.join(namelistDir, 'itemnamelist.json');
-    await fs.writeFile(outputPath, JSON.stringify(output, null, 2), 'utf-8');
-    console.log(`已生成 itemnamelist.json 文件：${outputPath}`);
+    for (let i = 0; i < parts.length; i++) {
+        const fileName = i === 0 ? 'itemnamelist.json' : `itemnamelist${i + 1}.json`;
+        const outputPath = path.join(namelistDir, fileName);
+        const output = {
+            type: 'item',
+            data: parts[i]
+        };
+        await fs.writeFile(outputPath, JSON.stringify(output, null, 2), 'utf-8');
+        console.log(`已生成 ${fileName} 文件：${outputPath}（${parts[i].length} 条）`);
+    }
 };
 
 export const runItemExporter = async (
