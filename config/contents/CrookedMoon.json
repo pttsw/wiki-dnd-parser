@@ -757,7 +757,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -771,7 +771,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -785,7 +785,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -799,7 +799,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -827,7 +827,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -841,7 +841,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -855,7 +855,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -869,7 +869,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -883,7 +883,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -897,7 +897,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -911,7 +911,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -925,7 +925,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -1080,7 +1080,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1094,7 +1094,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1108,7 +1108,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1122,7 +1122,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1136,7 +1136,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1150,7 +1150,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1164,7 +1164,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1178,7 +1178,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1192,7 +1192,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1206,7 +1206,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1220,7 +1220,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1234,7 +1234,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1248,7 +1248,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",

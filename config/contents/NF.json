@@ -100,7 +100,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -422,7 +422,7 @@
 		},
 		{
 			"displayName": {
-				"zh": "附录B：生物图集",
+				"zh": "附录B：怪物图鉴",
 				"en": ""
 			},
 			"ordinal": {

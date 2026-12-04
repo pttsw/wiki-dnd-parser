@@ -761,7 +761,7 @@
 					"id": "0de"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": "010"
 		},
 		{
@@ -823,7 +823,7 @@
 						"en": "Adamantine Weapons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "item",
 						"identifier": 0
 					},
 					"source": "",
@@ -969,7 +969,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "0d7"
 				},
 				{
@@ -1124,11 +1124,11 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": "0d7"
 		},
 		{
@@ -1318,7 +1318,7 @@
 						"en": "Adamantine Weapons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "item",
 						"identifier": 0
 					},
 					"source": "",
@@ -2775,7 +2775,7 @@
 									},
 									"source": "",
 									"headers": [],
-									"alonepage": true,
+									"alonepage": false,
 									"id": "0d7"
 								},
 								{
@@ -2977,7 +2977,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{

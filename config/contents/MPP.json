@@ -138,7 +138,7 @@
 						"en": "Archons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -152,7 +152,7 @@
 						"en": "Cranium Rat Squeakers"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -166,7 +166,7 @@
 						"en": "Demodands"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -180,7 +180,7 @@
 						"en": "Githzerai"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -194,7 +194,7 @@
 						"en": "Guardinals"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -208,7 +208,7 @@
 						"en": "Modrons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -222,7 +222,7 @@
 						"en": "Planar Incarnate"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -236,7 +236,7 @@
 						"en": "Rilmani"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -250,7 +250,7 @@
 						"en": "Sunflies"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -264,7 +264,7 @@
 						"en": "Time Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -298,7 +298,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "004"
 				},
 				{
@@ -312,7 +312,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "061"
 				}
 			],
@@ -336,7 +336,7 @@
 						"en": "Githzerai"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -430,7 +430,7 @@
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
@@ -450,7 +450,7 @@
 						"en": "Demodands"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -521,7 +521,7 @@
 						"en": "Planar Incarnate"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -572,7 +572,7 @@
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
@@ -592,7 +592,7 @@
 						"en": "Time Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -601,7 +601,7 @@
 					"id": "07b"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
@@ -630,7 +630,7 @@
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
@@ -650,7 +650,7 @@
 						"en": "Modrons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -744,7 +744,7 @@
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
@@ -821,7 +821,7 @@
 						"en": "Guardinals"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -878,7 +878,7 @@
 						"en": "Rilmani"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -963,7 +963,7 @@
 						"en": "Planar Incarnate"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -986,7 +986,7 @@
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{

@@ -76,7 +76,7 @@
 					"id": "008"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": "166"
 		},
 		{
@@ -328,7 +328,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "可疑商业行为 ",
+								"zh": "可疑商业行为",
 								"en": "Shady Business Practice "
 							},
 							"ordinal": {
@@ -654,7 +654,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "“六大天王” ",
+								"zh": "“六大天王”",
 								"en": "The Six"
 							},
 							"ordinal": {
@@ -727,7 +727,7 @@
 					"id": "163"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
@@ -751,7 +751,7 @@
 			},
 			"ordinal": {
 				"type": "appendix",
-				"identifier": 5
+				"identifier": "五"
 			},
 			"source": "",
 			"headers": [
@@ -761,7 +761,7 @@
 						"en": "Omin Dran"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 1
 					},
 					"source": "",
@@ -789,7 +789,7 @@
 						"en": "Viari"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 3
 					},
 					"source": "",
@@ -803,7 +803,7 @@
 						"en": "Môrgæn"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 4
 					},
 					"source": "",
@@ -817,7 +817,7 @@
 						"en": "Flabbergast"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 5
 					},
 					"source": "",
@@ -842,7 +842,7 @@
 								"en": "Donaar Blit'zen"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 1
 							},
 							"source": "",
@@ -852,7 +852,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "克里斯·卓尔布 ",
+								"zh": "克里斯·卓尔布",
 								"en": "K'thriss Drow'b"
 							},
 							"ordinal": {
@@ -870,7 +870,7 @@
 								"en": "Rosie Beestinger"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 3
 							},
 							"source": "",
@@ -884,7 +884,7 @@
 								"en": "Walnut Dankgrass"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 4
 							},
 							"source": "",
@@ -913,7 +913,7 @@
 								"en": "Brahma Lutier"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 1
 							},
 							"source": "",
@@ -923,7 +923,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "奥克·图斯崔 ",
+								"zh": "奥克·图斯崔",
 								"en": "Oak Truestrike"
 							},
 							"ordinal": {
@@ -941,7 +941,7 @@
 								"en": "Pendragon Beestinger"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 3
 							},
 							"source": "",
@@ -955,7 +955,7 @@
 								"en": "Phoenix Anvil"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 4
 							},
 							"source": "",
@@ -984,7 +984,7 @@
 								"en": "Auspicia Dran"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 1
 							},
 							"source": "",
@@ -994,7 +994,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "佩登莎·德兰 ",
+								"zh": "佩登莎·德兰",
 								"en": "Portentia Dran"
 							},
 							"ordinal": {
@@ -1012,7 +1012,7 @@
 								"en": "Prophetess Dran"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 3
 							},
 							"source": "",
@@ -1035,13 +1035,13 @@
 			},
 			"ordinal": {
 				"type": "appendix",
-				"identifier": 6
+				"identifier": "六"
 			},
 			"source": "",
 			"headers": [
 				{
 					"displayName": {
-						"zh": "混沌四足怪 ",
+						"zh": "混沌四足怪",
 						"en": "Chaos Quadrapod"
 					},
 					"ordinal": {
@@ -1059,7 +1059,7 @@
 						"en": "Clockwork Dragon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 2
 					},
 					"source": "",
@@ -1073,7 +1073,7 @@
 						"en": "Deep Crow"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 3
 					},
 					"source": "",
@@ -1087,7 +1087,7 @@
 						"en": "Keg Robot"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 4
 					},
 					"source": "",
@@ -1101,7 +1101,7 @@
 						"en": "Splugoth the Returned"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 5
 					},
 					"source": "",
@@ -1148,7 +1148,7 @@
 			},
 			"ordinal": {
 				"type": "appendix",
-				"identifier": 7
+				"identifier": "七"
 			},
 			"source": "",
 			"headers": [
@@ -1290,7 +1290,7 @@
 			},
 			"ordinal": {
 				"type": "appendix",
-				"identifier": 9
+				"identifier": "九"
 			},
 			"source": "",
 			"headers": [],
@@ -1314,7 +1314,7 @@
 						"en": "Omin Dran"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 1
 					},
 					"source": "",
@@ -1342,7 +1342,7 @@
 						"en": "Viari"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 3
 					},
 					"source": "",
@@ -1356,7 +1356,7 @@
 						"en": "Môrgæn"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 4
 					},
 					"source": "",
@@ -1370,7 +1370,7 @@
 						"en": "Flabbergast"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 5
 					},
 					"source": "",
@@ -1395,7 +1395,7 @@
 								"en": "Donaar Blit'zen"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 1
 							},
 							"source": "",
@@ -1405,7 +1405,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "克里斯·卓尔布 ",
+								"zh": "克里斯·卓尔布",
 								"en": "K'thriss Drow'b"
 							},
 							"ordinal": {
@@ -1423,7 +1423,7 @@
 								"en": "Rosie Beestinger"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 3
 							},
 							"source": "",
@@ -1437,7 +1437,7 @@
 								"en": "Walnut Dankgrass"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 4
 							},
 							"source": "",
@@ -1466,7 +1466,7 @@
 								"en": "Brahma Lutier"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 1
 							},
 							"source": "",
@@ -1476,7 +1476,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "奥克·图斯崔 ",
+								"zh": "奥克·图斯崔",
 								"en": "Oak Truestrike"
 							},
 							"ordinal": {
@@ -1494,7 +1494,7 @@
 								"en": "Pendragon Beestinger"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 3
 							},
 							"source": "",
@@ -1508,7 +1508,7 @@
 								"en": "Phoenix Anvil"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 4
 							},
 							"source": "",
@@ -1537,7 +1537,7 @@
 								"en": "Auspicia Dran"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 1
 							},
 							"source": "",
@@ -1547,7 +1547,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "佩登莎·德兰 ",
+								"zh": "佩登莎·德兰",
 								"en": "Portentia Dran"
 							},
 							"ordinal": {
@@ -1565,7 +1565,7 @@
 								"en": "Prophetess Dran"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 3
 							},
 							"source": "",
@@ -1578,7 +1578,7 @@
 					"id": "17b"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
@@ -1594,7 +1594,7 @@
 			"headers": [
 				{
 					"displayName": {
-						"zh": "混沌四足怪 ",
+						"zh": "混沌四足怪",
 						"en": "Chaos Quadrapod"
 					},
 					"ordinal": {
@@ -1612,7 +1612,7 @@
 						"en": "Clockwork Dragon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 2
 					},
 					"source": "",
@@ -1626,7 +1626,7 @@
 						"en": "Deep Crow"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 3
 					},
 					"source": "",
@@ -1640,7 +1640,7 @@
 						"en": "Keg Robot"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 4
 					},
 					"source": "",
@@ -1654,7 +1654,7 @@
 						"en": "Splugoth the Returned"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 5
 					},
 					"source": "",
@@ -1734,7 +1734,7 @@
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{

@@ -127,7 +127,7 @@
 								},
 								{
 									"displayName": {
-										"zh": "大眼游星 ",
+										"zh": "大眼游星",
 										"en": "Eye Monger "
 									},
 									"ordinal": {
@@ -310,7 +310,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -406,7 +406,7 @@
 									},
 									"source": "",
 									"headers": [],
-									"alonepage": true,
+									"alonepage": false,
 									"id": ""
 								},
 								{
@@ -424,7 +424,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -524,7 +524,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -553,7 +553,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -594,7 +594,7 @@
 										},
 										{
 											"displayName": {
-												"zh": "成年月亮龙 ",
+												"zh": "成年月亮龙",
 												"en": "Adult Lunar Dragon"
 											},
 											"ordinal": {
@@ -608,7 +608,7 @@
 										},
 										{
 											"displayName": {
-												"zh": "青年月亮龙 ",
+												"zh": "青年月亮龙",
 												"en": "Young Lunar Dragon"
 											},
 											"ordinal": {
@@ -710,7 +710,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -753,7 +753,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -782,7 +782,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -811,7 +811,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -854,7 +854,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -1125,7 +1125,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -1155,7 +1155,7 @@
 								},
 								{
 									"displayName": {
-										"zh": "独眼印鱼 ",
+										"zh": "独眼印鱼",
 										"en": "Scavver "
 									},
 									"ordinal": {
@@ -1311,7 +1311,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -1383,7 +1383,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -1469,7 +1469,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -1541,11 +1541,11 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
@@ -1646,7 +1646,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "大眼游星 ",
+								"zh": "大眼游星",
 								"en": "Eye Monger "
 							},
 							"ordinal": {
@@ -1743,7 +1743,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1828,7 +1828,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1899,7 +1899,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1928,7 +1928,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1971,7 +1971,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1991,12 +1991,12 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "leastname",
 								"identifier": 0
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -2014,7 +2014,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2043,7 +2043,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2072,7 +2072,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2115,7 +2115,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2186,7 +2186,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2216,7 +2216,7 @@
 						},
 						{
 							"displayName": {
-								"zh": "独眼印鱼 ",
+								"zh": "独眼印鱼",
 								"en": "Scavver "
 							},
 							"ordinal": {
@@ -2257,7 +2257,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2286,7 +2286,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2329,7 +2329,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2358,11 +2358,11 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		}
 	]

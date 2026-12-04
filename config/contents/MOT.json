@@ -746,7 +746,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -760,7 +760,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -774,7 +774,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						}
 					],
@@ -1058,7 +1058,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
@@ -1098,7 +1098,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -1112,7 +1112,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -1126,7 +1126,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						}
 					],
@@ -1247,7 +1247,7 @@
 					"id": "365"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": "354"
 		},
 		{
@@ -1309,7 +1309,7 @@
 						"en": "Anvilwroughts"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1323,7 +1323,7 @@
 						"en": "Archons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1337,7 +1337,7 @@
 						"en": "Cerberi"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1351,7 +1351,7 @@
 						"en": "Demons of Theros"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1365,7 +1365,7 @@
 						"en": "Eidolons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1379,7 +1379,7 @@
 						"en": "Giants"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1393,7 +1393,7 @@
 						"en": "Harpies"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1407,7 +1407,7 @@
 						"en": "Hoplites"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1421,7 +1421,7 @@
 						"en": "Hydras"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1435,7 +1435,7 @@
 						"en": "Leonin"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -1449,7 +1449,7 @@
 						"en": "Nymphs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1463,7 +1463,7 @@
 						"en": "Returned"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1477,7 +1477,7 @@
 						"en": "Satyr"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1491,7 +1491,7 @@
 						"en": "Triton"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1615,7 +1615,7 @@
 								"en": "Leonin"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -1643,7 +1643,7 @@
 								"en": "Satyr"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1657,7 +1657,7 @@
 								"en": "Triton"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -2319,7 +2319,7 @@
 						"en": "Hydras"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2333,7 +2333,7 @@
 						"en": "Archons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2389,7 +2389,7 @@
 						"en": "Demons of Theros"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2403,7 +2403,7 @@
 						"en": "Eidolons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2431,7 +2431,7 @@
 						"en": "Giants"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2445,7 +2445,7 @@
 						"en": "Harpies"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2473,7 +2473,7 @@
 						"en": "Hoplites"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2487,7 +2487,7 @@
 						"en": "Leonin"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -2501,7 +2501,7 @@
 						"en": "Nymphs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2515,7 +2515,7 @@
 						"en": "Hydras"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2534,7 +2534,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "380"
 				},
 				{
@@ -2585,7 +2585,7 @@
 						"en": "Returned"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2599,7 +2599,7 @@
 						"en": "Satyr"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2613,7 +2613,7 @@
 						"en": "Triton"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2655,7 +2655,7 @@
 						"en": "Anvilwroughts"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",

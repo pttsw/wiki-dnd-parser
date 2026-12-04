@@ -89,6 +89,7 @@ import { runBestiaryExporter } from './exporters/bestiaryExporter.js';
 import { runItemExporter } from './exporters/itemExporter.js';
 import { runFeatExporter } from './exporters/featExporter.js';
 import { buildReprintInfo, escapeFileName, loadSubraceReplacementByNameMap, sectionTextIdMap, SubraceReplacement } from './exporters/shared.js';
+import { normalizeOutputPlaceholderTags } from './placeholderTags.js';
 import { generateContents } from './generate-contents.js';
 import { splitBooks } from './split-books.js';
 import { isHomebrewMode, isPartneredMode, mergeHomebrewBilingual, loadHomebrewByKeys, mergeHomebrewData, HOMEBREW_FILE_MAP, collectHomebrewItemSources, isHomebrewSource, isPartneredSource, collectNonPartneredSourceIds } from './homebrewLoader.js';
@@ -6013,6 +6014,12 @@ let isnavpillIds = new Set<string>();
             await processGeneratedFiles();
             mark('generated');
             
+            // 把 5etools 的裸占位符（summonSpellLevel 等）转成 wiki 标签
+            const placeholderChanged = await normalizeOutputPlaceholderTags('./output');
+            if (placeholderChanged > 0) {
+                printProgress(`占位符转换：${placeholderChanged} 个文件`);
+            }
+
             // 生成 output/replace-logs.json
             await generateOutputReplaceLogs();
             mark('replace-logs');
@@ -6037,7 +6044,22 @@ let isnavpillIds = new Set<string>();
                             try {
                                 const data = JSON.parse(await fs.readFile(filePath, 'utf-8'));
                                 if (data && typeof data.id === 'string') {
-                                    dataMap.set(data.id, data);
+                                    const existing = dataMap.get(data.id);
+                                    if (!existing) {
+                                        dataMap.set(data.id, data);
+                                    } else {
+                                        const newFork = data.superiorfork?.fork ?? 0;
+                                        const oldFork = existing.superiorfork?.fork ?? 0;
+                                        if (newFork === 0 && oldFork !== 0) {
+                                            // 主职业与子职业同名同来源时，保留主职业在主键下
+                                            dataMap.set(`${data.id}#${existing.superiorfork?.superior || 'sub'}`, existing);
+                                            dataMap.set(data.id, data);
+                                        } else if (newFork !== 0 && oldFork === 0) {
+                                            // 子职业与主职业同名时，子职业放到复合键下
+                                            dataMap.set(`${data.id}#${data.superiorfork?.superior || 'sub'}`, data);
+                                        }
+                                        // 其余重复（如同一职业的多个变体文件）保持旧行为：保留首个
+                                    }
                                 }
                             } catch (err) {
                                 console.warn(`[prepareData] 读取 ${dataType} 文件失败: ${filePath}`, err);

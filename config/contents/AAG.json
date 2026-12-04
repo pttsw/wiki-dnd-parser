@@ -229,7 +229,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -614,7 +614,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "item",
 								"identifier": 0
 							},
 							"source": "",
@@ -652,7 +652,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -666,12 +666,12 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
 					"displayName": {
-						"zh": "下城 ",
+						"zh": "下城",
 						"en": "Low City "
 					},
 					"ordinal": {
@@ -680,7 +680,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -694,7 +694,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
@@ -708,7 +708,7 @@
 			},
 			"ordinal": {
 				"type": "appendix",
-				"identifier": 5
+				"identifier": "五"
 			},
 			"source": "",
 			"headers": [],
@@ -717,12 +717,12 @@
 		},
 		{
 			"displayName": {
-				"zh": "",
+				"zh": "海报地图",
 				"en": "Poster Map"
 			},
 			"ordinal": {
 				"type": "appendix",
-				"identifier": 6
+				"identifier": "六"
 			},
 			"source": "",
 			"headers": [],

@@ -2506,7 +2506,7 @@
                         },
                         {
                             "ordinal": {
-                                "type": "text",
+                                "type": "bastion",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -5334,7 +5334,7 @@
                     "id": "7e5",
                     "displayName": {
                         "en": "Barrow Crypt",
-                        "zh": ""
+                        "zh": "坟丘墓穴"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5350,7 +5350,7 @@
                     "id": "7e6",
                     "displayName": {
                         "en": "Caravan Encampment",
-                        "zh": ""
+                        "zh": "商队营地"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5366,7 +5366,7 @@
                     "id": "7e7",
                     "displayName": {
                         "en": "Crossroads Village",
-                        "zh": ""
+                        "zh": "十字路口村"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5382,7 +5382,7 @@
                     "id": "7e8",
                     "displayName": {
                         "en": "Dragon's Lair",
-                        "zh": ""
+                        "zh": "巨龙巢穴"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5398,7 +5398,7 @@
                     "id": "7e9",
                     "displayName": {
                         "en": "Dungeon Hideout",
-                        "zh": ""
+                        "zh": "地牢藏身处"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5414,7 +5414,7 @@
                     "id": "7ea",
                     "displayName": {
                         "en": "Farmstead",
-                        "zh": ""
+                        "zh": "农庄"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5430,7 +5430,7 @@
                     "id": "7eb",
                     "displayName": {
                         "en": "Keep",
-                        "zh": ""
+                        "zh": "堡垒"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5446,7 +5446,7 @@
                     "id": "7ec",
                     "displayName": {
                         "en": "Manor",
-                        "zh": ""
+                        "zh": "庄园"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5462,7 +5462,7 @@
                     "id": "7ed",
                     "displayName": {
                         "en": "Mine",
-                        "zh": ""
+                        "zh": "矿坑"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5478,7 +5478,7 @@
                     "id": "7ee",
                     "displayName": {
                         "en": "Roadside Inn",
-                        "zh": ""
+                        "zh": "路边旅馆"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5494,7 +5494,7 @@
                     "id": "7ef",
                     "displayName": {
                         "en": "Ship",
-                        "zh": ""
+                        "zh": "船舶"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5510,7 +5510,7 @@
                     "id": "7f0",
                     "displayName": {
                         "en": "Spooky House",
-                        "zh": ""
+                        "zh": "鬼屋"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5526,7 +5526,7 @@
                     "id": "7f1",
                     "displayName": {
                         "en": "Underdark Warren",
-                        "zh": ""
+                        "zh": "地下暗穴"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5542,7 +5542,7 @@
                     "id": "7f2",
                     "displayName": {
                         "en": "Volcanic Caves",
-                        "zh": ""
+                        "zh": "火山洞穴"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5558,7 +5558,7 @@
                     "id": "7f3",
                     "displayName": {
                         "en": "Wizard's Tower",
-                        "zh": ""
+                        "zh": "法师塔"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5591,7 +5591,7 @@
                     "id": "7f5",
                     "displayName": {
                         "en": "Game Expectations",
-                        "zh": ""
+                        "zh": "游戏预期"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5607,7 +5607,7 @@
                     "id": "7f6",
                     "displayName": {
                         "en": "Travel Planner",
-                        "zh": ""
+                        "zh": "旅行规划卡"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5623,7 +5623,7 @@
                     "id": "7f7",
                     "displayName": {
                         "en": "NPC Tracker",
-                        "zh": ""
+                        "zh": "非玩家角色跟进卡"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5639,7 +5639,7 @@
                     "id": "7f8",
                     "displayName": {
                         "en": "Settlement Tracker",
-                        "zh": ""
+                        "zh": "聚落跟进卡"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5655,7 +5655,7 @@
                     "id": "7f9",
                     "displayName": {
                         "en": "Campaign Journal",
-                        "zh": ""
+                        "zh": "战役日志"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5671,7 +5671,7 @@
                     "id": "7fa",
                     "displayName": {
                         "en": "DM's Character Tracker",
-                        "zh": ""
+                        "zh": "DM的角色跟进卡"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5683,11 +5683,11 @@
                     },
                     "source": "",
                     "headers": [],
-                    "alonepage": true,
+                    "alonepage": false,
                     "id": "7fb",
                     "displayName": {
                         "en": "Campaign Conflicts",
-                        "zh": ""
+                        "zh": "战役冲突"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5703,7 +5703,7 @@
                     "id": "7fc",
                     "displayName": {
                         "en": "Magic Item Tracker",
-                        "zh": ""
+                        "zh": "魔法物品跟进卡"
                     },
                     "zh_name": "",
                     "translator": ""
@@ -5719,7 +5719,7 @@
                     "id": "7fd",
                     "displayName": {
                         "en": "Bastion Tracker",
-                        "zh": ""
+                        "zh": "据点跟进卡"
                     },
                     "zh_name": "",
                     "translator": ""

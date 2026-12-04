@@ -58,7 +58,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -72,7 +72,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -86,7 +86,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -100,7 +100,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -114,7 +114,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -128,7 +128,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -137,7 +137,7 @@
 						"en": "Duergar"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -151,7 +151,7 @@
 						"en": "Eladrin"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -170,7 +170,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -184,7 +184,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -198,7 +198,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -212,7 +212,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -226,7 +226,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -240,7 +240,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -249,7 +249,7 @@
 						"en": "Githyanki"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -263,7 +263,7 @@
 						"en": "Githzerai"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -277,7 +277,7 @@
 						"en": "Hobgoblin Devastator"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -296,7 +296,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -310,7 +310,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -319,7 +319,7 @@
 						"en": "Hobgoblin Devastator"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -338,7 +338,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -347,7 +347,7 @@
 						"en": "Kobold Dragonshield"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -361,7 +361,7 @@
 						"en": "Wizards"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -375,7 +375,7 @@
 						"en": "Dinosaurs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -389,7 +389,7 @@
 						"en": "Kobold Scale Sorcerer"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -408,7 +408,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -417,7 +417,7 @@
 						"en": "Bael"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -431,7 +431,7 @@
 						"en": "Shadar-kai"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -450,7 +450,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -464,7 +464,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -492,7 +492,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -501,7 +501,7 @@
 						"en": "Yuan-ti Anathema"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -535,7 +535,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "000"
 				},
 				{
@@ -549,7 +549,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -563,7 +563,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -577,7 +577,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -586,7 +586,7 @@
 						"en": "Abishais"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -600,7 +600,7 @@
 						"en": "Alhoon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -614,7 +614,7 @@
 						"en": "Alkilith"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -628,7 +628,7 @@
 						"en": "Allip"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -642,7 +642,7 @@
 						"en": "Amnizu"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -656,7 +656,7 @@
 						"en": "Annis Hag"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -670,7 +670,7 @@
 						"en": "Archdruid"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -698,7 +698,7 @@
 						"en": "Armanite"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -712,7 +712,7 @@
 						"en": "Astral Dreadnought"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -726,7 +726,7 @@
 						"en": "Babau"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -740,7 +740,7 @@
 						"en": "Bael"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -754,7 +754,7 @@
 						"en": "Balhannoth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -768,7 +768,7 @@
 						"en": "Banderhobb"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -782,7 +782,7 @@
 						"en": "Baphomet"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -796,7 +796,7 @@
 						"en": "Bard"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -810,7 +810,7 @@
 						"en": "Barghest"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -824,7 +824,7 @@
 						"en": "Berbalang"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -838,7 +838,7 @@
 						"en": "Bheur Hag"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -852,7 +852,7 @@
 						"en": "Blackguard"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -866,7 +866,7 @@
 						"en": "Bodak"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -880,7 +880,7 @@
 						"en": "Boggle"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -894,7 +894,7 @@
 						"en": "Boneclaw"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -908,7 +908,7 @@
 						"en": "Bulezau"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -922,7 +922,7 @@
 						"en": "Cadaver Collector"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -936,7 +936,7 @@
 						"en": "Canoloth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -950,7 +950,7 @@
 						"en": "Catoblepas"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -964,7 +964,7 @@
 						"en": "Cattle"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -978,7 +978,7 @@
 						"en": "Cave Fisher"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -992,7 +992,7 @@
 						"en": "Champion"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1006,7 +1006,7 @@
 						"en": "Chitine"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1020,7 +1020,7 @@
 						"en": "Choker"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1034,7 +1034,7 @@
 						"en": "Choldrith"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1048,7 +1048,7 @@
 						"en": "Clockworks"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1062,7 +1062,7 @@
 						"en": "Cloud Giant Smiling One"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1076,7 +1076,7 @@
 						"en": "Corpse Flower"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1090,7 +1090,7 @@
 						"en": "Cranium Rats"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1104,7 +1104,7 @@
 						"en": "Darklings"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1118,7 +1118,7 @@
 						"en": "Death Kiss"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1132,7 +1132,7 @@
 						"en": "Deathlocks"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1146,7 +1146,7 @@
 						"en": "Deep Scion"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1160,7 +1160,7 @@
 						"en": "Demogorgon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1174,7 +1174,7 @@
 						"en": "Derro"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1188,7 +1188,7 @@
 						"en": "Devourer"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1202,7 +1202,7 @@
 						"en": "Dhergoloth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1216,7 +1216,7 @@
 						"en": "Dinosaurs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1230,7 +1230,7 @@
 						"en": "Dolphins"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1244,7 +1244,7 @@
 						"en": "Draegloth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1258,7 +1258,7 @@
 						"en": "Drow Arachnomancer"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1272,7 +1272,7 @@
 						"en": "Drow Favored Consort"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1286,7 +1286,7 @@
 						"en": "Drow House Captain"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1300,7 +1300,7 @@
 						"en": "Drow Inquisitor"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1314,7 +1314,7 @@
 						"en": "Drow Matron Mother"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1328,7 +1328,7 @@
 						"en": "Drow Shadowblade"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1342,7 +1342,7 @@
 						"en": "Duergar"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1356,12 +1356,12 @@
 						"en": "Duergar Constructs"
 					},
 					"ordinal": {
-						"type": "leastname",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "048"
 				},
 				{
@@ -1370,7 +1370,7 @@
 						"en": "Dybbuk"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1384,7 +1384,7 @@
 						"en": "Eidolon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1398,7 +1398,7 @@
 						"en": "Eladrin"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1412,7 +1412,7 @@
 						"en": "Elder Brain"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1426,7 +1426,7 @@
 						"en": "Elder Tempest"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1440,7 +1440,7 @@
 						"en": "Elemental Myrmidons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1454,7 +1454,7 @@
 						"en": "Fire Giant Dreadnought"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1468,7 +1468,7 @@
 						"en": "Firenewts"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1482,7 +1482,7 @@
 						"en": "Flail Snail"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1496,7 +1496,7 @@
 						"en": "Flind"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1510,7 +1510,7 @@
 						"en": "Fraz-Urb'luu"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1524,7 +1524,7 @@
 						"en": "Froghemoth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1538,7 +1538,7 @@
 						"en": "Frost Giant Everlasting One"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1552,7 +1552,7 @@
 						"en": "Frost Salamander"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1566,7 +1566,7 @@
 						"en": "Gauth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1580,7 +1580,7 @@
 						"en": "Gazer"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1594,7 +1594,7 @@
 						"en": "Geryon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1608,7 +1608,7 @@
 						"en": "Giant Strider"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1622,7 +1622,7 @@
 						"en": "Giff"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1636,7 +1636,7 @@
 						"en": "Girallon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1650,7 +1650,7 @@
 						"en": "Githyanki"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1664,7 +1664,7 @@
 						"en": "Githzerai"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1678,7 +1678,7 @@
 						"en": "Gnolls"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1692,7 +1692,7 @@
 						"en": "Gray Render"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1706,7 +1706,7 @@
 						"en": "Graz'zt"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1720,7 +1720,7 @@
 						"en": "Grungs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1734,7 +1734,7 @@
 						"en": "Guard Drake"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1748,7 +1748,7 @@
 						"en": "Hellfire Engine"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1762,7 +1762,7 @@
 						"en": "Hobgoblin Devastator"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1776,7 +1776,7 @@
 						"en": "Hobgoblin Iron Shadow"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1790,7 +1790,7 @@
 						"en": "Howler"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1804,7 +1804,7 @@
 						"en": "Hutijin"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1818,7 +1818,7 @@
 						"en": "Hydroloth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1832,7 +1832,7 @@
 						"en": "Juiblex"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1846,7 +1846,7 @@
 						"en": "Ki-rin"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1860,7 +1860,7 @@
 						"en": "Kobold Dragonshield"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1874,7 +1874,7 @@
 						"en": "Kobold Inventor"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1888,7 +1888,7 @@
 						"en": "Kobold Scale Sorcerer"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1902,7 +1902,7 @@
 						"en": "Korred"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1916,7 +1916,7 @@
 						"en": "Kraken Priest"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1930,7 +1930,7 @@
 						"en": "Kruthiks"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1944,7 +1944,7 @@
 						"en": "Leucrotta"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1958,7 +1958,7 @@
 						"en": "Leviathan"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1972,7 +1972,7 @@
 						"en": "Martial Arts Adept"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1986,7 +1986,7 @@
 						"en": "Marut"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2000,7 +2000,7 @@
 						"en": "Master Thief"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2014,7 +2014,7 @@
 						"en": "Maurezhi"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2028,7 +2028,7 @@
 						"en": "Maw Demon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2042,7 +2042,7 @@
 						"en": "Meazel"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2056,7 +2056,7 @@
 						"en": "Meenlock"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2070,7 +2070,7 @@
 						"en": "Merregon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2084,7 +2084,7 @@
 						"en": "Merrenoloth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2098,7 +2098,7 @@
 						"en": "Mindwitness"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2112,7 +2112,7 @@
 						"en": "Moloch"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2126,7 +2126,7 @@
 						"en": "Molydeus"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2140,7 +2140,7 @@
 						"en": "Morkoth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2154,7 +2154,7 @@
 						"en": "Mouth of Grolantor"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2168,7 +2168,7 @@
 						"en": "Nabassu"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2182,7 +2182,7 @@
 						"en": "Nagpa"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2196,7 +2196,7 @@
 						"en": "Narzugon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2210,7 +2210,7 @@
 						"en": "Neogi"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2224,7 +2224,7 @@
 						"en": "Neothelid"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2238,7 +2238,7 @@
 						"en": "Nightwalker"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2252,7 +2252,7 @@
 						"en": "Nilbog"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2266,7 +2266,7 @@
 						"en": "Nupperibo"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2280,7 +2280,7 @@
 						"en": "Oblexes"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2294,7 +2294,7 @@
 						"en": "Ogres of War"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2308,7 +2308,7 @@
 						"en": "Oinoloth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2322,7 +2322,7 @@
 						"en": "Orcus"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2336,7 +2336,7 @@
 						"en": "Orthon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2350,7 +2350,7 @@
 						"en": "Phoenix"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2364,7 +2364,7 @@
 						"en": "Quickling"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2378,7 +2378,7 @@
 						"en": "Redcap"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2392,7 +2392,7 @@
 						"en": "Retriever"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2406,7 +2406,7 @@
 						"en": "Rutterkin"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2420,7 +2420,7 @@
 						"en": "Sea Spawn"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2434,7 +2434,7 @@
 						"en": "Shadar-kai"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2448,7 +2448,7 @@
 						"en": "Shadow Mastiffs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2462,7 +2462,7 @@
 						"en": "Shoosuva"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2476,7 +2476,7 @@
 						"en": "Sibriex"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2490,7 +2490,7 @@
 						"en": "Skulk"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2504,7 +2504,7 @@
 						"en": "Skull Lord"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2518,7 +2518,7 @@
 						"en": "Slithering Tracker"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2532,7 +2532,7 @@
 						"en": "Sorrowsworn"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2546,7 +2546,7 @@
 						"en": "Spawn of Kyuss"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2560,7 +2560,7 @@
 						"en": "Star Spawn"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2574,7 +2574,7 @@
 						"en": "Steeders"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2588,7 +2588,7 @@
 						"en": "Steel Predator"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2602,7 +2602,7 @@
 						"en": "Stone Cursed"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2616,7 +2616,7 @@
 						"en": "Stone Giant Dreamwalker"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2630,7 +2630,7 @@
 						"en": "Storm Giant Quintessent"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2644,7 +2644,7 @@
 						"en": "Swarm of Rot Grubs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2658,7 +2658,7 @@
 						"en": "Swashbuckler"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2672,7 +2672,7 @@
 						"en": "Sword Wraiths"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2686,7 +2686,7 @@
 						"en": "Tanarukk"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2700,7 +2700,7 @@
 						"en": "Titivilus"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2714,7 +2714,7 @@
 						"en": "Tlincalli"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2728,7 +2728,7 @@
 						"en": "Tortles"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2742,7 +2742,7 @@
 						"en": "Trapper"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2756,7 +2756,7 @@
 						"en": "Trolls"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2770,7 +2770,7 @@
 						"en": "Ulitharid"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2784,7 +2784,7 @@
 						"en": "Vampiric Mist"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2798,7 +2798,7 @@
 						"en": "Vargouille"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2812,7 +2812,7 @@
 						"en": "Vegepygmies"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2826,7 +2826,7 @@
 						"en": "War Priest"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2840,7 +2840,7 @@
 						"en": "Warlocks"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2854,7 +2854,7 @@
 						"en": "Warlord"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2868,7 +2868,7 @@
 						"en": "Wastrilith"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2882,7 +2882,7 @@
 						"en": "Wizards"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2896,7 +2896,7 @@
 						"en": "Wood Woad"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2910,7 +2910,7 @@
 						"en": "Xvarts"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2924,7 +2924,7 @@
 						"en": "Yagnoloth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2938,7 +2938,7 @@
 						"en": "Yeenoghu"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2952,7 +2952,7 @@
 						"en": "Yeth Hound"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2966,7 +2966,7 @@
 						"en": "Yuan-ti Anathema"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2980,7 +2980,7 @@
 						"en": "Yuan-ti Broodguard"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2994,7 +2994,7 @@
 						"en": "Yuan-ti Mind Whisperer"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3008,7 +3008,7 @@
 						"en": "Yuan-ti Nightmare Speaker"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3022,7 +3022,7 @@
 						"en": "Yuan-ti Pit Master"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3036,7 +3036,7 @@
 						"en": "Zaratan"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3084,7 +3084,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3098,7 +3098,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3112,7 +3112,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3126,7 +3126,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3140,7 +3140,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3154,7 +3154,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3163,7 +3163,7 @@
 						"en": "Duergar"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3177,7 +3177,7 @@
 						"en": "Eladrin"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3196,7 +3196,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3210,7 +3210,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3224,7 +3224,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3233,7 +3233,7 @@
 						"en": "Githyanki"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3247,7 +3247,7 @@
 						"en": "Githzerai"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3261,7 +3261,7 @@
 						"en": "Hobgoblin Devastator"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3280,7 +3280,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3294,7 +3294,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3303,7 +3303,7 @@
 						"en": "Hobgoblin Devastator"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3322,7 +3322,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3331,7 +3331,7 @@
 						"en": "Kobold Dragonshield"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3345,7 +3345,7 @@
 						"en": "Wizards"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3359,7 +3359,7 @@
 						"en": "Dinosaurs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3373,7 +3373,7 @@
 						"en": "Kobold Scale Sorcerer"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3392,7 +3392,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3401,7 +3401,7 @@
 						"en": "Bael"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3415,7 +3415,7 @@
 						"en": "Shadar-kai"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3434,7 +3434,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3448,7 +3448,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3476,7 +3476,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3485,7 +3485,7 @@
 						"en": "Yuan-ti Anathema"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -3525,7 +3525,7 @@
 								"en": "Balhannoth"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3539,7 +3539,7 @@
 								"en": "Star Spawn"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3578,7 +3578,7 @@
 										"en": "Star Spawn"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -3638,7 +3638,7 @@
 								"en": "Neogi"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3709,7 +3709,7 @@
 								"en": "Elder Brain"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3723,7 +3723,7 @@
 								"en": "Ulitharid"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3737,7 +3737,7 @@
 								"en": "Neothelid"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3751,7 +3751,7 @@
 								"en": "Choker"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3765,7 +3765,7 @@
 								"en": "Berbalang"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3790,7 +3790,7 @@
 										"en": "Gauth"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -3804,7 +3804,7 @@
 										"en": "Gazer"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -3818,7 +3818,7 @@
 										"en": "Death Kiss"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -3827,7 +3827,7 @@
 									"id": "037"
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -3836,7 +3836,7 @@
 								"en": "Morkoth"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3850,7 +3850,7 @@
 								"en": "Mindwitness"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3859,7 +3859,7 @@
 							"id": "07d"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3879,7 +3879,7 @@
 								"en": "Dinosaurs"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3992,7 +3992,7 @@
 								"en": "Cattle"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4063,7 +4063,7 @@
 								"en": "Swarm of Rot Grubs"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4115,7 +4115,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -4135,7 +4135,7 @@
 								"en": "Ki-rin"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4144,7 +4144,7 @@
 							"id": "06b"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -4164,7 +4164,7 @@
 								"en": "Marut"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4178,7 +4178,7 @@
 								"en": "Hellfire Engine"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4192,7 +4192,7 @@
 								"en": "Clockworks"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4263,7 +4263,7 @@
 								"en": "Retriever"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4277,7 +4277,7 @@
 								"en": "Stone Cursed"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4291,7 +4291,7 @@
 								"en": "Cadaver Collector"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4305,7 +4305,7 @@
 								"en": "Duergar Constructs"
 							},
 							"ordinal": {
-								"type": "leastname",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4339,7 +4339,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": "048"
 						},
 						{
@@ -4348,7 +4348,7 @@
 								"en": "Steel Predator"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4357,7 +4357,7 @@
 							"id": "0a0"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -4377,7 +4377,7 @@
 								"en": "Guard Drake"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4386,7 +4386,7 @@
 							"id": "063"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -4406,7 +4406,7 @@
 								"en": "Elemental Myrmidons"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4477,7 +4477,7 @@
 								"en": "Phoenix"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4491,7 +4491,7 @@
 								"en": "Elder Tempest"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4505,7 +4505,7 @@
 								"en": "Leviathan"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4519,7 +4519,7 @@
 								"en": "Zaratan"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4533,7 +4533,7 @@
 								"en": "Firenewts"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4576,7 +4576,7 @@
 								"en": "Giant Strider"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4590,7 +4590,7 @@
 								"en": "Frost Salamander"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4604,7 +4604,7 @@
 								"en": "Flail Snail"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4613,7 +4613,7 @@
 							"id": "051"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -4647,7 +4647,7 @@
 								"en": "Eladrin"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4718,7 +4718,7 @@
 								"en": "Annis Hag"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4732,7 +4732,7 @@
 								"en": "Bheur Hag"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4746,7 +4746,7 @@
 								"en": "Hobgoblin Devastator"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4760,7 +4760,7 @@
 								"en": "Hobgoblin Iron Shadow"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4774,7 +4774,7 @@
 								"en": "Yeth Hound"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4788,7 +4788,7 @@
 								"en": "Redcap"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4802,7 +4802,7 @@
 								"en": "Quickling"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4816,7 +4816,7 @@
 								"en": "Meenlock"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4830,7 +4830,7 @@
 								"en": "Korred"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4887,7 +4887,7 @@
 								"en": "Boggle"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4901,7 +4901,7 @@
 								"en": "Nilbog"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -4910,7 +4910,7 @@
 							"id": "088"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -4941,7 +4941,7 @@
 										"en": "Abishais"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5026,7 +5026,7 @@
 										"en": "Amnizu"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5040,7 +5040,7 @@
 										"en": "Merregon"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5054,7 +5054,7 @@
 										"en": "Narzugon"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5068,7 +5068,7 @@
 										"en": "Nupperibo"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5082,7 +5082,7 @@
 										"en": "Orthon"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5091,7 +5091,7 @@
 									"id": "08e"
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -5111,7 +5111,7 @@
 										"en": "Bael"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5125,7 +5125,7 @@
 										"en": "Geryon"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5139,7 +5139,7 @@
 										"en": "Moloch"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5153,7 +5153,7 @@
 										"en": "Titivilus"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5167,7 +5167,7 @@
 										"en": "Hutijin"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5190,7 +5190,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -5210,7 +5210,7 @@
 										"en": "Bulezau"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5224,7 +5224,7 @@
 										"en": "Babau"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5238,7 +5238,7 @@
 										"en": "Armanite"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5252,7 +5252,7 @@
 										"en": "Alkilith"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5266,7 +5266,7 @@
 										"en": "Dybbuk"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5280,7 +5280,7 @@
 										"en": "Maurezhi"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5294,7 +5294,7 @@
 										"en": "Maw Demon"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5308,7 +5308,7 @@
 										"en": "Molydeus"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5336,7 +5336,7 @@
 										"en": "Rutterkin"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5350,7 +5350,7 @@
 										"en": "Shoosuva"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5364,7 +5364,7 @@
 										"en": "Sibriex"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5378,7 +5378,7 @@
 										"en": "Wastrilith"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5387,7 +5387,7 @@
 									"id": "0b4"
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -5407,7 +5407,7 @@
 										"en": "Demogorgon"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5421,7 +5421,7 @@
 										"en": "Fraz-Urb'luu"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5435,7 +5435,7 @@
 										"en": "Graz'zt"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5449,7 +5449,7 @@
 										"en": "Orcus"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5477,7 +5477,7 @@
 										"en": "Baphomet"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5491,7 +5491,7 @@
 										"en": "Juiblex"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5505,7 +5505,7 @@
 										"en": "Yeenoghu"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5514,7 +5514,7 @@
 									"id": "0b9"
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -5534,7 +5534,7 @@
 										"en": "Hydroloth"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5548,7 +5548,7 @@
 										"en": "Yagnoloth"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5562,7 +5562,7 @@
 										"en": "Oinoloth"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5576,7 +5576,7 @@
 										"en": "Merrenoloth"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5590,7 +5590,7 @@
 										"en": "Canoloth"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5604,7 +5604,7 @@
 										"en": "Dhergoloth"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5613,7 +5613,7 @@
 									"id": "03d"
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -5622,7 +5622,7 @@
 								"en": "Flind"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5636,7 +5636,7 @@
 								"en": "Vargouille"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5650,7 +5650,7 @@
 								"en": "Barghest"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5664,7 +5664,7 @@
 								"en": "Draegloth"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5678,7 +5678,7 @@
 								"en": "Tanarukk"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5692,7 +5692,7 @@
 								"en": "Howler"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5701,7 +5701,7 @@
 							"id": "067"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -5732,7 +5732,7 @@
 										"en": "Cloud Giant Smiling One"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5746,7 +5746,7 @@
 										"en": "Fire Giant Dreadnought"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5760,7 +5760,7 @@
 										"en": "Frost Giant Everlasting One"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5774,7 +5774,7 @@
 										"en": "Mouth of Grolantor"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5788,7 +5788,7 @@
 										"en": "Stone Giant Dreamwalker"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5802,7 +5802,7 @@
 										"en": "Storm Giant Quintessent"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -5811,7 +5811,7 @@
 									"id": "0a3"
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -5820,7 +5820,7 @@
 								"en": "Trolls"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5891,7 +5891,7 @@
 								"en": "Ogres of War"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5957,7 +5957,7 @@
 							"id": "08b"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -5977,7 +5977,7 @@
 								"en": "War Priest"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -5991,7 +5991,7 @@
 								"en": "Warlocks"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6048,7 +6048,7 @@
 								"en": "Shadar-kai"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6105,7 +6105,7 @@
 								"en": "Warlord"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6119,7 +6119,7 @@
 								"en": "Blackguard"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6133,7 +6133,7 @@
 								"en": "Giff"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6158,7 +6158,7 @@
 										"en": "Drow Arachnomancer"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -6172,7 +6172,7 @@
 										"en": "Drow Favored Consort"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -6200,7 +6200,7 @@
 										"en": "Drow Inquisitor"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -6214,7 +6214,7 @@
 										"en": "Drow Matron Mother"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -6228,7 +6228,7 @@
 										"en": "Drow Shadowblade"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -6237,7 +6237,7 @@
 									"id": "046"
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -6246,7 +6246,7 @@
 								"en": "Wizards"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6401,7 +6401,7 @@
 								"en": "Master Thief"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6415,7 +6415,7 @@
 								"en": "Swashbuckler"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6429,7 +6429,7 @@
 								"en": "Martial Arts Adept"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6443,7 +6443,7 @@
 								"en": "Champion"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6457,7 +6457,7 @@
 								"en": "Archdruid"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6471,7 +6471,7 @@
 								"en": "Bard"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6496,7 +6496,7 @@
 										"en": "Kobold Scale Sorcerer"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -6510,7 +6510,7 @@
 										"en": "Kobold Inventor"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -6524,7 +6524,7 @@
 										"en": "Kobold Dragonshield"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -6642,7 +6642,7 @@
 								"en": "Githyanki"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6699,7 +6699,7 @@
 								"en": "Githzerai"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6742,7 +6742,7 @@
 								"en": "Duergar"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6878,7 +6878,7 @@
 							"id": "047"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -6898,7 +6898,7 @@
 								"en": "Nagpa"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6912,7 +6912,7 @@
 								"en": "Meazel"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6926,7 +6926,7 @@
 								"en": "Astral Dreadnought"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -6940,7 +6940,7 @@
 								"en": "Sorrowsworn"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7025,7 +7025,7 @@
 								"en": "Leucrotta"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7039,7 +7039,7 @@
 								"en": "Flind"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7096,7 +7096,7 @@
 								"en": "Banderhobb"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7124,7 +7124,7 @@
 								"en": "Tlincalli"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7138,7 +7138,7 @@
 								"en": "Catoblepas"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7152,7 +7152,7 @@
 								"en": "Froghemoth"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7166,7 +7166,7 @@
 								"en": "Kraken Priest"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7223,7 +7223,7 @@
 								"en": "Skulk"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7237,7 +7237,7 @@
 								"en": "Cave Fisher"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7251,7 +7251,7 @@
 								"en": "Trapper"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7265,7 +7265,7 @@
 								"en": "Girallon"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7279,7 +7279,7 @@
 								"en": "Sea Spawn"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7293,7 +7293,7 @@
 								"en": "Kruthiks"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7364,7 +7364,7 @@
 								"en": "Chitine"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7378,7 +7378,7 @@
 								"en": "Choldrith"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7392,7 +7392,7 @@
 								"en": "Steeders"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7435,7 +7435,7 @@
 								"en": "Gray Render"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7460,7 +7460,7 @@
 										"en": "Yuan-ti Anathema"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -7474,7 +7474,7 @@
 										"en": "Yuan-ti Broodguard"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -7488,7 +7488,7 @@
 										"en": "Yuan-ti Mind Whisperer"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -7502,7 +7502,7 @@
 										"en": "Yuan-ti Nightmare Speaker"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -7516,7 +7516,7 @@
 										"en": "Yuan-ti Pit Master"
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -7529,7 +7529,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -7549,7 +7549,7 @@
 								"en": "Oblexes"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7563,7 +7563,7 @@
 								"en": "Slithering Tracker"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7572,7 +7572,7 @@
 							"id": "09b"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -7649,7 +7649,7 @@
 								"en": "Corpse Flower"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7663,7 +7663,7 @@
 								"en": "Wood Woad"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7672,7 +7672,7 @@
 							"id": "0b6"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -7692,7 +7692,7 @@
 								"en": "Boneclaw"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7706,7 +7706,7 @@
 								"en": "Nightwalker"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7720,7 +7720,7 @@
 								"en": "Devourer"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7734,7 +7734,7 @@
 								"en": "Bodak"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7748,7 +7748,7 @@
 								"en": "Spawn of Kyuss"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7762,7 +7762,7 @@
 								"en": "Sword Wraiths"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7805,7 +7805,7 @@
 								"en": "Allip"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7819,7 +7819,7 @@
 								"en": "Vampiric Mist"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7833,7 +7833,7 @@
 								"en": "Alhoon"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7847,7 +7847,7 @@
 								"en": "Eidolon"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7918,7 +7918,7 @@
 								"en": "Skull Lord"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -7927,11 +7927,11 @@
 							"id": "09a"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		}
 	]

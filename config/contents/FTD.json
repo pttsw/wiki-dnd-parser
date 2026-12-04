@@ -748,7 +748,7 @@
 						"en": "Amethyst Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -832,7 +832,7 @@
 						"en": "Crystal Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -846,7 +846,7 @@
 						"en": "Deep Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -860,7 +860,7 @@
 						"en": "Dragon Turtles"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -874,7 +874,7 @@
 						"en": "Emerald Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -930,7 +930,7 @@
 						"en": "Moonstone Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -958,7 +958,7 @@
 						"en": "Sapphire Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1000,7 +1000,7 @@
 						"en": "Topaz Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1057,7 +1057,7 @@
 						"en": "Amethyst Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1071,7 +1071,7 @@
 						"en": "Chromatic Greatwyrm"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1085,7 +1085,7 @@
 						"en": "Crystal Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1099,7 +1099,7 @@
 						"en": "Deep Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1113,7 +1113,7 @@
 						"en": "Draconians"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1127,7 +1127,7 @@
 						"en": "Dragonborn Champions"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1141,7 +1141,7 @@
 						"en": "Dragonflesh Grafters"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1155,7 +1155,7 @@
 						"en": "Dragon Followers"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1169,7 +1169,7 @@
 						"en": "Dragon Turtles"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1183,7 +1183,7 @@
 						"en": "Egg Hunters"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1197,7 +1197,7 @@
 						"en": "Elder Brain Dragon"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1211,7 +1211,7 @@
 						"en": "Emerald Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1225,7 +1225,7 @@
 						"en": "Eyedrake"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1239,7 +1239,7 @@
 						"en": "Gem Greatwyrm"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1253,7 +1253,7 @@
 						"en": "Hoard Mimic"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1267,7 +1267,7 @@
 						"en": "Hoard Scarabs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1281,7 +1281,7 @@
 						"en": "Metallic Greatwyrm"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1295,7 +1295,7 @@
 						"en": "Metallic Sentinels"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1309,7 +1309,7 @@
 						"en": "Moonstone Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1323,7 +1323,7 @@
 						"en": "Sapphire Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1337,7 +1337,7 @@
 						"en": "Sea Serpents"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1351,7 +1351,7 @@
 						"en": "Topaz Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1531,7 +1531,7 @@
 					"id": "03c"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
@@ -1616,7 +1616,7 @@
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{

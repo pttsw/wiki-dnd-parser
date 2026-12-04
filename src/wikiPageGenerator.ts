@@ -1113,8 +1113,26 @@ export class WikiPageGenerator {
             }
         }
 
+        // 主职业按核心来源优先写入，避免同名职业页被第三方来源抢占
+        const sourceRank = (source: string): number => {
+            if (source === 'XPHB' || source === 'PHB') return 0;
+            if (source === 'XMM' || source === 'MM') return 1;
+            if (source === 'XDMG' || source === 'DMG') return 2;
+            return 3;
+        };
+        const classEntries = [...this.classIndex.entries()].sort((a, b) => {
+            const aFork = a[1].superiorfork?.fork ?? 0;
+            const bFork = b[1].superiorfork?.fork ?? 0;
+            if (aFork !== bFork) return aFork - bFork;
+            const rankDiff = sourceRank(a[1].mainSource?.source || '') - sourceRank(b[1].mainSource?.source || '');
+            if (rankDiff !== 0) return rankDiff;
+            return a[0].localeCompare(b[0]);
+        });
+        const writtenMainTitleZh = new Map<string, string>();
+        const writtenMainTitleEn = new Map<string, string>();
+
         // 第二遍：生成所有职业页面
-        for (const [id, classData] of this.classIndex) {
+        for (const [id, classData] of classEntries) {
             const fork = classData.superiorfork?.fork ?? 0;
             const isMainClass = fork === 0;
             const rulesVersion = classData.Rules2024 ? '2024' : '2014';
@@ -1138,6 +1156,7 @@ export class WikiPageGenerator {
                     if (await this.writeClassPage(zhFilePath, zhContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
                         written++;
                     }
+                    writtenMainTitleZh.set(id, zhName);
                 }
 
                 // 英文版本（内容使用英文参数）
@@ -1147,11 +1166,14 @@ export class WikiPageGenerator {
                     if (await this.writeClassPage(enFilePath, enContent, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
                         written++;
                     }
+                    writtenMainTitleEn.set(id, enName);
                 }
 
-                // 生成重定向页面
+                // 生成重定向页面（来源 id 文件夹 + 出版物名文件夹）
                 const redirectDir = path.join(this.classesDir, this.sanitizeFileSegment(source));
                 await fs.mkdir(redirectDir, { recursive: true });
+                const translatedDir = path.join(this.classesDir, this.sanitizeFileSegment(this.resolveSourceName(source)));
+                await fs.mkdir(translatedDir, { recursive: true });
 
                 // 中文名称重定向：指向中文内容页面
                 if (zhName) {
@@ -1159,6 +1181,10 @@ export class WikiPageGenerator {
                     const zhRedirectPath = path.join(redirectDir, `${zhName}.wiki`);
                     const zhRedirectContent = `#重定向 [[${zhContentPagePath}]]`;
                     if (await this.writeClassPage(zhRedirectPath, zhRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
+                        written++;
+                    }
+                    const translatedZhPath = path.join(translatedDir, `${zhName}.wiki`);
+                    if (await this.writeClassPage(translatedZhPath, zhRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
                         written++;
                     }
                 }
@@ -1169,6 +1195,10 @@ export class WikiPageGenerator {
                     const enRedirectPath = path.join(redirectDir, `${enName}.wiki`);
                     const enRedirectContent = `#重定向 [[${enContentPagePath}]]`;
                     if (await this.writeClassPage(enRedirectPath, enRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
+                        written++;
+                    }
+                    const translatedEnPath = path.join(translatedDir, `${enName}.wiki`);
+                    if (await this.writeClassPage(translatedEnPath, enRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
                         written++;
                     }
                 }
@@ -1182,38 +1212,24 @@ export class WikiPageGenerator {
 
                 const mainRulesVersion = mainClassInfo.rulesVersion;
 
-                // 在 职业/2024 或 职业/2014 下生成子职业名页面，重定向到主职业页面的锚点
-                const subclassContentDir = path.join(this.classesDir, mainRulesVersion);
-                await fs.mkdir(subclassContentDir, { recursive: true });
-
-                if (zhName && mainClassInfo.zhName) {
-                    const subclassTarget = `职业/${mainRulesVersion}/${mainClassInfo.zhName}#${zhName}`;
-                    const subclassFilePath = path.join(subclassContentDir, `${zhName}.wiki`);
-                    if (await this.writeClassPage(subclassFilePath, `#重定向 [[${subclassTarget}]]`, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
-                        written++;
-                    }
-                }
-
-                if (enName && enName !== zhName && mainClassInfo.enName) {
-                    const subclassEnTarget = `职业/${mainRulesVersion}/${mainClassInfo.enName}#${enName}`;
-                    const subclassEnFilePath = path.join(subclassContentDir, `${enName}.wiki`);
-                    if (await this.writeClassPage(subclassEnFilePath, `#重定向 [[${subclassEnTarget}]]`, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
-                        written++;
-                    }
-                }
-
-                // 生成重定向页面
+                // 生成重定向页面（来源 id 文件夹 + 出版物名文件夹）
                 const redirectDir = path.join(this.classesDir, this.sanitizeFileSegment(source));
                 await fs.mkdir(redirectDir, { recursive: true });
+                const translatedDir = path.join(this.classesDir, this.sanitizeFileSegment(this.resolveSourceName(source)));
+                await fs.mkdir(translatedDir, { recursive: true });
 
                 // 中文名称重定向：指向中文主职业页面的锚点
                 if (zhName) {
                     const mainZhName = mainClassInfo.zhName;
                     if (mainZhName) {
-                        const zhRedirectTarget = `职业/${mainRulesVersion}/${mainZhName}#${zhName}`;
+                        const zhRedirectTarget = `职业/${mainRulesVersion}/${writtenMainTitleZh.get(superiorId) || mainZhName}#${zhName}`;
                         const zhRedirectPath = path.join(redirectDir, `${zhName}.wiki`);
                         const zhRedirectContent = `#重定向 [[${zhRedirectTarget}]]`;
                         if (await this.writeClassPage(zhRedirectPath, zhRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
+                            written++;
+                        }
+                        const translatedZhPath = path.join(translatedDir, `${zhName}.wiki`);
+                        if (await this.writeClassPage(translatedZhPath, zhRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
                             written++;
                         }
                     }
@@ -1223,10 +1239,14 @@ export class WikiPageGenerator {
                 if (enName && enName !== zhName) {
                     const mainEnName = mainClassInfo.enName;
                     if (mainEnName) {
-                        const enRedirectTarget = `职业/${mainRulesVersion}/${mainEnName}#${enName}`;
+                        const enRedirectTarget = `职业/${mainRulesVersion}/${writtenMainTitleEn.get(superiorId) || mainEnName}#${enName}`;
                         const enRedirectPath = path.join(redirectDir, `${enName}.wiki`);
                         const enRedirectContent = `#重定向 [[${enRedirectTarget}]]`;
                         if (await this.writeClassPage(enRedirectPath, enRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
+                            written++;
+                        }
+                        const translatedEnPath = path.join(translatedDir, `${enName}.wiki`);
+                        if (await this.writeClassPage(translatedEnPath, enRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
                             written++;
                         }
                     }

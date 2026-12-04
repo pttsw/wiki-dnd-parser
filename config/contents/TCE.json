@@ -171,7 +171,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -180,7 +180,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -899,7 +899,7 @@
 							"id": "01b"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
@@ -1663,7 +1663,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1677,7 +1677,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1691,7 +1691,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1705,7 +1705,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1719,7 +1719,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1733,7 +1733,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1747,7 +1747,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1761,7 +1761,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1775,7 +1775,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
@@ -1804,7 +1804,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "341"
 				},
 				{
@@ -1861,7 +1861,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "349"
 				},
 				{
@@ -1904,7 +1904,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "375"
 				},
 				{
@@ -2216,7 +2216,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "378"
 				},
 				{
@@ -2427,7 +2427,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "39c"
 				}
 			],

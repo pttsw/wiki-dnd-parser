@@ -567,7 +567,7 @@
                                 "en": "Mounted Combat"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "feat",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -1040,7 +1040,7 @@
                         "en": "Trinkets"
                     },
                     "ordinal": {
-                        "type": "text",
+                        "type": "item",
                         "identifier": "0"
                     },
                     "source": "",
@@ -2570,7 +2570,7 @@
                                 "en": "Aasimar"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -2586,7 +2586,7 @@
                                 "en": "Dragonborn"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -2602,7 +2602,7 @@
                                 "en": "Dwarf"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -2618,7 +2618,7 @@
                                 "en": "Elf"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -2634,7 +2634,7 @@
                                 "en": "Gnome"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -2650,7 +2650,7 @@
                                 "en": "Goliath"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -2666,7 +2666,7 @@
                                 "en": "Halfling"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -2682,7 +2682,7 @@
                                 "en": "Human"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -2698,7 +2698,7 @@
                                 "en": "Orc"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",
@@ -2714,7 +2714,7 @@
                                 "en": "Tiefling"
                             },
                             "ordinal": {
-                                "type": "text",
+                                "type": "race",
                                 "identifier": "0"
                             },
                             "source": "",

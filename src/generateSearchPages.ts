@@ -28,6 +28,11 @@ const CATEGORY_ORDER = [
     '角色创建选项', '据点', '陷阱', '危害', '扩展', '模组',
 ];
 
+// 这些名称在 wiki 上已有专门的分类介绍页，不生成同名搜索页，避免覆盖介绍页
+const SEARCH_EXCLUDED_NAMES = new Set([
+    '职业', '种族', '背景', '专长', '法术', '物品', '怪物', '陷阱', '危害', '据点',
+]);
+
 // 标题层面用到的转义（与 README 的转义表一致）
 const TITLE_UNESCAPE: Array<[RegExp, string]> = [
     [/_0_/g, '\\'],
@@ -367,6 +372,7 @@ const main = async () => {
         };
         // 空名、纯数字/符号（章节编号之类）没有检索价值
         if (!entry.name || /^[\d\s\-_.、，。]+$/.test(entry.name)) continue;
+        if (SEARCH_EXCLUDED_NAMES.has(entry.name)) continue;
         const list = groups.get(entry.name);
         if (list) list.push(entry);
         else groups.set(entry.name, [entry]);

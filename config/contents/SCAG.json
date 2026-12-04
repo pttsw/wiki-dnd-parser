@@ -58,7 +58,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "090"
 				},
 				{
@@ -156,7 +156,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -216,7 +216,7 @@
 					"id": "059"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": "001"
 		},
 		{
@@ -368,7 +368,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -410,7 +410,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -494,7 +494,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -508,7 +508,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -522,7 +522,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -536,7 +536,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -578,7 +578,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -592,7 +592,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -606,7 +606,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -620,7 +620,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -757,7 +757,7 @@
 						"en": "Musical Instruments"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "item",
 						"identifier": 0
 					},
 					"source": "",
@@ -1443,11 +1443,11 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": "1df"
 		},
 		{
@@ -1495,7 +1495,7 @@
 						"en": ""
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",

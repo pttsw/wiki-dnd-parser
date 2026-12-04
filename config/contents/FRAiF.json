@@ -999,7 +999,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "43a"
 				},
 				{
@@ -1121,7 +1121,7 @@
 						"en": "Mechanical Wonders"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "item",
 						"identifier": 0
 					},
 					"source": "",
@@ -1210,7 +1210,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "43a"
 				},
 				{
@@ -1393,7 +1393,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "43a"
 				},
 				{
@@ -1576,7 +1576,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "43a"
 				},
 				{
@@ -1661,7 +1661,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "475"
 				},
 				{
@@ -1675,7 +1675,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "018"
 				},
 				{
@@ -1689,7 +1689,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1703,7 +1703,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "018"
 				},
 				{
@@ -1717,7 +1717,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "018"
 				},
 				{
@@ -1731,7 +1731,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "018"
 				},
 				{
@@ -1745,7 +1745,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1759,7 +1759,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1773,7 +1773,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1787,7 +1787,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1801,7 +1801,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1815,7 +1815,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1829,7 +1829,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1843,7 +1843,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1857,7 +1857,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1871,7 +1871,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1885,7 +1885,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1899,7 +1899,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1913,7 +1913,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1927,7 +1927,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1941,7 +1941,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1955,7 +1955,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1969,7 +1969,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1983,7 +1983,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1997,7 +1997,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "475"
 				},
 				{
@@ -2011,7 +2011,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2025,7 +2025,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2053,7 +2053,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2067,7 +2067,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "018"
 				}
 			],
@@ -2119,7 +2119,7 @@
 						"en": "Cultists"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2133,7 +2133,7 @@
 						"en": "Deep Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2147,7 +2147,7 @@
 						"en": "Drow of Lolth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2161,7 +2161,7 @@
 						"en": "Nimblewrights"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2175,7 +2175,7 @@
 						"en": "Phaerimm"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2189,7 +2189,7 @@
 						"en": "Rusted"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2203,7 +2203,7 @@
 						"en": "Sammaster"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2217,7 +2217,7 @@
 						"en": "Spirit Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2231,7 +2231,7 @@
 						"en": "Zhentilar"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2302,7 +2302,7 @@
 		},
 		{
 			"displayName": {
-				"zh": "第一章：运作国度*",
+				"zh": "第一章：运营国度",
 				"en": ""
 			},
 			"ordinal": {
@@ -2359,7 +2359,7 @@
 		},
 		{
 			"displayName": {
-				"zh": "第九章：生物图集",
+				"zh": "第九章：怪物图鉴",
 				"en": ""
 			},
 			"ordinal": {
@@ -2469,7 +2469,7 @@
 								"en": "Sammaster"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -2478,7 +2478,7 @@
 							"id": "296"
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2487,7 +2487,7 @@
 						"en": "Drow of Lolth"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2498,7 +2498,7 @@
 								"en": "Drow of Lolth"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -2540,7 +2540,7 @@
 								"en": "Drow of Lolth"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -2558,7 +2558,7 @@
 						"en": "Phaerimm"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2601,7 +2601,7 @@
 						"en": "Zhentilar"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2644,7 +2644,7 @@
 						"en": "Deep Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2715,7 +2715,7 @@
 						"en": "Nimblewrights"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2772,7 +2772,7 @@
 						"en": "Spirit Dragons"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2843,7 +2843,7 @@
 						"en": "Rusted"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -2900,7 +2900,7 @@
 						"en": "Cultists"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",

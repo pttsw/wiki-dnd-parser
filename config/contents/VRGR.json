@@ -67,7 +67,7 @@
 						"en": "Dhampir"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -81,7 +81,7 @@
 						"en": "Hexblood"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -95,7 +95,7 @@
 						"en": "Reborn"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "race",
 						"identifier": 0
 					},
 					"source": "",
@@ -207,7 +207,7 @@
 						"en": "Horror Trinkets"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "item",
 						"identifier": 0
 					},
 					"source": "",
@@ -3009,7 +3009,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -3192,7 +3192,7 @@
 					"id": "00c"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
@@ -3237,7 +3237,7 @@
 								"en": "Dhampir"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -3251,7 +3251,7 @@
 								"en": "Hexblood"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -3265,7 +3265,7 @@
 								"en": "Reborn"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -3493,7 +3493,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "background",
 								"identifier": 0
 							},
 							"source": "",
@@ -3525,7 +3525,7 @@
 						"en": "Horror Trinkets"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "item",
 						"identifier": 0
 					},
 					"source": "",

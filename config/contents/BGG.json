@@ -100,7 +100,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
@@ -140,7 +140,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						}
 					],
@@ -212,7 +212,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": "002"
 						},
 						{
@@ -371,7 +371,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
@@ -478,7 +478,7 @@
 									},
 									"source": "",
 									"headers": [],
-									"alonepage": true,
+									"alonepage": false,
 									"id": "050"
 								},
 								{
@@ -693,7 +693,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": "050"
 						}
 					],
@@ -2351,7 +2351,7 @@
 						"en": "Death Giants"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 2
 					},
 					"source": "",
@@ -2470,7 +2470,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2569,7 +2569,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2696,7 +2696,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2795,7 +2795,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2804,7 +2804,7 @@
 						"en": "Fensirs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 10
 					},
 					"source": "",
@@ -3048,7 +3048,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -3091,7 +3091,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -3137,7 +3137,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3180,7 +3180,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3189,7 +3189,7 @@
 						"en": "Firbolgs"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 14
 					},
 					"source": "",
@@ -3232,7 +3232,7 @@
 						"en": "Goliath Giant-Kin"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 15
 					},
 					"source": "",
@@ -3246,7 +3246,7 @@
 						"en": "Ettin Ceremorph"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 16
 					},
 					"source": "",
@@ -3260,7 +3260,7 @@
 						"en": "Bag Jelly"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 17
 					},
 					"source": "",
@@ -3274,7 +3274,7 @@
 						"en": "Gargantua"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 18
 					},
 					"source": "",
@@ -3446,7 +3446,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -3489,7 +3489,7 @@
 									"id": ""
 								}
 							],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -3535,7 +3535,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -3578,21 +3578,21 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		},
 		{
 			"displayName": {
-				"zh": "",
+				"zh": "Concept Art",
 				"en": "Concept Art"
 			},
 			"ordinal": {
 				"type": "appendix",
-				"identifier": 8
+				"identifier": "八"
 			},
 			"source": "",
 			"headers": [],
@@ -3606,7 +3606,7 @@
 			},
 			"ordinal": {
 				"type": "appendix",
-				"identifier": 9
+				"identifier": "九"
 			},
 			"source": "",
 			"headers": [],

@@ -58,7 +58,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "00f"
 				},
 				{
@@ -72,7 +72,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "141"
 				},
 				{
@@ -86,7 +86,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "283"
 				},
 				{
@@ -100,7 +100,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "2c9"
 				},
 				{
@@ -114,7 +114,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "2e7"
 				},
 				{
@@ -128,7 +128,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "335"
 				},
 				{
@@ -486,7 +486,7 @@
 								"en": "Harpers"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "background",
 								"identifier": 0
 							},
 							"source": "",
@@ -1056,7 +1056,7 @@
 						"en": "Harpers"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "background",
 						"identifier": 0
 					},
 					"source": "",
@@ -1230,7 +1230,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "00f"
 				},
 				{
@@ -1244,12 +1244,12 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "141"
 				},
 				{
 					"displayName": {
-						"zh": "第三章：费伦的神祇",
+						"zh": "第三章：费伦神",
 						"en": ""
 					},
 					"ordinal": {
@@ -1258,7 +1258,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1272,7 +1272,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "2c9"
 				},
 				{
@@ -1286,7 +1286,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "2e7"
 				},
 				{
@@ -1300,7 +1300,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "335"
 				},
 				{
@@ -1343,7 +1343,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "142"
 				},
 				{
@@ -1357,7 +1357,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "14c"
 				},
 				{
@@ -1371,7 +1371,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "14d"
 				},
 				{
@@ -1385,7 +1385,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "14e"
 				}
 			],
@@ -1394,7 +1394,7 @@
 		},
 		{
 			"displayName": {
-				"zh": "第三章：费伦的神祇",
+				"zh": "第三章：费伦神",
 				"en": ""
 			},
 			"ordinal": {
@@ -1499,7 +1499,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "2e8"
 				},
 				{
@@ -1513,7 +1513,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "2f4"
 				},
 				{
@@ -1527,7 +1527,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "308"
 				}
 			],

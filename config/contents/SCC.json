@@ -397,7 +397,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -415,7 +415,7 @@
 					"id": "0b2"
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": "06b"
 		},
 		{
@@ -479,7 +479,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": "0df"
 						},
 						{
@@ -493,7 +493,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -507,7 +507,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": "0df"
 						},
 						{
@@ -521,7 +521,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": "0df"
 						}
 					],
@@ -606,7 +606,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -620,7 +620,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -648,7 +648,7 @@
 							},
 							"source": "",
 							"headers": [],
-							"alonepage": true,
+							"alonepage": false,
 							"id": ""
 						},
 						{
@@ -680,7 +680,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
@@ -774,7 +774,7 @@
 						"en": "Lorehold Scholars"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -788,7 +788,7 @@
 						"en": "Oriq"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -802,7 +802,7 @@
 						"en": "Prismari Scholars"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -816,7 +816,7 @@
 						"en": "Quandrix Scholars"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -830,7 +830,7 @@
 						"en": "Silverquill Scholars"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -844,7 +844,7 @@
 						"en": "Witherbloom Scholars"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -954,7 +954,7 @@
 								"en": "Lorehold Scholars"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1019,7 +1019,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1039,7 +1039,7 @@
 								"en": "Prismari Scholars"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1076,7 +1076,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1096,7 +1096,7 @@
 								"en": "Quandrix Scholars"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1133,7 +1133,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1153,7 +1153,7 @@
 								"en": "Silverquill Scholars"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1190,7 +1190,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1210,7 +1210,7 @@
 								"en": "Witherbloom Scholars"
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "bestiary",
 								"identifier": 0
 							},
 							"source": "",
@@ -1275,7 +1275,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -1284,7 +1284,7 @@
 						"en": "Oriq"
 					},
 					"ordinal": {
-						"type": "text",
+						"type": "bestiary",
 						"identifier": 0
 					},
 					"source": "",
@@ -1335,7 +1335,7 @@
 					"id": ""
 				}
 			],
-			"alonepage": true,
+			"alonepage": false,
 			"id": ""
 		}
 	]

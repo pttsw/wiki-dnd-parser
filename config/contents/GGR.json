@@ -482,7 +482,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "13f"
 				},
 				{
@@ -524,7 +524,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "14e"
 				},
 				{
@@ -538,7 +538,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "156"
 				},
 				{
@@ -552,7 +552,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "15e"
 				},
 				{
@@ -566,7 +566,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "167"
 				},
 				{
@@ -580,7 +580,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "16f"
 				},
 				{
@@ -594,7 +594,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "177"
 				},
 				{
@@ -608,7 +608,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "17f"
 				},
 				{
@@ -622,7 +622,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "187"
 				},
 				{
@@ -636,7 +636,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "18f"
 				},
 				{
@@ -650,7 +650,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "197"
 				},
 				{
@@ -1151,7 +1151,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -1165,7 +1165,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -1179,7 +1179,7 @@
 								"en": ""
 							},
 							"ordinal": {
-								"type": "text",
+								"type": "race",
 								"identifier": 0
 							},
 							"source": "",
@@ -1274,7 +1274,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "14e"
 				},
 				{
@@ -1288,7 +1288,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "156"
 				},
 				{
@@ -1302,7 +1302,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "15e"
 				},
 				{
@@ -1316,7 +1316,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "167"
 				},
 				{
@@ -1330,7 +1330,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "16f"
 				},
 				{
@@ -1344,7 +1344,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "177"
 				},
 				{
@@ -1358,7 +1358,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "17f"
 				},
 				{
@@ -1372,7 +1372,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "187"
 				},
 				{
@@ -1386,7 +1386,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "18f"
 				},
 				{
@@ -1400,7 +1400,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "197"
 				}
 			],
@@ -1598,7 +1598,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "1b0"
 				},
 				{
@@ -2225,7 +2225,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "race",
 										"identifier": 0
 									},
 									"source": "",
@@ -2464,7 +2464,7 @@
 										"en": ""
 									},
 									"ordinal": {
-										"type": "text",
+										"type": "bestiary",
 										"identifier": 0
 									},
 									"source": "",
@@ -2632,7 +2632,7 @@
 							"id": ""
 						}
 					],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				},
 				{
@@ -2646,7 +2646,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": "167"
 				},
 				{
@@ -2660,7 +2660,7 @@
 					},
 					"source": "",
 					"headers": [],
-					"alonepage": true,
+					"alonepage": false,
 					"id": ""
 				}
 			],
