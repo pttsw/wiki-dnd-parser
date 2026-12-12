@@ -514,7 +514,11 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
                     }
                 } else if (item.classFeature && item.gainSubclassFeature === true) {
                     const ref = parseFeatureRef(item.classFeature);
-                    const enriched = { ...item };
+                    // 5etools 的 gainSubclassFeature 引用本身对应一条 classFeature（带 entries），
+                    // 优先合并完整特性，再保留引用/表格显示名等字段。
+                    const referenced = classFeatureMap.get(item.classFeature);
+                    const enriched: Record<string, any> = referenced ? { ...referenced } : {};
+                    for (const key of Object.keys(item)) enriched[key] = item[key];
                     if (ref) {
                         if (!enriched.name) enriched.name = ref.name;
                         if (!enriched.ENG_name) enriched.ENG_name = ref.name;
@@ -789,6 +793,63 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         }
     }
 
+    // 处理「换皮主职业」（reskin）：复制同名主职业的机制，保留自己的介绍，并互相补 allSources
+    const RESKIN_COPY_FIELDS = [
+        'hd', 'proficiency', 'primaryAbility', 'spellcastingAbility', 'casterProgression',
+        'preparedSpellsProgression', 'preparedSpellsChange', 'cantripProgression',
+        'spellsKnownProgressionFixed', 'spellsKnownProgressionFixedAllowLowerLevel',
+        'featProgression', 'classTableGroups', 'classFeatures', 'subclassTitle',
+        'startingProficiencies', 'startingEquipment', 'multiclassing', 'spellcastingProgression',
+    ];
+    const isEmptyValue = (value: any): boolean => {
+        if (value === undefined || value === null) return true;
+        if (Array.isArray(value)) return value.length === 0;
+        if (typeof value === 'string') return value.trim() === '';
+        if (typeof value === 'object') return Object.keys(value).length === 0;
+        return false;
+    };
+    const fillMissing = (target: Record<string, any>, source: Record<string, any> | undefined | null) => {
+        if (!source) return;
+        for (const field of RESKIN_COPY_FIELDS) {
+            if (isEmptyValue(target[field]) && !isEmptyValue(source[field])) {
+                target[field] = source[field];
+            }
+        }
+    };
+
+    for (const entity of classOutput) {
+        const copy = entity.zh?._copy || entity.en?._copy;
+        const reskinRef = entity.zh?.reskinOf?.[0] || entity.en?.reskinOf?.[0];
+        const refName = copy?.name || (typeof reskinRef === 'string' ? reskinRef.split('|')[0] : '');
+        const refSource = copy?.source || (typeof reskinRef === 'string' ? reskinRef.split('|')[1] : '');
+        if (!refName || !refSource) continue;
+
+        const core = classOutput.find(other => other !== entity
+            && other.mainSource?.source === refSource
+            && (other.displayName?.zh === refName || other.displayName?.en === refName
+                || other.zh?.name === refName || other.en?.name === refName));
+        if (!core) continue;
+
+        fillMissing(entity, core);
+        if (entity.zh) fillMissing(entity.zh, core.zh);
+        if (entity.en) fillMissing(entity.en, core.en);
+        entity.reskinOf = core.id;
+        entity.isReskin = true;
+
+        const mergedSources = [entity.mainSource, ...(core.allSources || [])].filter(Boolean);
+        const seen = new Set<string>();
+        entity.allSources = mergedSources.filter((item: any) => {
+            const key = `${item.source}|${item.page}`;
+            if (seen.has(key)) return false;
+            seen.add(key);
+            return true;
+        });
+
+        core.allSources = [...(core.allSources || []), entity.mainSource].filter((item: any, index: number, arr: any[]) =>
+            arr.findIndex((other: any) => other.source === item.source && other.page === item.page) === index
+        );
+    }
+
     // 生成 subclass 数据
     const subclassOutput: Record<string, any>[] = [];
     for (const enSubclass of subclassEnEntries) {
@@ -960,6 +1021,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
                 name_zh: item.displayName?.zh || item.displayName?.en || '',
                 ...(item.ishomebrew ? { ishomebrew: true } : {}),
                 ...(item.ispartnered ? { ispartnered: true } : {}),
+                ...(item.isReskin ? { isReskin: true, reskinOf: item.reskinOf } : {}),
                 Rules2024,
                 superior: item.superiorfork?.superior || ''
             };

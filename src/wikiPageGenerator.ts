@@ -218,7 +218,7 @@ export class WikiPageGenerator {
         this.objectsDir = path.join(this.outputRoot, '物件');
         this.optionalfeaturesDir = path.join(this.outputRoot, '可选特性');
         this.rewardsDir = path.join(this.outputRoot, '奖励');
-        this.variantrulesDir = path.join(this.outputRoot, '变体规则');
+        this.variantrulesDir = path.join(this.outputRoot, '术语');
         this.vehiclesDir = path.join(this.outputRoot, '载具');
         this.spells = options.spells;
         this.logger = options.logger || (() => {});
@@ -1130,6 +1130,8 @@ export class WikiPageGenerator {
         });
         const writtenMainTitleZh = new Map<string, string>();
         const writtenMainTitleEn = new Map<string, string>();
+        const mainPagePathZh = new Map<string, string>();
+        const mainPagePathEn = new Map<string, string>();
 
         // 第二遍：生成所有职业页面
         for (const [id, classData] of classEntries) {
@@ -1144,9 +1146,11 @@ export class WikiPageGenerator {
 
             if (!zhName && !enName) continue;
 
+            const isReskinClass = (classData as any).isReskin === true || (classData as any).reskinOf !== undefined;
+
             if (isMainClass) {
-                // 主职业：生成内容页面
-                const contentDir = path.join(this.classesDir, rulesVersion);
+                // 主职业：生成内容页面；换皮职业放在 职业/<来源>/ 下，避免覆盖同名核心职业页
+                const contentDir = path.join(this.classesDir, isReskinClass ? this.sanitizeFileSegment(this.resolveSourceName(source)) : rulesVersion);
                 await fs.mkdir(contentDir, { recursive: true });
 
                 // 中文版本
@@ -1168,6 +1172,8 @@ export class WikiPageGenerator {
                     }
                     writtenMainTitleEn.set(id, enName);
                 }
+                mainPagePathZh.set(id, isReskinClass ? `职业/${this.resolveSourceName(source)}/${zhName}` : `职业/${rulesVersion}/${zhName}`);
+                mainPagePathEn.set(id, isReskinClass ? `职业/${this.resolveSourceName(source)}/${enName}` : `职业/${rulesVersion}/${enName}`);
 
                 // 生成重定向页面（来源 id 文件夹 + 出版物名文件夹）
                 const redirectDir = path.join(this.classesDir, this.sanitizeFileSegment(source));
@@ -1177,29 +1183,33 @@ export class WikiPageGenerator {
 
                 // 中文名称重定向：指向中文内容页面
                 if (zhName) {
-                    const zhContentPagePath = `职业/${rulesVersion}/${zhName}`;
+                    const zhContentPagePath = isReskinClass ? `职业/${this.resolveSourceName(source)}/${zhName}` : `职业/${rulesVersion}/${zhName}`;
                     const zhRedirectPath = path.join(redirectDir, `${zhName}.wiki`);
                     const zhRedirectContent = `#重定向 [[${zhContentPagePath}]]`;
                     if (await this.writeClassPage(zhRedirectPath, zhRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
                         written++;
                     }
-                    const translatedZhPath = path.join(translatedDir, `${zhName}.wiki`);
-                    if (await this.writeClassPage(translatedZhPath, zhRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
-                        written++;
+                    if (!isReskinClass) {
+                        const translatedZhPath = path.join(translatedDir, `${zhName}.wiki`);
+                        if (await this.writeClassPage(translatedZhPath, zhRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
+                            written++;
+                        }
                     }
                 }
 
                 // 英文名称重定向：指向英文内容页面
                 if (enName && enName !== zhName) {
-                    const enContentPagePath = `职业/${rulesVersion}/${enName}`;
+                    const enContentPagePath = isReskinClass ? `职业/${this.resolveSourceName(source)}/${enName}` : `职业/${rulesVersion}/${enName}`;
                     const enRedirectPath = path.join(redirectDir, `${enName}.wiki`);
                     const enRedirectContent = `#重定向 [[${enContentPagePath}]]`;
                     if (await this.writeClassPage(enRedirectPath, enRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
                         written++;
                     }
-                    const translatedEnPath = path.join(translatedDir, `${enName}.wiki`);
-                    if (await this.writeClassPage(translatedEnPath, enRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
-                        written++;
+                    if (!isReskinClass) {
+                        const translatedEnPath = path.join(translatedDir, `${enName}.wiki`);
+                        if (await this.writeClassPage(translatedEnPath, enRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
+                            written++;
+                        }
                     }
                 }
             } else {
@@ -1222,7 +1232,7 @@ export class WikiPageGenerator {
                 if (zhName) {
                     const mainZhName = mainClassInfo.zhName;
                     if (mainZhName) {
-                        const zhRedirectTarget = `职业/${mainRulesVersion}/${writtenMainTitleZh.get(superiorId) || mainZhName}#${zhName}`;
+                        const zhRedirectTarget = `${mainPagePathZh.get(superiorId) || `职业/${mainRulesVersion}/${mainZhName}`}#${zhName}`;
                         const zhRedirectPath = path.join(redirectDir, `${zhName}.wiki`);
                         const zhRedirectContent = `#重定向 [[${zhRedirectTarget}]]`;
                         if (await this.writeClassPage(zhRedirectPath, zhRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
@@ -1239,7 +1249,7 @@ export class WikiPageGenerator {
                 if (enName && enName !== zhName) {
                     const mainEnName = mainClassInfo.enName;
                     if (mainEnName) {
-                        const enRedirectTarget = `职业/${mainRulesVersion}/${writtenMainTitleEn.get(superiorId) || mainEnName}#${enName}`;
+                        const enRedirectTarget = `${mainPagePathEn.get(superiorId) || `职业/${mainRulesVersion}/${mainEnName}`}#${enName}`;
                         const enRedirectPath = path.join(redirectDir, `${enName}.wiki`);
                         const enRedirectContent = `#重定向 [[${enRedirectTarget}]]`;
                         if (await this.writeClassPage(enRedirectPath, enRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'en' })) {
@@ -1572,7 +1582,7 @@ export class WikiPageGenerator {
     }
 
     private async generateVariantrulePages(): Promise<number> {
-        return this.generateGenericPages(this.variantruleIndex, this.variantrulesDir, 'variantrule', '{{变体规则卡|{name}|{source}}}', '变体规则');
+        return this.generateGenericPages(this.variantruleIndex, this.variantrulesDir, 'variantrule', '{{术语卡|{name}|{source}}}', '术语');
     }
 
     private async generateVehiclePages(): Promise<number> {
