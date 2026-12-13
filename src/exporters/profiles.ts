@@ -100,6 +100,14 @@ export const genericProfiles: ExportProfile[] = [
         i18nStrategy: 'deep-first-level',
     },
     {
+        // 术语「动作」的数据来源；页面沿用 术语/动作 的锚点，不单独生成条目页
+        dataType: 'action',
+        sourceFile: 'actions.json',
+        rootKey: 'action',
+        outputMode: 'file',
+        i18nStrategy: 'deep-first-level',
+    },
+    {
         dataType: 'language',
         sourceFile: 'languages.json',
         rootKey: 'language',
@@ -130,6 +138,8 @@ export const genericProfiles: ExportProfile[] = [
         fluffRootKey: 'charoptionFluff',
         outputMode: 'file',
         i18nStrategy: 'deep-first-level',
+        // 类型列（SG/OF/DG…）只有中文数据里有，必须提到顶层，否则检索器读 optionType 是空的
+        forceCommonKeys: ['optionType'],
     },
     {
         dataType: 'bastion',

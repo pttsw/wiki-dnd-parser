@@ -1,4 +1,6 @@
 import './bootstrap.js';
+import { beginPages, finishPages, isBuildingPages } from './pageOutput.js';
+import { runWithConcurrency } from './parallelUtils.js';
 import { isRules2024Source } from './rules2024.js';
 import {
     BookContents,
@@ -89,8 +91,10 @@ import { runBestiaryExporter } from './exporters/bestiaryExporter.js';
 import { runItemExporter } from './exporters/itemExporter.js';
 import { runFeatExporter } from './exporters/featExporter.js';
 import { buildReprintInfo, escapeFileName, loadSubraceReplacementByNameMap, sectionTextIdMap, SubraceReplacement } from './exporters/shared.js';
-import { normalizeOutputPlaceholderTags } from './placeholderTags.js';
+import { normalizeEntityJson } from './placeholderTags.js';
 import { generateContents } from './generate-contents.js';
+import { pushAll } from './arrayUtils.js';
+import { transformOutputJson } from './entryTransforms.js';
 import { splitBooks } from './split-books.js';
 import { isHomebrewMode, isPartneredMode, mergeHomebrewBilingual, loadHomebrewByKeys, mergeHomebrewData, HOMEBREW_FILE_MAP, collectHomebrewItemSources, isHomebrewSource, isPartneredSource, collectNonPartneredSourceIds } from './homebrewLoader.js';
 import { namelistRegistry } from './namelistRegistry.js';
@@ -1205,12 +1209,7 @@ export const createOutputFolders = async (generatePages: boolean, clean: boolean
     } else {
         // npm run page: 只创建 output_page 目录
         console.log('创建 output_page 目录...');
-        try {
-            await fs.access('./output_page');
-            await fs.rm('./output_page', { recursive: true, force: true });
-        } catch (error) {
-            // do nothing, folder does not exist
-        }
+        if (!isBuildingPages()) await fs.rm('./output_page', { recursive: true, force: true });
         const pageDirs = ['法术', '物品', '怪物'];
         for (const dir of pageDirs) {
             const dirPath = path.join('./output_page', dir);
@@ -1956,7 +1955,7 @@ class FeatMgr implements DataMgr<FeatFileEntry> {
             ));
             const fileName = `${baseName}.json`;
             const filePath = path.join(sourceDir, fileName);
-            await fs.writeFile(filePath, JSON.stringify(featData, null, 2), 'utf-8');
+            await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(featData, null, 2)), 'utf-8');
             trackOutputFile(`feat/${sourceId}/${fileName}`, 'feat', sourceId, id);
         }
     }
@@ -2883,7 +2882,7 @@ class BaseItemMgr implements DataMgr<ItemFileEntry> {
         for (let i = 0; i < writeTasks.length; i += BATCH_SIZE) {
             const batch = writeTasks.slice(i, i + BATCH_SIZE);
             await Promise.all(batch.map(task =>
-                fs.writeFile(task.filePath, task.content, 'utf-8')
+                fs.writeFile(task.filePath, normalizeEntityJson(task.content), 'utf-8')
                     .then(() => trackOutputFile(task.trackPath, 'item', task.sourceId, task.uid))
             ));
         }
@@ -3527,7 +3526,7 @@ class ItemMgr implements DataMgr<ItemFileEntry> {
         for (let i = 0; i < writeTasks.length; i += BATCH_SIZE) {
             const batch = writeTasks.slice(i, i + BATCH_SIZE);
             await Promise.all(batch.map(task =>
-                fs.writeFile(task.filePath, task.content, 'utf-8')
+                fs.writeFile(task.filePath, normalizeEntityJson(task.content), 'utf-8')
                     .then(() => trackOutputFile(task.trackPath, 'item', task.sourceId, task.uid))
             ));
         }
@@ -4442,7 +4441,7 @@ class MagicVariantMgr implements DataMgr<MagicVariantEntry> {
         for (let i = 0; i < writeTasks.length; i += BATCH_SIZE) {
             const batch = writeTasks.slice(i, i + BATCH_SIZE);
             await Promise.all(batch.map(task =>
-                fs.writeFile(task.filePath, task.content, 'utf-8')
+                fs.writeFile(task.filePath, normalizeEntityJson(task.content), 'utf-8')
                     .then(() => trackOutputFile(task.trackPath, 'item', task.sourceId, task.uid))
             ));
         }
@@ -4832,7 +4831,7 @@ class SpellMgr implements DataMgr<SpellFileEntry> {
         for (let i = 0; i < writeTasks.length; i += BATCH_SIZE) {
             const batch = writeTasks.slice(i, i + BATCH_SIZE);
             await Promise.all(batch.map(task =>
-                fs.writeFile(task.filePath, task.content, 'utf-8')
+                fs.writeFile(task.filePath, normalizeEntityJson(task.content), 'utf-8')
                     .then(() => trackOutputFile(task.trackPath, 'spell', task.sourceId, task.uid))
             ));
         }
@@ -5533,7 +5532,7 @@ class BestiaryMgr implements DataMgr<MonsterFileEntry> {
         for (let i = 0; i < writeTasks.length; i += BATCH_SIZE) {
             const batch = writeTasks.slice(i, i + BATCH_SIZE);
             await Promise.all(batch.map(task =>
-                fs.writeFile(task.filePath, task.content, 'utf-8')
+                fs.writeFile(task.filePath, normalizeEntityJson(task.content), 'utf-8')
                     .then(() => trackOutputFile(task.trackPath, 'bestiary', task.sourceId, task.uid))
             ));
         }
@@ -5593,8 +5592,8 @@ const loadIndexedSpellData = async (): Promise<{ en: SpellFile; zh: SpellFile }>
         ]);
         // 收集 homebrew 来源标识符
         if (enHb.spell) await collectHomebrewItemSources(enHb);
-        if (enHb.spell) en.spell.push(...enHb.spell);
-        if (zhHb.spell) zh.spell.push(...zhHb.spell);
+        if (enHb.spell) pushAll(en.spell, enHb.spell);
+        if (zhHb.spell) pushAll(zh.spell, zhHb.spell);
     }
 
     return { en, zh };
@@ -5657,8 +5656,8 @@ const loadIndexedBestiaryData = async (): Promise<{ en: MonsterFile; zh: Monster
         ]);
         // 收集 homebrew 来源标识符
         if (enHb.monster) await collectHomebrewItemSources(enHb);
-        if (enHb.monster) en.monster.push(...enHb.monster);
-        if (zhHb.monster) zh.monster.push(...zhHb.monster);
+        if (enHb.monster) pushAll(en.monster, enHb.monster);
+        if (zhHb.monster) pushAll(zh.monster, zhHb.monster);
     }
 
     return { en, zh };
@@ -5716,6 +5715,7 @@ let isnavpillIds = new Set<string>();
             console.log(chalk.gray(`[timing] ${label}: ${((Date.now() - startedAt) / 1000).toFixed(2)}s`));
         };
         printProgress('开始准备数据');
+        if (generatePages && args.includes('--all-pages')) await beginPages();
         await createOutputFolders(generatePages, cleanOutput);
         printProgress('输出目录已重建');
         mark('createOutputFolders');
@@ -6014,12 +6014,6 @@ let isnavpillIds = new Set<string>();
             await processGeneratedFiles();
             mark('generated');
             
-            // 把 5etools 的裸占位符（summonSpellLevel 等）转成 wiki 标签
-            const placeholderChanged = await normalizeOutputPlaceholderTags('./output');
-            if (placeholderChanged > 0) {
-                printProgress(`占位符转换：${placeholderChanged} 个文件`);
-            }
-
             // 生成 output/replace-logs.json
             await generateOutputReplaceLogs();
             mark('replace-logs');
@@ -6033,6 +6027,7 @@ let isnavpillIds = new Set<string>();
                 if (!(await fs.access(dataDir).then(() => true).catch(() => false))) {
                     return dataMap;
                 }
+                const files: string[] = [];
                 const walkDir = async (dir: string): Promise<void> => {
                     const entries = await fs.readdir(dir, { withFileTypes: true });
                     for (const entry of entries) {
@@ -6041,33 +6036,41 @@ let isnavpillIds = new Set<string>();
                             // class/race 的输出是 <名称>/<来源>/<条目>.json 两层结构
                             await walkDir(filePath);
                         } else if (entry.name.endsWith('.json')) {
-                            try {
-                                const data = JSON.parse(await fs.readFile(filePath, 'utf-8'));
-                                if (data && typeof data.id === 'string') {
-                                    const existing = dataMap.get(data.id);
-                                    if (!existing) {
-                                        dataMap.set(data.id, data);
-                                    } else {
-                                        const newFork = data.superiorfork?.fork ?? 0;
-                                        const oldFork = existing.superiorfork?.fork ?? 0;
-                                        if (newFork === 0 && oldFork !== 0) {
-                                            // 主职业与子职业同名同来源时，保留主职业在主键下
-                                            dataMap.set(`${data.id}#${existing.superiorfork?.superior || 'sub'}`, existing);
-                                            dataMap.set(data.id, data);
-                                        } else if (newFork !== 0 && oldFork === 0) {
-                                            // 子职业与主职业同名时，子职业放到复合键下
-                                            dataMap.set(`${data.id}#${data.superiorfork?.superior || 'sub'}`, data);
-                                        }
-                                        // 其余重复（如同一职业的多个变体文件）保持旧行为：保留首个
-                                    }
-                                }
-                            } catch (err) {
-                                console.warn(`[prepareData] 读取 ${dataType} 文件失败: ${filePath}`, err);
-                            }
+                            files.push(filePath);
                         }
                     }
                 };
                 await walkDir(dataDir);
+                // 并发读取，仍按原目录顺序解决同 ID 冲突。
+                for (let i = 0; i < files.length; i += 32) {
+                    const batch = await Promise.all(files.slice(i, i + 32).map(async filePath => {
+                        try {
+                            return JSON.parse(await fs.readFile(filePath, 'utf-8'));
+                        } catch (err) {
+                            console.warn(`[prepareData] 读取 ${dataType} 文件失败: ${filePath}`, err);
+                        }
+                    }));
+                    for (const data of batch) {
+                        if (data && typeof data.id === 'string') {
+                            const existing = dataMap.get(data.id);
+                            if (!existing) {
+                                dataMap.set(data.id, data);
+                            } else {
+                                const newFork = data.superiorfork?.fork ?? 0;
+                                const oldFork = existing.superiorfork?.fork ?? 0;
+                                if (newFork === 0 && oldFork !== 0) {
+                                    // 主职业与子职业同名同来源时，保留主职业在主键下
+                                    dataMap.set(`${data.id}#${existing.superiorfork?.superior || 'sub'}`, existing);
+                                    dataMap.set(data.id, data);
+                                } else if (newFork !== 0 && oldFork === 0) {
+                                    // 子职业与主职业同名时，子职业放到复合键下
+                                    dataMap.set(`${data.id}#${data.superiorfork?.superior || 'sub'}`, data);
+                                }
+                                // 其余重复（如同一职业的多个变体文件）保持旧行为：保留首个
+                            }
+                        }
+                    }
+                }
                 return dataMap;
             };
 
@@ -6088,6 +6091,8 @@ let isnavpillIds = new Set<string>();
             const boonMap = await loadOutputDataMap('boon');
             const charoptionMap = await loadOutputDataMap('charoption');
             const conditionMap = await loadOutputDataMap('condition');
+            const actionMap = await loadOutputDataMap('action');
+            const diseaseMap = await loadOutputDataMap('disease');
             const deckMap = await loadOutputDataMap('deck');
             const deityMap = await loadOutputDataMap('deity');
             const objectMap = await loadOutputDataMap('object');
@@ -6113,6 +6118,8 @@ let isnavpillIds = new Set<string>();
                 boons: boonMap,
                 charoptions: charoptionMap,
                 conditions: conditionMap,
+                actions: actionMap,
+                diseases: diseaseMap,
                 decks: deckMap,
                 deities: deityMap,
                 objects: objectMap,
@@ -6148,6 +6155,19 @@ let isnavpillIds = new Set<string>();
             }
         }
 
+        // 收尾：把 5etools 的写法转成 wiki 认的写法（投掷表表头、{=amountN/...} 变体参数）
+        const transformResult = await postProcessOutputJson();
+        if (transformResult.files) {
+            printProgress(
+                `已后处理 ${transformResult.files} 个输出 JSON：投掷表表头 ${transformResult.diceTables} 处，变体参数 ${transformResult.amountValues} 处`
+            );
+        }
+
+        if (isBuildingPages()) {
+            await import('./generateBookPages.js');
+            await import('./generateSearchPages.js');
+            if (!process.exitCode) await finishPages();
+        }
         const elapsedSec = ((Date.now() - startedAt) / 1000).toFixed(2);
         const baseOutput = `book=${bookMgr.db.size}, feat=${featMgr.db.size}, item(base=${baseItemMgr.db.size}, normal=${itemMgr.db.size}, variant=${magicVariantMgr.db.size}), spell=${spellMgr.db.size}, bestiary=${bestiaryMgr.db.size}, genericProfiles=${Object.values(genericProfileCounts).reduce((sum, count) => sum + count, 0)}, class=${classProfileCounts.class}, subclass=${classProfileCounts.subclass}`;
         const contentsOutput = `contents(book=${contentsResult.bookCount}, adventure=${contentsResult.adventureCount}, copied=${contentsResult.copiedCount})`;
@@ -6170,6 +6190,55 @@ let isnavpillIds = new Set<string>();
         process.exitCode = 1;
     }
 })();
+
+/**
+ * 输出 JSON 的收尾处理：投掷表表头包 {@dice}、替换 {=amountN/...} 变体参数。
+ * 只处理会变成 wiki 正文的目录（书籍/模组/目录/配方），Data 卡片的表格由 Lua 自己处理。
+ * 已经处理过的文件不会再次改写（表头已是 {@dice}、占位符已替换）。
+ */
+async function postProcessOutputJson(): Promise<{ files: number; diceTables: number; amountValues: number }> {
+    const tasks: Array<() => Promise<void>> = [];
+    const targets = ['book', 'adventure', 'contents', 'recipe'];
+    const summary = { files: 0, diceTables: 0, amountValues: 0 };
+
+    const walk = async (dir: string): Promise<void> => {
+        let entries;
+        try {
+            entries = await fs.readdir(dir, { withFileTypes: true });
+        } catch {
+            return;
+        }
+        for (const entry of entries) {
+            const fullPath = path.join(dir, entry.name);
+            if (entry.isDirectory()) {
+                await walk(fullPath);
+                continue;
+            }
+            if (!entry.name.endsWith('.json')) continue;
+            tasks.push(async () => {
+                try {
+                    let content = await fs.readFile(fullPath, 'utf-8');
+                    if (content.charCodeAt(0) === 0xfeff) content = content.slice(1);
+                    const data = JSON.parse(content);
+                    const stats = transformOutputJson(data);
+                    if (!stats.diceTables && !stats.amountValues) return;
+                    await fs.writeFile(fullPath, JSON.stringify(data, null, 2), 'utf-8');
+                    summary.files += 1;
+                    summary.diceTables += stats.diceTables;
+                    summary.amountValues += stats.amountValues;
+                } catch (error) {
+                    console.warn(`[prepareData] 输出 JSON 后处理失败：${fullPath}`, error);
+                }
+            });
+        }
+    };
+
+    for (const target of targets) {
+        await walk(path.join('./output', target));
+    }
+    await runWithConcurrency(tasks, 32);
+    return summary;
+}
 
 async function processGeneratedFiles() {
     printProgress('开始处理 generated 文件夹');
@@ -6260,6 +6329,9 @@ async function processTablesFile(enTables: any[], zhTables: any[]) {
     
     // console.log(`处理表格: 英文${enTables.length}个, 中文${zhTables.length}个`);
     
+    // 同一路径只写最后一份，保留原先中文表格覆盖英文表格的顺序。
+    const writes = new Map<string, string>();
+    const dirs = new Set<string>();
     // 处理英文表格
     for (const table of enTables) {
         if (!table.source || !table.name) {
@@ -6273,7 +6345,7 @@ async function processTablesFile(enTables: any[], zhTables: any[]) {
         
         // 创建来源文件夹
         const sourceDir = path.join(tablesOutputDir, table.source);
-        await fs.mkdir(sourceDir, { recursive: true });
+        dirs.add(sourceDir);
         
         const outputPath = path.join(sourceDir, fileName);
         
@@ -6291,7 +6363,7 @@ async function processTablesFile(enTables: any[], zhTables: any[]) {
             delete newData.name;
             
             const formattedData = JSON.stringify(newData, null, 2);
-            await fs.writeFile(outputPath, formattedData, 'utf-8');
+            writes.set(outputPath, formattedData);
         } catch (error) {
             console.error(`处理英文表格失败: ${fileName}`, error);
         }
@@ -6310,7 +6382,7 @@ async function processTablesFile(enTables: any[], zhTables: any[]) {
         
         // 创建来源文件夹
         const sourceDir = path.join(tablesOutputDir, table.source);
-        await fs.mkdir(sourceDir, { recursive: true });
+        dirs.add(sourceDir);
         
         const outputPath = path.join(sourceDir, fileName);
         
@@ -6328,11 +6400,13 @@ async function processTablesFile(enTables: any[], zhTables: any[]) {
             delete newData.name;
             
             const formattedData = JSON.stringify(newData, null, 2);
-            await fs.writeFile(outputPath, formattedData, 'utf-8');
+            writes.set(outputPath, formattedData);
         } catch (error) {
             console.error(`处理中文表格失败: ${fileName}`, error);
         }
     }
     
+    await runWithConcurrency([...dirs].map(dir => async () => { await fs.mkdir(dir, { recursive: true }); }));
+    await runWithConcurrency([...writes].map(([file, text]) => () => fs.writeFile(file, normalizeEntityJson(text), 'utf8')));
     // console.log(`表格处理完成`);
 }

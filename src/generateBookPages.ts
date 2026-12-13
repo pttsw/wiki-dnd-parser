@@ -1,3 +1,4 @@
+import { writePage } from './pageOutput.js';
 import './bootstrap.js';
 import * as fs from 'fs/promises';
 import * as path from 'path';
@@ -119,7 +120,7 @@ const flushPendingWrites = async (): Promise<void> => {
     );
     await runWithConcurrency(
         pendingWrites.map(({ filePath, content }) => async () => {
-            await fs.writeFile(filePath, content, 'utf-8');
+            await writePage(filePath, content);
         }),
         32
     );
@@ -410,7 +411,7 @@ const sanitizeFileSegment = (value: string): string => {
         .trim();
 };
 
-const writePage = async (
+const queueBookPage = async (
     dir: string,
     title: string,
     content: string,
@@ -496,10 +497,12 @@ const processBook = async (bookDir: string, bookId: string, isAdventure: boolean
         const files = await fs.readdir(bookDir);
         const bookName = getBookName(bookId);
 
-        for (const file of files) {
-            if (file.endsWith('.json')) {
-                const filePath = path.join(bookDir, file);
-                const content = await fs.readFile(filePath, 'utf-8');
+        const chapters = files.filter(file => file.endsWith('.json'));
+        for (let i = 0; i < chapters.length; i += 32) {
+            const batch = await Promise.all(chapters.slice(i, i + 32).map(async file => ({
+                file, content: await fs.readFile(path.join(bookDir, file), 'utf-8'),
+            })));
+            for (const { file, content } of batch) {
                 const pageData = JSON.parse(content) as PageData;
 
                 const pageId = pageData.id.split('|')[0];
@@ -537,7 +540,7 @@ const processBook = async (bookDir: string, bookId: string, isAdventure: boolean
 
                 if (pageData.zh || pageData.displayName?.zh) {
                     const zhContent = `{{内容|${pageId}|${bookId}|zh}}`;
-                    if (await writePage(
+                    if (await queueBookPage(
                         './output_page',
                         fullNameZh,
                         zhContent,
@@ -557,7 +560,7 @@ const processBook = async (bookDir: string, bookId: string, isAdventure: boolean
 
                 if (pageData.en || pageData.displayName?.en) {
                     const enContent = `{{内容|${pageId}|${bookId}|en}}`;
-                    if (await writePage(
+                    if (await queueBookPage(
                         './output_page',
                         fullNameEn,
                         enContent,
@@ -612,7 +615,7 @@ const generatePublicationHomepages = async (): Promise<void> => {
             }
             
             if (!writtenFiles.has(zhFilePath)) {
-                await fs.writeFile(zhFilePath, zhContent, 'utf-8');
+                await writePage(zhFilePath, zhContent);
                 writtenFiles.set(zhFilePath, zhContent);
             }
         }
@@ -625,7 +628,7 @@ const generatePublicationHomepages = async (): Promise<void> => {
             const enContent = `#重定向[[${enTarget}]]\n`;
             
             if (!writtenFiles.has(enFilePath)) {
-                await fs.writeFile(enFilePath, enContent, 'utf-8');
+                await writePage(enFilePath, enContent);
                 writtenFiles.set(enFilePath, enContent);
             }
         }
@@ -638,7 +641,7 @@ const generatePublicationHomepages = async (): Promise<void> => {
             const idContent = `#重定向[[${idTarget}]]\n`;
             
             if (!writtenFiles.has(idFilePath)) {
-                await fs.writeFile(idFilePath, idContent, 'utf-8');
+                await writePage(idFilePath, idContent);
                 writtenFiles.set(idFilePath, idContent);
             }
         }
@@ -819,7 +822,7 @@ const generateContentsListPage = async (): Promise<void> => {
     }
 
     const outputPath = path.join('./output_page', '目录列表.wiki');
-    await fs.writeFile(outputPath, lines.join('\n') + '\n', 'utf-8');
+    await writePage(outputPath, lines.join('\n') + '\n');
     console.log(
         `已生成 ${outputPath}，记录了 ${books.length} 本书、${adventures.length} 本模组` +
         `（合作方 ${partnered.length}、自制 ${homebrew.length}）`
@@ -877,11 +880,11 @@ const main = async () => {
         })).sort((a, b) => a.wikiPath.localeCompare(b.wikiPath));
 
         const updatedWikiOutputPath = './output_page/updated-wiki-files.json';
-        await fs.writeFile(updatedWikiOutputPath, JSON.stringify({
+        await writePage(updatedWikiOutputPath, JSON.stringify({
             generatedAt: new Date().toISOString(),
             count: updatedWikiFiles.length,
             wikiFiles: updatedWikiFiles,
-        }, null, 2), 'utf-8');
+        }, null, 2));
         console.log(`已生成 ${updatedWikiOutputPath}，记录了 ${updatedWikiFiles.length} 个更新或新增的 wiki 文件`);
 
         await generateContentsListPage();
@@ -891,4 +894,4 @@ const main = async () => {
     }
 };
 
-main();
+await main();

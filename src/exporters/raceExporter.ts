@@ -1,3 +1,4 @@
+import { normalizeEntityJson } from '../placeholderTags.js';
 import { promises as fs } from 'fs';
 import { isRules2024Source } from '../rules2024.js';
 import path from 'path';
@@ -709,7 +710,7 @@ export const runRaceExporter = async (): Promise<RaceExporterResult> => {
 
         const fileName = resolveCaseInsensitiveOutputFileName(usedNames, preferredFileName, item.id);
         const filePath = path.join(sourceDir, fileName);
-        await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+        await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(item, null, 2)), 'utf-8');
     }
 
     const subraceOutputDir = path.join('./output', 'race');
@@ -734,7 +735,7 @@ export const runRaceExporter = async (): Promise<RaceExporterResult> => {
 
         const fileName = resolveCaseInsensitiveOutputFileName(usedNames, preferredFileName, item.id);
         const filePath = path.join(sourceDir, fileName);
-        await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+        await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(item, null, 2)), 'utf-8');
     }
 
     for (const item of subraceModOutput) {
@@ -755,7 +756,7 @@ export const runRaceExporter = async (): Promise<RaceExporterResult> => {
 
         const fileName = resolveCaseInsensitiveOutputFileName(usedNames, preferredFileName, item.id);
         const filePath = path.join(sourceDir, fileName);
-        await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+        await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(item, null, 2)), 'utf-8');
     }
 
     const namelistDir = path.join('./output', 'namelist');

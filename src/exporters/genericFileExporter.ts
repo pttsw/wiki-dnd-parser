@@ -1,3 +1,4 @@
+import { normalizeEntityJson } from '../placeholderTags.js';
 import { promises as fs } from 'fs';
 import path from 'path';
 import config, { mwUtil } from '../config.js';
@@ -22,6 +23,7 @@ import { isHomebrewMode, HOMEBREW_FILE_MAP, mergeHomebrewBilingual, isHomebrewSo
 import { namelistRegistry } from '../namelistRegistry.js';
 import { runWithConcurrency } from '../parallelUtils.js';
 import { isRules2024Source } from '../rules2024.js';
+import { termTypeOf, stripTermSuffix } from './vrtype.js';
 
 type LoggerLike = {
     log: (source: string, message: string) => void;
@@ -184,7 +186,7 @@ const writeFileOutput = async (
         const filePath = path.join(sourceDir, fileName);
         writeTasks.push(async () => {
             await ensureDir(sourceDir);
-            await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+            await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(item, null, 2)), 'utf-8');
         });
     }
 
@@ -231,7 +233,7 @@ const buildEntity = (
     normalizeReprintedAs(enItem.reprintedAs).forEach(target => relatedVersions.add(target));
     reprintMap.get(id)?.forEach(sourceId => relatedVersions.add(sourceId));
 
-    return {
+    const record: Record<string, any> = {
         dataType: profile.dataType,
         uid: `${profile.dataType}_${id}`,
         id,
@@ -254,6 +256,22 @@ const buildEntity = (
         zh: Object.keys(zhOut).length > 0 ? zhOut : null,
         en: enOut,
     };
+
+    // 术语类型（vrtype）+ 名称清理（`光环 [效应区域]` → `光环`）
+    // 注意不能用 `type`：术语文档本身有 5etools 的结构字段 type（如 "entries"）。
+    const rawZhName = record.displayName?.zh;
+    const cleanedZhName = stripTermSuffix(rawZhName);
+    if (cleanedZhName && cleanedZhName !== rawZhName) {
+        record.displayName = { ...record.displayName, zh: cleanedZhName };
+    }
+    if (record.zh && typeof record.zh.name === 'string') {
+        const cleanedBlockName = stripTermSuffix(record.zh.name);
+        if (cleanedBlockName) record.zh.name = cleanedBlockName;
+    }
+    const termType = termTypeOf(profile.dataType, rawZhName, record.displayName?.en);
+    if (termType) record.vrtype = termType;
+
+    return record;
 };
 
 const collectDiffKeys = (

@@ -1,6 +1,3 @@
-import * as fs from 'fs/promises';
-import * as path from 'path';
-
 /**
  * 5etools 的“占位符”文本（不是 {@tag}，而是直接写在正文里的裸 token）。
  *
@@ -27,8 +24,8 @@ export const convertPlaceholderText = (input: string): string => {
     }
 
     let text = input
-        .replace(/summonSpellLevel/g, SUMMON_SPELL)
-        .replace(/summonClassLevel/g, SUMMON_CLASS);
+        .replace(/(?<!\{@)summonSpellLevel/g, SUMMON_SPELL)
+        .replace(/(?<!\{@)summonClassLevel/g, SUMMON_CLASS);
 
     // 1) 骰子表达式末尾 + 占位符：{@damage 1d8 + 3 + summonSpellLevel}
     text = text.replace(
@@ -71,59 +68,8 @@ const convertDeep = (value: any): any => {
     return value;
 };
 
-const SKIP_DIRS = new Set(['namelist', 'contents', 'generated', 'collection']);
-
-/**
- * 扫描 output 下所有实体 JSON，把占位符转成 {@summonSpellLevel}。
- * 只处理实体目录，跳过 namelist/contents/generated/collection。
- */
-export const normalizeOutputPlaceholderTags = async (root = './output'): Promise<number> => {
-    let changedFiles = 0;
-
-    const walk = async (dir: string): Promise<void> => {
-        let entries;
-        try {
-            entries = await fs.readdir(dir, { withFileTypes: true });
-        } catch {
-            return;
-        }
-        for (const entry of entries) {
-            const filePath = path.join(dir, entry.name);
-            if (entry.isDirectory()) {
-                await walk(filePath);
-                continue;
-            }
-            if (!entry.name.endsWith('.json')) continue;
-
-            let raw: string;
-            try {
-                raw = await fs.readFile(filePath, 'utf-8');
-            } catch {
-                continue;
-            }
-            if (!raw.includes('summonSpellLevel') && !raw.includes('summonClassLevel')) continue;
-
-            let data: any;
-            try {
-                data = JSON.parse(raw.replace(/^\uFEFF/, ''));
-            } catch {
-                continue;
-            }
-            const next = convertDeep(data);
-            const nextRaw = JSON.stringify(next);
-            const prevRaw = JSON.stringify(data);
-            if (nextRaw !== prevRaw) {
-                await fs.writeFile(filePath, JSON.stringify(next, null, 2), 'utf-8');
-                changedFiles++;
-            }
-        }
-    };
-
-    for (const entry of await fs.readdir(root, { withFileTypes: true }).catch(() => [])) {
-        if (!entry.isDirectory()) continue;
-        if (SKIP_DIRS.has(entry.name)) continue;
-        await walk(path.join(root, entry.name));
-    }
-
-    return changedFiles;
+// 只转换本次导出的实体，避免反复读取旧文件或修改其他模式留下的数据。
+export const normalizeEntityJson = (raw: string): string => {
+    if (!raw.includes('summonSpellLevel') && !raw.includes('summonClassLevel')) return raw;
+    return JSON.stringify(convertDeep(JSON.parse(raw)), null, 2);
 };

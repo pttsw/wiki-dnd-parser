@@ -3,12 +3,20 @@
 项目简介
 
 - 用途：把 5etools 的中英文数据整理为适合 MediaWiki/灰机Wiki 导入的结构化 JSON 与 HTML 片段。
-- 入口脚本：`src/prepareData.ts`（`npm run start`）。
+- 入口脚本：`src/build.ts` 负责检查缓存，`src/prepareData.ts` 负责生成数据和调度页面生成。
 - 辅助脚本：`src/getGitRepo.ts`（`npm run getCnRepo`，按需拉取源数据）、`src/importBuquanshu.ts`（`npm run importBuquanshu`，以不全书目录为蓝本生成 `config/contents/测试` 初稿）、`src/refineContentsDrafts.ts`（`npm run refineContents`，补录 5etools 独有节点并修正图鉴类型）。\
   `src/wikiPageGenerator.ts`（`npm run page`，根据 `./output` 目录下输出的 JSON 文件，生成对应的 wiki 内容页面）
   `src/list-files.ts`（`npm run listFiles`，输出output跟page文件对应页面名的收集表格）
   `src/generateRaceTable.ts`（`npm run racetable`，补全`子种族名字替换词典.xlsx`缺失数据）
 - 提供 `:partnered` 和 `:homebrew` 两个版本（如 `npm run start:partnered` / `npm run start:homebrew`），分别用于处理合作方（partnered）和所有第三方自制（homebrew）数据。
+
+日常运行与缓存
+
+先运行 `npm run start` 生成 JSON，再运行 `npm run page` 生成 Wiki 页面。只修改页面模板时可以直接运行后者。页面生成会保留内容相同的文件，清理本轮未生成的旧文件，请勿在 `output_page` 中保存手写文件。
+
+两个默认命令各自把上次成功运行的指纹存到 `node_modules/.cache/wiki-dnd-parser/`。源码、配置、输入和输出均未变化时会直接复用结果，日志和生成时间也保持不变。目录指纹依据文件路径、大小和时间戳判断。Windows 使用系统 PowerShell 枚举目录，无法获取指纹时仍会执行生成流程。
+
+如需跳过整轮缓存检查并重新生成，使用 `npm run start -- --force` 或 `npm run page -- --force`。若用保留时间戳的工具替换了同大小文件，也请使用此选项。`--force` 不清空数据目录，原有的 `npm run start -- --clean` 仍按原规则清理。`:partnered` 和 `:homebrew` 命令不使用整轮缓存。
 
 运行逻辑概览
 
@@ -46,7 +54,7 @@
 | `charOptionExporter.ts`      | charoption                                                                                     |
 | `optionalFeatureExporter.ts` | optionalfeature                                                                                |
 | `genericFileExporter.ts`     | 通用 file 模式核心逻辑（供上述独立导出器调用）                                                                     |
-| `genericProfileExporter.ts`  | 其他通用类型（vehicle、vehicleUpgrade、variantrule、monsterfeature、condition、disease、skill、sense、object） |
+| `genericProfileExporter.ts`  | 其他通用类型（vehicle、vehicleUpgrade、variantrule、monsterfeature、condition、disease、action、skill、sense、object） |
 
 - 共享 helper：`src/exporters/shared.ts` / `src/exporters/fluff.ts`
   - 负责 ID、重印版本聚合、fluff `_copy/_mod` 继承、双语拆分与文件名去重。
@@ -104,6 +112,7 @@ json 输出产物（`npm run start`）：
 - `output/vehicle/{来源}/*.json`
 - `output/vehicleUpgrade/{来源}/*.json`
 - `output/variantrule/{来源}/*.json`
+- `output/action/{来源}/*.json`（动作；术语「动作」类型的数据来源）
 - `output/monsterfeature/{来源}/*.json`
 - `output/condition/{来源}/*.json`
 - `output/disease/{来源}/*.json`
@@ -136,6 +145,8 @@ Wiki 页面输出产物（`npm run page`）：
 - `output_page/恩赐/{来源}/*.wiki`（boon）
 - `output_page/角色创建选项/{来源}/*.wiki`（charoption）
 - `output_page/状态/{来源}/*.wiki`（condition）
+- `output_page/动作/{来源}/*.wiki`（action，卡片模板 `{{动作卡|名称|来源}}`）
+- `output_page/疾病/{来源}/*.wiki`（disease，卡片模板 `{{疾病卡|名称|来源}}`）
 - `output_page/牌组/{来源}/*.wiki`（deck）
 - `output_page/神祇/{来源}/*.wiki`（deity）
 - `output_page/危害/{来源}/*.wiki`（hazard）
@@ -274,12 +285,13 @@ HOMEBREW_ZH_DIR: './input/5e-cn/homebrew'   // 中文 homebrew 数据目录
 各类型完成时输出统一格式日志：`[prepareData] {类型} 完成 ({数量})`
 
 - book、feat、itemProperty、itemMastery、itemType、spell、bestiary、item、adventure、race、background、hazard、trap、class、subclass
-- deity、vehicle、vehicleUpgrade、variantrule、monsterfeature、optionalfeature、condition、disease、language、skill、sense、charoption、bastion、deck、cult、boon、recipe、reward、object、psionic、homecraft
+- deity、vehicle、vehicleUpgrade、variantrule、action、monsterfeature、optionalfeature、condition、disease、language、skill、sense、charoption、bastion、deck、cult、boon、recipe、reward、object、psionic、homecraft
 
 备注
 
 - `src/getGitRepo.ts` 默认增量拉取：官方数据缓存到 `./repo-cache`，homebrew 数据缓存到 `./input/*/homebrew` 的 `.git`，之后 `git fetch` + `reset` 仅拉后续变更；`--lightweight` 参数退回「删除目录 + 全量克隆」旧模式（`git clone` + `sparse-checkout` 仅下载 `data/` 与 `data-bak` 目录）。
 - `src/contentGen.ts` 会把表格/列表等结构转为 HTML，并统一收集 `{@tag}` 参数。
+- 往数组批量追加**不要**写 `target.push(...items)`：homebrew 全量数据下 `subclassFeature` / `spell` / `monster` 这类数组上万条，展开成实参会超过引擎实参上限并抛 `RangeError: Maximum call stack size exceeded`（`--homebrew` 曾卡在 `classExporter`）。用 `src/arrayUtils.ts` 的 `pushAll(target, items)`。
 - `src/preprocess.ts` 未接入脚本流程，如需使用需自行调用。
 - 默认配置是相对路径，跨平台可用；如数据位置不同请改 `src/config.ts`。
 
@@ -397,6 +409,53 @@ HOMEBREW_ZH_DIR: './input/5e-cn/homebrew'   // 中文 homebrew 数据目录
 ### 子种族名字替换词典
 
 `npm run racetable` / `racetable:homebrew` 由 `src/generateRaceTable.ts` 生成或更新 `config/子种族名字替换词典.xlsx`。其中「是否作为单独页面存在」列由 `src/exporters/shared.ts` 的 `isStandalonePageFlag` 解析，接受 `是/否`、`true/false`、`1/0`、`yes/no` 等写法。
+
+### 术语类型（vrtype）与规则类型（ruleType）
+
+术语（variantrule）以及并入术语体系的动作 / 状态 / 危害，文档顶层会带两个分类字段：
+
+| 字段 | 含义 | 取值 |
+| --- | --- | --- |
+| `vrtype` | 术语类型 | `Action` / `Area of Effect` / `Attitude` / `Condition` / `Hazard` / `Other`（**英文**，wiki 侧翻成中文） |
+| `ruleType` | 5etools 原生规则类型（保留） | `C` 核心规则 / `O` 可选规则 / `V` 变体规则 / `VO` 变体可选规则 |
+
+- `vrtype` 用英文值，翻译在 wiki 侧做：`模块:Variantrule` 的 `vrtypeLabels` 把 `Action→动作`、`Area of Effect→效应区域`、`Attitude→态度`、`Condition→状态`、`Hazard→危害`、`Other→其他`；检索器的「术语类型」筛选值是英文、显示文案是中文（`Action-动作,…`）。
+- 键名不能叫 `type`：术语文档本身带 5etools 的结构字段 `type`（`entries` / `section`，`output/variantrule` 里约 45 个文档有），会被顶掉；也不要和 `ruleType` 混用。
+- 分类来源：
+  - `condition` → `Condition`；`action` → `Action`；`hazard` / `trap` → `Hazard`；
+  - `variantrule` 按中文名后缀判定：`…[效应区域]` → `Area of Effect`、`…【态度】` → `Attitude`，其余 → `Other`；
+  - 疾病（`disease`）不算术语，不写 `vrtype`。
+- `npm run start` 输出时会去掉名称里的 `[效应区域]` 标记（全角/半角方括号都认），`【态度】` 后缀保留。
+- namelist（`output/namelist/*namelist.json`）每条也带 `vrtype`（术语五类）与 `ruleType`（只有 variantrule 有），wiki 的术语列表与检索器按这两项分组/筛选。
+
+> 实现位置：`src/exporters/vrtype.ts`（分类与后缀清理）；`genericFileExporter.ts` / `baseExporter.ts` 组装文档时调用；`namelistRegistry.ts` 写 namelist 字段。
+
+### 投掷表表头自动包 `{@dice}`
+
+5etools 的表格只要满足「表头首格是纯骰子表达式（`1d4`、`d20`、`2d6+1`，可用 `;` 分隔）」且「第一列每行都是可掷结果（整数、`1-3` 这种区间、或带 `roll` 的单元格）」，页面端就按可投掷的骰子表渲染。wiki 端靠表头里有没有 `{@dice}` 判断，因此 `npm run start` 收尾会对 `output/{book,adventure,contents,recipe}` 做一次后处理，把符合条件的 `colLabels[0]` 包成 `{@dice 原文本}`；已经是 `{@dice}` 的不重复包，可重复执行。
+
+### 配方变体参数 `{=amountN/修饰符}`
+
+5etools 配方食材里的 `{=amount1}`、`{=amount1/v}`、`{=amount1/c}` 等占位符会取同一物件上的 `amountN` 字段，并按 `/` 后面的修饰符转换（与 5etools `Renderer.applyProperties` 一致，顺序 `r,f,c → v,x → l,t,u,a`）：
+
+| 修饰符 | 含义 |
+| --- | --- |
+| `r` / `f` / `c` | 四舍五入 / 向下取整 / 向上取整 |
+| `v` | 分数（`0.5` → `½`） |
+| `x` | 数字转英文单词（0–20，超出退化为数字） |
+| `l` / `t` / `u` | 小写 / 首字母大写 / 大写 |
+| `a` | a / an |
+
+`npm run start` 收尾会在 `output/recipe/**` 与书籍/模组内容里把占位符直接算成文本；缺字段或未知修饰符时保持原样（不造脏数据）。
+
+> 实现位置：`src/entryTransforms.ts` 的 `resolveAmountPlaceholders()` / `transformOutputJson()`，由 `prepareData.ts` 的 `postProcessOutputJson()` 在收尾调用。
+
+### 角色创建选项：optionType 与卡片模板
+
+- 类型列的数据源是**顶层** `optionType`（如 `["SG"]`）。中文数据有、英文数据常缺，所以 charoption 的导出配置里用 `forceCommonKeys: ['optionType']` 把它提到顶层，不要让它落到 `zh` 块里（检索器 `expandFields` 只读顶层）。
+- 老数据（顶层没有、只在 `zh.optionType`）靠 wiki 侧兜底：`模块:Charoption.charoption_tr` 会依次读 `optionType` → `zh_optionType` → `en_optionType`；因此检索器的 `expandFields` 里要把 `zh.optionType`（和 `en.optionType`）一起列上，GlobalSearcher 会把 `.` 换成 `_` 传成 `zh_optionType`。
+- `npm run page` 生成 `output_page/角色创建选项/…` 时调用 wiki 上真实存在的 `{{其他角色创建选项卡|名称|来源}}`（不是 `{{角色创建选项卡}}`）。
+- 没有中文名的条目也会用英文名生成正文页，避免卡片里的链接永远是红链。
 
 ### 命令速查
 

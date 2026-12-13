@@ -7,6 +7,10 @@ export interface NamelistEntry {
     src: string;
     name_en: string;
     name_zh: string;
+    /** 术语类型（动作/效应区域/态度/状态/危害/其他）；只对术语类数据写入 */
+    vrtype?: string;
+    /** 5etools 的规则类型字母（C/O/V…），术语列表按它分「核心规则/可选规则/…」 */
+    ruleType?: string | string[];
     ishomebrew?: boolean;
     ispartnered?: boolean;
 }
@@ -47,6 +51,8 @@ class NamelistRegistry {
         };
 
         // 条件展开：只在为 true 时包含该字段
+        if (item.vrtype) entry.vrtype = item.vrtype;
+        if (item.ruleType) entry.ruleType = item.ruleType;
         if (item.ishomebrew) entry.ishomebrew = true;
         if (item.ispartnered) entry.ispartnered = true;
 

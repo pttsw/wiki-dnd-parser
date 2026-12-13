@@ -1,3 +1,4 @@
+import { normalizeEntityJson } from '../placeholderTags.js';
 import { promises as fs } from 'fs';
 import { isRules2024Source } from '../rules2024.js';
 import path from 'path';
@@ -20,6 +21,7 @@ import {
 } from './shared.js';
 import { isHomebrewMode, HOMEBREW_FILE_MAP, mergeHomebrewBilingual, isHomebrewSource, isPartneredSource } from '../homebrewLoader.js';
 import { namelistRegistry } from '../namelistRegistry.js';
+import { termTypeOf, stripTermSuffix } from './vrtype.js';
 import { runWithConcurrency } from '../parallelUtils.js';
 
 export interface ExportItem {
@@ -157,7 +159,7 @@ const defaultBuildEntity = (
     normalizeReprintedAs(enItem.reprintedAs).forEach(target => relatedVersions.add(target));
     reprintMap.get(id)?.forEach(sourceId => relatedVersions.add(sourceId));
 
-    return {
+    const record: Record<string, any> = {
         dataType,
         uid: `${dataType}_${id}`,
         id,
@@ -180,6 +182,21 @@ const defaultBuildEntity = (
         zh: Object.keys(zhOut).length > 0 ? zhOut : null,
         en: enOut,
     };
+
+    // 术语类型（vrtype）+ 名称清理：危害 / 陷阱 都归「危害」
+    const rawZhName = record.displayName?.zh;
+    const cleanedZhName = stripTermSuffix(rawZhName);
+    if (cleanedZhName && cleanedZhName !== rawZhName) {
+        record.displayName = { ...record.displayName, zh: cleanedZhName };
+    }
+    if (record.zh && typeof record.zh.name === 'string') {
+        const cleanedBlockName = stripTermSuffix(record.zh.name);
+        if (cleanedBlockName) record.zh.name = cleanedBlockName;
+    }
+    const termType = termTypeOf(dataType, rawZhName, record.displayName?.en);
+    if (termType) record.vrtype = termType;
+
+    return record;
 };
 
 export class BaseExporter {
@@ -289,7 +306,7 @@ export class BaseExporter {
 
             writeTasks.push(async () => {
                 await ensureDir(sourceDir);
-                await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+                await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(item, null, 2)), 'utf-8');
             });
 
             // 写入时同步注册到 namelist

@@ -1,4 +1,5 @@
-﻿import './bootstrap.js';
+import { writePage } from './pageOutput.js';
+import './bootstrap.js';
 import { promises as fs } from 'fs';
 import path from 'path';
 import { BookFile } from './types/books.js';
@@ -106,6 +107,8 @@ type WikiPageGeneratorOptions = {
     boons: Map<string, any>;
     charoptions: Map<string, any>;
     conditions: Map<string, any>;
+    actions: Map<string, any>;
+    diseases: Map<string, any>;
     decks: Map<string, any>;
     deities: Map<string, any>;
     objects: Map<string, any>;
@@ -131,6 +134,8 @@ type WikiPageGenerationResult = {
     boonFiles: number;
     charoptionFiles: number;
     conditionFiles: number;
+    actionFiles: number;
+    diseaseFiles: number;
     deckFiles: number;
     deityFiles: number;
     objectFiles: number;
@@ -158,6 +163,8 @@ export class WikiPageGenerator {
     private readonly boonsDir: string;
     private readonly charoptionsDir: string;
     private readonly conditionsDir: string;
+    private readonly actionsDir: string;
+    private readonly diseasesDir: string;
     private readonly decksDir: string;
     private readonly deitiesDir: string;
     private readonly objectsDir: string;
@@ -178,6 +185,8 @@ export class WikiPageGenerator {
     private readonly boonIndex: Map<string, any> = new Map();
     private readonly charoptionIndex: Map<string, any> = new Map();
     private readonly conditionIndex: Map<string, any> = new Map();
+    private readonly actionIndex: Map<string, any> = new Map();
+    private readonly diseaseIndex: Map<string, any> = new Map();
     private readonly deckIndex: Map<string, any> = new Map();
     private readonly deityIndex: Map<string, any> = new Map();
     private readonly objectIndex: Map<string, any> = new Map();
@@ -213,6 +222,8 @@ export class WikiPageGenerator {
         this.boonsDir = path.join(this.outputRoot, '恩赐');
         this.charoptionsDir = path.join(this.outputRoot, '角色创建选项');
         this.conditionsDir = path.join(this.outputRoot, '状态');
+        this.actionsDir = path.join(this.outputRoot, '动作');
+        this.diseasesDir = path.join(this.outputRoot, '疾病');
         this.decksDir = path.join(this.outputRoot, '牌组');
         this.deitiesDir = path.join(this.outputRoot, '神祇');
         this.objectsDir = path.join(this.outputRoot, '物件');
@@ -236,6 +247,8 @@ export class WikiPageGenerator {
         this.buildBoonIndex(options.boons);
         this.buildCharoptionIndex(options.charoptions);
         this.buildConditionIndex(options.conditions);
+        this.buildActionIndex(options.actions);
+        this.buildDiseaseIndex(options.diseases);
         this.buildDeckIndex(options.decks);
         this.buildDeityIndex(options.deities);
         this.buildObjectIndex(options.objects);
@@ -305,6 +318,18 @@ export class WikiPageGenerator {
         }
     }
 
+    private buildActionIndex(actions: Map<string, any>) {
+        for (const [id, data] of actions) {
+            this.actionIndex.set(id, data);
+        }
+    }
+
+    private buildDiseaseIndex(diseases: Map<string, any>) {
+        for (const [id, data] of diseases) {
+            this.diseaseIndex.set(id, data);
+        }
+    }
+
     private buildDeckIndex(decks: Map<string, any>) {
         for (const [id, data] of decks) {
             this.deckIndex.set(id, data);
@@ -361,6 +386,8 @@ export class WikiPageGenerator {
         await fs.mkdir(this.boonsDir, { recursive: true });
         await fs.mkdir(this.charoptionsDir, { recursive: true });
         await fs.mkdir(this.conditionsDir, { recursive: true });
+        await fs.mkdir(this.actionsDir, { recursive: true });
+        await fs.mkdir(this.diseasesDir, { recursive: true });
         await fs.mkdir(this.decksDir, { recursive: true });
         await fs.mkdir(this.deitiesDir, { recursive: true });
         await fs.mkdir(this.objectsDir, { recursive: true });
@@ -384,6 +411,8 @@ export class WikiPageGenerator {
         const boonFiles = await this.generateBoonPages();
         const charoptionFiles = await this.generateCharoptionPages();
         const conditionFiles = await this.generateConditionPages();
+        const actionFiles = await this.generateActionPages();
+        const diseaseFiles = await this.generateDiseasePages();
         const deckFiles = await this.generateDeckPages();
         const deityFiles = await this.generateDeityPages();
         const objectFiles = await this.generateObjectPages();
@@ -408,6 +437,8 @@ export class WikiPageGenerator {
             boonFiles,
             charoptionFiles,
             conditionFiles,
+            actionFiles,
+            diseaseFiles,
             deckFiles,
             deityFiles,
             objectFiles,
@@ -680,7 +711,7 @@ export class WikiPageGenerator {
 
         await runWithConcurrency(
             this.pendingWrites.map(({ filePath, content }) => async () => {
-                await fs.writeFile(filePath, content, 'utf-8');
+                await writePage(filePath, content);
             }),
             32
         );
@@ -1151,7 +1182,7 @@ export class WikiPageGenerator {
             if (isMainClass) {
                 // 主职业：生成内容页面；换皮职业放在 职业/<来源>/ 下，避免覆盖同名核心职业页
                 const contentDir = path.join(this.classesDir, isReskinClass ? this.sanitizeFileSegment(this.resolveSourceName(source)) : rulesVersion);
-                await fs.mkdir(contentDir, { recursive: true });
+                this.pendingDirs.add(contentDir);
 
                 // 中文版本
                 if (zhName) {
@@ -1177,9 +1208,9 @@ export class WikiPageGenerator {
 
                 // 生成重定向页面（来源 id 文件夹 + 出版物名文件夹）
                 const redirectDir = path.join(this.classesDir, this.sanitizeFileSegment(source));
-                await fs.mkdir(redirectDir, { recursive: true });
+                this.pendingDirs.add(redirectDir);
                 const translatedDir = path.join(this.classesDir, this.sanitizeFileSegment(this.resolveSourceName(source)));
-                await fs.mkdir(translatedDir, { recursive: true });
+                this.pendingDirs.add(translatedDir);
 
                 // 中文名称重定向：指向中文内容页面
                 if (zhName) {
@@ -1224,9 +1255,9 @@ export class WikiPageGenerator {
 
                 // 生成重定向页面（来源 id 文件夹 + 出版物名文件夹）
                 const redirectDir = path.join(this.classesDir, this.sanitizeFileSegment(source));
-                await fs.mkdir(redirectDir, { recursive: true });
+                this.pendingDirs.add(redirectDir);
                 const translatedDir = path.join(this.classesDir, this.sanitizeFileSegment(this.resolveSourceName(source)));
-                await fs.mkdir(translatedDir, { recursive: true });
+                this.pendingDirs.add(translatedDir);
 
                 // 中文名称重定向：指向中文主职业页面的锚点
                 if (zhName) {
@@ -1281,9 +1312,8 @@ export class WikiPageGenerator {
 
         // 确保目录存在（处理名称中可能包含 / 的情况）
         const dir = path.dirname(filePath);
-        await fs.mkdir(dir, { recursive: true });
-
-        await fs.writeFile(filePath, normalizedContent, 'utf-8');
+        this.pendingDirs.add(dir);
+        this.pendingWrites.push({ filePath, content: normalizedContent });
         this.writtenFiles.set(filePath, normalizedContent);
         if (mapInfo && !content.startsWith('#重定向')) {
             this.recordPageMap(filePath, mapInfo.jsonPath, mapInfo.sourceId, mapInfo.pageId, mapInfo.locale);
@@ -1327,7 +1357,7 @@ export class WikiPageGenerator {
 
                 const safeSourceZhDir = this.sanitizeFileSegment(sourceTranslated);
                 const zhContentDir = path.join(this.racesDir, safeSourceZhDir);
-                await fs.mkdir(zhContentDir, { recursive: true });
+                this.pendingDirs.add(zhContentDir);
 
                 const mainZhTitle = zhName ? this.buildItemTitle(sourceTranslated, zhName) : (enName ? this.buildItemTitle(sourceTranslated, enName) : '');
                 if (mainZhTitle) {
@@ -1342,7 +1372,7 @@ export class WikiPageGenerator {
                 if (enName) {
                     const safeSourceEnDir = this.sanitizeFileSegment(sourceEnglishName);
                     const enContentDir = path.join(this.racesDir, safeSourceEnDir);
-                    await fs.mkdir(enContentDir, { recursive: true });
+                    this.pendingDirs.add(enContentDir);
 
                     const mainZhTitle = zhName ? this.buildItemTitle(sourceTranslated, zhName) : this.buildItemTitle(sourceTranslated, enName);
                     const targetWikiTitle = `种族/${sourceTranslated}/${mainZhTitle}`;
@@ -1356,7 +1386,7 @@ export class WikiPageGenerator {
 
                 const safeSourceIdDir = this.sanitizeFileSegment(source);
                 const redirectDir = path.join(this.racesDir, safeSourceIdDir);
-                await fs.mkdir(redirectDir, { recursive: true });
+                this.pendingDirs.add(redirectDir);
 
                 if (zhName) {
                     const mainTitle = this.buildItemTitle(sourceTranslated, zhName);
@@ -1397,7 +1427,7 @@ export class WikiPageGenerator {
 
                         const safeSourceZhDir = this.sanitizeFileSegment(sourceTranslated);
                         const zhContentDir = path.join(this.racesDir, safeSourceZhDir);
-                        await fs.mkdir(zhContentDir, { recursive: true });
+                        this.pendingDirs.add(zhContentDir);
 
                         const mainZhTitle = this.buildItemTitle(sourceTranslated, zhName);
                         const zhFilePath = path.join(zhContentDir, `${mainZhTitle}.wiki`);
@@ -1408,7 +1438,7 @@ export class WikiPageGenerator {
 
                         const safeSourceIdDir = this.sanitizeFileSegment(source);
                         const redirectDir = path.join(this.racesDir, safeSourceIdDir);
-                        await fs.mkdir(redirectDir, { recursive: true });
+                        this.pendingDirs.add(redirectDir);
 
                         const zhRedirectTitle = this.buildItemTitle(source, zhName);
                         const zhRedirectPath = path.join(redirectDir, `${zhRedirectTitle}.wiki`);
@@ -1429,7 +1459,7 @@ export class WikiPageGenerator {
 
                         const safeSourceEnDir = this.sanitizeFileSegment(sourceEnglishName);
                         const enContentDir = path.join(this.racesDir, safeSourceEnDir);
-                        await fs.mkdir(enContentDir, { recursive: true });
+                        this.pendingDirs.add(enContentDir);
 
                         const mainEnTitle = this.buildItemTitle(sourceEnglishName, enName);
                         const enFilePath = path.join(enContentDir, `${mainEnTitle}.wiki`);
@@ -1440,7 +1470,7 @@ export class WikiPageGenerator {
 
                         const safeSourceIdDir = this.sanitizeFileSegment(source);
                         const redirectDir = path.join(this.racesDir, safeSourceIdDir);
-                        await fs.mkdir(redirectDir, { recursive: true });
+                        this.pendingDirs.add(redirectDir);
 
                         const enRedirectTitle = this.buildItemTitle(source, enName);
                         const enRedirectPath = path.join(redirectDir, `${enRedirectTitle}.wiki`);
@@ -1467,7 +1497,8 @@ export class WikiPageGenerator {
             return false;
         }
 
-        await fs.writeFile(filePath, normalizedContent, 'utf-8');
+        this.pendingDirs.add(path.dirname(filePath));
+        this.pendingWrites.push({ filePath, content: normalizedContent });
         this.writtenFiles.set(filePath, normalizedContent);
         if (mapInfo && !content.startsWith('#重定向')) {
             this.recordPageMap(filePath, mapInfo.jsonPath, mapInfo.sourceId, mapInfo.pageId, mapInfo.locale);
@@ -1517,11 +1548,18 @@ export class WikiPageGenerator {
                 if (await this.writeRedirectPage(dir, zhRedirectTitle, targetWikiTitle, sourceId, { jsonPath, sourceId, pageId: id, locale: 'zh' })) {
                     written += 1;
                 }
+            } else if (nameEn) {
+                // 没有中文名的条目（例如部分背景）也要有正文页，否则卡片里的链接永远是灰的
+                const mainTitle = this.sanitizeFileSegment(nameEn);
+                const mainContent = cardTemplate.replace(/\{name\}/g, nameEn).replace(/\{source\}/g, sourceId);
+                if (await this.writePage(dir, mainTitle, mainContent, sourceTranslated, { jsonPath, sourceId, pageId: id, locale: 'en' })) {
+                    written += 1;
+                }
             }
 
-            if (nameEn && nameEn !== nameZh) {
+            if (nameZh && nameEn && nameEn !== nameZh) {
                 const enRedirectTitle = this.sanitizeFileSegment(nameEn);
-                const mainTitle = nameZh ? this.sanitizeFileSegment(nameZh) : this.sanitizeFileSegment(nameEn);
+                const mainTitle = this.sanitizeFileSegment(nameZh);
                 const targetWikiTitle = `${chineseDirName}/${sourceTranslated}/${mainTitle}`;
 
                 if (await this.writeRedirectPage(dir, enRedirectTitle, targetWikiTitle, sourceId, { jsonPath, sourceId, pageId: id, locale: 'en' })) {
@@ -1554,11 +1592,20 @@ export class WikiPageGenerator {
     }
 
     private async generateCharoptionPages(): Promise<number> {
-        return this.generateGenericPages(this.charoptionIndex, this.charoptionsDir, 'charoption', '{{角色创建选项卡|{name}|{source}}}', '角色创建选项');
+        // wiki 上的卡片模板叫「其他角色创建选项卡」（旧名「角色创建选项卡」不存在）
+        return this.generateGenericPages(this.charoptionIndex, this.charoptionsDir, 'charoption', '{{其他角色创建选项卡|{name}|{source}}}', '角色创建选项');
     }
 
     private async generateConditionPages(): Promise<number> {
         return this.generateGenericPages(this.conditionIndex, this.conditionsDir, 'condition', '{{状态卡|{name}|{source}}}', '状态');
+    }
+
+    private async generateActionPages(): Promise<number> {
+        return this.generateGenericPages(this.actionIndex, this.actionsDir, 'action', '{{动作卡|{name}|{source}}}', '动作');
+    }
+
+    private async generateDiseasePages(): Promise<number> {
+        return this.generateGenericPages(this.diseaseIndex, this.diseasesDir, 'disease', '{{疾病卡|{name}|{source}}}', '疾病');
     }
 
     private async generateDeckPages(): Promise<number> {

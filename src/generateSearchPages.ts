@@ -1,3 +1,4 @@
+import { isBuildingPages, isCurrentContent, writePage } from './pageOutput.js';
 import './bootstrap.js';
 import fs from 'fs/promises';
 import path from 'path';
@@ -25,14 +26,14 @@ const CONTENTS_DIR = './output/contents';
 const CATEGORY_ORDER = [
     '法术', '物品', '怪物', '专长', '种族', '职业', '背景', '神祇',
     '载具', '物件', '状态', '恩赐', '牌组', '奖励', '术语', '可选特性',
-    '角色创建选项', '据点', '陷阱', '危害', '扩展', '模组',
+    '角色创建选项', '据点', '陷阱', '危害', '扩展', '模组', '疾病'
 ];
 
 // 这些名称在 wiki 上已有专门的分类介绍页或检索页，不生成同名搜索页，避免覆盖介绍页
 const SEARCH_EXCLUDED_NAMES = new Set([
     '职业', '种族', '背景', '专长', '法术', '物品', '怪物', '陷阱', '危害', '据点', '牌组',
 	'其他角色创建选项','职业能力选项','可选特性','术语','角色创建选项',
-	'神祇','载具','恩赐与异教','其他奖励','语言','语言','载具','食谱','手工品','灵能'
+	'神祇','载具','恩赐与异教','其他奖励','语言','语言','载具','食谱','手工品','灵能', '疾病'
 ]);
 
 // 标题层面用到的转义（与 README 的转义表一致）
@@ -333,9 +334,9 @@ const main = async () => {
     }
 
     // 并发判断哪些文件只是重定向页（重定向页不参与消歧义）
-    const checked = await mapWithConcurrency(pages, 64, async (page) =>
-        (await isRedirectPage(page.abs)) ? null : page
-    );
+    const checked = isBuildingPages()
+        ? pages.filter(page => isCurrentContent(page.abs))
+        : await mapWithConcurrency(pages, 64, async page => (await isRedirectPage(page.abs)) ? null : page);
     const contentPages = checked.filter(
         (page): page is { category: string; abs: string; rel: string } => page !== null
     );
@@ -382,7 +383,7 @@ const main = async () => {
 
     const searchDir = path.join(OUTPUT_PAGE_DIR, SEARCH_SUBDIR);
     // 搜索页完全由本脚本生成，先清空避免残留旧页面
-    await fs.rm(searchDir, { recursive: true, force: true });
+    if (!isBuildingPages()) await fs.rm(searchDir, { recursive: true, force: true });
     await fs.mkdir(searchDir, { recursive: true });
 
     // 需要读 JSON 的条目：消歧义里的全部条目（版本/英文名）+ 英文名的单页面（中文名重定向）
@@ -446,7 +447,7 @@ const main = async () => {
     }
 
     await mapWithConcurrency(outputs, 64, async (item) => {
-        await fs.writeFile(item.filePath, item.content, 'utf-8');
+        await writePage(item.filePath, item.content);
     });
 
     console.log(
@@ -454,4 +455,4 @@ const main = async () => {
     );
 };
 
-main();
+await main();

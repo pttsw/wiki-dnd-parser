@@ -1,3 +1,4 @@
+import { normalizeEntityJson } from './placeholderTags.js';
 import './bootstrap.js';
 import fs from 'fs/promises';
 import path from 'path';
@@ -580,10 +581,9 @@ const processContentEntry = async (
 
         const preferredFileName = `${escapeFileName(sectionId)}.json`;
         const bookOutputDir = path.join(outputDir, bookType, bookId);
-        await fs.mkdir(bookOutputDir, { recursive: true });
         const filePath = path.join(bookOutputDir, preferredFileName);
 
-        await fs.writeFile(filePath, JSON.stringify(fileData, null, 2), 'utf-8');
+        await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(fileData, null, 2)), 'utf-8');
 
         collectTextEntriesFromSection(bookId, sectionId, zhName, enName, zhContent?.entries || [], enContent?.entries || [], fullZhTitle || fullEnTitle || sectionId);
 
@@ -751,10 +751,9 @@ const writeSectionFile = async (
 
     const preferredFileName = `${escapeFileName(sectionId)}.json`;
     const bookOutputDir = path.join(outputDir, bookType, bookId);
-    await fs.mkdir(bookOutputDir, { recursive: true });
     const filePath = path.join(bookOutputDir, preferredFileName);
 
-    await fs.writeFile(filePath, JSON.stringify(fileData, null, 2), 'utf-8');
+    await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(fileData, null, 2)), 'utf-8');
 
     const pageTitle = zhName || enName || sectionId;
     collectTextEntriesFromSection(bookId, sectionId, zhName, enName, zhEntries, enEntries, pageTitle);
@@ -836,6 +835,7 @@ const processSingleBook = async (
         return;
     }
 
+    await fs.mkdir(path.join(outputDir, bookType, bookId), { recursive: true });
     const originalData = bookContentsMap.get(bookId);
     // contentData.contents 来自 generate-contents 生成的 output/contents（或手写 config/contents），
     // 其中包含 alonepage / displayName / ordinal 等排版信息。

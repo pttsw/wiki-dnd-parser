@@ -1,3 +1,4 @@
+import { normalizeEntityJson } from '../placeholderTags.js';
 import { promises as fs } from 'fs';
 import { isRules2024Source } from '../rules2024.js';
 import path from 'path';
@@ -20,6 +21,7 @@ import {
     splitStructuredRecordByDiff,
 } from './shared.js';
 import { isHomebrewMode, loadHomebrewByKeys, isHomebrewSource, isPartneredSource } from '../homebrewLoader.js';
+import { pushAll } from '../arrayUtils.js';
 
 const readJson = async <T>(filePath: string): Promise<T> => {
     const content = await fs.readFile(filePath, 'utf-8');
@@ -70,14 +72,14 @@ const loadIndexedClassData = async () => {
             loadHomebrewByKeys('en', ['subclass', 'subclassFeature']),
             loadHomebrewByKeys('zh', ['subclass', 'subclassFeature']),
         ]);
-        if (enHbClass.class) en.class.push(...enHbClass.class);
-        if (enHbClass.classFeature) en.classFeature.push(...enHbClass.classFeature);
-        if (zhHbClass.class) zh.class.push(...zhHbClass.class);
-        if (zhHbClass.classFeature) zh.classFeature.push(...zhHbClass.classFeature);
-        if (enHbSub.subclass) en.subclass.push(...enHbSub.subclass);
-        if (enHbSub.subclassFeature) en.subclassFeature.push(...enHbSub.subclassFeature);
-        if (zhHbSub.subclass) zh.subclass.push(...zhHbSub.subclass);
-        if (zhHbSub.subclassFeature) zh.subclassFeature.push(...zhHbSub.subclassFeature);
+        if (enHbClass.class) pushAll(en.class, enHbClass.class);
+        if (enHbClass.classFeature) pushAll(en.classFeature, enHbClass.classFeature);
+        if (zhHbClass.class) pushAll(zh.class, zhHbClass.class);
+        if (zhHbClass.classFeature) pushAll(zh.classFeature, zhHbClass.classFeature);
+        if (enHbSub.subclass) pushAll(en.subclass, enHbSub.subclass);
+        if (enHbSub.subclassFeature) pushAll(en.subclassFeature, enHbSub.subclassFeature);
+        if (zhHbSub.subclass) pushAll(zh.subclass, zhHbSub.subclass);
+        if (zhHbSub.subclassFeature) pushAll(zh.subclassFeature, zhHbSub.subclassFeature);
     }
 
     return { en, zh };
@@ -949,7 +951,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         
         const fileName = resolveCaseInsensitiveOutputFileName(usedNames, preferredFileName, item.id);
         const filePath = path.join(sourceDir, fileName);
-        await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+        await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(item, null, 2)), 'utf-8');
     }
 
     // 输出 subclass 文件
@@ -980,7 +982,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         
         const fileName = resolveCaseInsensitiveOutputFileName(usedNames, preferredFileName, item.id);
         const filePath = path.join(sourceDir, fileName);
-        await fs.writeFile(filePath, JSON.stringify(item, null, 2), 'utf-8');
+        await fs.writeFile(filePath, normalizeEntityJson(JSON.stringify(item, null, 2)), 'utf-8');
     }
 
     // 生成 namelist

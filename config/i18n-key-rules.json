@@ -45,6 +45,7 @@
     "cr",
     "environment",
     "bestiarytype",
+    "optionType",
 	"scfType"
   ],
   "weaponKeys": [
