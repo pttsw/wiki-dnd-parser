@@ -1,0 +1,26 @@
+{
+    "_hjschema": "出版物",
+    "id": "CrookedMoon24",
+    "dataType": "book",
+    "booktype": "",
+    "tag": [
+        "其他"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "CrookedMoon24",
+    "cover": {
+        "path": "",
+        "type": "internal"
+    },
+    "published": "",
+    "author": "Avantris Entertainment",
+    "merge": "CrookedMoon",
+    "Rules2024": true,
+    "compatible": true,
+    "displayName": {
+        "zh": "歪曲之月(2024)",
+        "en": "The Crooked Moon (2024)"
+    }
+}

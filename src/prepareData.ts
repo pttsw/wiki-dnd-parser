@@ -534,6 +534,7 @@ const generateOutputReplaceLogs = async (): Promise<void> => {
 };
 
 const CONFIG_CONTENTS_DIR = './config/contents';
+const OUTPUT_CONTENTS_DIR = './output/contents';
 
 /**
  * 生成图鉴名称列表文件
@@ -661,6 +662,34 @@ async function loadConfigContentsNames(): Promise<Record<string, { zh: string; e
         }
     } catch (err) {
         console.warn('[generateSourcesJson] 读取 config/contents 目录失败:', err);
+    }
+
+    // output/contents 是本次运行生成的最新目录，中文名/英文名优先采用其中的非空值
+    for (const type of ['book', 'adventure']) {
+        const dir = path.join(OUTPUT_CONTENTS_DIR, type);
+        try {
+            const files = await fs.readdir(dir);
+            for (const file of files) {
+                if (path.extname(file).toLowerCase() !== '.json') continue;
+                const bookId = path.basename(file, '.json');
+                try {
+                    let content = await fs.readFile(path.join(dir, file), 'utf-8');
+                    if (content.charCodeAt(0) === 0xFEFF) {
+                        content = content.slice(1);
+                    }
+                    const data = JSON.parse(content);
+                    const prev = names[bookId] || { zh: '', en: '' };
+                    names[bookId] = {
+                        zh: data.displayName?.zh || prev.zh,
+                        en: data.displayName?.en || prev.en,
+                    };
+                } catch (err) {
+                    console.warn(`[generateSourcesJson] 读取 output/contents/${type}/${file} 失败:`, err);
+                }
+            }
+        } catch {
+            // 没有 output/contents 目录时忽略
+        }
     }
     return names;
 }

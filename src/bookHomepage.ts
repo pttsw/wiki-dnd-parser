@@ -154,7 +154,7 @@ const sanitizeValue = (value: unknown): string =>
 export const buildPublicationHomepage = async (bookId: string, config: any): Promise<string> => {
     const extra = (await loadExtra())[bookId] || {};
     const dataType = config?.dataType === 'adventure' ? 'adventure' : 'book';
-    const nameZh = config?.displayName?.zh || bookId;
+    const nameZh = config?.displayName?.zh || config?.displayName?.en || bookId;
     const nameEn = config?.displayName?.en || '';
     let coverPath = sanitizeValue(extra.image || config?.cover?.path || '');
     if (!coverPath) {

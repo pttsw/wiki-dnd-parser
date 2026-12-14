@@ -390,38 +390,40 @@ function convertToOutputFormat(
     booktypeConfig: Record<string, string[]> | null,
     coreOrder: Record<string, number>,
     legacySources: Set<string>,
-    nameToIdMap: Map<string, string>
+    nameToIdMap: Map<string, string>,
+    bookId?: string
 ): any {
+    const effectiveId = enBook.id || zhBook?.id || bookId || '';
     const coverPath = (enBook.cover?.path || '').replace(/\//g, '-');
     const coverType = enBook.cover?.type || 'internal';
 
     let booktype = '';
     if (booktypeConfig) {
         for (const [_type, ids] of Object.entries(booktypeConfig)) {
-            if (Array.isArray(ids) && ids.includes(enBook.id)) {
+            if (Array.isArray(ids) && ids.includes(effectiveId)) {
                 booktype = _type;
                 break;
             }
         }
     }
 
-    const order = getOrderForBooktype(booktype, enBook.id, coreOrder);
+    const order = getOrderForBooktype(booktype, effectiveId, coreOrder);
 
     const result: any = {
         _hjschema: '出版物',
-        id: enBook.id,
+        id: effectiveId,
         dataType: type,
         booktype,
         tag: getTagsFromGroup(enBook.group),
-        newest: !legacySources.has(enBook.id),
+        newest: !legacySources.has(effectiveId),
         id_zh: '',
         order,
-        source: enBook.source || '',
+        source: enBook.source || zhBook?.source || '',
         cover: {
             path: coverPath,
             type: coverType,
         },
-        published: enBook.published || '',
+        published: enBook.published || zhBook?.published || '',
         author: zhBook?.author || enBook.author || '',
         merge: '',
         Rules2024: is2024Rules(enBook, type === 'book' ? officialBookIdSet : officialAdventureIdSet),
@@ -560,7 +562,8 @@ export const generateContents = async () => {
                             booktypeConfig,
                             coreOrder,
                             legacySources,
-                            nameToIdMap
+                            nameToIdMap,
+                            bookId
                         );
                         await fs.writeFile(destPath, JSON.stringify(generatedBook, null, 4), 'utf-8');
                         generatedBookCount++;
@@ -608,7 +611,8 @@ export const generateContents = async () => {
                             booktypeConfig,
                             coreOrder,
                             legacySources,
-                            nameToIdMap
+                            nameToIdMap,
+                            adventureId
                         );
                         await fs.writeFile(destPath, JSON.stringify(generatedAdventure, null, 4), 'utf-8');
                         generatedAdventureCount++;

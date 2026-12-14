@@ -85,6 +85,7 @@ interface ChapterHierarchy {
 
 interface BookContentConfig {
     id: string;
+    source?: string;
     name?: string;
     zh_name?: string;
     displayName?: {
@@ -106,6 +107,10 @@ interface BookContentConfig {
 }
 
 const bookConfigs: Map<string, BookContentConfig> = new Map();
+// output/contents 的原始配置：命名时优先使用其中的 displayName.zh
+const outputContentsConfigs: Map<string, BookContentConfig> = new Map();
+// 文件名（不含扩展名）-> 配置：目录 id 与配置 id 不一致时，章节层级仍能按目录名查到
+const bookConfigByFile: Map<string, BookContentConfig> = new Map();
 const writtenFiles: Map<string, string> = new Map();
 // 页面写入缓冲：先收进内存（冲突判断仍在写入前同步完成），最后统一并发落盘
 const pendingWrites: Array<{ filePath: string; content: string }> = [];
@@ -153,6 +158,11 @@ const loadBookConfigs = async (): Promise<void> => {
                         const config = JSON.parse(content);
                         if (config.id) {
                             bookConfigs.set(config.id, config);
+                            outputContentsConfigs.set(config.id, config);
+                        }
+                        const fileId = path.basename(file, '.json');
+                        if (config && fileId !== config.id) {
+                            bookConfigByFile.set(fileId, config);
                         }
                     }
                 }
@@ -176,6 +186,10 @@ const loadBookConfigs = async (): Promise<void> => {
                 }
                 const config = JSON.parse(content);
                 bookConfigs.set(config.id, config);
+                const fileId = path.basename(file, '.json');
+                if (fileId !== config.id) {
+                    bookConfigByFile.set(fileId, config);
+                }
             }
         }
     } catch (error) {
@@ -185,8 +199,11 @@ const loadBookConfigs = async (): Promise<void> => {
     console.error(`配置加载完成，共 ${bookConfigs.size} 个配置`);
 };
 
+const getBookConfig = (bookId: string): BookContentConfig | undefined =>
+    bookConfigs.get(bookId) || bookConfigByFile.get(bookId);
+
 const getParentChapters = (bookId: string, pageId: string): ChapterHierarchy[] => {
-    const config = bookConfigs.get(bookId);
+    const config = getBookConfig(bookId);
     if (!config || !config.contents) {
         return [];
     }
@@ -219,7 +236,7 @@ const getParentChapters = (bookId: string, pageId: string): ChapterHierarchy[] =
 };
 
 const isTopLevelChapter = (bookId: string, pageId: string): boolean => {
-    const config = bookConfigs.get(bookId);
+    const config = getBookConfig(bookId);
     if (!config || !config.contents) {
         return true;
     }
@@ -227,14 +244,31 @@ const isTopLevelChapter = (bookId: string, pageId: string): boolean => {
 };
 
 const getBookName = (bookId: string): { zh?: string; en?: string } => {
+    const outputConfig = outputContentsConfigs.get(bookId);
     const config = bookConfigs.get(bookId);
-    if (config) {
-        return {
-            zh: config.displayName?.zh || config.zh_name || config.name,
-            en: config.displayName?.en || config.name,
-        };
-    }
-    return { zh: bookId, en: bookId };
+    const zh = outputConfig?.displayName?.zh
+        || config?.displayName?.zh
+        || outputConfig?.displayName?.en
+        || config?.displayName?.en
+        || config?.zh_name
+        || config?.name
+        || bookId;
+    const en = config?.displayName?.en || outputConfig?.displayName?.en || config?.name || '';
+    return { zh, en };
+};
+
+// 首页模板参数也优先使用 output/contents 的中文名，避免文件名与 |中文名= 不一致
+const getHomepageConfig = (bookId: string, config: BookContentConfig | undefined): BookContentConfig | undefined => {
+    const outputConfig = outputContentsConfigs.get(bookId);
+    const outputZh = outputConfig?.displayName?.zh;
+    if (!config || !outputZh) return config;
+    return {
+        ...config,
+        displayName: {
+            ...(config.displayName || {}),
+            zh: outputZh,
+        },
+    };
 };
 
 const getPageNameZh = (pageData: PageData): string => {
@@ -594,6 +628,16 @@ const generatePublicationHomepages = async (): Promise<void> => {
     const homepageDir = './output_page/出版物首页';
     await fs.mkdir(homepageDir, { recursive: true });
     const writtenHomepage = new Set<string>();
+    // Sources.json 里的名字与首页标题不一致时，补一条重定向，避免按来源名找不到页面
+    const sourceEntries: Record<string, { name_zh?: string; name_en?: string }> = {};
+    try {
+        const raw = await fs.readFile('./output/namelist/Sources.json', 'utf-8');
+        const parsed = JSON.parse(raw.replace(/^\uFEFF/, ''));
+        Object.assign(sourceEntries, parsed.data || {});
+    } catch {
+        // 没有 Sources.json 时只生成首页本身
+    }
+    const aliasRedirects = new Map<string, string>();
 
     const excludedForHomepage = getExcludedPublicationIds();
     for (const [bookId, config] of bookConfigs) {
@@ -601,6 +645,7 @@ const generatePublicationHomepages = async (): Promise<void> => {
         const bookName = getBookName(bookId);
         const nameZh = bookName.zh || bookId;
         const nameEn = bookName.en || bookId;
+        const homepageConfig = getHomepageConfig(bookId, config);
 
         if (nameZh) {
             const zhFilePath = path.join(homepageDir, `${sanitizeFileSegment(nameZh)}.wiki`);
@@ -608,15 +653,30 @@ const generatePublicationHomepages = async (): Promise<void> => {
             let zhContent: string;
             const mergeTarget = config?.merge ? bookConfigs.get(String(config.merge)) : null;
             if (mergeTarget) {
-                const targetZh = mergeTarget?.displayName?.zh || mergeTarget?.displayName?.en || String(config.merge);
+                const targetConfig = getHomepageConfig(String(config.merge), mergeTarget);
+                const targetZh = targetConfig?.displayName?.zh || targetConfig?.displayName?.en || String(config.merge);
                 zhContent = `#重定向[[${targetZh}]]\n`;
             } else {
-                zhContent = await buildPublicationHomepage(bookId, config);
+                zhContent = await buildPublicationHomepage(bookId, homepageConfig);
             }
             
             if (!writtenFiles.has(zhFilePath)) {
                 await writePage(zhFilePath, zhContent);
                 writtenFiles.set(zhFilePath, zhContent);
+            }
+
+            // 只按「出版物自己的 id」补别名，避免同一来源下的子模组互相覆盖
+            const sourceEntry = sourceEntries[bookId];
+            for (const aliasName of [sourceEntry?.name_zh, sourceEntry?.name_en]) {
+                if (!aliasName || aliasName === nameZh || aliasName === nameEn) continue;
+                const aliasPath = path.join(homepageDir, `${sanitizeFileSegment(aliasName)}.wiki`);
+                aliasRedirects.set(aliasPath, `#重定向[[${nameZh}]]\n`);
+            }
+            // 来源代码与目录 id 不一致时（如 HoBGCN / HoBGCN-1），来源代码本身没有首页，补一条重定向
+            const sourceCode = config?.source ? String(config.source) : '';
+            if (sourceCode && sourceCode !== bookId && !bookConfigs.has(sourceCode)) {
+                const sourceCodePath = path.join(homepageDir, `${sanitizeFileSegment(sourceCode)}.wiki`);
+                aliasRedirects.set(sourceCodePath, `#重定向[[${nameZh}]]\n`);
             }
         }
 
@@ -645,6 +705,13 @@ const generatePublicationHomepages = async (): Promise<void> => {
                 writtenFiles.set(idFilePath, idContent);
             }
         }
+    }
+
+    for (const [aliasPath, aliasContent] of aliasRedirects) {
+        if (writtenHomepage.has(aliasPath) || writtenFiles.has(aliasPath)) continue;
+        await writePage(aliasPath, aliasContent);
+        writtenFiles.set(aliasPath, aliasContent);
+        writtenHomepage.add(aliasPath);
     }
 
     let removedHomepage = 0;
@@ -832,6 +899,12 @@ const generateContentsListPage = async (): Promise<void> => {
 const main = async () => {
     console.log('开始生成书籍和冒险页面...');
     try {
+        if (process.argv.includes('--homepages-only')) {
+            await loadBookConfigs();
+            await generatePublicationHomepages();
+            await flushPendingWrites();
+            return;
+        }
         const result = await generateAll();
         console.log(`生成完成！中文: ${result.totalZh}，英文: ${result.totalEn}`);
         console.log(`处理书籍: ${result.processedBooks}，处理冒险: ${result.processedAdventures}`);

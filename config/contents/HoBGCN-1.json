@@ -1,0 +1,26 @@
+{
+    "_hjschema": "出版物",
+    "id": "HoBGCN-1",
+    "dataType": "adventure",
+    "booktype": "",
+    "tag": [
+        "其他"
+    ],
+    "newest": true,
+    "id_zh": "",
+    "order": 100,
+    "source": "HoBGCN",
+    "cover": {
+        "path": "",
+        "type": "internal"
+    },
+    "published": "2019-10-01",
+    "author": "James Ohlen",
+    "merge": "",
+    "Rules2024": false,
+    "compatible": false,
+    "displayName": {
+        "zh": "博德之门的英雄们",
+        "en": "Heroes of the Gate"
+    }
+}
