@@ -6122,6 +6122,7 @@ let isnavpillIds = new Set<string>();
             const conditionMap = await loadOutputDataMap('condition');
             const actionMap = await loadOutputDataMap('action');
             const diseaseMap = await loadOutputDataMap('disease');
+            const languageMap = await loadOutputDataMap('language');
             const deckMap = await loadOutputDataMap('deck');
             const deityMap = await loadOutputDataMap('deity');
             const objectMap = await loadOutputDataMap('object');
@@ -6149,6 +6150,7 @@ let isnavpillIds = new Set<string>();
                 conditions: conditionMap,
                 actions: actionMap,
                 diseases: diseaseMap,
+                languages: languageMap,
                 decks: deckMap,
                 deities: deityMap,
                 objects: objectMap,
@@ -6160,7 +6162,7 @@ let isnavpillIds = new Set<string>();
             });
             const wikiPageResult = await wikiPageGenerator.generateAll();
             printProgress(
-                `wikiPage 完成 (spellFiles=${wikiPageResult.spellFiles}, itemFiles=${wikiPageResult.itemFiles}, bestiaryFiles=${wikiPageResult.bestiaryFiles}, classFiles=${wikiPageResult.classFiles}, raceFiles=${wikiPageResult.raceFiles}, featFiles=${wikiPageResult.featFiles}, backgroundFiles=${wikiPageResult.backgroundFiles}, hazardFiles=${wikiPageResult.hazardFiles}, trapFiles=${wikiPageResult.trapFiles}, bastionFiles=${wikiPageResult.bastionFiles}, boonFiles=${wikiPageResult.boonFiles}, charoptionFiles=${wikiPageResult.charoptionFiles}, conditionFiles=${wikiPageResult.conditionFiles}, deckFiles=${wikiPageResult.deckFiles}, deityFiles=${wikiPageResult.deityFiles}, objectFiles=${wikiPageResult.objectFiles}, optionalfeatureFiles=${wikiPageResult.optionalfeatureFiles}, rewardFiles=${wikiPageResult.rewardFiles}, variantruleFiles=${wikiPageResult.variantruleFiles}, vehicleFiles=${wikiPageResult.vehicleFiles}, failed=${wikiPageResult.failed}, skippedSelfRedirects=${wikiPageResult.skippedSelfRedirects}, pageConflicts=${wikiPageResult.pageConflicts})`
+                `wikiPage 完成 (spellFiles=${wikiPageResult.spellFiles}, itemFiles=${wikiPageResult.itemFiles}, bestiaryFiles=${wikiPageResult.bestiaryFiles}, classFiles=${wikiPageResult.classFiles}, raceFiles=${wikiPageResult.raceFiles}, featFiles=${wikiPageResult.featFiles}, backgroundFiles=${wikiPageResult.backgroundFiles}, hazardFiles=${wikiPageResult.hazardFiles}, trapFiles=${wikiPageResult.trapFiles}, bastionFiles=${wikiPageResult.bastionFiles}, boonFiles=${wikiPageResult.boonFiles}, charoptionFiles=${wikiPageResult.charoptionFiles}, conditionFiles=${wikiPageResult.conditionFiles}, actionFiles=${wikiPageResult.actionFiles}, diseaseFiles=${wikiPageResult.diseaseFiles}, languageFiles=${wikiPageResult.languageFiles}, deckFiles=${wikiPageResult.deckFiles}, deityFiles=${wikiPageResult.deityFiles}, objectFiles=${wikiPageResult.objectFiles}, optionalfeatureFiles=${wikiPageResult.optionalfeatureFiles}, rewardFiles=${wikiPageResult.rewardFiles}, variantruleFiles=${wikiPageResult.variantruleFiles}, vehicleFiles=${wikiPageResult.vehicleFiles}, failed=${wikiPageResult.failed}, skippedSelfRedirects=${wikiPageResult.skippedSelfRedirects}, pageConflicts=${wikiPageResult.pageConflicts})`
             );
 
             const wikiPageMapPath = './output/_json-page-wiki.json';

@@ -147,6 +147,7 @@ Wiki 页面输出产物（`npm run page`）：
 - `output_page/状态/{来源}/*.wiki`（condition）
 - `output_page/动作/{来源}/*.wiki`（action，卡片模板 `{{动作卡|名称|来源}}`）
 - `output_page/疾病/{来源}/*.wiki`（disease，卡片模板 `{{疾病卡|名称|来源}}`）
+- `output_page/语言/{来源}/*.wiki`（language，卡片模板 `{{语言卡|名称|来源}}`）
 - `output_page/牌组/{来源}/*.wiki`（deck）
 - `output_page/神祇/{来源}/*.wiki`（deity）
 - `output_page/危害/{来源}/*.wiki`（hazard）

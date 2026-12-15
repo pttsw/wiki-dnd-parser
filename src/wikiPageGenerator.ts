@@ -109,6 +109,7 @@ type WikiPageGeneratorOptions = {
     conditions: Map<string, any>;
     actions: Map<string, any>;
     diseases: Map<string, any>;
+    languages: Map<string, any>;
     decks: Map<string, any>;
     deities: Map<string, any>;
     objects: Map<string, any>;
@@ -136,6 +137,7 @@ type WikiPageGenerationResult = {
     conditionFiles: number;
     actionFiles: number;
     diseaseFiles: number;
+    languageFiles: number;
     deckFiles: number;
     deityFiles: number;
     objectFiles: number;
@@ -165,6 +167,7 @@ export class WikiPageGenerator {
     private readonly conditionsDir: string;
     private readonly actionsDir: string;
     private readonly diseasesDir: string;
+    private readonly languagesDir: string;
     private readonly decksDir: string;
     private readonly deitiesDir: string;
     private readonly objectsDir: string;
@@ -187,6 +190,7 @@ export class WikiPageGenerator {
     private readonly conditionIndex: Map<string, any> = new Map();
     private readonly actionIndex: Map<string, any> = new Map();
     private readonly diseaseIndex: Map<string, any> = new Map();
+    private readonly languageIndex: Map<string, any> = new Map();
     private readonly deckIndex: Map<string, any> = new Map();
     private readonly deityIndex: Map<string, any> = new Map();
     private readonly objectIndex: Map<string, any> = new Map();
@@ -224,6 +228,7 @@ export class WikiPageGenerator {
         this.conditionsDir = path.join(this.outputRoot, '状态');
         this.actionsDir = path.join(this.outputRoot, '动作');
         this.diseasesDir = path.join(this.outputRoot, '疾病');
+        this.languagesDir = path.join(this.outputRoot, '语言');
         this.decksDir = path.join(this.outputRoot, '牌组');
         this.deitiesDir = path.join(this.outputRoot, '神祇');
         this.objectsDir = path.join(this.outputRoot, '物件');
@@ -249,6 +254,7 @@ export class WikiPageGenerator {
         this.buildConditionIndex(options.conditions);
         this.buildActionIndex(options.actions);
         this.buildDiseaseIndex(options.diseases);
+        this.buildLanguageIndex(options.languages);
         this.buildDeckIndex(options.decks);
         this.buildDeityIndex(options.deities);
         this.buildObjectIndex(options.objects);
@@ -330,6 +336,12 @@ export class WikiPageGenerator {
         }
     }
 
+    private buildLanguageIndex(languages: Map<string, any>) {
+        for (const [id, data] of languages) {
+            this.languageIndex.set(id, data);
+        }
+    }
+
     private buildDeckIndex(decks: Map<string, any>) {
         for (const [id, data] of decks) {
             this.deckIndex.set(id, data);
@@ -388,6 +400,7 @@ export class WikiPageGenerator {
         await fs.mkdir(this.conditionsDir, { recursive: true });
         await fs.mkdir(this.actionsDir, { recursive: true });
         await fs.mkdir(this.diseasesDir, { recursive: true });
+        await fs.mkdir(this.languagesDir, { recursive: true });
         await fs.mkdir(this.decksDir, { recursive: true });
         await fs.mkdir(this.deitiesDir, { recursive: true });
         await fs.mkdir(this.objectsDir, { recursive: true });
@@ -413,6 +426,7 @@ export class WikiPageGenerator {
         const conditionFiles = await this.generateConditionPages();
         const actionFiles = await this.generateActionPages();
         const diseaseFiles = await this.generateDiseasePages();
+        const languageFiles = await this.generateLanguagePages();
         const deckFiles = await this.generateDeckPages();
         const deityFiles = await this.generateDeityPages();
         const objectFiles = await this.generateObjectPages();
@@ -439,6 +453,7 @@ export class WikiPageGenerator {
             conditionFiles,
             actionFiles,
             diseaseFiles,
+            languageFiles,
             deckFiles,
             deityFiles,
             objectFiles,
@@ -1606,6 +1621,10 @@ export class WikiPageGenerator {
 
     private async generateDiseasePages(): Promise<number> {
         return this.generateGenericPages(this.diseaseIndex, this.diseasesDir, 'disease', '{{疾病卡|{name}|{source}}}', '疾病');
+    }
+
+    private async generateLanguagePages(): Promise<number> {
+        return this.generateGenericPages(this.languageIndex, this.languagesDir, 'language', '{{语言卡|{name}|{source}}}', '语言');
     }
 
     private async generateDeckPages(): Promise<number> {
