@@ -485,7 +485,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         };
     };
 
-    const expandClassFeatures = (features: any[]): any[] => {
+    const expandClassFeatures = (features: any[], isZh: boolean): any[] => {
         const result: any[] = [];
         
         for (const item of features) {
@@ -539,6 +539,10 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
             }
         }
         
+        // 引用展开后才有完整的 entries，包括内嵌的 refClassFeature。
+        for (const feature of result) {
+            if (feature && typeof feature === 'object') processTagsInFeature(feature, isZh);
+        }
         return result;
     };
     
@@ -770,10 +774,10 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         // 替换 classFeatures 中的 ID 为完整对象
         try {
             if (classEntityBase.zh && classEntityBase.zh.classFeatures) {
-                classEntityBase.zh.classFeatures = expandClassFeatures(classEntityBase.zh.classFeatures);
+                classEntityBase.zh.classFeatures = expandClassFeatures(classEntityBase.zh.classFeatures, true);
             }
             if (classEntityBase.en && classEntityBase.en.classFeatures) {
-                classEntityBase.en.classFeatures = expandClassFeatures(classEntityBase.en.classFeatures);
+                classEntityBase.en.classFeatures = expandClassFeatures(classEntityBase.en.classFeatures, false);
             }
         } catch (error) {
             console.warn(`[classExporter] 展开职业 ${id} 的特性失败，已跳过其特性展开:`, error);
