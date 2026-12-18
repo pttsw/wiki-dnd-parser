@@ -24,11 +24,17 @@ test('主职业展开特性后按语言解析书籍章节索引', async () => {
                     classFeatures: [`${name}|${className}|XPHB|1`] }],
                 classFeature: [{ name, className, classSource: 'XPHB', source: 'XPHB',
                     level: 1, entries: [`{@book ${label}|XPHB|7}`] }],
+                subclass: [{ name: className, ENG_name: 'Sorcerer', source: 'XPHB',
+                    className: 'Sorcerer', classSource: 'XPHB', shortName: className }],
             }));
         }
         sectionTextIdMap.setPageTitle('XPHB', 7, '第七章：法术', 'Chapter 7: Spells');
         await runClassExporter();
         const data = JSON.parse(await readFile('output/class/sorcerer/XPHB/Sorcerer.json', 'utf8'));
+        const sub = JSON.parse(await readFile('output/class/sorcerer/XPHB/Sorcerer (Subclass).json', 'utf8'));
+        assert.equal(data.superiorfork?.fork ?? 0, 0);
+        assert.equal(sub.superiorfork.fork, 1);
+        assert.equal(sub.superiorfork.superior, data.id);
         assert.equal(data.zh.classFeatures[0].entries[0], '{@book 第七章|XPHB|第七章：法术}');
         assert.equal(data.en.classFeatures[0].entries[0], '{@book chapter 7|XPHB|Chapter 7: Spells}');
     } finally {

@@ -959,9 +959,7 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
     }
 
     // 输出 subclass 文件
-    const subclassOutputDir = path.join('./output', 'class');
-    await fs.mkdir(subclassOutputDir, { recursive: true });
-    const subclassWrittenFileNames = new Map<string, Set<string>>();
+    // 主职业和子职业共用目录，必须共享文件名登记表。无后缀文件始终归主职业。
 
     for (const item of subclassOutput) {
         // 特殊处理：Artificer|EFA 的子职业强制设置 Rules2024: true
@@ -972,17 +970,16 @@ export const runClassExporter = async (): Promise<ClassExporterResult> => {
         const rawClassName = item.superiorfork?.superior?.split('|')[0]?.toLowerCase() || 'other';
         const className = getTargetFolder(rawClassName);
         const sourceId = escapeFileName(item.mainSource.source);
-        const sourceDir = path.join(subclassOutputDir, className, sourceId);
+        const sourceDir = path.join(classOutputDir, className, sourceId);
         await fs.mkdir(sourceDir, { recursive: true });
 
         const baseName = escapeFileName(mwUtil.getMwTitle(item.displayName.en || item.displayName.zh || item.id));
-        const preferredFileName = `${baseName}.json`;
-        
         const key = `${className}|${sourceId}`;
-        if (!subclassWrittenFileNames.has(key)) {
-            subclassWrittenFileNames.set(key, new Set<string>());
-        }
-        const usedNames = subclassWrittenFileNames.get(key)!;
+        const usedNames = classWrittenFileNames.get(key) ?? new Set<string>();
+        classWrittenFileNames.set(key, usedNames);
+        const preferredFileName = item.id === item.superiorfork?.superior && usedNames.has(`${baseName}.json`.toLowerCase())
+            ? `${baseName} (Subclass).json`
+            : `${baseName}.json`;
         
         const fileName = resolveCaseInsensitiveOutputFileName(usedNames, preferredFileName, item.id);
         const filePath = path.join(sourceDir, fileName);

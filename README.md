@@ -130,13 +130,18 @@ json 输出产物（`npm run start`）：
 
 Wiki 页面输出产物（`npm run page`）：
 
+中文页面名默认取当前条目自身的 `displayName.zh`，缺失或为空时才使用对应类型的备用名称。换皮职业沿用本条目的译名，原职业译名可作为重定向别名。例如 WoW 的 Warlock 正文页为「术士」，「魔契师」指向该正文页。
+
+法术的 `classes` 使用英文 `name` 和 `source` 共同标识职业。显示中文名时，应在 `classnamelist.json` 中按 `name|source` 查找 `superior` 为空的主职业。例如 `Warlock|XPHB` 是「魔契师」，`Warlock|WoW` 是「术士」。同来源的主职业与同名子职业共用 Wiki 标题，主职业保留原 JSON 路径，子职业文件名加 ` (Subclass)`，例如 `Hunter (Subclass).json`。
+
 - `output_page/法术/{来源}/*.wiki`（spell）
 - `output_page/物品/{来源}/*.wiki`（item）
 - `output_page/怪物/{来源}/*.wiki`（bestiary）
 - `output_page/种族/{来源}/*.wiki`（race）
 - `output_page/专长/{来源}/*.wiki`（feat）
 - `output_page/职业/`
-  - `output_page/职业/{来源}/*.wiki`（subclass）
+  - `output_page/职业/{来源代码}/*.wiki`（主职业和子职业重定向）
+  - `output_page/职业/{出版物名}/*.wiki`（换皮职业正文和其他职业重定向）
   - `output_page/职业/2014（或2024）/*.wiki`（class）
 - `output_page/背景/{来源}/*.wiki`（background）
 - `output_page/扩展/{来源}/*.wiki`（book）
@@ -311,7 +316,24 @@ HOMEBREW_ZH_DIR: './input/5e-cn/homebrew'   // 中文 homebrew 数据目录
 | `npm run fixDraftNames` | 以 `output` 中真实存在的章节/图鉴页面名为准，按 0.6、0.45 两轮阈值修正名称与类型；仍匹配不到的节点转为 `leastname` 占位，避免生成红链。 |
 | `npm run checkContents` | 校验草稿中所有非占位节点在 `output` 里是否存在对应章节或图鉴页面，输出 `_校验报告.json`；不存在的会按书汇总。 |
 
-草稿统一写在 `config/contents/测试/`，确认后再复制到 `config/contents/`；`generateContents` 会按出版物 id 原样使用 `config/contents` 里的 JSON。
+草稿统一写在 `config/contents/测试/`，只作为人工整理和比对用的旧工具链，不再参与扩展目录生成。`generateContents` 现在始终根据当次的 5etools 原始数据重建 `output/contents/book/`，不再读取 `config/contents/<扩展id>.json`；`config/contents` 只保留给额外的自制模组（`dataType: "adventure"`）作手工补充入口。
+
+### 自动目录与图鉴分页
+
+扩展目录由 `src/bookSections.ts` 读取中英文原文，`src/bookCatalog.ts` 按原文结构生成；`generateContents`、`splitBooks` 和 Wiki 页面生成共享同一份 `output/contents` 和 `output/contents/book` 名称数据，不再依赖 `config/contents` 里的旧扩展目录。
+
+图鉴类页面（`type: "statblock"` 的词条）在**同一层超过 30 条**、并且原书在这一层没有用多个并列小节预先区分同一类词条时，会自动增加一级分类页：
+
+- **法术**：按环位分页（戏法、一环……九环）。
+- **物品**：按物品类别分页（武器、护甲、药水、戒指、权杖、魔杖、奇物等，含魔法物品变体）。
+- **怪物**：先按生物类别分页；有 `tags` 的怪物再按各自的标签分一次，小类放在类别页下；没有标签的留在类别页。可选类别（`type.choose`）会同时归入每个可选类别。
+- **其他词条**：有实际主要类别的按主要类别分页（如专长的类别），没有可用类别的按英文名称首字母 A–Z 分页。
+
+例外规则：
+
+- 30 条及以下不拆分；31 条起才拆分。
+- 原书已经用 A–Z 字母小节或并列类别小节分过的，不再拆；已经分类过的非怪物词条不会在分类页下继续分类。
+- 分类页与词条页共用中英文 ID，原文中的引文、图片和普通章节文字保持原位。
 
 ### 出版物首页补全
 

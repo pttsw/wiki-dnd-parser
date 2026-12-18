@@ -32,10 +32,12 @@ const getMwTitle = (title: string): string => {
 };
 
 // 统一以项目根为基准（等价于相对脚本结构的路径）
-const CONFIG_CONTENTS_DIR = fromRoot('config', 'contents');
+const CONFIG_CONTENTS_DIR = fromRoot('output', 'contents', 'book');
 
 interface WikiClassData {
     id: string;
+    isReskin?: boolean;
+    reskinOf?: string;
     dataType: string;
     displayName: {
         zh?: string | null;
@@ -493,7 +495,7 @@ export class WikiPageGenerator {
                 }
             }
         } catch (err) {
-            console.warn('[WikiPageGenerator] 读取 config/contents 目录失败:', err);
+            console.warn('[WikiPageGenerator] 读取 output/contents/book 目录失败:', err);
         }
         return names;
     }
@@ -1140,6 +1142,7 @@ export class WikiPageGenerator {
 
     private async generateClassPages(): Promise<number> {
         let written = 0;
+        const aliases = new Map<string, string>();
 
         // 首先收集所有主职业的信息，用于子职业生成重定向时查找
         const mainClassMap = new Map<string, { zhName: string; enName: string; source: string; rulesVersion: string }>();
@@ -1192,7 +1195,7 @@ export class WikiPageGenerator {
 
             if (!zhName && !enName) continue;
 
-            const isReskinClass = (classData as any).isReskin === true || (classData as any).reskinOf !== undefined;
+            const isReskinClass = classData.isReskin === true || classData.reskinOf !== undefined;
 
             if (isMainClass) {
                 // 主职业：生成内容页面；换皮职业放在 职业/<来源>/ 下，避免覆盖同名核心职业页
@@ -1232,6 +1235,14 @@ export class WikiPageGenerator {
                     const zhContentPagePath = isReskinClass ? `职业/${this.resolveSourceName(source)}/${zhName}` : `职业/${rulesVersion}/${zhName}`;
                     const zhRedirectPath = path.join(redirectDir, `${zhName}.wiki`);
                     const zhRedirectContent = `#重定向 [[${zhContentPagePath}]]`;
+                    // 同一英文职业在不同设定中可能有不同译名，例如 Warlock 的术士和魔契师。
+                    const original = classData.reskinOf && mainClassMap.get(classData.reskinOf);
+                    if (original && enName && original.enName === enName && original.zhName && original.zhName !== zhName) {
+                        const alias = this.sanitizeFileSegment(original.zhName) + '.wiki';
+                        for (const dir of [redirectDir, translatedDir]) {
+                            aliases.set(path.join(dir, alias), zhRedirectContent);
+                        }
+                    }
                     if (await this.writeClassPage(zhRedirectPath, zhRedirectContent, { jsonPath, sourceId: source, pageId: id, locale: 'zh' })) {
                         written++;
                     }
@@ -1267,6 +1278,8 @@ export class WikiPageGenerator {
                 if (!mainClassInfo) continue;
 
                 const mainRulesVersion = mainClassInfo.rulesVersion;
+                // 同一来源的同名子职业只占主职业正文中的锚点，不能把主页面重定向到自身。
+                const sameSource = source === mainClassInfo.source;
 
                 // 生成重定向页面（来源 id 文件夹 + 出版物名文件夹）
                 const redirectDir = path.join(this.classesDir, this.sanitizeFileSegment(source));
@@ -1277,7 +1290,7 @@ export class WikiPageGenerator {
                 // 中文名称重定向：指向中文主职业页面的锚点
                 if (zhName) {
                     const mainZhName = mainClassInfo.zhName;
-                    if (mainZhName) {
+                    if (mainZhName && !(sameSource && mainZhName === zhName)) {
                         const zhRedirectTarget = `${mainPagePathZh.get(superiorId) || `职业/${mainRulesVersion}/${mainZhName}`}#${zhName}`;
                         const zhRedirectPath = path.join(redirectDir, `${zhName}.wiki`);
                         const zhRedirectContent = `#重定向 [[${zhRedirectTarget}]]`;
@@ -1294,7 +1307,7 @@ export class WikiPageGenerator {
                 // 英文名称重定向：指向英文主职业页面的锚点
                 if (enName && enName !== zhName) {
                     const mainEnName = mainClassInfo.enName;
-                    if (mainEnName) {
+                    if (mainEnName && !(sameSource && mainEnName === enName)) {
                         const enRedirectTarget = `${mainPagePathEn.get(superiorId) || `职业/${mainRulesVersion}/${mainEnName}`}#${enName}`;
                         const enRedirectPath = path.join(redirectDir, `${enName}.wiki`);
                         const enRedirectContent = `#重定向 [[${enRedirectTarget}]]`;
@@ -1310,6 +1323,10 @@ export class WikiPageGenerator {
             }
         }
 
+        // 主职业正文、子职业锚点和正式译名均优先于别名。
+        for (const [file, redirect] of aliases) {
+            if (!this.writtenFiles.has(file) && await this.writeClassPage(file, redirect)) written++;
+        }
         return written;
     }
 

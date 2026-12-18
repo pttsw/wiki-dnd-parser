@@ -533,7 +533,6 @@ const generateOutputReplaceLogs = async (): Promise<void> => {
     console.log(chalk.cyan(`[prepareData] 已生成 output/replace-logs.json，记录了 ${changedOutputFiles.length} 个输出文件变更`));
 };
 
-const CONFIG_CONTENTS_DIR = './config/contents';
 const OUTPUT_CONTENTS_DIR = './output/contents';
 
 /**
@@ -637,33 +636,6 @@ async function getLegacySources(parserJsPath: string): Promise<Set<string>> {
  */
 async function loadConfigContentsNames(): Promise<Record<string, { zh: string; en: string }>> {
     const names: Record<string, { zh: string; en: string }> = {};
-    try {
-        const files = await fs.readdir(CONFIG_CONTENTS_DIR);
-        for (const file of files) {
-            if (path.extname(file).toLowerCase() === '.json') {
-                const bookId = path.basename(file, '.json');
-                const filePath = path.join(CONFIG_CONTENTS_DIR, file);
-                try {
-                    let content = await fs.readFile(filePath, 'utf-8');
-                    if (content.charCodeAt(0) === 0xFEFF) {
-                        content = content.slice(1);
-                    }
-                    const data = JSON.parse(content);
-                    if (data.displayName) {
-                        names[bookId] = {
-                            zh: data.displayName.zh || '',
-                            en: data.displayName.en || ''
-                        };
-                    }
-                } catch (err) {
-                    console.warn(`[generateSourcesJson] 读取 ${file} 失败:`, err);
-                }
-            }
-        }
-    } catch (err) {
-        console.warn('[generateSourcesJson] 读取 config/contents 目录失败:', err);
-    }
-
     // output/contents 是本次运行生成的最新目录，中文名/英文名优先采用其中的非空值
     for (const type of ['book', 'adventure']) {
         const dir = path.join(OUTPUT_CONTENTS_DIR, type);
@@ -760,7 +732,7 @@ async function generateSourcesJson(
         const enBooks = bookMgr.raw.en?.book || [];
         const zhBooks = bookMgr.raw.zh?.book || [];
 
-        // 从 config/contents 加载书名
+        // 从生成的目录加载书名
         const configContentsNames = await loadConfigContentsNames();
 
         // 加载 adventures.json
@@ -5764,18 +5736,10 @@ let isnavpillIds = new Set<string>();
             // splitBooks 读取的就是 output/contents（其中带有 alonepage 等排版信息），
             // 两者并行时 splitBooks 可能读到缺失/过期的目录，导致 namelist 与章节输出为空。
             console.log('[prepareData] 开始生成出版物目录...');
-            try {
-                contentsResult = await generateContents();
-            } catch (error) {
-                console.error('[prepareData] 生成出版物目录失败:', error);
-            }
+            contentsResult = await generateContents();
             mark('generateContents');
             console.log('[prepareData] 开始分割扩展/模组...');
-            try {
-                await splitBooks();
-            } catch (error) {
-                console.error('[prepareData] 分割扩展和模组失败:', error);
-            }
+            await splitBooks();
             mark('splitBooks');
             sectionTextIdMap.printStats();
             printProgress('目录生成和书籍分割完成');

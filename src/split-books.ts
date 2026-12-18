@@ -1,5 +1,6 @@
 import { normalizeEntityJson } from './placeholderTags.js';
 import './bootstrap.js';
+import { loadBookSections } from './bookSections.js';
 import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -184,74 +185,6 @@ const buildNameToIdMap = (data: any[]): Map<string, string> => {
 
 import { isHomebrewMode, loadAllHomebrewFiles } from './homebrewLoader.js';
 
-// homebrew 书籍/冒险内容缓存：bookId → { en: data[], zh: data[] }
-const homebrewContentMap = new Map<string, { en: any[] | null; zh: any[] | null }>();
-
-/**
- * 从官方 book-/adventure- 内容文件中取出章节数组。
- * 旧格式：{ "data": [ ... ] }
- * 新格式（5etools 上游变更）：{ "bookData": [{ id, source, data: [...] }] } / { "adventureData": [...] }
- * 否则会解析出空数组，导致 nameToIdMap 为空、所有章节都找不到 id。
- */
-const extractContentSections = (parsed: any): any[] | null => {
-    if (!parsed || typeof parsed !== 'object') return null;
-    if (Array.isArray(parsed.data)) return parsed.data;
-    for (const key of ['adventureData', 'bookData']) {
-        const wrapper = parsed[key];
-        if (!Array.isArray(wrapper)) continue;
-        const sections: any[] = [];
-        for (const item of wrapper) {
-            if (Array.isArray(item?.data)) {
-                sections.push(...item.data);
-            } else if (item && typeof item === 'object' && item.entries) {
-                sections.push(item);
-            }
-        }
-        return sections;
-    }
-    return null;
-};
-
-const loadBookContentFile = async (bookId: string, type: 'book' | 'adventure'): Promise<{
-    zh: any[] | null;
-    en: any[] | null;
-}> => {
-    if (!bookId) return { zh: null, en: null };
-    const baseFileName = type === 'adventure' ? 'adventure-' : 'book-';
-    const fileName = baseFileName + bookId.toLowerCase() + '.json';
-
-    const enPath = path.join(config.DATA_EN_DIR, type, fileName);
-    const zhPath = path.join(config.DATA_ZH_DIR, type, fileName);
-
-    let enData: any[] | null = null;
-    let zhData: any[] | null = null;
-
-    try {
-        const enContent = await fs.readFile(enPath, 'utf-8');
-        enData = extractContentSections(JSON.parse(enContent)) ?? [];
-    } catch (e) {
-        // 官方文件不存在
-    }
-
-    try {
-        const zhContent = await fs.readFile(zhPath, 'utf-8');
-        zhData = extractContentSections(JSON.parse(zhContent)) ?? [];
-    } catch (e) {
-        // 官方文件不存在
-    }
-
-    // homebrew 回退：从 homebrew 内容缓存中获取
-    if (isHomebrewMode) {
-        const hbContent = homebrewContentMap.get(bookId);
-        if (hbContent) {
-            if (!enData && hbContent.en) enData = hbContent.en;
-            if (!zhData && hbContent.zh) zhData = hbContent.zh;
-        }
-    }
-
-    return { zh: zhData, en: enData };
-};
-
 const extractEnNameFromEntry = (entry: any): string => {
     if (entry.displayName?.en) return entry.displayName.en;
     if (entry.ENG_name) return entry.ENG_name;
@@ -308,7 +241,7 @@ const buildPagePrefix = (type: string | undefined, identifier: number | string |
                 const chineseNum = numberToChinese(parsedIdentifier);
                 zhPrefix = `第${chineseNum}章：`;
             }
-            if (hasAppendixPrefixEn(nameEn)) {
+            if (hasChapterPrefixEn(nameEn)) {
                 enPrefix = '';
             } else {
                 enPrefix = `Chapter ${parsedIdentifier}: `;
@@ -817,7 +750,7 @@ const processSingleBook = async (
 ) => {
     const bookId = bookData.id;
 
-    const bookContent = await loadBookContentFile(bookId, bookType);
+    const bookContent = await loadBookSections(bookId, bookType);
     const nameToIdMap = buildNameToIdMap(bookContent.en || bookContent.zh || []);
 
     // parsedContentData 由调用方传入时复用其解析结果，避免同一文件被重复读取和 JSON.parse
@@ -836,8 +769,8 @@ const processSingleBook = async (
     }
 
     await fs.mkdir(path.join(outputDir, bookType, bookId), { recursive: true });
-    const originalData = bookContentsMap.get(bookId);
-    // contentData.contents 来自 generate-contents 生成的 output/contents（或手写 config/contents），
+    const originalData = bookContentsMap.get(bookType + '/' + bookId);
+    // contentData.contents 来自 generate-contents 当次生成的 output/contents，
     // 其中包含 alonepage / displayName / ordinal 等排版信息。
     // 官方 books.json / adventures.json 的 contents 已不再包含 alonepage，
     // 若无条件用其覆盖，会导致所有章节都被判定为非独立页面，进而跳过全部章节输出。
@@ -913,21 +846,7 @@ const processSingleBook = async (
                             collectSectionTitles(headerSection, bookId, headerFullNameZh, headerFullNameEn);
                         }
 
-                        if (header.alonepage) {
-                            await processContentEntry(
-                                header,
-                                bookId,
-                                bookType,
-                                outputDir,
-                                nameToIdMap,
-                                bookContent.en || [],
-                                bookContent.zh || [],
-                                chapterIndex,
-                                fullNameZh,
-                                fullNameEn,
-                                entryTranslator
-                            );
-                        } else {
+                        if (!entry.alonepage) {
                             await processContentEntry(
                                 header,
                                 bookId,
@@ -1084,21 +1003,13 @@ const loadBooksJson = async (): Promise<{ en: any[]; zh: any[] }> => {
         for (const file of enHbFiles) {
             for (const book of file.book || []) {
                 enData.push(book);
-                if (book.id && book.data) {
-                    const entry = homebrewContentMap.get(book.id) || { en: null, zh: null };
-                    entry.en = Array.isArray(book.data) ? book.data : [book.data];
-                    homebrewContentMap.set(book.id, entry);
-                }
+
             }
         }
         for (const file of zhHbFiles) {
             for (const book of file.book || []) {
                 zhData.push(book);
-                if (book.id && book.data) {
-                    const entry = homebrewContentMap.get(book.id) || { en: null, zh: null };
-                    entry.zh = Array.isArray(book.data) ? book.data : [book.data];
-                    homebrewContentMap.set(book.id, entry);
-                }
+
             }
         }
     }
@@ -1136,21 +1047,13 @@ const loadAdventuresJson = async (): Promise<{ en: any[]; zh: any[] }> => {
         for (const file of enHbFiles) {
             for (const adv of file.adventure || []) {
                 enData.push(adv);
-                if (adv.id && adv.data) {
-                    const entry = homebrewContentMap.get(adv.id) || { en: null, zh: null };
-                    entry.en = Array.isArray(adv.data) ? adv.data : [adv.data];
-                    homebrewContentMap.set(adv.id, entry);
-                }
+
             }
         }
         for (const file of zhHbFiles) {
             for (const adv of file.adventure || []) {
                 zhData.push(adv);
-                if (adv.id && adv.data) {
-                    const entry = homebrewContentMap.get(adv.id) || { en: null, zh: null };
-                    entry.zh = Array.isArray(adv.data) ? adv.data : [adv.data];
-                    homebrewContentMap.set(adv.id, entry);
-                }
+
             }
         }
     }
@@ -1345,69 +1248,24 @@ export const splitBooks = async () => {
         
         for (const book of [...enBooks, ...zhBooks]) {
             if (book.id && book.contents) {
-                bookContentsMap.set(book.id, book);
+                bookContentsMap.set('book/' + book.id, book);
             }
         }
         
         for (const adventure of [...enAdventures, ...zhAdventures]) {
             if (adventure.id && adventure.contents) {
-                bookContentsMap.set(adventure.id, adventure);
+                bookContentsMap.set('adventure/' + adventure.id, adventure);
             }
         }
 
-        const bookIds = new Set<string>();
-        const adventureIds = new Set<string>();
-
-        for (const book of [...enBooks, ...zhBooks]) {
-            if (book.id) {
-                bookIds.add(book.id);
+        const tasks: Array<{ id: string; filePath: string; type: 'book' | 'adventure' }> = [];
+        for (const type of ['book', 'adventure'] as const) {
+            const dir = path.join(outputDir, 'contents', type);
+            for (const file of await fs.readdir(dir)) {
+                if (!file.endsWith('.json')) continue;
+                tasks.push({ id: path.basename(file, '.json'), filePath: path.join(dir, file), type });
             }
         }
-
-        for (const adventure of [...enAdventures, ...zhAdventures]) {
-            if (adventure.id) {
-                adventureIds.add(adventure.id);
-            }
-        }
-
-        for (const dir of ['config/contents', 'output/contents/book', 'output/contents/adventure']) {
-            try {
-                const files = await fs.readdir(dir);
-                for (const file of files) {
-                    if (!file.endsWith('.json')) continue;
-                    const id = file.replace('.json', '');
-                    if (dir.includes('/adventure')) {
-                        adventureIds.add(id);
-                    } else {
-                        bookIds.add(id);
-                    }
-                }
-            } catch (e) {
-                continue;
-            }
-        }
-
-        // 同一出版物可能同时出现在 config/contents 与 output/contents，
-        // 按 id 去重，且优先使用 output/contents（generateContents 会把自定义目录合并进去）。
-        const tasksById = new Map<string, { id: string; filePath: string; type: 'book' | 'adventure' }>();
-
-        for (const contentDir of ['output/contents/book', 'output/contents/adventure', 'config/contents']) {
-            try {
-                const files = await fs.readdir(contentDir);
-                for (const file of files) {
-                    if (!file.endsWith('.json')) continue;
-                    const id = file.replace('.json', '');
-                    if (tasksById.has(id)) continue;
-                    const filePath = path.join(contentDir, file);
-                    const type = adventureIds.has(id) ? 'adventure' : 'book';
-                    tasksById.set(id, { id, filePath, type });
-                }
-            } catch (e) {
-                continue;
-            }
-        }
-
-        const tasks = [...tasksById.values()];
 
         console.log(`[splitBooks] 发现 ${tasks.length} 个出版物需要处理，开始处理...`);
 
@@ -1423,7 +1281,7 @@ export const splitBooks = async () => {
 
         // 各出版物的输出目录互不重叠，可并发处理（大量小文件写入，串行时受 I/O 延迟拖累）
         const splitConcurrency = Math.max(1, Number(process.env.SPLIT_BOOKS_CONCURRENCY) || 16);
-        await runParallel(
+        const results = await runParallel(
             tasks.map((task) => ({
                 id: task.id,
                 fn: async () => {
@@ -1436,6 +1294,8 @@ export const splitBooks = async () => {
             })),
             splitConcurrency
         );
+        const failed = results.find(result => result.error);
+        if (failed) throw failed.error;
         perfMark('处理出版物');
 
         await generateAdventureNameList(outputDir, enAdventures, zhAdventures);

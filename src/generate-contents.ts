@@ -1,4 +1,6 @@
 import './bootstrap.js';
+import { bookDirectory } from './bookCatalog.js';
+import { loadBookSections } from './bookSections.js';
 import { getExcludedPublicationIds } from './publicationFilter.js';
 import fs from 'fs/promises';
 import { readFileSync } from 'fs';
@@ -525,7 +527,7 @@ export const generateContents = async () => {
         // 各出版物目录文件互相独立，并发生成（每本都要读一个 book-/adventure- 内容文件并写一个目录文件）
         const contentConcurrency = Math.max(1, Number(process.env.GENERATE_CONTENTS_CONCURRENCY) || 16);
 
-        await runParallel([...allBookIds].map((bookId) => ({
+        const bookResults = await runParallel([...allBookIds].map((bookId) => ({
             id: bookId,
             fn: async () => {
                 const enBook = findBookById(booksEn.book, bookId);
@@ -536,43 +538,20 @@ export const generateContents = async () => {
                 const destDir = outputBookDir;
                 const destPath = path.join(destDir, `${bookId}.json`);
 
-                if (existingIds.has(bookId)) {
-                    const srcPath = path.join(extraConfig.CONFIG_CONTENTS_DIR, `${bookId}.json`);
-                    try {
-                        let content = await fs.readFile(srcPath, 'utf-8');
-                        if (content.charCodeAt(0) === 0xFEFF) {
-                            content = content.slice(1);
-                        }
-                        const data = JSON.parse(content);
-                        data.dataType = 'book';
-                        data.Rules2024 = is2024Rules(enBook || zhBook, officialBookIdSet);
-                        data.compatible = isCompatibleWithBoth(enBook || zhBook, data.Rules2024);
-                        await fs.writeFile(destPath, JSON.stringify(data, null, 4), 'utf-8');
-                        copiedCount++;
-                    } catch (err) {
-                        console.warn(`[generateContents] 复制 ${bookId} 失败:`, err);
-                    }
-                } else {
-                    try {
-                        const nameToIdMap = await loadBookContentFile(bookId, 'book');
-                        const generatedBook = convertToOutputFormat(
-                            enBook || {},
-                            zhBook || {},
-                            'book',
-                            booktypeConfig,
-                            coreOrder,
-                            legacySources,
-                            nameToIdMap,
-                            bookId
-                        );
-                        await fs.writeFile(destPath, JSON.stringify(generatedBook, null, 4), 'utf-8');
-                        generatedBookCount++;
-                    } catch (err) {
-                        console.warn(`[generateContents] 生成 ${bookId} 目录失败:`, err);
-                    }
+                const { en, zh } = await loadBookSections(bookId);
+                const generatedBook = convertToOutputFormat(
+                    enBook || {}, zhBook || {}, 'book', booktypeConfig, coreOrder, legacySources, new Map(), bookId
+                );
+                if (en.length || zh.length) {
+                    generatedBook.contents = bookDirectory(en, zh, enBook || {}, zhBook || {});
                 }
+                await fs.writeFile(destPath, JSON.stringify(generatedBook, null, 4), 'utf-8');
+                generatedBookCount++;
             },
         })), contentConcurrency);
+
+        const failed = bookResults.find(result => result.error);
+        if (failed) throw failed.error;
 
         await runParallel([...allAdventureIds].map((adventureId) => ({
             id: adventureId,
@@ -585,7 +564,7 @@ export const generateContents = async () => {
                 const destDir = outputAdventureDir;
                 const destPath = path.join(destDir, `${adventureId}.json`);
 
-                if (existingIds.has(adventureId)) {
+                if (existingIds.has(adventureId) && !allBookIds.has(adventureId)) {
                     const srcPath = path.join(extraConfig.CONFIG_CONTENTS_DIR, `${adventureId}.json`);
                     try {
                         let content = await fs.readFile(srcPath, 'utf-8');
@@ -614,6 +593,11 @@ export const generateContents = async () => {
                             nameToIdMap,
                             adventureId
                         );
+                        if (allBookIds.has(adventureId)) {
+                            // 同一来源的扩展和模组可共用 id，例如 CrookedMoon 的上下册。
+                            const { en, zh } = await loadBookSections(adventureId, 'adventure');
+                            if (en.length || zh.length) generatedAdventure.contents = bookDirectory(en, zh, enAdventure || {}, zhAdventure || {});
+                        }
                         await fs.writeFile(destPath, JSON.stringify(generatedAdventure, null, 4), 'utf-8');
                         generatedAdventureCount++;
                     } catch (err) {
@@ -623,7 +607,7 @@ export const generateContents = async () => {
             },
         })), contentConcurrency);
         
-        // 额外出版物：config/contents 中不属于 books/adventures 列表的条目也输出（用于合并父出版物等）
+        // 仅保留额外模组。扩展目录完全由本次输入决定。
         let extraPublished = 0;
         try {
             for (const file of await fs.readdir(extraConfig.CONFIG_CONTENTS_DIR)) {
@@ -634,13 +618,12 @@ export const generateContents = async () => {
                     let raw = await fs.readFile(path.join(extraConfig.CONFIG_CONTENTS_DIR, file), 'utf-8');
                     if (raw.charCodeAt(0) === 0xFEFF) raw = raw.slice(1);
                     const data = JSON.parse(raw);
-                    const dataType = data.dataType === 'adventure' ? 'adventure' : 'book';
-                    data.dataType = dataType;
+                    if (data.dataType !== 'adventure') continue;
                     if (typeof data.Rules2024 !== 'boolean') data.Rules2024 = false;
                     if (typeof data.compatible !== 'boolean') data.compatible = data.Rules2024 === true;
-                    const targetDir = dataType === 'adventure' ? outputAdventureDir : outputBookDir;
+                    const targetDir = outputAdventureDir;
                     await fs.writeFile(path.join(targetDir, `${id}.json`), JSON.stringify(data, null, 4), 'utf-8');
-                    if (dataType === 'adventure') allAdventureIds.add(id); else allBookIds.add(id);
+                    allAdventureIds.add(id);
                     extraPublished++;
                 } catch {
                     // 单个文件失败不影响其他

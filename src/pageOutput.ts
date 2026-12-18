@@ -10,9 +10,12 @@ function fileKey(file: string) {
 const oldFiles = new Map<string, string>();
 const oldDirs: string[] = [];
 const redirects = new Map<string, boolean>();
+// 标题变更时正文 JSON 可以不变，仍需上传新页面和改指向的重定向。
+export const changedPublicationPages = new Set<string>();
 let active = false;
 
 export async function beginPages() {
+    changedPublicationPages.clear();
     await fs.mkdir('output_page', { recursive: true });
     async function scan(dir: string) {
         for (const entry of await fs.readdir(dir, { withFileTypes: true })) {
@@ -42,6 +45,8 @@ export async function writePage(file: string, text: string) {
         const key = fileKey(file);
         redirects.set(key, /^(#重定向|#redirect)/i.test(text.trimStart()));
         if (oldFiles.delete(key) && await fs.readFile(file, 'utf8') === text) return;
+        const relative = path.relative('output_page', file).replace(/\\/g, '/');
+        if (/^(模组|出版物首页)\/.*\.wiki$/.test(relative)) changedPublicationPages.add(relative);
     }
     await fs.writeFile(file, text, 'utf8');
 }

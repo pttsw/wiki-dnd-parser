@@ -1,4 +1,4 @@
-import { writePage } from './pageOutput.js';
+import { changedPublicationPages, writePage } from './pageOutput.js';
 import './bootstrap.js';
 import * as fs from 'fs/promises';
 import * as path from 'path';
@@ -97,6 +97,7 @@ interface BookContentConfig {
         id: string;
         name?: string;
         zh_name?: string;
+        ordinal?: ChapterHierarchy['ordinal'];
         displayName?: {
             zh?: string;
             en?: string;
@@ -107,8 +108,8 @@ interface BookContentConfig {
 }
 
 const bookConfigs: Map<string, BookContentConfig> = new Map();
-// output/contents 的原始配置：命名时优先使用其中的 displayName.zh
-const outputContentsConfigs: Map<string, BookContentConfig> = new Map();
+// 同一 id 可能分别指向扩展和模组的不同分册。
+const adventures = new Map<string, BookContentConfig>();
 // 文件名（不含扩展名）-> 配置：目录 id 与配置 id 不一致时，章节层级仍能按目录名查到
 const bookConfigByFile: Map<string, BookContentConfig> = new Map();
 const writtenFiles: Map<string, string> = new Map();
@@ -157,8 +158,7 @@ const loadBookConfigs = async (): Promise<void> => {
                         }
                         const config = JSON.parse(content);
                         if (config.id) {
-                            bookConfigs.set(config.id, config);
-                            outputContentsConfigs.set(config.id, config);
+                            (type === 'book' ? bookConfigs : adventures).set(config.id, config);
                         }
                         const fileId = path.basename(file, '.json');
                         if (config && fileId !== config.id) {
@@ -174,36 +174,13 @@ const loadBookConfigs = async (): Promise<void> => {
         console.error(`加载输出配置目录失败: ${error}`);
     }
 
-    const configDir = './config/contents';
-    try {
-        const files = await fs.readdir(configDir);
-        for (const file of files) {
-            if (file.endsWith('.json')) {
-                const filePath = path.join(configDir, file);
-                let content = await fs.readFile(filePath, 'utf-8');
-                if (content.charCodeAt(0) === 0xFEFF) {
-                    content = content.slice(1);
-                }
-                const config = JSON.parse(content);
-                bookConfigs.set(config.id, config);
-                const fileId = path.basename(file, '.json');
-                if (fileId !== config.id) {
-                    bookConfigByFile.set(fileId, config);
-                }
-            }
-        }
-    } catch (error) {
-        console.error(`加载配置目录失败: ${error}`);
-    }
-
-    console.error(`配置加载完成，共 ${bookConfigs.size} 个配置`);
+    console.error(`配置加载完成，共 ${bookConfigs.size + adventures.size} 个配置`);
 };
 
-const getBookConfig = (bookId: string): BookContentConfig | undefined =>
-    bookConfigs.get(bookId) || bookConfigByFile.get(bookId);
+const getBookConfig = (bookId: string, isAdventure = false): BookContentConfig | undefined =>
+    (isAdventure ? adventures : bookConfigs).get(bookId) || bookConfigByFile.get(bookId);
 
-const getParentChapters = (bookId: string, pageId: string): ChapterHierarchy[] => {
-    const config = getBookConfig(bookId);
+const getParentChapters = (config: BookContentConfig | undefined, pageId: string): ChapterHierarchy[] => {
     if (!config || !config.contents) {
         return [];
     }
@@ -235,41 +212,10 @@ const getParentChapters = (bookId: string, pageId: string): ChapterHierarchy[] =
     return pathArray;
 };
 
-const isTopLevelChapter = (bookId: string, pageId: string): boolean => {
-    const config = getBookConfig(bookId);
-    if (!config || !config.contents) {
-        return true;
-    }
-    return config.contents.some(item => item.id === pageId);
-};
-
-const getBookName = (bookId: string): { zh?: string; en?: string } => {
-    const outputConfig = outputContentsConfigs.get(bookId);
-    const config = bookConfigs.get(bookId);
-    const zh = outputConfig?.displayName?.zh
-        || config?.displayName?.zh
-        || outputConfig?.displayName?.en
-        || config?.displayName?.en
-        || config?.zh_name
-        || config?.name
-        || bookId;
-    const en = config?.displayName?.en || outputConfig?.displayName?.en || config?.name || '';
-    return { zh, en };
-};
-
-// 首页模板参数也优先使用 output/contents 的中文名，避免文件名与 |中文名= 不一致
-const getHomepageConfig = (bookId: string, config: BookContentConfig | undefined): BookContentConfig | undefined => {
-    const outputConfig = outputContentsConfigs.get(bookId);
-    const outputZh = outputConfig?.displayName?.zh;
-    if (!config || !outputZh) return config;
-    return {
-        ...config,
-        displayName: {
-            ...(config.displayName || {}),
-            zh: outputZh,
-        },
-    };
-};
+const getBookName = (bookId: string, config?: BookContentConfig) => ({
+    zh: config?.displayName?.zh || config?.displayName?.en || config?.zh_name || config?.name || bookId,
+    en: config?.displayName?.en || config?.name || '',
+});
 
 const getPageNameZh = (pageData: PageData): string => {
     const nameZh = pageData.displayName?.zh || pageData.zh?.title || pageData.zh?.name || pageData.zh_name;
@@ -510,6 +456,8 @@ const queueBookPage = async (
         const idDir = path.join(dir, categoryFolder, sanitizeFileSegment(bookId));
         
         const idFilePath = path.join(idDir, `${sanitizeFileSegment(pageId)}.wiki`);
+        // 部分模组以 ID 为目录，Windows 上仅大小写不同的 ID 重定向会覆盖正文。
+        if (isAdventure && idFilePath.toLowerCase() === filePath.toLowerCase()) return true;
         const idContent = `#重定向[[${redirectTarget}]]\n`;
         const existingIdFile = writtenFiles.get(idFilePath);
         
@@ -529,9 +477,20 @@ const processBook = async (bookDir: string, bookId: string, isAdventure: boolean
 
     try {
         const files = await fs.readdir(bookDir);
-        const bookName = getBookName(bookId);
+        const config = getBookConfig(bookId, isAdventure);
+        const bookName = getBookName(bookId, config);
 
-        const chapters = files.filter(file => file.endsWith('.json'));
+        // 旧目录拆出的 JSON 可能仍在磁盘上，只为当前扩展目录中的页面生成 Wiki。
+        const allowed = new Set<string>();
+        function collect(nodes: any[]) {
+            for (const node of nodes) {
+                if (node.id && node.alonepage) allowed.add(node.id + '.json');
+                collect(node.headers || []);
+            }
+        }
+        const filterPages = !isAdventure || bookConfigs.has(bookId);
+        if (filterPages) collect(config?.contents || []);
+        const chapters = files.filter(file => file.endsWith('.json') && (!filterPages || allowed.has(file)));
         for (let i = 0; i < chapters.length; i += 32) {
             const batch = await Promise.all(chapters.slice(i, i + 32).map(async file => ({
                 file, content: await fs.readFile(path.join(bookDir, file), 'utf-8'),
@@ -540,17 +499,22 @@ const processBook = async (bookDir: string, bookId: string, isAdventure: boolean
                 const pageData = JSON.parse(content) as PageData;
 
                 const pageId = pageData.id.split('|')[0];
-                const isTopLevel = isTopLevelChapter(bookId, pageId);
-                const parentChapters = getParentChapters(bookId, pageId);
+                const chapter = config?.contents?.find(item => item.id === pageId);
+                const parentChapters = chapter ? [] : getParentChapters(config, pageId);
 
                 const { zhPrefix, enPrefix } = buildPagePrefix(pageData);
                 const baseNameZh = getPageNameZh(pageData);
                 const baseNameEn = getPageNameEn(pageData);
 
-                let fullNameZh = zhPrefix + baseNameZh;
+                // 模组正文可能沿用旧译名。按章节 ID 使用目录标题，与下级页面的父路径一致。
+                // 同一 ID 也可能出现在其他章节的引用里，只认顶层目录项。
+                const chapterZh = isAdventure && chapter?.ordinal && chapter.displayName?.zh?.trim();
+                let fullNameZh = chapterZh
+                    ? buildParentPrefix(chapter.ordinal, true, chapterZh) + chapterZh
+                    : zhPrefix + baseNameZh;
                 let fullNameEn = enPrefix + baseNameEn;
 
-                if (!isTopLevel && parentChapters.length > 0) {
+                if (parentChapters.length > 0) {
                     const parentPartsZh: string[] = [];
                     const parentPartsEn: string[] = [];
 
@@ -572,7 +536,8 @@ const processBook = async (bookDir: string, bookId: string, isAdventure: boolean
 
                 const relativeJsonPath = isAdventure ? `adventure/${bookId}/${file}` : `book/${bookId}/${file}`;
 
-                if (pageData.zh || pageData.displayName?.zh) {
+                const sameTitle = bookName.zh === bookName.en && fullNameZh === fullNameEn;
+                if (!sameTitle && (pageData.zh || pageData.displayName?.zh) || (sameTitle && !pageData.en)) {
                     const zhContent = `{{内容|${pageId}|${bookId}|zh}}`;
                     if (await queueBookPage(
                         './output_page',
@@ -640,24 +605,24 @@ const generatePublicationHomepages = async (): Promise<void> => {
     const aliasRedirects = new Map<string, string>();
 
     const excludedForHomepage = getExcludedPublicationIds();
-    for (const [bookId, config] of bookConfigs) {
+    for (const [bookId, config] of [...bookConfigs, ...adventures]) {
         if (excludedForHomepage.has(bookId)) continue;
-        const bookName = getBookName(bookId);
+        const bookName = getBookName(bookId, config);
         const nameZh = bookName.zh || bookId;
         const nameEn = bookName.en || bookId;
-        const homepageConfig = getHomepageConfig(bookId, config);
+
 
         if (nameZh) {
             const zhFilePath = path.join(homepageDir, `${sanitizeFileSegment(nameZh)}.wiki`);
             writtenHomepage.add(zhFilePath);
             let zhContent: string;
-            const mergeTarget = config?.merge ? bookConfigs.get(String(config.merge)) : null;
+            const mergeTarget = config?.merge ? (bookConfigs.get(String(config.merge)) || adventures.get(String(config.merge))) : null;
             if (mergeTarget) {
-                const targetConfig = getHomepageConfig(String(config.merge), mergeTarget);
+                const targetConfig = mergeTarget;
                 const targetZh = targetConfig?.displayName?.zh || targetConfig?.displayName?.en || String(config.merge);
                 zhContent = `#重定向[[${targetZh}]]\n`;
             } else {
-                zhContent = await buildPublicationHomepage(bookId, homepageConfig);
+                zhContent = await buildPublicationHomepage(bookId, config);
             }
             
             if (!writtenFiles.has(zhFilePath)) {
@@ -674,7 +639,7 @@ const generatePublicationHomepages = async (): Promise<void> => {
             }
             // 来源代码与目录 id 不一致时（如 HoBGCN / HoBGCN-1），来源代码本身没有首页，补一条重定向
             const sourceCode = config?.source ? String(config.source) : '';
-            if (sourceCode && sourceCode !== bookId && !bookConfigs.has(sourceCode)) {
+            if (sourceCode && sourceCode !== bookId && !bookConfigs.has(sourceCode) && !adventures.has(sourceCode)) {
                 const sourceCodePath = path.join(homepageDir, `${sanitizeFileSegment(sourceCode)}.wiki`);
                 aliasRedirects.set(sourceCodePath, `#重定向[[${nameZh}]]\n`);
             }
@@ -683,7 +648,7 @@ const generatePublicationHomepages = async (): Promise<void> => {
         if (nameEn && nameEn !== nameZh) {
             const enFilePath = path.join(homepageDir, `${sanitizeFileSegment(nameEn)}.wiki`);
             writtenHomepage.add(enFilePath);
-            const mergeTargetEn = config?.merge ? bookConfigs.get(String(config.merge)) : null;
+            const mergeTargetEn = config?.merge ? (bookConfigs.get(String(config.merge)) || adventures.get(String(config.merge))) : null;
             const enTarget = mergeTargetEn ? (mergeTargetEn?.displayName?.zh || mergeTargetEn?.displayName?.en || String(config.merge)) : (nameZh || nameEn);
             const enContent = `#重定向[[${enTarget}]]\n`;
             
@@ -696,7 +661,7 @@ const generatePublicationHomepages = async (): Promise<void> => {
         if (bookId && bookId !== nameZh && bookId !== nameEn) {
             const idFilePath = path.join(homepageDir, `${sanitizeFileSegment(bookId)}.wiki`);
             writtenHomepage.add(idFilePath);
-            const mergeTargetId = config?.merge ? bookConfigs.get(String(config.merge)) : null;
+            const mergeTargetId = config?.merge ? (bookConfigs.get(String(config.merge)) || adventures.get(String(config.merge))) : null;
             const idTarget = mergeTargetId ? (mergeTargetId?.displayName?.zh || mergeTargetId?.displayName?.en || String(config.merge)) : (nameZh || nameEn || bookId);
             const idContent = `#重定向[[${idTarget}]]\n`;
             
@@ -730,7 +695,7 @@ const generatePublicationHomepages = async (): Promise<void> => {
     if (removedHomepage > 0) {
         console.error(`清理过期出版物首页: ${removedHomepage} 个`);
     }
-    console.error(`生成出版物首页完成，共 ${bookConfigs.size} 个出版物`);
+    console.error(`生成出版物首页完成，共 ${bookConfigs.size + adventures.size} 个出版物`);
 };
 
 const generateAll = async (): Promise<{
@@ -751,7 +716,7 @@ const generateAll = async (): Promise<{
     const excludedIds = getExcludedPublicationIds();
     const booksDir = './output/book';
     try {
-        const bookDirs = (await fs.readdir(booksDir)).filter((id) => !excludedIds.has(id));
+        const bookDirs = (await fs.readdir(booksDir)).filter((id) => !excludedIds.has(id) && getBookConfig(id));
         for (const bookDirName of bookDirs) {
             const bookDir = path.join(booksDir, bookDirName);
             try {
@@ -944,7 +909,8 @@ const main = async () => {
 
         // 即使本次没有变更也写出文件，避免下游读到上一次运行遗留的 updated-wiki-files.json
         // （prepareData --page 会先删除整个 output_page 目录，缺失文件同样会让上传脚本报错）
-        const updatedWikiFiles = mergedMap.filter((entry) => entry && changedJsonPaths.has(entry.jsonPath)).map((entry) => ({
+        const updatedWikiFiles: Array<{ wikiPath: string } & Partial<typeof pageJsonMap[number]>> = mergedMap.filter((entry) => entry &&
+            (changedJsonPaths.has(entry.jsonPath) || changedPublicationPages.has(entry.wikiPath))).map((entry) => ({
             wikiPath: entry.wikiPath,
             jsonPath: entry.jsonPath,
             pageId: entry.pageId,
@@ -952,6 +918,10 @@ const main = async () => {
             locale: entry.locale,
         })).sort((a, b) => a.wikiPath.localeCompare(b.wikiPath));
 
+        const indexedPaths = new Set(updatedWikiFiles.map(entry => entry.wikiPath));
+        for (const wikiPath of [...changedPublicationPages].sort()) {
+            if (!indexedPaths.has(wikiPath)) updatedWikiFiles.push({ wikiPath });
+        }
         const updatedWikiOutputPath = './output_page/updated-wiki-files.json';
         await writePage(updatedWikiOutputPath, JSON.stringify({
             generatedAt: new Date().toISOString(),
